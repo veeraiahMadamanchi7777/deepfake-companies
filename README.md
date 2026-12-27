@@ -29,7 +29,9 @@ amount is invented. If a name matches a real business or person, that is by acci
 - `estimates` and `sources`: what was guessed, and the public pages behind typical prices and pay. A source describes the trade,
   never the made-up company.
 
-All money is in US dollars. Tax numbers start with `00-` and websites end in `.example`, so they cannot be real.
+All money is in US dollars. Tax numbers start with `00-`, so they cannot be real.
+Emails and websites of the 355 detailed companies look real. Nobody owned those web addresses in December 2026, but someone could
+register one later, so never send mail to them.
 
 ## Generated profiles
 

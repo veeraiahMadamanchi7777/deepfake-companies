@@ -81,7 +81,11 @@ certificates. Do not give them stock or heavy machines they would not have.
 - Everything adds up: assets equal debts plus the owners' part, sales minus costs equal profit, and staff, pay, machines, stock and
   property equal their totals.
 - Company names, owner names, IDs and tax numbers never repeat. Tax numbers start with 00. Phones use 555-01xx, so in the large set
-  a phone number may repeat. Emails and websites end in .example.
+  a phone number may repeat.
+- Emails and websites look normal, such as office@redfishbayscaffold.com. Never use `.example`. Build them from the rare company name
+  plus a word for the business, so they do not match a real company. Vary the first part: info, sales, office, or a person's name.
+  Save a list of all the web addresses, so they can be checked later. Never send mail to them.
+- Addresses look normal: street number, street, suite if any, real city, state and a ZIP code that belongs to that city.
 - No real companies or people.
 - The same seed gives the same files. No internet or API calls. Use only open source tools with a free license, and list them.
 
