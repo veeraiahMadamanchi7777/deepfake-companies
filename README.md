@@ -1,5 +1,7 @@
 # Deepfake companies
 
+> **Review branch** — [Open the separate GPT v2 generator and 2,000-company dataset](gpt-v2/). The description below covers the original collection.
+
 2,000 made-up companies with full profiles, for testing apps, marketing and strategy ideas.
 
 **None of these companies are real.** Every company, person, date of birth, customer, supplier, address, phone number and
