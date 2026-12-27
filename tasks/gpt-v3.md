@@ -3,7 +3,7 @@
 This is the full task. It replaces every earlier message about gpt-v3.
 
 Work on a new branch named `gpt-v3`, in a new folder named `gpt-v3`. Do not change `main` or any existing file or folder.
-Read `master/README.md`, `gpt-v2/`, `companies/` and `questions/` first.
+Read [the sector and story guide](gpt-v3-sectors.md), which is part of this task, then `master/README.md`, `gpt-v2/`, `companies/` and `questions/` first.
 
 ## Goal
 
@@ -90,7 +90,9 @@ certificates. Do not give them stock or heavy machines they would not have.
 - gpt-v2 stops at 10,000 and its files would take about 5 GB. Work in batches, so memory stays under 8 GB, and let companies in
   different batches trade with each other.
 - Save compressed files of up to 1,000 companies, plus one index table and one SQLite file. Do not make 100,000 separate files.
-- Commit the generator, the 2,000 and the index. Do not commit the full 100,000. Report its size and ask the owner where to keep it.
+- Group the files by sector, in parts of at most 1 GB, so each part can go in its own repo if the owner wants that.
+- Commit the generator, the 2,000 and the index. Do not commit the full 100,000. Report the size of each part, the most memory
+  used and the time taken, then ask the owner where to keep it.
 
 ## Documents, for the 2,000
 
