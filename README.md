@@ -1,6 +1,6 @@
 # Deepfake companies
 
-> **Review branch** — [Open the separate GPT v2 generator and 2,000-company dataset](gpt-v2/). The description below covers the original collection.
+This repository contains two separate collections. [GPT v2](gpt-v2/) includes its own generator and 2,000 connected companies. The description below covers the original collection.
 
 2,000 made-up companies with full profiles, for testing apps, marketing and strategy ideas.
 
