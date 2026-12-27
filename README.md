@@ -1,6 +1,6 @@
 # Deepfake companies
 
-345 made-up companies with full profiles, for testing apps, marketing and strategy ideas.
+355 made-up companies with full profiles, for testing apps, marketing and strategy ideas.
 
 **None of these companies are real.** Every company, person, date of birth, customer, supplier, address, phone number and
 amount is invented. If a name matches a real business or person, that is by accident. Do not present them as real.
