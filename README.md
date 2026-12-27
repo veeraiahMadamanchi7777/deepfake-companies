@@ -30,8 +30,8 @@ amount is invented. If a name matches a real business or person, that is by acci
   never the made-up company.
 
 All money is in US dollars. Tax numbers start with `00-`, so they cannot be real.
-Emails and websites of the 355 detailed companies look real. Nobody owned those web addresses in December 2026, but someone could
-register one later, so never send mail to them.
+Emails and websites look real, but the companies are not. The web addresses were free when checked in December 2026 (all of the 355
+detailed companies, and a sample of 50 from `gpt-v2/`). Someone may own one now, so never send mail to them.
 
 ## Generated profiles
 

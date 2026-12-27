@@ -209,6 +209,9 @@ def workforce(r, t, loc, key, founded):
     )
 
 
+MAILBOXES = ["office", "info", "hello", "contact", "sales"]
+
+
 class Registry:
     def __init__(self, seed):
         self.names = set()
@@ -252,18 +255,21 @@ class Registry:
                 if len(set(prefix.split(" & "))) < 2:
                     continue
             base = prefix + " " + t["suffix"]
-            domain = re.sub("[^a-z0-9]", "", base.lower()) + ".example"
+            domain = re.sub("[^a-z0-9]", "", base.lower())
             if base not in self.names and domain not in self.domains:
                 break
         else:
             raise ValueError("Name pool exhausted. Use more trades or fewer companies.")
         self.names.add(base)
         self.domains.add(domain)
+        # The city makes it unlikely that a real business uses the same web address
+        place = loc["state"] if loc["city"].lower() in base.lower() else loc["city"]
+        domain += re.sub("[^a-z0-9]", "", place.lower()) + ".com"
         pool = self.phones[loc["city"]]
         return dict(
             legalName=base + r.choice([", LLC", ", LLC", ", Inc."]),
             website="www." + domain,
-            email="office@" + domain,
+            email=MAILBOXES[number % len(MAILBOXES)] + "@" + domain,
             phone=pool.pop() if pool else None,
             taxId=f"00-{(self.offset+number*7919)%10000000:07d}",
         )
@@ -513,6 +519,7 @@ def make_company(seed, number, kind, loc, registry):
             "Westfield Business Credit",
         ]
     )
+    zip_codes = loc["zipCodes"].split()
     d = dict(
         **identity,
         id=key,
@@ -522,7 +529,7 @@ def make_company(seed, number, kind, loc, registry):
         sector=SECTORS[t["naics"][:2]],
         industry=t["industry"],
         location=city,
-        address=f"{r.randint(100,9800)} {r.choice(NOUNS)} {r.choice(['Drive','Avenue','Street','Road'])}, {city}",
+        address=f"{r.randint(100,9800)} {r.choice(NOUNS)} {r.choice(['Drive','Avenue','Street','Road'])}, {city} {zip_codes[number % len(zip_codes)]}",
         founded=founded,
         products=product,
         staff=staff,
