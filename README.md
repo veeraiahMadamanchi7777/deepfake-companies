@@ -59,8 +59,11 @@ python generator/check.py
 python generator/make_documents.py abrego-garage-doors
 ```
 
+For the companies in `gpt-v2/`, run `python generator/records_from_v2.py`, then add `--v2` to the last command.
+
 Run `make_records.py` again after companies are added or changed. To change how a document looks, edit its page in
 `generator/templates/`.
 
 The generator uses these open source tools: Faker (MIT license), Jinja2, WeasyPrint and XlsxWriter (BSD licenses).
+The font is a smaller copy of Liberation Sans (SIL Open Font License, in `generator/fonts/LICENSE.txt`).
 WeasyPrint also needs the free Pango library on your computer.

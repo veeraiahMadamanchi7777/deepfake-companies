@@ -13,6 +13,13 @@ AS_OF = date(2025, 12, 31)
 LATE = {"healthy": (0, .03), "problem": (.05, .14), "serious": (.12, .28)}  # part of the money owed that is over 90 days old
 fake = Faker("en_US")
 
+# Columns of the files in records/
+INVOICES = "company,invoice,customer,customer_company,sent,due,days_old,amount,status"
+LINES = "company,invoice,item,quantity,unit_price,amount"
+BILLS = "company,bill,supplier,supplier_company,received,due,days_old,amount"
+MACHINES = "company,machine,maker,model,year,quantity,serial,location,condition,last_checked,new_price_each,value_now,quick_sale_value,has_loan"
+BASE = "company,all_invoices,over_90_days,disputed,over_one_customer_limit,eligible,invoice_part,stock_part,most_to_lend,bank_loans_now,room"
+
 # What kind of business each industry is, and which kinds buy from it. The first match wins.
 KINDS = [
     ("staffing", "staffing"), ("computers", "it services|computer and office|electronics recycl"), ("trucking", "trucking|last mile"),
@@ -179,8 +186,9 @@ def machines(company):
                    AS_OF - timedelta(random.randint(10, 360)), m["newPriceEach"], value, sale, "yes" if m["financed"] else "no"]
 
 
-def write(name, header, rows):
-    with open(ROOT / "records" / name, "w", newline="", encoding="utf-8") as file:
+def write(name, header, rows, root=ROOT):
+    (root / "records").mkdir(exist_ok=True)
+    with open(root / "records" / name, "w", newline="", encoding="utf-8") as file:
         out = csv.writer(file, lineterminator="\n")
         out.writerow(header.split(","))
         count = sum(1 for row in rows if out.writerow(row))
@@ -193,7 +201,6 @@ def money(cents):
 
 def main():
     random.seed(2025), Faker.seed(2025)
-    (ROOT / "records").mkdir(exist_ok=True)
     companies = [json.loads(p.read_text(encoding="utf-8")) for p in sorted((ROOT / "companies").glob("*.json"))]
     links = link_companies(companies)
     invoice_rows, line_rows, bills, bases, trade = [], [], {}, [], {}
@@ -223,13 +230,13 @@ def main():
                 mine.append([c["id"], fake.bothify("B-#####"), supplier["name"], "", sent, sent + timedelta(terms), age, money(part)])
         bill_rows += sorted(mine, key=lambda b: -b[6])
 
-    write("invoices.csv", "company,invoice,customer,customer_company,sent,due,days_old,amount,status", invoice_rows)
-    write("invoice_lines.csv", "company,invoice,item,quantity,unit_price,amount", line_rows)
-    write("bills.csv", "company,bill,supplier,supplier_company,received,due,days_old,amount", bill_rows)
-    write("machines.csv", "company,machine,maker,model,year,quantity,serial,location,condition,last_checked,new_price_each,value_now,quick_sale_value,has_loan",
+    write("invoices.csv", INVOICES, invoice_rows)
+    write("invoice_lines.csv", LINES, line_rows)
+    write("bills.csv", BILLS, bill_rows)
+    write("machines.csv", MACHINES,
           (row for c in companies for row in machines(c)))
     write("links.csv", "seller,buyer,owed", ([s, b, money(v)] for (s, b), v in sorted(trade.items())))
-    write("borrowing_base.csv", "company,all_invoices,over_90_days,disputed,over_one_customer_limit,eligible,invoice_part,stock_part,most_to_lend,bank_loans_now,room", bases)
+    write("borrowing_base.csv", BASE, bases)
 
 
 if __name__ == "__main__":

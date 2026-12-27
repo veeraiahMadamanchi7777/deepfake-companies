@@ -4,10 +4,12 @@
 <meta charset="utf-8">
 <title>{{ title }} - {{ c.legalName }}</title>
 <style>
+  @font-face { font-family: Doc; src: url(fonts/DocumentSans-Regular.ttf); }
+  @font-face { font-family: Doc; font-weight: bold; src: url(fonts/DocumentSans-Bold.ttf); }
   @page { size: letter; margin: 18mm 17mm 20mm;
-          @bottom-left { content: "Made-up company. Test data only."; font: 8pt sans-serif; color: #a33; }
-          @bottom-right { content: "Page " counter(page) " of " counter(pages); font: 8pt sans-serif; color: #666; } }
-  body { font: 9.5pt/1.45 "DejaVu Sans", Arial, sans-serif; color: #1c2430; margin: 0; }
+          @bottom-left { content: "Made-up company. Test data only."; font: 8pt Doc; color: #a33; }
+          @bottom-right { content: "Page " counter(page) " of " counter(pages); font: 8pt Doc; color: #666; } }
+  body { font: 10pt/1.45 Doc; color: #1c2430; margin: 0; }
   header { display: flex; justify-content: space-between; border-bottom: 1.5pt solid {{ color }}; padding-bottom: 8pt; margin-bottom: 14pt; }
   h1 { font-size: 17pt; margin: 0; color: {{ color }}; }
   h2 { font-size: 11pt; margin: 16pt 0 5pt; }
