@@ -1,0 +1,180 @@
+{
+  "companyId": "co-0000666",
+  "source": "gpt-v2/dataset/companies/001/co-0000666.json",
+  "design": 2,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 466210,
+      "owedByCustomers": 360017,
+      "stock": 157756,
+      "machines": 1311019,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 59582,
+      "bankLoans": 179315,
+      "otherDebts": 0,
+      "ownersValue": 2056105
+    },
+    "2024": {
+      "cash": 505193,
+      "owedByCustomers": 390121,
+      "stock": 170947,
+      "machines": 1420644,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 64564,
+      "bankLoans": 194309,
+      "otherDebts": 0,
+      "ownersValue": 2228032
+    },
+    "2025": {
+      "cash": 532236,
+      "owedByCustomers": 411004,
+      "stock": 180098,
+      "machines": 1496690,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 68020,
+      "bankLoans": 204710,
+      "otherDebts": 0,
+      "ownersValue": 2347298
+    }
+  },
+  "bank": {
+    "name": "Foxhaven Test Bank",
+    "account": "TEST-0000666",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 573213,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 67182,
+        "balance": 640395
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -16456,
+        "balance": 623939
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -55898,
+        "balance": 568041
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 67182,
+        "balance": 635223
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -69875,
+        "balance": 565348
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 67182,
+        "balance": 632530
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -55898,
+        "balance": 576632
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 67181,
+        "balance": 643813
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -69875,
+        "balance": 573938
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -41702,
+        "balance": 532236
+      }
+    ],
+    "closing": 532236
+  },
+  "salesIds": [
+    "co-0000666-inv-0018",
+    "co-0000666-inv-0006",
+    "co-0000666-inv-0014",
+    "co-0000666-inv-0010",
+    "co-0000666-inv-0012"
+  ],
+  "billIds": [
+    "co-0001310-inv-0031",
+    "vendor-0000666-1-bill",
+    "vendor-0000666-2-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000666-1",
+      "name": "Valley Creek Business Supply, LLC",
+      "annualAmount": 404091,
+      "outstanding": 17714,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000666-1-bill",
+        "sellerId": "vendor-0000666-1",
+        "customerId": "co-0000666",
+        "customerName": "Young & Shah Machine Works, Inc.",
+        "issued": "2025-12-12",
+        "due": "2026-01-11",
+        "amount": 17714,
+        "description": "Operating supplies"
+      }
+    },
+    {
+      "companyId": "vendor-0000666-2",
+      "name": "Valley Lane Equipment Care, LLC",
+      "annualAmount": 404090,
+      "outstanding": 17713,
+      "supplies": "Equipment servicing",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000666-2-bill",
+        "sellerId": "vendor-0000666-2",
+        "customerId": "co-0000666",
+        "customerName": "Young & Shah Machine Works, Inc.",
+        "issued": "2025-12-20",
+        "due": "2026-01-19",
+        "amount": 17713,
+        "description": "Equipment servicing"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000666-1",
+      "ordered": "2025-12-19",
+      "deliveryId": "DN-0000666-1",
+      "delivered": "2025-12-27",
+      "invoiceId": "co-0001310-inv-0031"
+    },
+    {
+      "orderId": "PO-0000666-2",
+      "ordered": "2025-12-07",
+      "deliveryId": "DN-0000666-2",
+      "delivered": "2025-12-12",
+      "invoiceId": "vendor-0000666-1-bill"
+    }
+  ]
+}

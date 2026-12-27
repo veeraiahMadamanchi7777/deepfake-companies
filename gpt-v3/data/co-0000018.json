@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000018",
+  "source": "gpt-v2/dataset/companies/000/co-0000018.json",
+  "design": 2,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 524536,
+      "owedByCustomers": 19400,
+      "stock": 68473,
+      "machines": 223318,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 88929,
+      "bankLoans": 86155,
+      "otherDebts": 0,
+      "ownersValue": 660643
+    },
+    "2024": {
+      "cash": 554102,
+      "owedByCustomers": 20494,
+      "stock": 72332,
+      "machines": 235905,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 93941,
+      "bankLoans": 91012,
+      "otherDebts": 0,
+      "ownersValue": 697880
+    },
+    "2025": {
+      "cash": 630822,
+      "owedByCustomers": 23331,
+      "stock": 82347,
+      "machines": 268568,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 106948,
+      "bankLoans": 103613,
+      "otherDebts": 0,
+      "ownersValue": 794507
+    }
+  },
+  "bank": {
+    "name": "Foxhaven Test Bank",
+    "account": "TEST-0000018",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 614838,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 125549,
+        "balance": 740387
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -8712,
+        "balance": 731675
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -48168,
+        "balance": 683507
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 125549,
+        "balance": 809056
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -128096,
+        "balance": 680960
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 125549,
+        "balance": 806509
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -48168,
+        "balance": 758341
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 125548,
+        "balance": 883889
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -128096,
+        "balance": 755793
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -124971,
+        "balance": 630822
+      }
+    ],
+    "closing": 630822
+  },
+  "salesIds": [
+    "co-0000018-inv-0004",
+    "co-0000018-inv-0008",
+    "co-0000018-inv-0001",
+    "co-0000018-inv-0013",
+    "co-0000018-inv-0006"
+  ],
+  "billIds": [
+    "co-0000668-inv-0006",
+    "co-0000002-inv-0002",
+    "vendor-0000018-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000018-1",
+      "name": "Pine Park Business Supply, LLC",
+      "annualAmount": 646331,
+      "outstanding": 63748,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000018-1-bill",
+        "sellerId": "vendor-0000018-1",
+        "customerId": "co-0000018",
+        "customerName": "Walnut Oaks Dental Care, LLC",
+        "issued": "2025-12-02",
+        "due": "2026-01-01",
+        "amount": 63748,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000018-1",
+      "ordered": "2025-12-05",
+      "deliveryId": "DN-0000018-1",
+      "delivered": "2025-12-20",
+      "invoiceId": "co-0000668-inv-0006"
+    },
+    {
+      "orderId": "PO-0000018-2",
+      "ordered": "2025-12-17",
+      "deliveryId": "DN-0000018-2",
+      "delivered": "2025-12-30",
+      "invoiceId": "co-0000002-inv-0002"
+    }
+  ]
+}

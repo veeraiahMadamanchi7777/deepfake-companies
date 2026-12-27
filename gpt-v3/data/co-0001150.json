@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001150",
+  "source": "gpt-v2/dataset/companies/002/co-0001150.json",
+  "design": 6,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 645213,
+      "owedByCustomers": 108617,
+      "stock": 110834,
+      "machines": 200547,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 105433,
+      "bankLoans": 78596,
+      "otherDebts": 0,
+      "ownersValue": 881182
+    },
+    "2024": {
+      "cash": 691141,
+      "owedByCustomers": 116349,
+      "stock": 118723,
+      "machines": 214822,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 112938,
+      "bankLoans": 84191,
+      "otherDebts": 0,
+      "ownersValue": 943906
+    },
+    "2025": {
+      "cash": 788208,
+      "owedByCustomers": 132689,
+      "stock": 135397,
+      "machines": 244993,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 128799,
+      "bankLoans": 96015,
+      "otherDebts": 0,
+      "ownersValue": 1076473
+    }
+  },
+  "bank": {
+    "name": "Foxhaven Test Bank",
+    "account": "TEST-0001150",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 798703,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 126804,
+        "balance": 925507
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -19292,
+        "balance": 906215
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -66425,
+        "balance": 839790
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 126803,
+        "balance": 966593
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -128679,
+        "balance": 837914
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 126803,
+        "balance": 964717
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -66425,
+        "balance": 898292
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 126803,
+        "balance": 1025095
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -128679,
+        "balance": 896416
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -108208,
+        "balance": 788208
+      }
+    ],
+    "closing": 788208
+  },
+  "salesIds": [
+    "co-0001150-inv-0001",
+    "co-0001150-inv-0013",
+    "co-0001150-inv-0009",
+    "co-0001150-inv-0011",
+    "co-0001150-inv-0005"
+  ],
+  "billIds": [
+    "co-0001134-inv-0005",
+    "co-0001124-inv-0001",
+    "vendor-0001150-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001150-1",
+      "name": "Valley Lane Business Supply, LLC",
+      "annualAmount": 963371,
+      "outstanding": 50148,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001150-1-bill",
+        "sellerId": "vendor-0001150-1",
+        "customerId": "co-0001150",
+        "customerName": "Kelly & Chen Animal Hospital, LLC",
+        "issued": "2025-12-12",
+        "due": "2026-01-11",
+        "amount": 50148,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001150-1",
+      "ordered": "2025-10-28",
+      "deliveryId": "DN-0001150-1",
+      "delivered": "2025-11-01",
+      "invoiceId": "co-0001134-inv-0005"
+    },
+    {
+      "orderId": "PO-0001150-2",
+      "ordered": "2025-11-22",
+      "deliveryId": "DN-0001150-2",
+      "delivered": "2025-11-30",
+      "invoiceId": "co-0001124-inv-0001"
+    }
+  ]
+}

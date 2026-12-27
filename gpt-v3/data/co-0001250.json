@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001250",
+  "source": "gpt-v2/dataset/companies/002/co-0001250.json",
+  "design": 2,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 115609,
+      "owedByCustomers": 126159,
+      "stock": 4940,
+      "machines": 6508,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 7456,
+      "bankLoans": 38702,
+      "otherDebts": 0,
+      "ownersValue": 207058
+    },
+    "2024": {
+      "cash": 118079,
+      "owedByCustomers": 128855,
+      "stock": 5046,
+      "machines": 6647,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 7616,
+      "bankLoans": 39529,
+      "otherDebts": 0,
+      "ownersValue": 211482
+    },
+    "2025": {
+      "cash": 132967,
+      "owedByCustomers": 145101,
+      "stock": 5682,
+      "machines": 7485,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 8576,
+      "bankLoans": 44513,
+      "otherDebts": 0,
+      "ownersValue": 238146
+    }
+  },
+  "bank": {
+    "name": "Foxhaven Test Bank",
+    "account": "TEST-0001250",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 124449,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 23872,
+        "balance": 148321
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -1552,
+        "balance": 146769
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -5761,
+        "balance": 141008
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 23872,
+        "balance": 164880
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -26712,
+        "balance": 138168
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 23871,
+        "balance": 162039
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -5760,
+        "balance": 156279
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 23871,
+        "balance": 180150
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -26712,
+        "balance": 153438
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -20471,
+        "balance": 132967
+      }
+    ],
+    "closing": 132967
+  },
+  "salesIds": [
+    "co-0001250-inv-0002",
+    "co-0001250-inv-0001",
+    "co-0001250-inv-0022",
+    "co-0001250-inv-0019",
+    "co-0001250-inv-0012"
+  ],
+  "billIds": [
+    "co-0001893-inv-0010",
+    "co-0001914-inv-0018",
+    "vendor-0001250-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001250-1",
+      "name": "Valley Creek Business Supply, LLC",
+      "annualAmount": 99698,
+      "outstanding": 5736,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001250-1-bill",
+        "sellerId": "vendor-0001250-1",
+        "customerId": "co-0001250",
+        "customerName": "Houston Cleaning Services, Inc.",
+        "issued": "2025-12-04",
+        "due": "2026-01-03",
+        "amount": 5736,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001250-1",
+      "ordered": "2025-11-28",
+      "deliveryId": "DN-0001250-1",
+      "delivered": "2025-12-12",
+      "invoiceId": "co-0001893-inv-0010"
+    },
+    {
+      "orderId": "PO-0001250-2",
+      "ordered": "2025-11-20",
+      "deliveryId": "DN-0001250-2",
+      "delivered": "2025-11-25",
+      "invoiceId": "co-0001914-inv-0018"
+    }
+  ]
+}

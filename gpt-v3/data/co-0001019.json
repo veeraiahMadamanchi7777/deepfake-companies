@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001019",
+  "source": "gpt-v2/dataset/companies/002/co-0001019.json",
+  "design": 3,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 293290,
+      "owedByCustomers": 135047,
+      "stock": 12309,
+      "machines": 158762,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 51474,
+      "bankLoans": 46020,
+      "otherDebts": 0,
+      "ownersValue": 501914
+    },
+    "2024": {
+      "cash": 317528,
+      "owedByCustomers": 146207,
+      "stock": 13326,
+      "machines": 171883,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 55728,
+      "bankLoans": 49823,
+      "otherDebts": 0,
+      "ownersValue": 543393
+    },
+    "2025": {
+      "cash": 323122,
+      "owedByCustomers": 148783,
+      "stock": 13561,
+      "machines": 174911,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 56710,
+      "bankLoans": 50701,
+      "otherDebts": 0,
+      "ownersValue": 552966
+    }
+  },
+  "bank": {
+    "name": "Alderbrook Test Bank",
+    "account": "TEST-0001019",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 330185,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 44003,
+        "balance": 374188
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -5015,
+        "balance": 369173
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -22916,
+        "balance": 346257
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 44003,
+        "balance": 390260
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -42462,
+        "balance": 347798
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 44003,
+        "balance": 391801
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -22916,
+        "balance": 368885
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 44002,
+        "balance": 412887
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -42462,
+        "balance": 370425
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -47303,
+        "balance": 323122
+      }
+    ],
+    "closing": 323122
+  },
+  "salesIds": [
+    "co-0001019-inv-0004",
+    "co-0001019-inv-0002",
+    "co-0001019-inv-0006",
+    "co-0001019-inv-0008",
+    "co-0001019-inv-0007"
+  ],
+  "billIds": [
+    "co-0001011-inv-0004",
+    "co-0000360-inv-0006",
+    "vendor-0001019-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001019-1",
+      "name": "Laurel Bridge Business Supply, LLC",
+      "annualAmount": 375481,
+      "outstanding": 39091,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001019-1-bill",
+        "sellerId": "vendor-0001019-1",
+        "customerId": "co-0001019",
+        "customerName": "Clear View Landscaping, LLC",
+        "issued": "2025-12-13",
+        "due": "2026-01-12",
+        "amount": 39091,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001019-1",
+      "ordered": "2025-11-22",
+      "deliveryId": "DN-0001019-1",
+      "delivered": "2025-11-30",
+      "invoiceId": "co-0001011-inv-0004"
+    },
+    {
+      "orderId": "PO-0001019-2",
+      "ordered": "2025-12-13",
+      "deliveryId": "DN-0001019-2",
+      "delivered": "2025-12-24",
+      "invoiceId": "co-0000360-inv-0006"
+    }
+  ]
+}

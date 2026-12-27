@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001879",
+  "source": "gpt-v2/dataset/companies/003/co-0001879.json",
+  "design": 7,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 131315,
+      "owedByCustomers": 110465,
+      "stock": 0,
+      "machines": 265408,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 24123,
+      "bankLoans": 148840,
+      "otherDebts": 0,
+      "ownersValue": 334225
+    },
+    "2024": {
+      "cash": 136831,
+      "owedByCustomers": 115105,
+      "stock": 0,
+      "machines": 276556,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 25136,
+      "bankLoans": 155091,
+      "otherDebts": 0,
+      "ownersValue": 348265
+    },
+    "2025": {
+      "cash": 142412,
+      "owedByCustomers": 119800,
+      "stock": 0,
+      "machines": 287836,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 26161,
+      "bankLoans": 161417,
+      "otherDebts": 0,
+      "ownersValue": 362470
+    }
+  },
+  "bank": {
+    "name": "Alderbrook Test Bank",
+    "account": "TEST-0001879",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 139377,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 24128,
+        "balance": 163505
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -5198,
+        "balance": 158307
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -11686,
+        "balance": 146621
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 24127,
+        "balance": 170748
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -23038,
+        "balance": 147710
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 24127,
+        "balance": 171837
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -11685,
+        "balance": 160152
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 24127,
+        "balance": 184279
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -23038,
+        "balance": 161241
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -18829,
+        "balance": 142412
+      }
+    ],
+    "closing": 142412
+  },
+  "salesIds": [
+    "co-0001879-inv-0001",
+    "co-0001879-inv-0022",
+    "co-0001879-inv-0002",
+    "co-0001879-inv-0006",
+    "co-0001879-inv-0018"
+  ],
+  "billIds": [
+    "co-0000594-inv-0007",
+    "co-0001861-inv-0031",
+    "vendor-0001879-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001879-1",
+      "name": "Stone Point Business Supply, LLC",
+      "annualAmount": 238348,
+      "outstanding": 19590,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001879-1-bill",
+        "sellerId": "vendor-0001879-1",
+        "customerId": "co-0001879",
+        "customerName": "Diaz Courier Service, Inc.",
+        "issued": "2025-12-22",
+        "due": "2026-01-21",
+        "amount": 19590,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001879-1",
+      "ordered": "2025-10-26",
+      "deliveryId": "DN-0001879-1",
+      "delivered": "2025-11-04",
+      "invoiceId": "co-0000594-inv-0007"
+    },
+    {
+      "orderId": "PO-0001879-2",
+      "ordered": "2025-12-18",
+      "deliveryId": "DN-0001879-2",
+      "delivered": "2025-12-31",
+      "invoiceId": "co-0001861-inv-0031"
+    }
+  ]
+}

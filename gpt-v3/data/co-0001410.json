@@ -1,0 +1,180 @@
+{
+  "companyId": "co-0001410",
+  "source": "gpt-v2/dataset/companies/002/co-0001410.json",
+  "design": 2,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 1116067,
+      "owedByCustomers": 609263,
+      "stock": 57656,
+      "machines": 229528,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 170950,
+      "bankLoans": 131525,
+      "otherDebts": 0,
+      "ownersValue": 1710039
+    },
+    "2024": {
+      "cash": 1166289,
+      "owedByCustomers": 636679,
+      "stock": 60251,
+      "machines": 239856,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 178643,
+      "bankLoans": 137444,
+      "otherDebts": 0,
+      "ownersValue": 1786988
+    },
+    "2025": {
+      "cash": 1305743,
+      "owedByCustomers": 712807,
+      "stock": 67455,
+      "machines": 268536,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 200003,
+      "bankLoans": 153878,
+      "otherDebts": 0,
+      "ownersValue": 2000660
+    }
+  },
+  "bank": {
+    "name": "Foxhaven Test Bank",
+    "account": "TEST-0001410",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 1266151,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 152405,
+        "balance": 1418556
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -37958,
+        "balance": 1380598
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -113987,
+        "balance": 1266611
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 152405,
+        "balance": 1419016
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -101729,
+        "balance": 1317287
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 152405,
+        "balance": 1469692
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -113986,
+        "balance": 1355706
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 152405,
+        "balance": 1508111
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -101729,
+        "balance": 1406382
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -100639,
+        "balance": 1305743
+      }
+    ],
+    "closing": 1305743
+  },
+  "salesIds": [
+    "co-0001410-inv-0001",
+    "co-0001410-inv-0005",
+    "co-0001410-inv-0003",
+    "co-0001410-inv-0009",
+    "co-0001410-inv-0016"
+  ],
+  "billIds": [
+    "co-0001435-inv-0013",
+    "vendor-0001410-1-bill",
+    "vendor-0001410-2-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001410-1",
+      "name": "Laurel Lane Business Supply, LLC",
+      "annualAmount": 640136,
+      "outstanding": 35076,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001410-1-bill",
+        "sellerId": "vendor-0001410-1",
+        "customerId": "co-0001410",
+        "customerName": "Fisher Baking Co., LLC",
+        "issued": "2025-12-20",
+        "due": "2026-01-19",
+        "amount": 35076,
+        "description": "Operating supplies"
+      }
+    },
+    {
+      "companyId": "vendor-0001410-2",
+      "name": "Laurel Lane Equipment Care, LLC",
+      "annualAmount": 640136,
+      "outstanding": 35076,
+      "supplies": "Equipment servicing",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001410-2-bill",
+        "sellerId": "vendor-0001410-2",
+        "customerId": "co-0001410",
+        "customerName": "Fisher Baking Co., LLC",
+        "issued": "2025-12-05",
+        "due": "2026-01-04",
+        "amount": 35076,
+        "description": "Equipment servicing"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001410-1",
+      "ordered": "2025-12-20",
+      "deliveryId": "DN-0001410-1",
+      "delivered": "2025-12-24",
+      "invoiceId": "co-0001435-inv-0013"
+    },
+    {
+      "orderId": "PO-0001410-2",
+      "ordered": "2025-12-11",
+      "deliveryId": "DN-0001410-2",
+      "delivered": "2025-12-20",
+      "invoiceId": "vendor-0001410-1-bill"
+    }
+  ]
+}

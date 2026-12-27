@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001959",
+  "source": "gpt-v2/dataset/companies/003/co-0001959.json",
+  "design": 7,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 325681,
+      "owedByCustomers": 526705,
+      "stock": 0,
+      "machines": 31658,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 43964,
+      "bankLoans": 216155,
+      "otherDebts": 0,
+      "ownersValue": 623925
+    },
+    "2024": {
+      "cash": 334466,
+      "owedByCustomers": 540912,
+      "stock": 0,
+      "machines": 32511,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 45150,
+      "bankLoans": 221985,
+      "otherDebts": 0,
+      "ownersValue": 640754
+    },
+    "2025": {
+      "cash": 358401,
+      "owedByCustomers": 579621,
+      "stock": 0,
+      "machines": 34838,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 48381,
+      "bankLoans": 237871,
+      "otherDebts": 0,
+      "ownersValue": 686608
+    }
+  },
+  "bank": {
+    "name": "Alderbrook Test Bank",
+    "account": "TEST-0001959",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 369228,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 92487,
+        "balance": 461715
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -4734,
+        "balance": 456981
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -18786,
+        "balance": 438195
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 92486,
+        "balance": 530681
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -118075,
+        "balance": 412606
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 92486,
+        "balance": 505092
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -18785,
+        "balance": 486307
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 92486,
+        "balance": 578793
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -118075,
+        "balance": 460718
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -102317,
+        "balance": 358401
+      }
+    ],
+    "closing": 358401
+  },
+  "salesIds": [
+    "co-0001959-inv-0003",
+    "co-0001959-inv-0010",
+    "co-0001959-inv-0001",
+    "co-0001959-inv-0008",
+    "co-0001959-inv-0013"
+  ],
+  "billIds": [
+    "co-0001973-inv-0083",
+    "co-0000063-inv-0029",
+    "vendor-0001959-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001959-1",
+      "name": "Laurel Park Business Supply, LLC",
+      "annualAmount": 334197,
+      "outstanding": 39371,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001959-1-bill",
+        "sellerId": "vendor-0001959-1",
+        "customerId": "co-0001959",
+        "customerName": "Grand Woods Software, Inc.",
+        "issued": "2025-12-12",
+        "due": "2026-01-11",
+        "amount": 39371,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001959-1",
+      "ordered": "2025-12-05",
+      "deliveryId": "DN-0001959-1",
+      "delivered": "2025-12-15",
+      "invoiceId": "co-0001973-inv-0083"
+    },
+    {
+      "orderId": "PO-0001959-2",
+      "ordered": "2025-12-02",
+      "deliveryId": "DN-0001959-2",
+      "delivered": "2025-12-18",
+      "invoiceId": "co-0000063-inv-0029"
+    }
+  ]
+}

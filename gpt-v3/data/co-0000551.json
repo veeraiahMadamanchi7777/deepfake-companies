@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000551",
+  "source": "gpt-v2/dataset/companies/001/co-0000551.json",
+  "design": 7,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 92371,
+      "owedByCustomers": 113101,
+      "stock": 26002,
+      "machines": 93892,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 55875,
+      "bankLoans": 48133,
+      "otherDebts": 0,
+      "ownersValue": 221358
+    },
+    "2024": {
+      "cash": 95716,
+      "owedByCustomers": 117196,
+      "stock": 26943,
+      "machines": 97292,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 57898,
+      "bankLoans": 49876,
+      "otherDebts": 0,
+      "ownersValue": 229373
+    },
+    "2025": {
+      "cash": 84638,
+      "owedByCustomers": 103632,
+      "stock": 23825,
+      "machines": 86031,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 51197,
+      "bankLoans": 44103,
+      "otherDebts": 0,
+      "ownersValue": 202826
+    }
+  },
+  "bank": {
+    "name": "Alderbrook Test Bank",
+    "account": "TEST-0000551",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 90054,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 31009,
+        "balance": 121063
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -5395,
+        "balance": 115668
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -18117,
+        "balance": 97551
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 31008,
+        "balance": 128559
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -30842,
+        "balance": 97717
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 31008,
+        "balance": 128725
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -18117,
+        "balance": 110608
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 31008,
+        "balance": 141616
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -30842,
+        "balance": 110774
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -26136,
+        "balance": 84638
+      }
+    ],
+    "closing": 84638
+  },
+  "salesIds": [
+    "co-0000551-inv-0006",
+    "co-0000551-inv-0008",
+    "co-0000551-inv-0004",
+    "co-0000551-inv-0012",
+    "co-0000551-inv-0018"
+  ],
+  "billIds": [
+    "co-0001203-inv-0004",
+    "co-0001203-inv-0005",
+    "vendor-0000551-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000551-1",
+      "name": "Pine Park Business Supply, LLC",
+      "annualAmount": 255679,
+      "outstanding": 29421,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000551-1-bill",
+        "sellerId": "vendor-0000551-1",
+        "customerId": "co-0000551",
+        "customerName": "Jones Family Plumbing, LLC",
+        "issued": "2025-12-20",
+        "due": "2026-01-19",
+        "amount": 29421,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000551-1",
+      "ordered": "2025-10-18",
+      "deliveryId": "DN-0000551-1",
+      "delivered": "2025-10-28",
+      "invoiceId": "co-0001203-inv-0004"
+    },
+    {
+      "orderId": "PO-0000551-2",
+      "ordered": "2025-12-13",
+      "deliveryId": "DN-0000551-2",
+      "delivered": "2025-12-17",
+      "invoiceId": "co-0001203-inv-0005"
+    }
+  ]
+}

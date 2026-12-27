@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000442",
+  "source": "gpt-v2/dataset/companies/000/co-0000442.json",
+  "design": 2,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 710527,
+      "owedByCustomers": 431756,
+      "stock": 160865,
+      "machines": 604561,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 197473,
+      "bankLoans": 204801,
+      "otherDebts": 0,
+      "ownersValue": 1505435
+    },
+    "2024": {
+      "cash": 717810,
+      "owedByCustomers": 436182,
+      "stock": 162514,
+      "machines": 610758,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 199497,
+      "bankLoans": 206901,
+      "otherDebts": 0,
+      "ownersValue": 1520866
+    },
+    "2025": {
+      "cash": 727276,
+      "owedByCustomers": 441934,
+      "stock": 164657,
+      "machines": 618812,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 202128,
+      "bankLoans": 209629,
+      "otherDebts": 0,
+      "ownersValue": 1540922
+    }
+  },
+  "bank": {
+    "name": "Foxhaven Test Bank",
+    "account": "TEST-0000442",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 791997,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 98391,
+        "balance": 890388
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -10813,
+        "balance": 879575
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -96314,
+        "balance": 783261
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 98391,
+        "balance": 881652
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -85171,
+        "balance": 796481
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 98391,
+        "balance": 894872
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -96314,
+        "balance": 798558
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 98390,
+        "balance": 896948
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -85171,
+        "balance": 811777
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -84501,
+        "balance": 727276
+      }
+    ],
+    "closing": 727276
+  },
+  "salesIds": [
+    "co-0000442-inv-0001",
+    "co-0000442-inv-0002",
+    "co-0000442-inv-0004",
+    "co-0000442-inv-0006",
+    "co-0000442-inv-0003"
+  ],
+  "billIds": [
+    "co-0000445-inv-0002",
+    "co-0000445-inv-0001",
+    "vendor-0000442-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000442-1",
+      "name": "Stone Bridge Business Supply, LLC",
+      "annualAmount": 1715217,
+      "outstanding": 155074,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000442-1-bill",
+        "sellerId": "vendor-0000442-1",
+        "customerId": "co-0000442",
+        "customerName": "Cedar Point Heating & Air, LLC",
+        "issued": "2025-12-04",
+        "due": "2026-01-03",
+        "amount": 155074,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000442-1",
+      "ordered": "2025-12-09",
+      "deliveryId": "DN-0000442-1",
+      "delivered": "2025-12-20",
+      "invoiceId": "co-0000445-inv-0002"
+    },
+    {
+      "orderId": "PO-0000442-2",
+      "ordered": "2025-11-13",
+      "deliveryId": "DN-0000442-2",
+      "delivered": "2025-11-25",
+      "invoiceId": "co-0000445-inv-0001"
+    }
+  ]
+}

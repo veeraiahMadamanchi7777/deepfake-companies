@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001759",
+  "source": "gpt-v2/dataset/companies/003/co-0001759.json",
+  "design": 7,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 220708,
+      "owedByCustomers": 50827,
+      "stock": 49426,
+      "machines": 34356,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 74488,
+      "bankLoans": 17802,
+      "otherDebts": 0,
+      "ownersValue": 263027
+    },
+    "2024": {
+      "cash": 233872,
+      "owedByCustomers": 53859,
+      "stock": 52374,
+      "machines": 36405,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 78930,
+      "bankLoans": 18864,
+      "otherDebts": 0,
+      "ownersValue": 278716
+    },
+    "2025": {
+      "cash": 241433,
+      "owedByCustomers": 55600,
+      "stock": 54067,
+      "machines": 37582,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 81482,
+      "bankLoans": 19474,
+      "otherDebts": 0,
+      "ownersValue": 287726
+    }
+  },
+  "bank": {
+    "name": "Alderbrook Test Bank",
+    "account": "TEST-0001759",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 229584,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 42293,
+        "balance": 271877
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -9115,
+        "balance": 262762
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -30455,
+        "balance": 232307
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 42292,
+        "balance": 274599
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -29442,
+        "balance": 245157
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 42292,
+        "balance": 287449
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -30454,
+        "balance": 256995
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 42292,
+        "balance": 299287
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -29442,
+        "balance": 269845
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -28412,
+        "balance": 241433
+      }
+    ],
+    "closing": 241433
+  },
+  "salesIds": [
+    "co-0001759-inv-0009",
+    "co-0001759-inv-0005",
+    "co-0001759-inv-0007",
+    "co-0001759-inv-0001",
+    "co-0001759-inv-0003"
+  ],
+  "billIds": [
+    "co-0001751-inv-0006",
+    "co-0001108-inv-0012",
+    "vendor-0001759-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001759-1",
+      "name": "Pine Lane Business Supply, LLC",
+      "annualAmount": 576759,
+      "outstanding": 69527,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001759-1-bill",
+        "sellerId": "vendor-0001759-1",
+        "customerId": "co-0001759",
+        "customerName": "Cedar Woods Auto Care, Inc.",
+        "issued": "2025-12-13",
+        "due": "2026-01-12",
+        "amount": 69527,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001759-1",
+      "ordered": "2025-12-14",
+      "deliveryId": "DN-0001759-1",
+      "delivered": "2025-12-22",
+      "invoiceId": "co-0001751-inv-0006"
+    },
+    {
+      "orderId": "PO-0001759-2",
+      "ordered": "2025-11-30",
+      "deliveryId": "DN-0001759-2",
+      "delivered": "2025-12-06",
+      "invoiceId": "co-0001108-inv-0012"
+    }
+  ]
+}

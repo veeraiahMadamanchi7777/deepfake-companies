@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001574",
+  "source": "gpt-v2/dataset/companies/003/co-0001574.json",
+  "design": 6,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 258111,
+      "owedByCustomers": 199489,
+      "stock": 0,
+      "machines": 5605,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 14348,
+      "bankLoans": 17148,
+      "otherDebts": 0,
+      "ownersValue": 431709
+    },
+    "2024": {
+      "cash": 267141,
+      "owedByCustomers": 206468,
+      "stock": 0,
+      "machines": 5801,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 14850,
+      "bankLoans": 17747,
+      "otherDebts": 0,
+      "ownersValue": 446813
+    },
+    "2025": {
+      "cash": 312516,
+      "owedByCustomers": 241538,
+      "stock": 0,
+      "machines": 6786,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 17372,
+      "bankLoans": 20762,
+      "otherDebts": 0,
+      "ownersValue": 522706
+    }
+  },
+  "bank": {
+    "name": "Foxhaven Test Bank",
+    "account": "TEST-0001574",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 305141,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 50967,
+        "balance": 356108
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -4198,
+        "balance": 351910
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -8629,
+        "balance": 343281
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 50967,
+        "balance": 394248
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -64833,
+        "balance": 329415
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 50967,
+        "balance": 380382
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -8629,
+        "balance": 371753
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 50966,
+        "balance": 422719
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -64833,
+        "balance": 357886
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -45370,
+        "balance": 312516
+      }
+    ],
+    "closing": 312516
+  },
+  "salesIds": [
+    "co-0001574-inv-0004",
+    "co-0001574-inv-0011",
+    "co-0001574-inv-0034",
+    "co-0001574-inv-0038",
+    "co-0001574-inv-0002"
+  ],
+  "billIds": [
+    "co-0000315-inv-0008",
+    "co-0000311-inv-0006",
+    "vendor-0001574-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001574-1",
+      "name": "Pine Point Business Supply, LLC",
+      "annualAmount": 156141,
+      "outstanding": 12406,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001574-1-bill",
+        "sellerId": "vendor-0001574-1",
+        "customerId": "co-0001574",
+        "customerName": "Jones Protective Services, LLC",
+        "issued": "2025-12-19",
+        "due": "2026-01-18",
+        "amount": 12406,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001574-1",
+      "ordered": "2025-12-17",
+      "deliveryId": "DN-0001574-1",
+      "delivered": "2025-12-21",
+      "invoiceId": "co-0000315-inv-0008"
+    },
+    {
+      "orderId": "PO-0001574-2",
+      "ordered": "2025-12-21",
+      "deliveryId": "DN-0001574-2",
+      "delivered": "2025-12-31",
+      "invoiceId": "co-0000311-inv-0006"
+    }
+  ]
+}

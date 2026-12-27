@@ -1,0 +1,180 @@
+{
+  "companyId": "co-0001748",
+  "source": "gpt-v2/dataset/companies/003/co-0001748.json",
+  "design": 4,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 110604,
+      "owedByCustomers": 142727,
+      "stock": 40983,
+      "machines": 29483,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 43932,
+      "bankLoans": 36731,
+      "otherDebts": 0,
+      "ownersValue": 243134
+    },
+    "2024": {
+      "cash": 118271,
+      "owedByCustomers": 152620,
+      "stock": 43823,
+      "machines": 31527,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 46977,
+      "bankLoans": 39277,
+      "otherDebts": 0,
+      "ownersValue": 259987
+    },
+    "2025": {
+      "cash": 121654,
+      "owedByCustomers": 156986,
+      "stock": 45077,
+      "machines": 32429,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 48321,
+      "bankLoans": 40401,
+      "otherDebts": 0,
+      "ownersValue": 267424
+    }
+  },
+  "bank": {
+    "name": "Willowbend Test Bank",
+    "account": "TEST-0001748",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 124081,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 21928,
+        "balance": 146009
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -5313,
+        "balance": 140696
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -19043,
+        "balance": 121653
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 21928,
+        "balance": 143581
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -17179,
+        "balance": 126402
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 21928,
+        "balance": 148330
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -19043,
+        "balance": 129287
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 21927,
+        "balance": 151214
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -17179,
+        "balance": 134035
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -12381,
+        "balance": 121654
+      }
+    ],
+    "closing": 121654
+  },
+  "salesIds": [
+    "co-0001748-inv-0003",
+    "co-0001748-inv-0016",
+    "co-0001748-inv-0001",
+    "co-0001748-inv-0020",
+    "co-0001748-inv-0005"
+  ],
+  "billIds": [
+    "co-0001095-inv-0002",
+    "vendor-0001748-1-bill",
+    "vendor-0001748-2-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001748-1",
+      "name": "Haven Bridge Business Supply, LLC",
+      "annualAmount": 162854,
+      "outstanding": 17401,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001748-1-bill",
+        "sellerId": "vendor-0001748-1",
+        "customerId": "co-0001748",
+        "customerName": "Laurel Crossing Fleet Repair, Inc.",
+        "issued": "2025-12-23",
+        "due": "2026-01-22",
+        "amount": 17401,
+        "description": "Operating supplies"
+      }
+    },
+    {
+      "companyId": "vendor-0001748-2",
+      "name": "Stone Creek Equipment Care, LLC",
+      "annualAmount": 162854,
+      "outstanding": 17401,
+      "supplies": "Equipment servicing",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001748-2-bill",
+        "sellerId": "vendor-0001748-2",
+        "customerId": "co-0001748",
+        "customerName": "Laurel Crossing Fleet Repair, Inc.",
+        "issued": "2025-12-11",
+        "due": "2026-01-10",
+        "amount": 17401,
+        "description": "Equipment servicing"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001748-1",
+      "ordered": "2025-11-29",
+      "deliveryId": "DN-0001748-1",
+      "delivered": "2025-12-12",
+      "invoiceId": "co-0001095-inv-0002"
+    },
+    {
+      "orderId": "PO-0001748-2",
+      "ordered": "2025-12-17",
+      "deliveryId": "DN-0001748-2",
+      "delivered": "2025-12-23",
+      "invoiceId": "vendor-0001748-1-bill"
+    }
+  ]
+}

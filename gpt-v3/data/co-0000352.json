@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000352",
+  "source": "gpt-v2/dataset/companies/000/co-0000352.json",
+  "design": 8,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 147484,
+      "owedByCustomers": 113190,
+      "stock": 11802,
+      "machines": 19717,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 29380,
+      "bankLoans": 34033,
+      "otherDebts": 0,
+      "ownersValue": 228780
+    },
+    "2024": {
+      "cash": 157205,
+      "owedByCustomers": 120651,
+      "stock": 12580,
+      "machines": 21016,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 31316,
+      "bankLoans": 36276,
+      "otherDebts": 0,
+      "ownersValue": 243860
+    },
+    "2025": {
+      "cash": 157861,
+      "owedByCustomers": 121154,
+      "stock": 12632,
+      "machines": 21104,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 31447,
+      "bankLoans": 36427,
+      "otherDebts": 0,
+      "ownersValue": 244877
+    }
+  },
+  "bank": {
+    "name": "Willowbend Test Bank",
+    "account": "TEST-0000352",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 153188,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 23231,
+        "balance": 176419
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -9357,
+        "balance": 167062
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -14778,
+        "balance": 152284
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 23230,
+        "balance": 175514
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -17008,
+        "balance": 158506
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 23230,
+        "balance": 181736
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -14778,
+        "balance": 166958
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 23230,
+        "balance": 190188
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -17008,
+        "balance": 173180
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -15319,
+        "balance": 157861
+      }
+    ],
+    "closing": 157861
+  },
+  "salesIds": [
+    "co-0000352-inv-0002",
+    "co-0000352-inv-0001",
+    "co-0000352-inv-0008",
+    "co-0000352-inv-0004",
+    "co-0000352-inv-0017"
+  ],
+  "billIds": [
+    "co-0000341-inv-0019",
+    "co-0001621-inv-0004",
+    "vendor-0000352-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000352-1",
+      "name": "Stone Lane Business Supply, LLC",
+      "annualAmount": 243333,
+      "outstanding": 20000,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000352-1-bill",
+        "sellerId": "vendor-0000352-1",
+        "customerId": "co-0000352",
+        "customerName": "Summit Field Greenhouses, Inc.",
+        "issued": "2025-12-07",
+        "due": "2026-01-06",
+        "amount": 20000,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000352-1",
+      "ordered": "2025-12-09",
+      "deliveryId": "DN-0000352-1",
+      "delivered": "2025-12-13",
+      "invoiceId": "co-0000341-inv-0019"
+    },
+    {
+      "orderId": "PO-0000352-2",
+      "ordered": "2025-11-26",
+      "deliveryId": "DN-0000352-2",
+      "delivered": "2025-12-05",
+      "invoiceId": "co-0001621-inv-0004"
+    }
+  ]
+}

@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000393",
+  "source": "gpt-v2/dataset/companies/000/co-0000393.json",
+  "design": 1,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 114870,
+      "owedByCustomers": 124079,
+      "stock": 47657,
+      "machines": 145633,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 73337,
+      "bankLoans": 76637,
+      "otherDebts": 0,
+      "ownersValue": 282265
+    },
+    "2024": {
+      "cash": 118791,
+      "owedByCustomers": 128313,
+      "stock": 49283,
+      "machines": 150603,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 75840,
+      "bankLoans": 79253,
+      "otherDebts": 0,
+      "ownersValue": 291897
+    },
+    "2025": {
+      "cash": 128598,
+      "owedByCustomers": 138907,
+      "stock": 53352,
+      "machines": 163037,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 82101,
+      "bankLoans": 85796,
+      "otherDebts": 0,
+      "ownersValue": 315997
+    }
+  },
+  "bank": {
+    "name": "Stonefield Test Bank",
+    "account": "TEST-0000393",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 118015,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 63375,
+        "balance": 181390
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -10333,
+        "balance": 171057
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -40570,
+        "balance": 130487
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 63375,
+        "balance": 193862
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -55608,
+        "balance": 138254
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 63374,
+        "balance": 201628
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -40569,
+        "balance": 161059
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 63374,
+        "balance": 224433
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -55608,
+        "balance": 168825
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -40227,
+        "balance": 128598
+      }
+    ],
+    "closing": 128598
+  },
+  "salesIds": [
+    "co-0000393-inv-0001",
+    "co-0000393-inv-0004",
+    "co-0000393-inv-0002",
+    "co-0000393-inv-0007",
+    "co-0000393-inv-0009"
+  ],
+  "billIds": [
+    "co-0001053-inv-0007",
+    "co-0000387-inv-0012",
+    "vendor-0000393-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000393-1",
+      "name": "West Point Business Supply, LLC",
+      "annualAmount": 580093,
+      "outstanding": 61983,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000393-1-bill",
+        "sellerId": "vendor-0000393-1",
+        "customerId": "co-0000393",
+        "customerName": "Aspen View Plumbing, LLC",
+        "issued": "2025-12-05",
+        "due": "2026-01-04",
+        "amount": 61983,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000393-1",
+      "ordered": "2025-11-22",
+      "deliveryId": "DN-0000393-1",
+      "delivered": "2025-12-01",
+      "invoiceId": "co-0001053-inv-0007"
+    },
+    {
+      "orderId": "PO-0000393-2",
+      "ordered": "2025-12-26",
+      "deliveryId": "DN-0000393-2",
+      "delivered": "2025-12-30",
+      "invoiceId": "co-0000387-inv-0012"
+    }
+  ]
+}

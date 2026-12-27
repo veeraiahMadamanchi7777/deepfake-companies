@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001330",
+  "source": "gpt-v2/dataset/companies/002/co-0001330.json",
+  "design": 2,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 524174,
+      "owedByCustomers": 285844,
+      "stock": 0,
+      "machines": 52143,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 36644,
+      "bankLoans": 95363,
+      "otherDebts": 0,
+      "ownersValue": 730154
+    },
+    "2024": {
+      "cash": 569086,
+      "owedByCustomers": 310336,
+      "stock": 0,
+      "machines": 56611,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 39783,
+      "bankLoans": 103534,
+      "otherDebts": 0,
+      "ownersValue": 792716
+    },
+    "2025": {
+      "cash": 578982,
+      "owedByCustomers": 315732,
+      "stock": 0,
+      "machines": 57595,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 40475,
+      "bankLoans": 105334,
+      "otherDebts": 0,
+      "ownersValue": 806500
+    }
+  },
+  "bank": {
+    "name": "Foxhaven Test Bank",
+    "account": "TEST-0001330",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 584031,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 74721,
+        "balance": 658752
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -7252,
+        "balance": 651500
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -22866,
+        "balance": 628634
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 74721,
+        "balance": 703355
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -87817,
+        "balance": 615538
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 74721,
+        "balance": 690259
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -22865,
+        "balance": 667394
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 74721,
+        "balance": 742115
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -87817,
+        "balance": 654298
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -75316,
+        "balance": 578982
+      }
+    ],
+    "closing": 578982
+  },
+  "salesIds": [
+    "co-0001330-inv-0018",
+    "co-0001330-inv-0012",
+    "co-0001330-inv-0010",
+    "co-0001330-inv-0007",
+    "co-0001330-inv-0016"
+  ],
+  "billIds": [
+    "co-0000063-inv-0037",
+    "co-0000048-inv-0121",
+    "vendor-0001330-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001330-1",
+      "name": "Valley Creek Business Supply, LLC",
+      "annualAmount": 409837,
+      "outstanding": 30317,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001330-1-bill",
+        "sellerId": "vendor-0001330-1",
+        "customerId": "co-0001330",
+        "customerName": "Charlotte Architects, Inc.",
+        "issued": "2025-12-22",
+        "due": "2026-01-21",
+        "amount": 30317,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001330-1",
+      "ordered": "2025-11-21",
+      "deliveryId": "DN-0001330-1",
+      "delivered": "2025-12-03",
+      "invoiceId": "co-0000063-inv-0037"
+    },
+    {
+      "orderId": "PO-0001330-2",
+      "ordered": "2025-11-19",
+      "deliveryId": "DN-0001330-2",
+      "delivered": "2025-12-01",
+      "invoiceId": "co-0000048-inv-0121"
+    }
+  ]
+}

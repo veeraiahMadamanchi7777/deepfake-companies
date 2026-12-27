@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001118",
+  "source": "gpt-v2/dataset/companies/002/co-0001118.json",
+  "design": 6,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 310112,
+      "owedByCustomers": 270195,
+      "stock": 22858,
+      "machines": 152292,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 49100,
+      "bankLoans": 103407,
+      "otherDebts": 0,
+      "ownersValue": 602950
+    },
+    "2024": {
+      "cash": 338245,
+      "owedByCustomers": 294707,
+      "stock": 24931,
+      "machines": 166108,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 53554,
+      "bankLoans": 112788,
+      "otherDebts": 0,
+      "ownersValue": 657649
+    },
+    "2025": {
+      "cash": 371385,
+      "owedByCustomers": 323581,
+      "stock": 27374,
+      "machines": 182383,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 58801,
+      "bankLoans": 123838,
+      "otherDebts": 0,
+      "ownersValue": 722084
+    }
+  },
+  "bank": {
+    "name": "Foxhaven Test Bank",
+    "account": "TEST-0001118",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 372471,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 44471,
+        "balance": 416942
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -17868,
+        "balance": 399074
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -21912,
+        "balance": 377162
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 44471,
+        "balance": 421633
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -38592,
+        "balance": 383041
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 44471,
+        "balance": 427512
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -21911,
+        "balance": 405601
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 44471,
+        "balance": 450072
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -38592,
+        "balance": 411480
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -40095,
+        "balance": 371385
+      }
+    ],
+    "closing": 371385
+  },
+  "salesIds": [
+    "co-0001118-inv-0002",
+    "co-0001118-inv-0001",
+    "co-0001118-inv-0007",
+    "co-0001118-inv-0009",
+    "co-0001118-inv-0003"
+  ],
+  "billIds": [
+    "co-0001729-inv-0002",
+    "co-0001729-inv-0001",
+    "vendor-0001118-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001118-1",
+      "name": "Pine Park Business Supply, LLC",
+      "annualAmount": 399208,
+      "outstanding": 40468,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001118-1-bill",
+        "sellerId": "vendor-0001118-1",
+        "customerId": "co-0001118",
+        "customerName": "Lake Hollow Linen Service, LLC",
+        "issued": "2025-12-17",
+        "due": "2026-01-16",
+        "amount": 40468,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001118-1",
+      "ordered": "2025-12-09",
+      "deliveryId": "DN-0001118-1",
+      "delivered": "2025-12-17",
+      "invoiceId": "co-0001729-inv-0002"
+    },
+    {
+      "orderId": "PO-0001118-2",
+      "ordered": "2025-11-03",
+      "deliveryId": "DN-0001118-2",
+      "delivered": "2025-11-14",
+      "invoiceId": "co-0001729-inv-0001"
+    }
+  ]
+}

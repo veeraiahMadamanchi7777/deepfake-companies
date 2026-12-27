@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000732",
+  "source": "gpt-v2/dataset/companies/001/co-0000732.json",
+  "design": 4,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 128316,
+      "owedByCustomers": 250918,
+      "stock": 0,
+      "machines": 334991,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 45493,
+      "bankLoans": 195828,
+      "otherDebts": 0,
+      "ownersValue": 472904
+    },
+    "2024": {
+      "cash": 140791,
+      "owedByCustomers": 275314,
+      "stock": 0,
+      "machines": 367561,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 49916,
+      "bankLoans": 214868,
+      "otherDebts": 0,
+      "ownersValue": 518882
+    },
+    "2025": {
+      "cash": 127569,
+      "owedByCustomers": 249458,
+      "stock": 0,
+      "machines": 333042,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 45228,
+      "bankLoans": 194689,
+      "otherDebts": 0,
+      "ownersValue": 470152
+    }
+  },
+  "bank": {
+    "name": "Willowbend Test Bank",
+    "account": "TEST-0000732",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 131692,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 48566,
+        "balance": 180258
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -15307,
+        "balance": 164951
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -23570,
+        "balance": 141381
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 48565,
+        "balance": 189946
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -45612,
+        "balance": 144334
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 48565,
+        "balance": 192899
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -23570,
+        "balance": 169329
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 48565,
+        "balance": 217894
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -45612,
+        "balance": 172282
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -44713,
+        "balance": 127569
+      }
+    ],
+    "closing": 127569
+  },
+  "salesIds": [
+    "co-0000732-inv-0006",
+    "co-0000732-inv-0016",
+    "co-0000732-inv-0001",
+    "co-0000732-inv-0011",
+    "co-0000732-inv-0008"
+  ],
+  "billIds": [
+    "co-0001993-inv-0009",
+    "co-0000074-inv-0022",
+    "vendor-0000732-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000732-1",
+      "name": "Valley Park Business Supply, LLC",
+      "annualAmount": 449072,
+      "outstanding": 27067,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000732-1-bill",
+        "sellerId": "vendor-0000732-1",
+        "customerId": "co-0000732",
+        "customerName": "Moore Courier Service, LLC",
+        "issued": "2025-12-20",
+        "due": "2026-01-19",
+        "amount": 27067,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000732-1",
+      "ordered": "2025-12-13",
+      "deliveryId": "DN-0000732-1",
+      "delivered": "2025-12-25",
+      "invoiceId": "co-0001993-inv-0009"
+    },
+    {
+      "orderId": "PO-0000732-2",
+      "ordered": "2025-12-01",
+      "deliveryId": "DN-0000732-2",
+      "delivered": "2025-12-14",
+      "invoiceId": "co-0000074-inv-0022"
+    }
+  ]
+}

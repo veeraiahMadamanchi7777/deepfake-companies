@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001034",
+  "source": "gpt-v2/dataset/companies/002/co-0001034.json",
+  "design": 2,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 66095,
+      "owedByCustomers": 81273,
+      "stock": 12273,
+      "machines": 31156,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 23428,
+      "bankLoans": 35823,
+      "otherDebts": 0,
+      "ownersValue": 131546
+    },
+    "2024": {
+      "cash": 68655,
+      "owedByCustomers": 84420,
+      "stock": 12748,
+      "machines": 32362,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 24335,
+      "bankLoans": 37211,
+      "otherDebts": 0,
+      "ownersValue": 136639
+    },
+    "2025": {
+      "cash": 56072,
+      "owedByCustomers": 68948,
+      "stock": 10412,
+      "machines": 26431,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 19875,
+      "bankLoans": 30391,
+      "otherDebts": 0,
+      "ownersValue": 111597
+    }
+  },
+  "bank": {
+    "name": "Foxhaven Test Bank",
+    "account": "TEST-0001034",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 59835,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 23276,
+        "balance": 83111
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -10333,
+        "balance": 72778
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -12181,
+        "balance": 60597
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 23276,
+        "balance": 83873
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -21317,
+        "balance": 62556
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 23276,
+        "balance": 85832
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -12181,
+        "balance": 73651
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 23276,
+        "balance": 96927
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -21317,
+        "balance": 75610
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -19538,
+        "balance": 56072
+      }
+    ],
+    "closing": 56072
+  },
+  "salesIds": [
+    "co-0001034-inv-0002",
+    "co-0001034-inv-0001",
+    "co-0001034-inv-0004",
+    "co-0001034-inv-0006",
+    "co-0001034-inv-0009"
+  ],
+  "billIds": [
+    "co-0001055-inv-0001",
+    "co-0001055-inv-0002",
+    "vendor-0001034-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001034-1",
+      "name": "Laurel Lane Business Supply, LLC",
+      "annualAmount": 222094,
+      "outstanding": 9736,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001034-1-bill",
+        "sellerId": "vendor-0001034-1",
+        "customerId": "co-0001034",
+        "customerName": "River Mills Greenhouses, LLC",
+        "issued": "2025-12-20",
+        "due": "2026-01-19",
+        "amount": 9736,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001034-1",
+      "ordered": "2025-11-27",
+      "deliveryId": "DN-0001034-1",
+      "delivered": "2025-12-09",
+      "invoiceId": "co-0001055-inv-0001"
+    },
+    {
+      "orderId": "PO-0001034-2",
+      "ordered": "2025-12-08",
+      "deliveryId": "DN-0001034-2",
+      "delivered": "2025-12-22",
+      "invoiceId": "co-0001055-inv-0002"
+    }
+  ]
+}

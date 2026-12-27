@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001263",
+  "source": "gpt-v2/dataset/companies/002/co-0001263.json",
+  "design": 7,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 470552,
+      "owedByCustomers": 780877,
+      "stock": 154781,
+      "machines": 448590,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 263412,
+      "bankLoans": 548292,
+      "otherDebts": 0,
+      "ownersValue": 1043096
+    },
+    "2024": {
+      "cash": 494806,
+      "owedByCustomers": 821127,
+      "stock": 162759,
+      "machines": 471712,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 276989,
+      "bankLoans": 576553,
+      "otherDebts": 0,
+      "ownersValue": 1096862
+    },
+    "2025": {
+      "cash": 502861,
+      "owedByCustomers": 834494,
+      "stock": 165409,
+      "machines": 479391,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 281498,
+      "bankLoans": 585939,
+      "otherDebts": 0,
+      "ownersValue": 1114718
+    }
+  },
+  "bank": {
+    "name": "Alderbrook Test Bank",
+    "account": "TEST-0001263",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 471392,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 167654,
+        "balance": 639046
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -23418,
+        "balance": 615628
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -109374,
+        "balance": 506254
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 167654,
+        "balance": 673908
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -127638,
+        "balance": 546270
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 167654,
+        "balance": 713924
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -109373,
+        "balance": 604551
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 167654,
+        "balance": 772205
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -127638,
+        "balance": 644567
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -141706,
+        "balance": 502861
+      }
+    ],
+    "closing": 502861
+  },
+  "salesIds": [
+    "co-0001263-inv-0029",
+    "co-0001263-inv-0013",
+    "co-0001263-inv-0005",
+    "co-0001263-inv-0025",
+    "co-0001263-inv-0027"
+  ],
+  "billIds": [
+    "co-0001915-inv-0002",
+    "co-0001915-inv-0001",
+    "vendor-0001263-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001263-1",
+      "name": "Stone Point Business Supply, LLC",
+      "annualAmount": 1841119,
+      "outstanding": 186634,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001263-1-bill",
+        "sellerId": "vendor-0001263-1",
+        "customerId": "co-0001263",
+        "customerName": "Copper Glen Electric, LLC",
+        "issued": "2025-12-10",
+        "due": "2026-01-09",
+        "amount": 186634,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001263-1",
+      "ordered": "2025-12-09",
+      "deliveryId": "DN-0001263-1",
+      "delivered": "2025-12-16",
+      "invoiceId": "co-0001915-inv-0002"
+    },
+    {
+      "orderId": "PO-0001263-2",
+      "ordered": "2025-10-17",
+      "deliveryId": "DN-0001263-2",
+      "delivered": "2025-10-31",
+      "invoiceId": "co-0001915-inv-0001"
+    }
+  ]
+}

@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000909",
+  "source": "gpt-v2/dataset/companies/001/co-0000909.json",
+  "design": 5,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 192831,
+      "owedByCustomers": 18980,
+      "stock": 4326,
+      "machines": 50095,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 40861,
+      "bankLoans": 0,
+      "otherDebts": 0,
+      "ownersValue": 225371
+    },
+    "2024": {
+      "cash": 196571,
+      "owedByCustomers": 19348,
+      "stock": 4410,
+      "machines": 51066,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 41654,
+      "bankLoans": 0,
+      "otherDebts": 0,
+      "ownersValue": 229741
+    },
+    "2025": {
+      "cash": 229596,
+      "owedByCustomers": 22599,
+      "stock": 5151,
+      "machines": 59646,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 48652,
+      "bankLoans": 0,
+      "otherDebts": 0,
+      "ownersValue": 268340
+    }
+  },
+  "bank": {
+    "name": "Stonefield Test Bank",
+    "account": "TEST-0000909",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 231342,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 55369,
+        "balance": 286711
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -20878,
+        "balance": 265833
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -19587,
+        "balance": 246246
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 55369,
+        "balance": 301615
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -53229,
+        "balance": 248386
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 55369,
+        "balance": 303755
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -19586,
+        "balance": 284169
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 55369,
+        "balance": 339538
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -53229,
+        "balance": 286309
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -56713,
+        "balance": 229596
+      }
+    ],
+    "closing": 229596
+  },
+  "salesIds": [
+    "co-0000909-inv-0005",
+    "co-0000909-inv-0013",
+    "co-0000909-inv-0001",
+    "co-0000909-inv-0009",
+    "co-0000909-inv-0003"
+  ],
+  "billIds": [
+    "co-0000921-inv-0001",
+    "co-0000903-inv-0012",
+    "vendor-0000909-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000909-1",
+      "name": "West Creek Business Supply, LLC",
+      "annualAmount": 288477,
+      "outstanding": 30033,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000909-1-bill",
+        "sellerId": "vendor-0000909-1",
+        "customerId": "co-0000909",
+        "customerName": "Mitchell Family Learning Center, LLC",
+        "issued": "2025-12-14",
+        "due": "2026-01-13",
+        "amount": 30033,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000909-1",
+      "ordered": "2025-11-27",
+      "deliveryId": "DN-0000909-1",
+      "delivered": "2025-12-07",
+      "invoiceId": "co-0000921-inv-0001"
+    },
+    {
+      "orderId": "PO-0000909-2",
+      "ordered": "2025-12-02",
+      "deliveryId": "DN-0000909-2",
+      "delivered": "2025-12-07",
+      "invoiceId": "co-0000903-inv-0012"
+    }
+  ]
+}

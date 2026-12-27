@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001506",
+  "source": "gpt-v2/dataset/companies/003/co-0001506.json",
+  "design": 2,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 230183,
+      "owedByCustomers": 67356,
+      "stock": 0,
+      "machines": 108837,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 38567,
+      "bankLoans": 31183,
+      "otherDebts": 0,
+      "ownersValue": 336626
+    },
+    "2024": {
+      "cash": 252852,
+      "owedByCustomers": 73990,
+      "stock": 0,
+      "machines": 119556,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 42365,
+      "bankLoans": 34254,
+      "otherDebts": 0,
+      "ownersValue": 369779
+    },
+    "2025": {
+      "cash": 244029,
+      "owedByCustomers": 71408,
+      "stock": 0,
+      "machines": 115384,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 40887,
+      "bankLoans": 33059,
+      "otherDebts": 0,
+      "ownersValue": 356875
+    }
+  },
+  "bank": {
+    "name": "Foxhaven Test Bank",
+    "account": "TEST-0001506",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 256791,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 99095,
+        "balance": 355886
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -13533,
+        "balance": 342353
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -13584,
+        "balance": 328769
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 99095,
+        "balance": 427864
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -129171,
+        "balance": 298693
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 99095,
+        "balance": 397788
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -13584,
+        "balance": 384204
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 99094,
+        "balance": 483298
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -129171,
+        "balance": 354127
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -110098,
+        "balance": 244029
+      }
+    ],
+    "closing": 244029
+  },
+  "salesIds": [
+    "co-0001506-inv-0011",
+    "co-0001506-inv-0015",
+    "co-0001506-inv-0007",
+    "co-0001506-inv-0013",
+    "co-0001506-inv-0003"
+  ],
+  "billIds": [
+    "co-0001523-inv-0002",
+    "co-0000249-inv-0020",
+    "vendor-0001506-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001506-1",
+      "name": "Stone Creek Business Supply, LLC",
+      "annualAmount": 198728,
+      "outstanding": 24501,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001506-1-bill",
+        "sellerId": "vendor-0001506-1",
+        "customerId": "co-0001506",
+        "customerName": "Sanchez Physical Therapy, Inc.",
+        "issued": "2025-12-02",
+        "due": "2026-01-01",
+        "amount": 24501,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001506-1",
+      "ordered": "2025-12-01",
+      "deliveryId": "DN-0001506-1",
+      "delivered": "2025-12-12",
+      "invoiceId": "co-0001523-inv-0002"
+    },
+    {
+      "orderId": "PO-0001506-2",
+      "ordered": "2025-12-16",
+      "deliveryId": "DN-0001506-2",
+      "delivered": "2025-12-30",
+      "invoiceId": "co-0000249-inv-0020"
+    }
+  ]
+}

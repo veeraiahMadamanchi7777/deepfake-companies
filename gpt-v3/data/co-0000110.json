@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000110",
+  "source": "gpt-v2/dataset/companies/000/co-0000110.json",
+  "design": 6,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 33243,
+      "owedByCustomers": 95490,
+      "stock": 7733,
+      "machines": 67501,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 8043,
+      "bankLoans": 33216,
+      "otherDebts": 0,
+      "ownersValue": 162708
+    },
+    "2024": {
+      "cash": 34611,
+      "owedByCustomers": 99420,
+      "stock": 8052,
+      "machines": 70280,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 8374,
+      "bankLoans": 34583,
+      "otherDebts": 0,
+      "ownersValue": 169406
+    },
+    "2025": {
+      "cash": 33306,
+      "owedByCustomers": 95672,
+      "stock": 7748,
+      "machines": 67630,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 8058,
+      "bankLoans": 33279,
+      "otherDebts": 0,
+      "ownersValue": 163019
+    }
+  },
+  "bank": {
+    "name": "Foxhaven Test Bank",
+    "account": "TEST-0000110",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 34608,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 15461,
+        "balance": 50069
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -5700,
+        "balance": 44369
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -6202,
+        "balance": 38167
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 15461,
+        "balance": 53628
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -16312,
+        "balance": 37316
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 15461,
+        "balance": 52777
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -6201,
+        "balance": 46576
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 15461,
+        "balance": 62037
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -16312,
+        "balance": 45725
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -12419,
+        "balance": 33306
+      }
+    ],
+    "closing": 33306
+  },
+  "salesIds": [
+    "co-0000110-inv-0001",
+    "co-0000110-inv-0002",
+    "co-0000110-inv-0015",
+    "co-0000110-inv-0007",
+    "co-0000110-inv-0013"
+  ],
+  "billIds": [
+    "co-0000765-inv-0005",
+    "co-0001387-inv-0009",
+    "vendor-0000110-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000110-1",
+      "name": "Haven Bridge Business Supply, LLC",
+      "annualAmount": 109725,
+      "outstanding": 5411,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000110-1-bill",
+        "sellerId": "vendor-0000110-1",
+        "customerId": "co-0000110",
+        "customerName": "Willow Station Linen Service, LLC",
+        "issued": "2025-12-08",
+        "due": "2026-01-07",
+        "amount": 5411,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000110-1",
+      "ordered": "2025-12-02",
+      "deliveryId": "DN-0000110-1",
+      "delivered": "2025-12-10",
+      "invoiceId": "co-0000765-inv-0005"
+    },
+    {
+      "orderId": "PO-0000110-2",
+      "ordered": "2025-12-15",
+      "deliveryId": "DN-0000110-2",
+      "delivered": "2025-12-25",
+      "invoiceId": "co-0001387-inv-0009"
+    }
+  ]
+}

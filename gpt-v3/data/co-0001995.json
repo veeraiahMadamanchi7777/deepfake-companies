@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001995",
+  "source": "gpt-v2/dataset/companies/003/co-0001995.json",
+  "design": 3,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 86958,
+      "owedByCustomers": 128873,
+      "stock": 0,
+      "machines": 167329,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 23082,
+      "bankLoans": 68245,
+      "otherDebts": 0,
+      "ownersValue": 291833
+    },
+    "2024": {
+      "cash": 86739,
+      "owedByCustomers": 128549,
+      "stock": 0,
+      "machines": 166909,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 23024,
+      "bankLoans": 68073,
+      "otherDebts": 0,
+      "ownersValue": 291100
+    },
+    "2025": {
+      "cash": 94849,
+      "owedByCustomers": 140568,
+      "stock": 0,
+      "machines": 182514,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 25177,
+      "bankLoans": 74438,
+      "otherDebts": 0,
+      "ownersValue": 318316
+    }
+  },
+  "bank": {
+    "name": "Alderbrook Test Bank",
+    "account": "TEST-0001995",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 93365,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 31720,
+        "balance": 125085
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -6827,
+        "balance": 118258
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -17325,
+        "balance": 100933
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 31720,
+        "balance": 132653
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -28188,
+        "balance": 104465
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 31720,
+        "balance": 136185
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -17324,
+        "balance": 118861
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 31720,
+        "balance": 150581
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -28188,
+        "balance": 122393
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -27544,
+        "balance": 94849
+      }
+    ],
+    "closing": 94849
+  },
+  "salesIds": [
+    "co-0001995-inv-0002",
+    "co-0001995-inv-0001",
+    "co-0001995-inv-0007",
+    "co-0001995-inv-0015",
+    "co-0001995-inv-0005"
+  ],
+  "billIds": [
+    "co-0000073-inv-0048",
+    "co-0001993-inv-0006",
+    "vendor-0001995-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001995-1",
+      "name": "Pine Point Business Supply, LLC",
+      "annualAmount": 317737,
+      "outstanding": 20892,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001995-1-bill",
+        "sellerId": "vendor-0001995-1",
+        "customerId": "co-0001995",
+        "customerName": "Parker Courier Service, LLC",
+        "issued": "2025-12-23",
+        "due": "2026-01-22",
+        "amount": 20892,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001995-1",
+      "ordered": "2025-12-02",
+      "deliveryId": "DN-0001995-1",
+      "delivered": "2025-12-17",
+      "invoiceId": "co-0000073-inv-0048"
+    },
+    {
+      "orderId": "PO-0001995-2",
+      "ordered": "2025-12-10",
+      "deliveryId": "DN-0001995-2",
+      "delivered": "2025-12-25",
+      "invoiceId": "co-0001993-inv-0006"
+    }
+  ]
+}

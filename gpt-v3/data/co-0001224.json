@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001224",
+  "source": "gpt-v2/dataset/companies/002/co-0001224.json",
+  "design": 8,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 163991,
+      "owedByCustomers": 129820,
+      "stock": 0,
+      "machines": 200838,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 29422,
+      "bankLoans": 36617,
+      "otherDebts": 0,
+      "ownersValue": 428610
+    },
+    "2024": {
+      "cash": 180958,
+      "owedByCustomers": 143252,
+      "stock": 0,
+      "machines": 221617,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 32466,
+      "bankLoans": 40406,
+      "otherDebts": 0,
+      "ownersValue": 472955
+    },
+    "2025": {
+      "cash": 210576,
+      "owedByCustomers": 166698,
+      "stock": 0,
+      "machines": 257890,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 37780,
+      "bankLoans": 47019,
+      "otherDebts": 0,
+      "ownersValue": 550365
+    }
+  },
+  "bank": {
+    "name": "Willowbend Test Bank",
+    "account": "TEST-0001224",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 200607,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 29640,
+        "balance": 230247
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -6178,
+        "balance": 224069
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -15588,
+        "balance": 208481
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 29639,
+        "balance": 238120
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -25638,
+        "balance": 212482
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 29639,
+        "balance": 242121
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -15588,
+        "balance": 226533
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 29639,
+        "balance": 256172
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -25638,
+        "balance": 230534
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -19958,
+        "balance": 210576
+      }
+    ],
+    "closing": 210576
+  },
+  "salesIds": [
+    "co-0001224-inv-0008",
+    "co-0001224-inv-0006",
+    "co-0001224-inv-0004",
+    "co-0001224-inv-0005",
+    "co-0001224-inv-0002"
+  ],
+  "billIds": [
+    "co-0000594-inv-0002",
+    "co-0000584-inv-0016",
+    "vendor-0001224-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001224-1",
+      "name": "Pine Point Business Supply, LLC",
+      "annualAmount": 285378,
+      "outstanding": 29711,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001224-1-bill",
+        "sellerId": "vendor-0001224-1",
+        "customerId": "co-0001224",
+        "customerName": "Copper Hollow Courier Service, LLC",
+        "issued": "2025-12-06",
+        "due": "2026-01-05",
+        "amount": 29711,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001224-1",
+      "ordered": "2025-12-08",
+      "deliveryId": "DN-0001224-1",
+      "delivered": "2025-12-21",
+      "invoiceId": "co-0000594-inv-0002"
+    },
+    {
+      "orderId": "PO-0001224-2",
+      "ordered": "2025-12-01",
+      "deliveryId": "DN-0001224-2",
+      "delivered": "2025-12-15",
+      "invoiceId": "co-0000584-inv-0016"
+    }
+  ]
+}

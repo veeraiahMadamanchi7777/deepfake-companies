@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001682",
+  "source": "gpt-v2/dataset/companies/003/co-0001682.json",
+  "design": 2,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 341869,
+      "owedByCustomers": 166196,
+      "stock": 68036,
+      "machines": 181270,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 120752,
+      "bankLoans": 103133,
+      "otherDebts": 0,
+      "ownersValue": 533486
+    },
+    "2024": {
+      "cash": 345119,
+      "owedByCustomers": 167776,
+      "stock": 68683,
+      "machines": 182993,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 121900,
+      "bankLoans": 104113,
+      "otherDebts": 0,
+      "ownersValue": 538558
+    },
+    "2025": {
+      "cash": 347836,
+      "owedByCustomers": 169097,
+      "stock": 69224,
+      "machines": 184434,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 122860,
+      "bankLoans": 104933,
+      "otherDebts": 0,
+      "ownersValue": 542798
+    }
+  },
+  "bank": {
+    "name": "Foxhaven Test Bank",
+    "account": "TEST-0001682",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 324982,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 71057,
+        "balance": 396039
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -10562,
+        "balance": 385477
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -61929,
+        "balance": 323548
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 71057,
+        "balance": 394605
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -44183,
+        "balance": 350422
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 71057,
+        "balance": 421479
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -61928,
+        "balance": 359551
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 71057,
+        "balance": 430608
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -44183,
+        "balance": 386425
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -38589,
+        "balance": 347836
+      }
+    ],
+    "closing": 347836
+  },
+  "salesIds": [
+    "co-0001682-inv-0005",
+    "co-0001682-inv-0009",
+    "co-0001682-inv-0001",
+    "co-0001682-inv-0015",
+    "co-0001682-inv-0003"
+  ],
+  "billIds": [
+    "co-0000399-inv-0030",
+    "co-0000392-inv-0005",
+    "vendor-0001682-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001682-1",
+      "name": "Laurel Bridge Business Supply, LLC",
+      "annualAmount": 875725,
+      "outstanding": 47985,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001682-1-bill",
+        "sellerId": "vendor-0001682-1",
+        "customerId": "co-0001682",
+        "customerName": "Edwards Roofing, LLC",
+        "issued": "2025-12-20",
+        "due": "2026-01-19",
+        "amount": 47985,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001682-1",
+      "ordered": "2025-12-21",
+      "deliveryId": "DN-0001682-1",
+      "delivered": "2025-12-28",
+      "invoiceId": "co-0000399-inv-0030"
+    },
+    {
+      "orderId": "PO-0001682-2",
+      "ordered": "2025-09-27",
+      "deliveryId": "DN-0001682-2",
+      "delivered": "2025-10-13",
+      "invoiceId": "co-0000392-inv-0005"
+    }
+  ]
+}

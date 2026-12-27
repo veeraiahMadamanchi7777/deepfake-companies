@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000089",
+  "source": "gpt-v2/dataset/companies/000/co-0000089.json",
+  "design": 1,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 180393,
+      "owedByCustomers": 264508,
+      "stock": 85278,
+      "machines": 552870,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 77167,
+      "bankLoans": 87141,
+      "otherDebts": 0,
+      "ownersValue": 918741
+    },
+    "2024": {
+      "cash": 198350,
+      "owedByCustomers": 290837,
+      "stock": 93766,
+      "machines": 607902,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 84848,
+      "bankLoans": 95815,
+      "otherDebts": 0,
+      "ownersValue": 1010192
+    },
+    "2025": {
+      "cash": 233583,
+      "owedByCustomers": 342499,
+      "stock": 110422,
+      "machines": 715886,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 99920,
+      "bankLoans": 112835,
+      "otherDebts": 0,
+      "ownersValue": 1189635
+    }
+  },
+  "bank": {
+    "name": "Stonefield Test Bank",
+    "account": "TEST-0000089",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 224184,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 47178,
+        "balance": 271362
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -11205,
+        "balance": 260157
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -34272,
+        "balance": 225885
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 47177,
+        "balance": 273062
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -36275,
+        "balance": 236787
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 47177,
+        "balance": 283964
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -34272,
+        "balance": 249692
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 47177,
+        "balance": 296869
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -36275,
+        "balance": 260594
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -27011,
+        "balance": 233583
+      }
+    ],
+    "closing": 233583
+  },
+  "salesIds": [
+    "co-0000089-inv-0007",
+    "co-0000089-inv-0015",
+    "co-0000089-inv-0003",
+    "co-0000089-inv-0009",
+    "co-0000089-inv-0005"
+  ],
+  "billIds": [
+    "co-0000731-inv-0002",
+    "co-0000731-inv-0001",
+    "vendor-0000089-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000089-1",
+      "name": "Valley Bridge Business Supply, LLC",
+      "annualAmount": 601805,
+      "outstanding": 72546,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000089-1-bill",
+        "sellerId": "vendor-0000089-1",
+        "customerId": "co-0000089",
+        "customerName": "Perez & Anderson Machine Works, Inc.",
+        "issued": "2025-12-09",
+        "due": "2026-01-08",
+        "amount": 72546,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000089-1",
+      "ordered": "2025-11-24",
+      "deliveryId": "DN-0000089-1",
+      "delivered": "2025-11-28",
+      "invoiceId": "co-0000731-inv-0002"
+    },
+    {
+      "orderId": "PO-0000089-2",
+      "ordered": "2025-09-30",
+      "deliveryId": "DN-0000089-2",
+      "delivered": "2025-10-06",
+      "invoiceId": "co-0000731-inv-0001"
+    }
+  ]
+}

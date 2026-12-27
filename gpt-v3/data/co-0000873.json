@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000873",
+  "source": "gpt-v2/dataset/companies/001/co-0000873.json",
+  "design": 1,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 227978,
+      "owedByCustomers": 133529,
+      "stock": 46095,
+      "machines": 95512,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 84717,
+      "bankLoans": 45804,
+      "otherDebts": 0,
+      "ownersValue": 372593
+    },
+    "2024": {
+      "cash": 250282,
+      "owedByCustomers": 146593,
+      "stock": 50605,
+      "machines": 104856,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 93005,
+      "bankLoans": 50285,
+      "otherDebts": 0,
+      "ownersValue": 409046
+    },
+    "2025": {
+      "cash": 274473,
+      "owedByCustomers": 160762,
+      "stock": 55496,
+      "machines": 114991,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 101995,
+      "bankLoans": 55145,
+      "otherDebts": 0,
+      "ownersValue": 448582
+    }
+  },
+  "bank": {
+    "name": "Stonefield Test Bank",
+    "account": "TEST-0000873",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 291895,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 50510,
+        "balance": 342405
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -7950,
+        "balance": 334455
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -49648,
+        "balance": 284807
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 50510,
+        "balance": 335317
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -38308,
+        "balance": 297009
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 50510,
+        "balance": 347519
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -49647,
+        "balance": 297872
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 50510,
+        "balance": 348382
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -38308,
+        "balance": 310074
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -35601,
+        "balance": 274473
+      }
+    ],
+    "closing": 274473
+  },
+  "salesIds": [
+    "co-0000873-inv-0002",
+    "co-0000873-inv-0009",
+    "co-0000873-inv-0011",
+    "co-0000873-inv-0004",
+    "co-0000873-inv-0006"
+  ],
+  "billIds": [
+    "co-0000244-inv-0002",
+    "co-0000244-inv-0001",
+    "vendor-0000873-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000873-1",
+      "name": "West Creek Business Supply, LLC",
+      "annualAmount": 708655,
+      "outstanding": 54363,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000873-1-bill",
+        "sellerId": "vendor-0000873-1",
+        "customerId": "co-0000873",
+        "customerName": "Red Point Roofing, Inc.",
+        "issued": "2025-12-07",
+        "due": "2026-01-06",
+        "amount": 54363,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000873-1",
+      "ordered": "2025-12-05",
+      "deliveryId": "DN-0000873-1",
+      "delivered": "2025-12-19",
+      "invoiceId": "co-0000244-inv-0002"
+    },
+    {
+      "orderId": "PO-0000873-2",
+      "ordered": "2025-10-14",
+      "deliveryId": "DN-0000873-2",
+      "delivered": "2025-10-18",
+      "invoiceId": "co-0000244-inv-0001"
+    }
+  ]
+}

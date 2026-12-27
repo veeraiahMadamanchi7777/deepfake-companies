@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000667",
+  "source": "gpt-v2/dataset/companies/001/co-0000667.json",
+  "design": 3,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 132399,
+      "owedByCustomers": 55847,
+      "stock": 0,
+      "machines": 3262,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 2057,
+      "bankLoans": 27708,
+      "otherDebts": 0,
+      "ownersValue": 161743
+    },
+    "2024": {
+      "cash": 131988,
+      "owedByCustomers": 55674,
+      "stock": 0,
+      "machines": 3251,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 2051,
+      "bankLoans": 27622,
+      "otherDebts": 0,
+      "ownersValue": 161240
+    },
+    "2025": {
+      "cash": 138508,
+      "owedByCustomers": 58424,
+      "stock": 0,
+      "machines": 3412,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 2152,
+      "bankLoans": 28986,
+      "otherDebts": 0,
+      "ownersValue": 169206
+    }
+  },
+  "bank": {
+    "name": "Alderbrook Test Bank",
+    "account": "TEST-0000667",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 140114,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 13249,
+        "balance": 153363
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -1275,
+        "balance": 152088
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -1685,
+        "balance": 150403
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 13249,
+        "balance": 163652
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -19121,
+        "balance": 144531
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 13248,
+        "balance": 157779
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -1685,
+        "balance": 156094
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 13248,
+        "balance": 169342
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -19121,
+        "balance": 150221
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -11713,
+        "balance": 138508
+      }
+    ],
+    "closing": 138508
+  },
+  "salesIds": [
+    "co-0000667-inv-0005",
+    "co-0000667-inv-0013",
+    "co-0000667-inv-0011",
+    "co-0000667-inv-0007",
+    "co-0000667-inv-0015"
+  ],
+  "billIds": [
+    "co-0001301-inv-0073",
+    "co-0000641-inv-0069",
+    "vendor-0000667-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000667-1",
+      "name": "Valley Bridge Business Supply, LLC",
+      "annualAmount": 30830,
+      "outstanding": 1351,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000667-1-bill",
+        "sellerId": "vendor-0000667-1",
+        "customerId": "co-0000667",
+        "customerName": "Kim Family Accounting, LLC",
+        "issued": "2025-12-13",
+        "due": "2026-01-12",
+        "amount": 1351,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000667-1",
+      "ordered": "2025-12-07",
+      "deliveryId": "DN-0000667-1",
+      "delivered": "2025-12-20",
+      "invoiceId": "co-0001301-inv-0073"
+    },
+    {
+      "orderId": "PO-0000667-2",
+      "ordered": "2025-12-07",
+      "deliveryId": "DN-0000667-2",
+      "delivered": "2025-12-16",
+      "invoiceId": "co-0000641-inv-0069"
+    }
+  ]
+}

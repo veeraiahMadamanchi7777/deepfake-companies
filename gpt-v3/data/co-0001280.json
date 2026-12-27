@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001280",
+  "source": "gpt-v2/dataset/companies/002/co-0001280.json",
+  "design": 8,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 31615,
+      "owedByCustomers": 46517,
+      "stock": 0,
+      "machines": 2180,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 4661,
+      "bankLoans": 18438,
+      "otherDebts": 0,
+      "ownersValue": 57213
+    },
+    "2024": {
+      "cash": 34706,
+      "owedByCustomers": 51066,
+      "stock": 0,
+      "machines": 2393,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 5117,
+      "bankLoans": 20242,
+      "otherDebts": 0,
+      "ownersValue": 62806
+    },
+    "2025": {
+      "cash": 32528,
+      "owedByCustomers": 47861,
+      "stock": 0,
+      "machines": 2243,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 4796,
+      "bankLoans": 18971,
+      "otherDebts": 0,
+      "ownersValue": 58865
+    }
+  },
+  "bank": {
+    "name": "Willowbend Test Bank",
+    "account": "TEST-0001280",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 31978,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 13073,
+        "balance": 45051
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -823,
+        "balance": 44228
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -1673,
+        "balance": 42555
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 13072,
+        "balance": 55627
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -16838,
+        "balance": 38789
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 13072,
+        "balance": 51861
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -1673,
+        "balance": 50188
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 13072,
+        "balance": 63260
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -16838,
+        "balance": 46422
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -13894,
+        "balance": 32528
+      }
+    ],
+    "closing": 32528
+  },
+  "salesIds": [
+    "co-0001280-inv-0019",
+    "co-0001280-inv-0022",
+    "co-0001280-inv-0007",
+    "co-0001280-inv-0013",
+    "co-0001280-inv-0005"
+  ],
+  "billIds": [
+    "co-0001903-inv-0004",
+    "co-0000616-inv-0002",
+    "vendor-0001280-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001280-1",
+      "name": "Stone Lane Business Supply, LLC",
+      "annualAmount": 26668,
+      "outstanding": 2923,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001280-1-bill",
+        "sellerId": "vendor-0001280-1",
+        "customerId": "co-0001280",
+        "customerName": "Downtown Protective Services, LLC",
+        "issued": "2025-12-02",
+        "due": "2026-01-01",
+        "amount": 2923,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001280-1",
+      "ordered": "2025-12-17",
+      "deliveryId": "DN-0001280-1",
+      "delivered": "2025-12-21",
+      "invoiceId": "co-0001903-inv-0004"
+    },
+    {
+      "orderId": "PO-0001280-2",
+      "ordered": "2025-12-17",
+      "deliveryId": "DN-0001280-2",
+      "delivered": "2025-12-22",
+      "invoiceId": "co-0000616-inv-0002"
+    }
+  ]
+}

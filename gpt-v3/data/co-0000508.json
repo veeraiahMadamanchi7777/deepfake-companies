@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000508",
+  "source": "gpt-v2/dataset/companies/001/co-0000508.json",
+  "design": 4,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 496269,
+      "owedByCustomers": 35438,
+      "stock": 0,
+      "machines": 43217,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 23993,
+      "bankLoans": 15057,
+      "otherDebts": 0,
+      "ownersValue": 535874
+    },
+    "2024": {
+      "cash": 528537,
+      "owedByCustomers": 37742,
+      "stock": 0,
+      "machines": 46027,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 25553,
+      "bankLoans": 16036,
+      "otherDebts": 0,
+      "ownersValue": 570717
+    },
+    "2025": {
+      "cash": 581287,
+      "owedByCustomers": 41509,
+      "stock": 0,
+      "machines": 50621,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 28103,
+      "bankLoans": 17637,
+      "otherDebts": 0,
+      "ownersValue": 627677
+    }
+  },
+  "bank": {
+    "name": "Willowbend Test Bank",
+    "account": "TEST-0000508",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 585001,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 83365,
+        "balance": 668366
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -11896,
+        "balance": 656470
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -12727,
+        "balance": 643743
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 83365,
+        "balance": 727108
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -104221,
+        "balance": 622887
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 83365,
+        "balance": 706252
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -12726,
+        "balance": 693526
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 83365,
+        "balance": 776891
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -104221,
+        "balance": 672670
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -91383,
+        "balance": 581287
+      }
+    ],
+    "closing": 581287
+  },
+  "salesIds": [
+    "co-0000508-inv-0003",
+    "co-0000508-inv-0005",
+    "co-0000508-inv-0007",
+    "co-0000508-inv-0001",
+    "co-0000508-inv-0006"
+  ],
+  "billIds": [
+    "co-0000512-inv-0004",
+    "co-0000512-inv-0003",
+    "vendor-0000508-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000508-1",
+      "name": "Haven Creek Business Supply, LLC",
+      "annualAmount": 85649,
+      "outstanding": 3754,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000508-1-bill",
+        "sellerId": "vendor-0000508-1",
+        "customerId": "co-0000508",
+        "customerName": "Sacramento Physical Therapy, LLC",
+        "issued": "2025-12-09",
+        "due": "2026-01-08",
+        "amount": 3754,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000508-1",
+      "ordered": "2025-11-22",
+      "deliveryId": "DN-0000508-1",
+      "delivered": "2025-12-04",
+      "invoiceId": "co-0000512-inv-0004"
+    },
+    {
+      "orderId": "PO-0000508-2",
+      "ordered": "2025-11-21",
+      "deliveryId": "DN-0000508-2",
+      "delivered": "2025-11-27",
+      "invoiceId": "co-0000512-inv-0003"
+    }
+  ]
+}

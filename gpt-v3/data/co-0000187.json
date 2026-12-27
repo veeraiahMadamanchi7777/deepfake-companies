@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000187",
+  "source": "gpt-v2/dataset/companies/000/co-0000187.json",
+  "design": 3,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 368280,
+      "owedByCustomers": 753110,
+      "stock": 0,
+      "machines": 30854,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 43501,
+      "bankLoans": 200466,
+      "otherDebts": 0,
+      "ownersValue": 908277
+    },
+    "2024": {
+      "cash": 402872,
+      "owedByCustomers": 823848,
+      "stock": 0,
+      "machines": 33752,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 47587,
+      "bankLoans": 219296,
+      "otherDebts": 0,
+      "ownersValue": 993589
+    },
+    "2025": {
+      "cash": 448490,
+      "owedByCustomers": 917134,
+      "stock": 0,
+      "machines": 37574,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 52975,
+      "bankLoans": 244127,
+      "otherDebts": 0,
+      "ownersValue": 1106096
+    }
+  },
+  "bank": {
+    "name": "Alderbrook Test Bank",
+    "account": "TEST-0000187",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 417923,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 161414,
+        "balance": 579337
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -23250,
+        "balance": 556087
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -22741,
+        "balance": 533346
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 161414,
+        "balance": 694760
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -190117,
+        "balance": 504643
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 161413,
+        "balance": 666056
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -22741,
+        "balance": 643315
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 161413,
+        "balance": 804728
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -190117,
+        "balance": 614611
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -166121,
+        "balance": 448490
+      }
+    ],
+    "closing": 448490
+  },
+  "salesIds": [
+    "co-0000187-inv-0013",
+    "co-0000187-inv-0054",
+    "co-0000187-inv-0078",
+    "co-0000187-inv-0006",
+    "co-0000187-inv-0041"
+  ],
+  "billIds": [
+    "co-0000192-inv-0019",
+    "co-0000816-inv-0021",
+    "vendor-0000187-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000187-1",
+      "name": "Pine Creek Business Supply, LLC",
+      "annualAmount": 417005,
+      "outstanding": 39987,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000187-1-bill",
+        "sellerId": "vendor-0000187-1",
+        "customerId": "co-0000187",
+        "customerName": "Diaz Family Accounting, Inc.",
+        "issued": "2025-12-05",
+        "due": "2026-01-04",
+        "amount": 39987,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000187-1",
+      "ordered": "2025-11-15",
+      "deliveryId": "DN-0000187-1",
+      "delivered": "2025-12-01",
+      "invoiceId": "co-0000192-inv-0019"
+    },
+    {
+      "orderId": "PO-0000187-2",
+      "ordered": "2025-10-21",
+      "deliveryId": "DN-0000187-2",
+      "delivered": "2025-10-29",
+      "invoiceId": "co-0000816-inv-0021"
+    }
+  ]
+}

@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000184",
+  "source": "gpt-v2/dataset/companies/000/co-0000184.json",
+  "design": 8,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 51635,
+      "owedByCustomers": 3569,
+      "stock": 1231,
+      "machines": 32193,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 13343,
+      "bankLoans": 17842,
+      "otherDebts": 0,
+      "ownersValue": 57443
+    },
+    "2024": {
+      "cash": 55448,
+      "owedByCustomers": 3833,
+      "stock": 1322,
+      "machines": 34570,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 14328,
+      "bankLoans": 19159,
+      "otherDebts": 0,
+      "ownersValue": 61686
+    },
+    "2025": {
+      "cash": 47434,
+      "owedByCustomers": 3279,
+      "stock": 1131,
+      "machines": 29574,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 12257,
+      "bankLoans": 16390,
+      "otherDebts": 0,
+      "ownersValue": 52771
+    }
+  },
+  "bank": {
+    "name": "Willowbend Test Bank",
+    "account": "TEST-0000184",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 49528,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 19690,
+        "balance": 69218
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -10860,
+        "balance": 58358
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -4301,
+        "balance": 54057
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 19690,
+        "balance": 73747
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -22262,
+        "balance": 51485
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 19689,
+        "balance": 71174
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -4301,
+        "balance": 66873
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 19689,
+        "balance": 86562
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -22262,
+        "balance": 64300
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -16866,
+        "balance": 47434
+      }
+    ],
+    "closing": 47434
+  },
+  "salesIds": [
+    "co-0000184-inv-0003",
+    "co-0000184-inv-0008",
+    "co-0000184-inv-0006",
+    "co-0000184-inv-0001",
+    "co-0000184-inv-0005"
+  ],
+  "billIds": [
+    "co-0000182-inv-0003",
+    "co-0000182-inv-0004",
+    "vendor-0000184-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000184-1",
+      "name": "Highland Point Business Supply, LLC",
+      "annualAmount": 56518,
+      "outstanding": 3252,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000184-1-bill",
+        "sellerId": "vendor-0000184-1",
+        "customerId": "co-0000184",
+        "customerName": "Cedar View Learning Center, Inc.",
+        "issued": "2025-12-21",
+        "due": "2026-01-20",
+        "amount": 3252,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000184-1",
+      "ordered": "2025-09-27",
+      "deliveryId": "DN-0000184-1",
+      "delivered": "2025-10-13",
+      "invoiceId": "co-0000182-inv-0003"
+    },
+    {
+      "orderId": "PO-0000184-2",
+      "ordered": "2025-12-03",
+      "deliveryId": "DN-0000184-2",
+      "delivered": "2025-12-10",
+      "invoiceId": "co-0000182-inv-0004"
+    }
+  ]
+}

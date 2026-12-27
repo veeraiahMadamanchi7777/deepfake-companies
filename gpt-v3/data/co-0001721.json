@@ -1,0 +1,180 @@
+{
+  "companyId": "co-0001721",
+  "source": "gpt-v2/dataset/companies/003/co-0001721.json",
+  "design": 1,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 171421,
+      "owedByCustomers": 92070,
+      "stock": 49836,
+      "machines": 269045,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 72515,
+      "bankLoans": 131080,
+      "otherDebts": 0,
+      "ownersValue": 378777
+    },
+    "2024": {
+      "cash": 186019,
+      "owedByCustomers": 99910,
+      "stock": 54080,
+      "machines": 291956,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 78690,
+      "bankLoans": 142243,
+      "otherDebts": 0,
+      "ownersValue": 411032
+    },
+    "2025": {
+      "cash": 203800,
+      "owedByCustomers": 109460,
+      "stock": 59249,
+      "machines": 319863,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 86212,
+      "bankLoans": 155839,
+      "otherDebts": 0,
+      "ownersValue": 450321
+    }
+  },
+  "bank": {
+    "name": "Stonefield Test Bank",
+    "account": "TEST-0001721",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 195830,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 42036,
+        "balance": 237866
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -4027,
+        "balance": 233839
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -34657,
+        "balance": 199182
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 42036,
+        "balance": 241218
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -30158,
+        "balance": 211060
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 42035,
+        "balance": 253095
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -34657,
+        "balance": 218438
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 42035,
+        "balance": 260473
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -30158,
+        "balance": 230315
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -26515,
+        "balance": 203800
+      }
+    ],
+    "closing": 203800
+  },
+  "salesIds": [
+    "co-0001721-inv-0005",
+    "co-0001721-inv-0017",
+    "co-0001721-inv-0003",
+    "co-0001721-inv-0019",
+    "co-0001721-inv-0011"
+  ],
+  "billIds": [
+    "co-0000445-inv-0003",
+    "vendor-0001721-1-bill",
+    "vendor-0001721-2-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001721-1",
+      "name": "Haven Point Business Supply, LLC",
+      "annualAmount": 317621,
+      "outstanding": 34808,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001721-1-bill",
+        "sellerId": "vendor-0001721-1",
+        "customerId": "co-0001721",
+        "customerName": "Copper Valley Heating & Air, LLC",
+        "issued": "2025-12-10",
+        "due": "2026-01-09",
+        "amount": 34808,
+        "description": "Operating supplies"
+      }
+    },
+    {
+      "companyId": "vendor-0001721-2",
+      "name": "Haven Point Equipment Care, LLC",
+      "annualAmount": 317621,
+      "outstanding": 34808,
+      "supplies": "Equipment servicing",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001721-2-bill",
+        "sellerId": "vendor-0001721-2",
+        "customerId": "co-0001721",
+        "customerName": "Copper Valley Heating & Air, LLC",
+        "issued": "2025-12-02",
+        "due": "2026-01-01",
+        "amount": 34808,
+        "description": "Equipment servicing"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001721-1",
+      "ordered": "2025-12-05",
+      "deliveryId": "DN-0001721-1",
+      "delivered": "2025-12-19",
+      "invoiceId": "co-0000445-inv-0003"
+    },
+    {
+      "orderId": "PO-0001721-2",
+      "ordered": "2025-11-30",
+      "deliveryId": "DN-0001721-2",
+      "delivered": "2025-12-10",
+      "invoiceId": "vendor-0001721-1-bill"
+    }
+  ]
+}

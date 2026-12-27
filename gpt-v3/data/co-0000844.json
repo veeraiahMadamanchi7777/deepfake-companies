@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000844",
+  "source": "gpt-v2/dataset/companies/001/co-0000844.json",
+  "design": 4,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 33812,
+      "owedByCustomers": 49142,
+      "stock": 2937,
+      "machines": 1421,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 5372,
+      "bankLoans": 19510,
+      "otherDebts": 0,
+      "ownersValue": 62430
+    },
+    "2024": {
+      "cash": 36869,
+      "owedByCustomers": 53583,
+      "stock": 3202,
+      "machines": 1550,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 5858,
+      "bankLoans": 21273,
+      "otherDebts": 0,
+      "ownersValue": 68073
+    },
+    "2025": {
+      "cash": 32709,
+      "owedByCustomers": 47538,
+      "stock": 2841,
+      "machines": 1375,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 5197,
+      "bankLoans": 18873,
+      "otherDebts": 0,
+      "ownersValue": 60393
+    }
+  },
+  "bank": {
+    "name": "Willowbend Test Bank",
+    "account": "TEST-0000844",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 35412,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 13160,
+        "balance": 48572
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -900,
+        "balance": 47672
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -2880,
+        "balance": 44792
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 13160,
+        "balance": 57952
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -16796,
+        "balance": 41156
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 13159,
+        "balance": 54315
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -2880,
+        "balance": 51435
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 13159,
+        "balance": 64594
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -16796,
+        "balance": 47798
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -15089,
+        "balance": 32709
+      }
+    ],
+    "closing": 32709
+  },
+  "salesIds": [
+    "co-0000844-inv-0001",
+    "co-0000844-inv-0013",
+    "co-0000844-inv-0007",
+    "co-0000844-inv-0005",
+    "co-0000844-inv-0003"
+  ],
+  "billIds": [
+    "co-0000851-inv-0001",
+    "co-0000851-inv-0002",
+    "vendor-0000844-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000844-1",
+      "name": "West Park Business Supply, LLC",
+      "annualAmount": 50867,
+      "outstanding": 3345,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000844-1-bill",
+        "sellerId": "vendor-0000844-1",
+        "customerId": "co-0000844",
+        "customerName": "Cypress Glen Cleaning Services, Inc.",
+        "issued": "2025-12-22",
+        "due": "2026-01-21",
+        "amount": 3345,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000844-1",
+      "ordered": "2025-10-10",
+      "deliveryId": "DN-0000844-1",
+      "delivered": "2025-10-20",
+      "invoiceId": "co-0000851-inv-0001"
+    },
+    {
+      "orderId": "PO-0000844-2",
+      "ordered": "2025-12-11",
+      "deliveryId": "DN-0000844-2",
+      "delivered": "2025-12-23",
+      "invoiceId": "co-0000851-inv-0002"
+    }
+  ]
+}

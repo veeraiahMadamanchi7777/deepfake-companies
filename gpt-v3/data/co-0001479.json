@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001479",
+  "source": "gpt-v2/dataset/companies/002/co-0001479.json",
+  "design": 7,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 150737,
+      "owedByCustomers": 20356,
+      "stock": 11116,
+      "machines": 48259,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 65784,
+      "bankLoans": 26689,
+      "otherDebts": 0,
+      "ownersValue": 137995
+    },
+    "2024": {
+      "cash": 153612,
+      "owedByCustomers": 20744,
+      "stock": 11328,
+      "machines": 49179,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 67039,
+      "bankLoans": 27198,
+      "otherDebts": 0,
+      "ownersValue": 140626
+    },
+    "2025": {
+      "cash": 158883,
+      "owedByCustomers": 21456,
+      "stock": 11717,
+      "machines": 50867,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 69339,
+      "bankLoans": 28131,
+      "otherDebts": 0,
+      "ownersValue": 145453
+    }
+  },
+  "bank": {
+    "name": "Alderbrook Test Bank",
+    "account": "TEST-0001479",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 153549,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 43779,
+        "balance": 197328
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -6240,
+        "balance": 191088
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -29700,
+        "balance": 161388
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 43778,
+        "balance": 205166
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -36888,
+        "balance": 168278
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 43778,
+        "balance": 212056
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -29699,
+        "balance": 182357
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 43778,
+        "balance": 226135
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -36888,
+        "balance": 189247
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -30364,
+        "balance": 158883
+      }
+    ],
+    "closing": 158883
+  },
+  "salesIds": [
+    "co-0001479-inv-0001",
+    "co-0001479-inv-0011",
+    "co-0001479-inv-0008",
+    "co-0001479-inv-0006",
+    "co-0001479-inv-0004"
+  ],
+  "billIds": [
+    "co-0001474-inv-0001",
+    "co-0000833-inv-0001",
+    "vendor-0001479-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001479-1",
+      "name": "Laurel Creek Business Supply, LLC",
+      "annualAmount": 79094,
+      "outstanding": 9535,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001479-1-bill",
+        "sellerId": "vendor-0001479-1",
+        "customerId": "co-0001479",
+        "customerName": "River Bend Kitchen, Inc.",
+        "issued": "2025-12-13",
+        "due": "2026-01-12",
+        "amount": 9535,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001479-1",
+      "ordered": "2025-10-25",
+      "deliveryId": "DN-0001479-1",
+      "delivered": "2025-10-31",
+      "invoiceId": "co-0001474-inv-0001"
+    },
+    {
+      "orderId": "PO-0001479-2",
+      "ordered": "2025-10-22",
+      "deliveryId": "DN-0001479-2",
+      "delivered": "2025-10-31",
+      "invoiceId": "co-0000833-inv-0001"
+    }
+  ]
+}

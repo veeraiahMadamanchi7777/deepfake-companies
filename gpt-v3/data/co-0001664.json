@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001664",
+  "source": "gpt-v2/dataset/companies/003/co-0001664.json",
+  "design": 8,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 194808,
+      "owedByCustomers": 60478,
+      "stock": 5162,
+      "machines": 433458,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 25524,
+      "bankLoans": 217331,
+      "otherDebts": 0,
+      "ownersValue": 451051
+    },
+    "2024": {
+      "cash": 201221,
+      "owedByCustomers": 62469,
+      "stock": 5332,
+      "machines": 447728,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 26364,
+      "bankLoans": 224485,
+      "otherDebts": 0,
+      "ownersValue": 465901
+    },
+    "2025": {
+      "cash": 213247,
+      "owedByCustomers": 66203,
+      "stock": 5651,
+      "machines": 474487,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 27940,
+      "bankLoans": 237902,
+      "otherDebts": 0,
+      "ownersValue": 493746
+    }
+  },
+  "bank": {
+    "name": "Willowbend Test Bank",
+    "account": "TEST-0001664",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 213495,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 36015,
+        "balance": 249510
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -36831,
+        "balance": 212679
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -12278,
+        "balance": 200401
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 36015,
+        "balance": 236416
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -28167,
+        "balance": 208249
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 36015,
+        "balance": 244264
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -12277,
+        "balance": 231987
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 36014,
+        "balance": 268001
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -28167,
+        "balance": 239834
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -26587,
+        "balance": 213247
+      }
+    ],
+    "closing": 213247
+  },
+  "salesIds": [
+    "co-0001664-inv-0014",
+    "co-0001664-inv-0008",
+    "co-0001664-inv-0010",
+    "co-0001664-inv-0005",
+    "co-0001664-inv-0003"
+  ],
+  "billIds": [
+    "co-0001635-inv-0002",
+    "co-0001635-inv-0001",
+    "vendor-0001664-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001664-1",
+      "name": "Highland Creek Business Supply, LLC",
+      "annualAmount": 120804,
+      "outstanding": 13901,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001664-1-bill",
+        "sellerId": "vendor-0001664-1",
+        "customerId": "co-0001664",
+        "customerName": "East Side Inn, LLC",
+        "issued": "2025-12-18",
+        "due": "2026-01-17",
+        "amount": 13901,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001664-1",
+      "ordered": "2025-11-12",
+      "deliveryId": "DN-0001664-1",
+      "delivered": "2025-11-22",
+      "invoiceId": "co-0001635-inv-0002"
+    },
+    {
+      "orderId": "PO-0001664-2",
+      "ordered": "2025-10-07",
+      "deliveryId": "DN-0001664-2",
+      "delivered": "2025-10-15",
+      "invoiceId": "co-0001635-inv-0001"
+    }
+  ]
+}

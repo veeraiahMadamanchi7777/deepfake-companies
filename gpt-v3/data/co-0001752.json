@@ -1,0 +1,180 @@
+{
+  "companyId": "co-0001752",
+  "source": "gpt-v2/dataset/companies/003/co-0001752.json",
+  "design": 8,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 869207,
+      "owedByCustomers": 90215,
+      "stock": 0,
+      "machines": 91026,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 57605,
+      "bankLoans": 61663,
+      "otherDebts": 0,
+      "ownersValue": 931180
+    },
+    "2024": {
+      "cash": 868655,
+      "owedByCustomers": 90158,
+      "stock": 0,
+      "machines": 90968,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 57568,
+      "bankLoans": 61623,
+      "otherDebts": 0,
+      "ownersValue": 930590
+    },
+    "2025": {
+      "cash": 975062,
+      "owedByCustomers": 101202,
+      "stock": 0,
+      "machines": 102111,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 64620,
+      "bankLoans": 69172,
+      "otherDebts": 0,
+      "ownersValue": 1044583
+    }
+  },
+  "bank": {
+    "name": "Willowbend Test Bank",
+    "account": "TEST-0001752",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 1015500,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 120916,
+        "balance": 1136416
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -20108,
+        "balance": 1116308
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -22013,
+        "balance": 1094295
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 120916,
+        "balance": 1215211
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -152871,
+        "balance": 1062340
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 120915,
+        "balance": 1183255
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -22013,
+        "balance": 1161242
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 120915,
+        "balance": 1282157
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -152871,
+        "balance": 1129286
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -154224,
+        "balance": 975062
+      }
+    ],
+    "closing": 975062
+  },
+  "salesIds": [
+    "co-0001752-inv-0001",
+    "co-0001752-inv-0005",
+    "co-0001752-inv-0021",
+    "co-0001752-inv-0013",
+    "co-0001752-inv-0007"
+  ],
+  "billIds": [
+    "co-0001751-inv-0016",
+    "vendor-0001752-1-bill",
+    "vendor-0001752-2-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001752-1",
+      "name": "Highland Creek Business Supply, LLC",
+      "annualAmount": 109686,
+      "outstanding": 12622,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001752-1-bill",
+        "sellerId": "vendor-0001752-1",
+        "customerId": "co-0001752",
+        "customerName": "Ramirez Physical Therapy, LLC",
+        "issued": "2025-12-23",
+        "due": "2026-01-22",
+        "amount": 12622,
+        "description": "Operating supplies"
+      }
+    },
+    {
+      "companyId": "vendor-0001752-2",
+      "name": "Valley Point Equipment Care, LLC",
+      "annualAmount": 109686,
+      "outstanding": 12621,
+      "supplies": "Equipment servicing",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001752-2-bill",
+        "sellerId": "vendor-0001752-2",
+        "customerId": "co-0001752",
+        "customerName": "Ramirez Physical Therapy, LLC",
+        "issued": "2025-12-07",
+        "due": "2026-01-06",
+        "amount": 12621,
+        "description": "Equipment servicing"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001752-1",
+      "ordered": "2025-11-19",
+      "deliveryId": "DN-0001752-1",
+      "delivered": "2025-12-02",
+      "invoiceId": "co-0001751-inv-0016"
+    },
+    {
+      "orderId": "PO-0001752-2",
+      "ordered": "2025-12-15",
+      "deliveryId": "DN-0001752-2",
+      "delivered": "2025-12-23",
+      "invoiceId": "vendor-0001752-1-bill"
+    }
+  ]
+}

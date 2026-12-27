@@ -1,0 +1,180 @@
+{
+  "companyId": "co-0000664",
+  "source": "gpt-v2/dataset/companies/001/co-0000664.json",
+  "design": 8,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 291808,
+      "owedByCustomers": 209221,
+      "stock": 74317,
+      "machines": 314703,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 103873,
+      "bankLoans": 186683,
+      "otherDebts": 0,
+      "ownersValue": 599493
+    },
+    "2024": {
+      "cash": 312840,
+      "owedByCustomers": 224302,
+      "stock": 79674,
+      "machines": 337386,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 111360,
+      "bankLoans": 200139,
+      "otherDebts": 0,
+      "ownersValue": 642703
+    },
+    "2025": {
+      "cash": 342596,
+      "owedByCustomers": 245636,
+      "stock": 87252,
+      "machines": 369476,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 121952,
+      "bankLoans": 219175,
+      "otherDebts": 0,
+      "ownersValue": 703833
+    }
+  },
+  "bank": {
+    "name": "Willowbend Test Bank",
+    "account": "TEST-0000664",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 334728,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 58013,
+        "balance": 392741
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -6304,
+        "balance": 386437
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -51037,
+        "balance": 335400
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 58013,
+        "balance": 393413
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -40421,
+        "balance": 352992
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 58013,
+        "balance": 411005
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -51036,
+        "balance": 359969
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 58012,
+        "balance": 417981
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -40421,
+        "balance": 377560
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -34964,
+        "balance": 342596
+      }
+    ],
+    "closing": 342596
+  },
+  "salesIds": [
+    "co-0000664-inv-0003",
+    "co-0000664-inv-0017",
+    "co-0000664-inv-0013",
+    "co-0000664-inv-0011",
+    "co-0000664-inv-0007"
+  ],
+  "billIds": [
+    "co-0000643-inv-0005",
+    "vendor-0000664-1-bill",
+    "vendor-0000664-2-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000664-1",
+      "name": "Haven Park Business Supply, LLC",
+      "annualAmount": 410362,
+      "outstanding": 42723,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000664-1-bill",
+        "sellerId": "vendor-0000664-1",
+        "customerId": "co-0000664",
+        "customerName": "Cedar Trail Heating & Air, Inc.",
+        "issued": "2025-12-03",
+        "due": "2026-01-02",
+        "amount": 42723,
+        "description": "Operating supplies"
+      }
+    },
+    {
+      "companyId": "vendor-0000664-2",
+      "name": "Valley Creek Equipment Care, LLC",
+      "annualAmount": 410361,
+      "outstanding": 42722,
+      "supplies": "Equipment servicing",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000664-2-bill",
+        "sellerId": "vendor-0000664-2",
+        "customerId": "co-0000664",
+        "customerName": "Cedar Trail Heating & Air, Inc.",
+        "issued": "2025-12-16",
+        "due": "2026-01-15",
+        "amount": 42722,
+        "description": "Equipment servicing"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000664-1",
+      "ordered": "2025-12-17",
+      "deliveryId": "DN-0000664-1",
+      "delivered": "2025-12-25",
+      "invoiceId": "co-0000643-inv-0005"
+    },
+    {
+      "orderId": "PO-0000664-2",
+      "ordered": "2025-11-19",
+      "deliveryId": "DN-0000664-2",
+      "delivered": "2025-12-03",
+      "invoiceId": "vendor-0000664-1-bill"
+    }
+  ]
+}

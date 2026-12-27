@@ -1,0 +1,180 @@
+{
+  "companyId": "co-0001033",
+  "source": "gpt-v2/dataset/companies/002/co-0001033.json",
+  "design": 1,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 517697,
+      "owedByCustomers": 600953,
+      "stock": 161149,
+      "machines": 273755,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 151338,
+      "bankLoans": 123233,
+      "otherDebts": 0,
+      "ownersValue": 1278983
+    },
+    "2024": {
+      "cash": 525920,
+      "owedByCustomers": 610498,
+      "stock": 163709,
+      "machines": 278103,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 153742,
+      "bankLoans": 125191,
+      "otherDebts": 0,
+      "ownersValue": 1299297
+    },
+    "2025": {
+      "cash": 581176,
+      "owedByCustomers": 674640,
+      "stock": 180909,
+      "machines": 307322,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 169895,
+      "bankLoans": 138344,
+      "otherDebts": 0,
+      "ownersValue": 1435808
+    }
+  },
+  "bank": {
+    "name": "Stonefield Test Bank",
+    "account": "TEST-0001033",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 581148,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 117733,
+        "balance": 698881
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -21370,
+        "balance": 677511
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -91711,
+        "balance": 585800
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 117732,
+        "balance": 703532
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -87129,
+        "balance": 616403
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 117732,
+        "balance": 734135
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -91711,
+        "balance": 642424
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 117732,
+        "balance": 760156
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -87129,
+        "balance": 673027
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -91851,
+        "balance": 581176
+      }
+    ],
+    "closing": 581176
+  },
+  "salesIds": [
+    "co-0001033-inv-0005",
+    "co-0001033-inv-0018",
+    "co-0001033-inv-0010",
+    "co-0001033-inv-0007",
+    "co-0001033-inv-0014"
+  ],
+  "billIds": [
+    "co-0001051-inv-0003",
+    "vendor-0001033-1-bill",
+    "vendor-0001033-2-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001033-1",
+      "name": "Valley Lane Business Supply, LLC",
+      "annualAmount": 637200,
+      "outstanding": 54119,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001033-1-bill",
+        "sellerId": "vendor-0001033-1",
+        "customerId": "co-0001033",
+        "customerName": "Willow Meadow Printing, LLC",
+        "issued": "2025-12-20",
+        "due": "2026-01-19",
+        "amount": 54119,
+        "description": "Operating supplies"
+      }
+    },
+    {
+      "companyId": "vendor-0001033-2",
+      "name": "Laurel Bridge Equipment Care, LLC",
+      "annualAmount": 637200,
+      "outstanding": 54118,
+      "supplies": "Equipment servicing",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001033-2-bill",
+        "sellerId": "vendor-0001033-2",
+        "customerId": "co-0001033",
+        "customerName": "Willow Meadow Printing, LLC",
+        "issued": "2025-12-05",
+        "due": "2026-01-04",
+        "amount": 54118,
+        "description": "Equipment servicing"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001033-1",
+      "ordered": "2025-11-28",
+      "deliveryId": "DN-0001033-1",
+      "delivered": "2025-12-10",
+      "invoiceId": "co-0001051-inv-0003"
+    },
+    {
+      "orderId": "PO-0001033-2",
+      "ordered": "2025-12-14",
+      "deliveryId": "DN-0001033-2",
+      "delivered": "2025-12-20",
+      "invoiceId": "vendor-0001033-1-bill"
+    }
+  ]
+}

@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000415",
+  "source": "gpt-v2/dataset/companies/000/co-0000415.json",
+  "design": 7,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 254333,
+      "owedByCustomers": 565723,
+      "stock": 32000,
+      "machines": 471696,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 78014,
+      "bankLoans": 48054,
+      "otherDebts": 0,
+      "ownersValue": 1197684
+    },
+    "2024": {
+      "cash": 267141,
+      "owedByCustomers": 594213,
+      "stock": 33612,
+      "machines": 495450,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 81943,
+      "bankLoans": 50474,
+      "otherDebts": 0,
+      "ownersValue": 1257999
+    },
+    "2025": {
+      "cash": 250929,
+      "owedByCustomers": 558152,
+      "stock": 31572,
+      "machines": 465383,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 76970,
+      "bankLoans": 47411,
+      "otherDebts": 0,
+      "ownersValue": 1181655
+    }
+  },
+  "bank": {
+    "name": "Alderbrook Test Bank",
+    "account": "TEST-0000415",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 241784,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 123469,
+        "balance": 365253
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -22604,
+        "balance": 342649
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -53352,
+        "balance": 289297
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 123469,
+        "balance": 412766
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -126083,
+        "balance": 286683
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 123469,
+        "balance": 410152
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -53351,
+        "balance": 356801
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 123469,
+        "balance": 480270
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -126083,
+        "balance": 354187
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -103258,
+        "balance": 250929
+      }
+    ],
+    "closing": 250929
+  },
+  "salesIds": [
+    "co-0000415-inv-0001",
+    "co-0000415-inv-0005",
+    "co-0000415-inv-0003",
+    "co-0000415-inv-0009",
+    "co-0000415-inv-0007"
+  ],
+  "billIds": [
+    "co-0001053-inv-0002",
+    "co-0001686-inv-0001",
+    "vendor-0000415-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000415-1",
+      "name": "Highland Lane Business Supply, LLC",
+      "annualAmount": 922901,
+      "outstanding": 40456,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000415-1-bill",
+        "sellerId": "vendor-0000415-1",
+        "customerId": "co-0000415",
+        "customerName": "Spring Terrace Landscaping, LLC",
+        "issued": "2025-12-15",
+        "due": "2026-01-14",
+        "amount": 40456,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000415-1",
+      "ordered": "2025-11-16",
+      "deliveryId": "DN-0000415-1",
+      "delivered": "2025-11-22",
+      "invoiceId": "co-0001053-inv-0002"
+    },
+    {
+      "orderId": "PO-0000415-2",
+      "ordered": "2025-10-05",
+      "deliveryId": "DN-0000415-2",
+      "delivered": "2025-10-16",
+      "invoiceId": "co-0001686-inv-0001"
+    }
+  ]
+}

@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001636",
+  "source": "gpt-v2/dataset/companies/003/co-0001636.json",
+  "design": 4,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 369726,
+      "owedByCustomers": 213383,
+      "stock": 0,
+      "machines": 13709,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 11811,
+      "bankLoans": 83221,
+      "otherDebts": 0,
+      "ownersValue": 501786
+    },
+    "2024": {
+      "cash": 392852,
+      "owedByCustomers": 226730,
+      "stock": 0,
+      "machines": 14566,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 12549,
+      "bankLoans": 88426,
+      "otherDebts": 0,
+      "ownersValue": 533173
+    },
+    "2025": {
+      "cash": 414693,
+      "owedByCustomers": 239335,
+      "stock": 0,
+      "machines": 15376,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 13247,
+      "bankLoans": 93342,
+      "otherDebts": 0,
+      "ownersValue": 562815
+    }
+  },
+  "bank": {
+    "name": "Willowbend Test Bank",
+    "account": "TEST-0001636",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 423820,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 42967,
+        "balance": 466787
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -2422,
+        "balance": 464365
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -8867,
+        "balance": 455498
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 42966,
+        "balance": 498464
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -58625,
+        "balance": 439839
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 42966,
+        "balance": 482805
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -8867,
+        "balance": 473938
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 42966,
+        "balance": 516904
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -58625,
+        "balance": 458279
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -43586,
+        "balance": 414693
+      }
+    ],
+    "closing": 414693
+  },
+  "salesIds": [
+    "co-0001636-inv-0008",
+    "co-0001636-inv-0012",
+    "co-0001636-inv-0014",
+    "co-0001636-inv-0001",
+    "co-0001636-inv-0005"
+  ],
+  "billIds": [
+    "co-0001009-inv-0014",
+    "co-0000998-inv-0037",
+    "vendor-0001636-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001636-1",
+      "name": "Highland Lane Business Supply, LLC",
+      "annualAmount": 155041,
+      "outstanding": 7646,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001636-1-bill",
+        "sellerId": "vendor-0001636-1",
+        "customerId": "co-0001636",
+        "customerName": "Green & Martin Software, LLC",
+        "issued": "2025-12-10",
+        "due": "2026-01-09",
+        "amount": 7646,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001636-1",
+      "ordered": "2025-12-23",
+      "deliveryId": "DN-0001636-1",
+      "delivered": "2025-12-30",
+      "invoiceId": "co-0001009-inv-0014"
+    },
+    {
+      "orderId": "PO-0001636-2",
+      "ordered": "2025-11-12",
+      "deliveryId": "DN-0001636-2",
+      "delivered": "2025-11-28",
+      "invoiceId": "co-0000998-inv-0037"
+    }
+  ]
+}

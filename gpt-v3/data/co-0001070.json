@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001070",
+  "source": "gpt-v2/dataset/companies/002/co-0001070.json",
+  "design": 6,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 159774,
+      "owedByCustomers": 8138,
+      "stock": 1687,
+      "machines": 21925,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 16678,
+      "bankLoans": 0,
+      "otherDebts": 0,
+      "ownersValue": 174846
+    },
+    "2024": {
+      "cash": 164002,
+      "owedByCustomers": 8353,
+      "stock": 1732,
+      "machines": 22505,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 17119,
+      "bankLoans": 0,
+      "otherDebts": 0,
+      "ownersValue": 179473
+    },
+    "2025": {
+      "cash": 170714,
+      "owedByCustomers": 8695,
+      "stock": 1803,
+      "machines": 23426,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 17820,
+      "bankLoans": 0,
+      "otherDebts": 0,
+      "ownersValue": 186818
+    }
+  },
+  "bank": {
+    "name": "Foxhaven Test Bank",
+    "account": "TEST-0001070",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 156267,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 26962,
+        "balance": 183229
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -8107,
+        "balance": 175122
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -6857,
+        "balance": 168265
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 26962,
+        "balance": 195227
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -25446,
+        "balance": 169781
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 26961,
+        "balance": 196742
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -6856,
+        "balance": 189886
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 26961,
+        "balance": 216847
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -25446,
+        "balance": 191401
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -20687,
+        "balance": 170714
+      }
+    ],
+    "closing": 170714
+  },
+  "salesIds": [
+    "co-0001070-inv-0007",
+    "co-0001070-inv-0001",
+    "co-0001070-inv-0011",
+    "co-0001070-inv-0005",
+    "co-0001070-inv-0009"
+  ],
+  "billIds": [
+    "co-0001084-inv-0006",
+    "co-0001084-inv-0005",
+    "vendor-0001070-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001070-1",
+      "name": "Laurel Park Business Supply, LLC",
+      "annualAmount": 82095,
+      "outstanding": 7422,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001070-1-bill",
+        "sellerId": "vendor-0001070-1",
+        "customerId": "co-0001070",
+        "customerName": "Iron Square Learning Center, Inc.",
+        "issued": "2025-12-16",
+        "due": "2026-01-15",
+        "amount": 7422,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001070-1",
+      "ordered": "2025-12-03",
+      "deliveryId": "DN-0001070-1",
+      "delivered": "2025-12-12",
+      "invoiceId": "co-0001084-inv-0006"
+    },
+    {
+      "orderId": "PO-0001070-2",
+      "ordered": "2025-11-12",
+      "deliveryId": "DN-0001070-2",
+      "delivered": "2025-11-20",
+      "invoiceId": "co-0001084-inv-0005"
+    }
+  ]
+}

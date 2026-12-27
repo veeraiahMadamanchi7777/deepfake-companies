@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000252",
+  "source": "gpt-v2/dataset/companies/000/co-0000252.json",
+  "design": 4,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 339601,
+      "owedByCustomers": 11250,
+      "stock": 51474,
+      "machines": 241608,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 75661,
+      "bankLoans": 0,
+      "otherDebts": 0,
+      "ownersValue": 568272
+    },
+    "2024": {
+      "cash": 349877,
+      "owedByCustomers": 11590,
+      "stock": 53032,
+      "machines": 248919,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 77950,
+      "bankLoans": 0,
+      "otherDebts": 0,
+      "ownersValue": 585468
+    },
+    "2025": {
+      "cash": 409923,
+      "owedByCustomers": 13579,
+      "stock": 62133,
+      "machines": 291639,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 91328,
+      "bankLoans": 0,
+      "otherDebts": 0,
+      "ownersValue": 685946
+    }
+  },
+  "bank": {
+    "name": "Willowbend Test Bank",
+    "account": "TEST-0000252",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 403472,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 89345,
+        "balance": 492817
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -10617,
+        "balance": 482200
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -36344,
+        "balance": 445856
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 89345,
+        "balance": 535201
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -88308,
+        "balance": 446893
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 89345,
+        "balance": 536238
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -36344,
+        "balance": 499894
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 89344,
+        "balance": 589238
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -88308,
+        "balance": 500930
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -91007,
+        "balance": 409923
+      }
+    ],
+    "closing": 409923
+  },
+  "salesIds": [
+    "co-0000252-inv-0021",
+    "co-0000252-inv-0009",
+    "co-0000252-inv-0023",
+    "co-0000252-inv-0005",
+    "co-0000252-inv-0014"
+  ],
+  "billIds": [
+    "co-0000875-inv-0004",
+    "co-0000256-inv-0002",
+    "vendor-0000252-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000252-1",
+      "name": "Pine Point Business Supply, LLC",
+      "annualAmount": 576636,
+      "outstanding": 52134,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000252-1-bill",
+        "sellerId": "vendor-0000252-1",
+        "customerId": "co-0000252",
+        "customerName": "Southside Dental Care, LLC",
+        "issued": "2025-12-12",
+        "due": "2026-01-11",
+        "amount": 52134,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000252-1",
+      "ordered": "2025-12-14",
+      "deliveryId": "DN-0000252-1",
+      "delivered": "2025-12-29",
+      "invoiceId": "co-0000875-inv-0004"
+    },
+    {
+      "orderId": "PO-0000252-2",
+      "ordered": "2025-11-29",
+      "deliveryId": "DN-0000252-2",
+      "delivered": "2025-12-15",
+      "invoiceId": "co-0000256-inv-0002"
+    }
+  ]
+}

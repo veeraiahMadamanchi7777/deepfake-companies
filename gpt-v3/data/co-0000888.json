@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000888",
+  "source": "gpt-v2/dataset/companies/001/co-0000888.json",
+  "design": 8,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 254273,
+      "owedByCustomers": 620397,
+      "stock": 0,
+      "machines": 36076,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 108448,
+      "bankLoans": 244785,
+      "otherDebts": 0,
+      "ownersValue": 557513
+    },
+    "2024": {
+      "cash": 274136,
+      "owedByCustomers": 668861,
+      "stock": 0,
+      "machines": 38894,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 116919,
+      "bankLoans": 263907,
+      "otherDebts": 0,
+      "ownersValue": 601065
+    },
+    "2025": {
+      "cash": 263711,
+      "owedByCustomers": 643425,
+      "stock": 0,
+      "machines": 37415,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 112473,
+      "bankLoans": 253871,
+      "otherDebts": 0,
+      "ownersValue": 578207
+    }
+  },
+  "bank": {
+    "name": "Willowbend Test Bank",
+    "account": "TEST-0000888",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 269951,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 123700,
+        "balance": 393651
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -12167,
+        "balance": 381484
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -53449,
+        "balance": 328035
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 123700,
+        "balance": 451735
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -132250,
+        "balance": 319485
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 123700,
+        "balance": 443185
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -53448,
+        "balance": 389737
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 123699,
+        "balance": 513436
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -132250,
+        "balance": 381186
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -117475,
+        "balance": 263711
+      }
+    ],
+    "closing": 263711
+  },
+  "salesIds": [
+    "co-0000888-inv-0081",
+    "co-0000888-inv-0058",
+    "co-0000888-inv-0075",
+    "co-0000888-inv-0063",
+    "co-0000888-inv-0033"
+  ],
+  "billIds": [
+    "co-0000235-inv-0004",
+    "co-0000235-inv-0003",
+    "vendor-0000888-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000888-1",
+      "name": "Haven Bridge Business Supply, LLC",
+      "annualAmount": 935840,
+      "outstanding": 79482,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000888-1-bill",
+        "sellerId": "vendor-0000888-1",
+        "customerId": "co-0000888",
+        "customerName": "Orlando IT Services, LLC",
+        "issued": "2025-12-11",
+        "due": "2026-01-10",
+        "amount": 79482,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000888-1",
+      "ordered": "2025-11-21",
+      "deliveryId": "DN-0000888-1",
+      "delivered": "2025-12-01",
+      "invoiceId": "co-0000235-inv-0004"
+    },
+    {
+      "orderId": "PO-0000888-2",
+      "ordered": "2025-11-16",
+      "deliveryId": "DN-0000888-2",
+      "delivered": "2025-11-30",
+      "invoiceId": "co-0000235-inv-0003"
+    }
+  ]
+}

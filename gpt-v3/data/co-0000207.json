@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000207",
+  "source": "gpt-v2/dataset/companies/000/co-0000207.json",
+  "design": 7,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 422330,
+      "owedByCustomers": 25821,
+      "stock": 0,
+      "machines": 39789,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 15269,
+      "bankLoans": 17763,
+      "otherDebts": 0,
+      "ownersValue": 454908
+    },
+    "2024": {
+      "cash": 421400,
+      "owedByCustomers": 25764,
+      "stock": 0,
+      "machines": 39701,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 15235,
+      "bankLoans": 17724,
+      "otherDebts": 0,
+      "ownersValue": 453906
+    },
+    "2025": {
+      "cash": 425900,
+      "owedByCustomers": 26039,
+      "stock": 0,
+      "machines": 40125,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 15398,
+      "bankLoans": 17913,
+      "otherDebts": 0,
+      "ownersValue": 458753
+    }
+  },
+  "bank": {
+    "name": "Alderbrook Test Bank",
+    "account": "TEST-0000207",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 405810,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 53599,
+        "balance": 459409
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -8000,
+        "balance": 451409
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -7248,
+        "balance": 444161
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 53599,
+        "balance": 497760
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -60200,
+        "balance": 437560
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 53598,
+        "balance": 491158
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -7247,
+        "balance": 483911
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 53598,
+        "balance": 537509
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -60200,
+        "balance": 477309
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -51409,
+        "balance": 425900
+      }
+    ],
+    "closing": 425900
+  },
+  "salesIds": [
+    "co-0000207-inv-0003",
+    "co-0000207-inv-0005",
+    "co-0000207-inv-0020",
+    "co-0000207-inv-0009",
+    "co-0000207-inv-0011"
+  ],
+  "billIds": [
+    "co-0001500-inv-0002",
+    "co-0001500-inv-0001",
+    "vendor-0000207-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000207-1",
+      "name": "Laurel Creek Business Supply, LLC",
+      "annualAmount": 66749,
+      "outstanding": 2926,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000207-1-bill",
+        "sellerId": "vendor-0000207-1",
+        "customerId": "co-0000207",
+        "customerName": "Grand Dale Physical Therapy, Inc.",
+        "issued": "2025-12-02",
+        "due": "2026-01-01",
+        "amount": 2926,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000207-1",
+      "ordered": "2025-12-12",
+      "deliveryId": "DN-0000207-1",
+      "delivered": "2025-12-28",
+      "invoiceId": "co-0001500-inv-0002"
+    },
+    {
+      "orderId": "PO-0000207-2",
+      "ordered": "2025-10-18",
+      "deliveryId": "DN-0000207-2",
+      "delivered": "2025-10-24",
+      "invoiceId": "co-0001500-inv-0001"
+    }
+  ]
+}

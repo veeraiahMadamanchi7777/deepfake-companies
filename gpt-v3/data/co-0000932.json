@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000932",
+  "source": "gpt-v2/dataset/companies/001/co-0000932.json",
+  "design": 4,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 119856,
+      "owedByCustomers": 125634,
+      "stock": 131622,
+      "machines": 68617,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 101713,
+      "bankLoans": 47367,
+      "otherDebts": 0,
+      "ownersValue": 296649
+    },
+    "2024": {
+      "cash": 122059,
+      "owedByCustomers": 127943,
+      "stock": 134042,
+      "machines": 69878,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 103583,
+      "bankLoans": 48238,
+      "otherDebts": 0,
+      "ownersValue": 302101
+    },
+    "2025": {
+      "cash": 123687,
+      "owedByCustomers": 129649,
+      "stock": 135829,
+      "machines": 70810,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 104964,
+      "bankLoans": 48881,
+      "otherDebts": 0,
+      "ownersValue": 306130
+    }
+  },
+  "bank": {
+    "name": "Willowbend Test Bank",
+    "account": "TEST-0000932",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 115551,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 90242,
+        "balance": 205793
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -23756,
+        "balance": 182037
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -76509,
+        "balance": 105528
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 90242,
+        "balance": 195770
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -61912,
+        "balance": 133858
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 90242,
+        "balance": 224100
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -76508,
+        "balance": 147592
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 90241,
+        "balance": 237833
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -61912,
+        "balance": 175921
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -52234,
+        "balance": 123687
+      }
+    ],
+    "closing": 123687
+  },
+  "salesIds": [
+    "co-0000932-inv-0007",
+    "co-0000932-inv-0004",
+    "co-0000932-inv-0006",
+    "co-0000932-inv-0014",
+    "co-0000932-inv-0003"
+  ],
+  "billIds": [
+    "co-0000933-inv-0009",
+    "co-0001578-inv-0052",
+    "vendor-0000932-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000932-1",
+      "name": "West Bridge Business Supply, LLC",
+      "annualAmount": 1513389,
+      "outstanding": 70487,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000932-1-bill",
+        "sellerId": "vendor-0000932-1",
+        "customerId": "co-0000932",
+        "customerName": "Park Dale Auto Care, LLC",
+        "issued": "2025-12-16",
+        "due": "2026-01-15",
+        "amount": 70487,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000932-1",
+      "ordered": "2025-12-05",
+      "deliveryId": "DN-0000932-1",
+      "delivered": "2025-12-15",
+      "invoiceId": "co-0000933-inv-0009"
+    },
+    {
+      "orderId": "PO-0000932-2",
+      "ordered": "2025-12-08",
+      "deliveryId": "DN-0000932-2",
+      "delivered": "2025-12-17",
+      "invoiceId": "co-0001578-inv-0052"
+    }
+  ]
+}

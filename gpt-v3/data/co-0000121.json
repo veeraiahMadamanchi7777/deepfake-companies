@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000121",
+  "source": "gpt-v2/dataset/companies/000/co-0000121.json",
+  "design": 1,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 161660,
+      "owedByCustomers": 128993,
+      "stock": 44843,
+      "machines": 184998,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 83863,
+      "bankLoans": 40132,
+      "otherDebts": 0,
+      "ownersValue": 396499
+    },
+    "2024": {
+      "cash": 166104,
+      "owedByCustomers": 132538,
+      "stock": 46076,
+      "machines": 190084,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 86168,
+      "bankLoans": 41235,
+      "otherDebts": 0,
+      "ownersValue": 407399
+    },
+    "2025": {
+      "cash": 148311,
+      "owedByCustomers": 118341,
+      "stock": 41140,
+      "machines": 169722,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 76938,
+      "bankLoans": 36818,
+      "otherDebts": 0,
+      "ownersValue": 363758
+    }
+  },
+  "bank": {
+    "name": "Stonefield Test Bank",
+    "account": "TEST-0000121",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 135495,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 47664,
+        "balance": 183159
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -7783,
+        "balance": 175376
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -27203,
+        "balance": 148173
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 47664,
+        "balance": 195837
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -40938,
+        "balance": 154899
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 47664,
+        "balance": 202563
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -27203,
+        "balance": 175360
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 47663,
+        "balance": 223023
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -40938,
+        "balance": 182085
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -33774,
+        "balance": 148311
+      }
+    ],
+    "closing": 148311
+  },
+  "salesIds": [
+    "co-0000121-inv-0002",
+    "co-0000121-inv-0007",
+    "co-0000121-inv-0015",
+    "co-0000121-inv-0011",
+    "co-0000121-inv-0009"
+  ],
+  "billIds": [
+    "co-0001390-inv-0007",
+    "co-0001390-inv-0006",
+    "vendor-0000121-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000121-1",
+      "name": "Highland Creek Business Supply, LLC",
+      "annualAmount": 499419,
+      "outstanding": 58836,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000121-1-bill",
+        "sellerId": "vendor-0000121-1",
+        "customerId": "co-0000121",
+        "customerName": "Southside Electric, Inc.",
+        "issued": "2025-12-22",
+        "due": "2026-01-21",
+        "amount": 58836,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000121-1",
+      "ordered": "2025-12-12",
+      "deliveryId": "DN-0000121-1",
+      "delivered": "2025-12-24",
+      "invoiceId": "co-0001390-inv-0007"
+    },
+    {
+      "orderId": "PO-0000121-2",
+      "ordered": "2025-10-12",
+      "deliveryId": "DN-0000121-2",
+      "delivered": "2025-10-21",
+      "invoiceId": "co-0001390-inv-0006"
+    }
+  ]
+}

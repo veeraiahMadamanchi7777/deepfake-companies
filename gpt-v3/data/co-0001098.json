@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001098",
+  "source": "gpt-v2/dataset/companies/002/co-0001098.json",
+  "design": 2,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 540018,
+      "owedByCustomers": 406421,
+      "stock": 0,
+      "machines": 23876,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 22828,
+      "bankLoans": 104192,
+      "otherDebts": 0,
+      "ownersValue": 843295
+    },
+    "2024": {
+      "cash": 540282,
+      "owedByCustomers": 406620,
+      "stock": 0,
+      "machines": 23888,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 22839,
+      "bankLoans": 104243,
+      "otherDebts": 0,
+      "ownersValue": 843708
+    },
+    "2025": {
+      "cash": 546770,
+      "owedByCustomers": 411503,
+      "stock": 0,
+      "machines": 24175,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 23113,
+      "bankLoans": 105495,
+      "otherDebts": 0,
+      "ownersValue": 853840
+    }
+  },
+  "bank": {
+    "name": "Foxhaven Test Bank",
+    "account": "TEST-0001098",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 578740,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 63434,
+        "balance": 642174
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -7822,
+        "balance": 634352
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -9652,
+        "balance": 624700
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 63433,
+        "balance": 688133
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -86454,
+        "balance": 601679
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 63433,
+        "balance": 665112
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -9652,
+        "balance": 655460
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 63433,
+        "balance": 718893
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -86454,
+        "balance": 632439
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -85669,
+        "balance": 546770
+      }
+    ],
+    "closing": 546770
+  },
+  "salesIds": [
+    "co-0001098-inv-0003",
+    "co-0001098-inv-0005",
+    "co-0001098-inv-0004",
+    "co-0001098-inv-0002",
+    "co-0001098-inv-0030"
+  ],
+  "billIds": [
+    "co-0000458-inv-0004",
+    "co-0001119-inv-0030",
+    "vendor-0001098-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001098-1",
+      "name": "West Lane Business Supply, LLC",
+      "annualAmount": 160507,
+      "outstanding": 16710,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001098-1-bill",
+        "sellerId": "vendor-0001098-1",
+        "customerId": "co-0001098",
+        "customerName": "Dallas Accounting, Inc.",
+        "issued": "2025-12-17",
+        "due": "2026-01-16",
+        "amount": 16710,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001098-1",
+      "ordered": "2025-11-15",
+      "deliveryId": "DN-0001098-1",
+      "delivered": "2025-11-23",
+      "invoiceId": "co-0000458-inv-0004"
+    },
+    {
+      "orderId": "PO-0001098-2",
+      "ordered": "2025-12-09",
+      "deliveryId": "DN-0001098-2",
+      "delivered": "2025-12-23",
+      "invoiceId": "co-0001119-inv-0030"
+    }
+  ]
+}

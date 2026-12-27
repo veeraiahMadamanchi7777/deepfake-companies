@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001385",
+  "source": "gpt-v2/dataset/companies/002/co-0001385.json",
+  "design": 1,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 158892,
+      "owedByCustomers": 126995,
+      "stock": 36886,
+      "machines": 181482,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 43858,
+      "bankLoans": 134750,
+      "otherDebts": 0,
+      "ownersValue": 325647
+    },
+    "2024": {
+      "cash": 163465,
+      "owedByCustomers": 130650,
+      "stock": 37948,
+      "machines": 186706,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 45121,
+      "bankLoans": 138629,
+      "otherDebts": 0,
+      "ownersValue": 335019
+    },
+    "2025": {
+      "cash": 153062,
+      "owedByCustomers": 122335,
+      "stock": 35533,
+      "machines": 174823,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 42249,
+      "bankLoans": 129806,
+      "otherDebts": 0,
+      "ownersValue": 313698
+    }
+  },
+  "bank": {
+    "name": "Stonefield Test Bank",
+    "account": "TEST-0001385",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 143187,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 40075,
+        "balance": 183262
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -6733,
+        "balance": 176529
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -23496,
+        "balance": 153033
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 40075,
+        "balance": 193108
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -35700,
+        "balance": 157408
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 40075,
+        "balance": 197483
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -23495,
+        "balance": 173988
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 40075,
+        "balance": 214063
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -35700,
+        "balance": 178363
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -25301,
+        "balance": 153062
+      }
+    ],
+    "closing": 153062
+  },
+  "salesIds": [
+    "co-0001385-inv-0002",
+    "co-0001385-inv-0011",
+    "co-0001385-inv-0008",
+    "co-0001385-inv-0003",
+    "co-0001385-inv-0005"
+  ],
+  "billIds": [
+    "co-0000099-inv-0004",
+    "co-0000099-inv-0003",
+    "vendor-0001385-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001385-1",
+      "name": "Valley Lane Business Supply, LLC",
+      "annualAmount": 305405,
+      "outstanding": 18408,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001385-1-bill",
+        "sellerId": "vendor-0001385-1",
+        "customerId": "co-0001385",
+        "customerName": "Shah Family Electric, LLC",
+        "issued": "2025-12-07",
+        "due": "2026-01-06",
+        "amount": 18408,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001385-1",
+      "ordered": "2025-11-29",
+      "deliveryId": "DN-0001385-1",
+      "delivered": "2025-12-04",
+      "invoiceId": "co-0000099-inv-0004"
+    },
+    {
+      "orderId": "PO-0001385-2",
+      "ordered": "2025-11-08",
+      "deliveryId": "DN-0001385-2",
+      "delivered": "2025-11-24",
+      "invoiceId": "co-0000099-inv-0003"
+    }
+  ]
+}

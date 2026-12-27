@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001373",
+  "source": "gpt-v2/dataset/companies/002/co-0001373.json",
+  "design": 5,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 389502,
+      "owedByCustomers": 41848,
+      "stock": 187793,
+      "machines": 80467,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 548426,
+      "bankLoans": 30114,
+      "otherDebts": 0,
+      "ownersValue": 121070
+    },
+    "2024": {
+      "cash": 425219,
+      "owedByCustomers": 45686,
+      "stock": 205013,
+      "machines": 87846,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 598715,
+      "bankLoans": 32875,
+      "otherDebts": 0,
+      "ownersValue": 132174
+    },
+    "2025": {
+      "cash": 345893,
+      "owedByCustomers": 37163,
+      "stock": 166767,
+      "machines": 71458,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 487023,
+      "bankLoans": 26742,
+      "otherDebts": 0,
+      "ownersValue": 107516
+    }
+  },
+  "bank": {
+    "name": "Stonefield Test Bank",
+    "account": "TEST-0001373",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 352386,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 109062,
+        "balance": 461448
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -21545,
+        "balance": 439903
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -140903,
+        "balance": 299000
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 109061,
+        "balance": 408061
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -53325,
+        "balance": 354736
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 109061,
+        "balance": 463797
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -140902,
+        "balance": 322895
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 109061,
+        "balance": 431956
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -53325,
+        "balance": 378631
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -32738,
+        "balance": 345893
+      }
+    ],
+    "closing": 345893
+  },
+  "salesIds": [
+    "co-0001373-inv-0003",
+    "co-0001373-inv-0014",
+    "co-0001373-inv-0012",
+    "co-0001373-inv-0006",
+    "co-0001373-inv-0008"
+  ],
+  "billIds": [
+    "co-0001990-inv-0002",
+    "co-0001990-inv-0001",
+    "vendor-0001373-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001373-1",
+      "name": "West Lane Business Supply, LLC",
+      "annualAmount": 1872705,
+      "outstanding": 107745,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001373-1-bill",
+        "sellerId": "vendor-0001373-1",
+        "customerId": "co-0001373",
+        "customerName": "Cruz Family Market, Inc.",
+        "issued": "2025-12-02",
+        "due": "2026-01-01",
+        "amount": 107745,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001373-1",
+      "ordered": "2025-10-17",
+      "deliveryId": "DN-0001373-1",
+      "delivered": "2025-11-01",
+      "invoiceId": "co-0001990-inv-0002"
+    },
+    {
+      "orderId": "PO-0001373-2",
+      "ordered": "2025-10-18",
+      "deliveryId": "DN-0001373-2",
+      "delivered": "2025-10-26",
+      "invoiceId": "co-0001990-inv-0001"
+    }
+  ]
+}

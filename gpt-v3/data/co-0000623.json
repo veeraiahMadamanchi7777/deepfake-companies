@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000623",
+  "source": "gpt-v2/dataset/companies/001/co-0000623.json",
+  "design": 7,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 436612,
+      "owedByCustomers": 312746,
+      "stock": 20425,
+      "machines": 66724,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 57057,
+      "bankLoans": 64303,
+      "otherDebts": 0,
+      "ownersValue": 715147
+    },
+    "2024": {
+      "cash": 469776,
+      "owedByCustomers": 336502,
+      "stock": 21977,
+      "machines": 71792,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 61391,
+      "bankLoans": 69187,
+      "otherDebts": 0,
+      "ownersValue": 769469
+    },
+    "2025": {
+      "cash": 484163,
+      "owedByCustomers": 346807,
+      "stock": 22650,
+      "machines": 73991,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 63271,
+      "bankLoans": 71306,
+      "otherDebts": 0,
+      "ownersValue": 793034
+    }
+  },
+  "bank": {
+    "name": "Alderbrook Test Bank",
+    "account": "TEST-0000623",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 520749,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 44023,
+        "balance": 564772
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -14012,
+        "balance": 550760
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -38275,
+        "balance": 512485
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 44022,
+        "balance": 556507
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -39742,
+        "balance": 516765
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 44022,
+        "balance": 560787
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -38275,
+        "balance": 522512
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 44022,
+        "balance": 566534
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -39742,
+        "balance": 526792
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -42629,
+        "balance": 484163
+      }
+    ],
+    "closing": 484163
+  },
+  "salesIds": [
+    "co-0000623-inv-0001",
+    "co-0000623-inv-0002",
+    "co-0000623-inv-0026",
+    "co-0000623-inv-0022",
+    "co-0000623-inv-0016"
+  ],
+  "billIds": [
+    "co-0001913-inv-0002",
+    "co-0001913-inv-0001",
+    "vendor-0000623-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000623-1",
+      "name": "Stone Creek Business Supply, LLC",
+      "annualAmount": 436607,
+      "outstanding": 17943,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000623-1-bill",
+        "sellerId": "vendor-0000623-1",
+        "customerId": "co-0000623",
+        "customerName": "Mill Grove Baking Co., LLC",
+        "issued": "2025-12-11",
+        "due": "2026-01-10",
+        "amount": 17943,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000623-1",
+      "ordered": "2025-11-22",
+      "deliveryId": "DN-0000623-1",
+      "delivered": "2025-12-04",
+      "invoiceId": "co-0001913-inv-0002"
+    },
+    {
+      "orderId": "PO-0000623-2",
+      "ordered": "2025-10-16",
+      "deliveryId": "DN-0000623-2",
+      "delivered": "2025-10-29",
+      "invoiceId": "co-0001913-inv-0001"
+    }
+  ]
+}

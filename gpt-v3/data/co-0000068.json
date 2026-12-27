@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000068",
+  "source": "gpt-v2/dataset/companies/000/co-0000068.json",
+  "design": 4,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 285997,
+      "owedByCustomers": 26142,
+      "stock": 0,
+      "machines": 25969,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 9403,
+      "bankLoans": 5737,
+      "otherDebts": 0,
+      "ownersValue": 322968
+    },
+    "2024": {
+      "cash": 294963,
+      "owedByCustomers": 26961,
+      "stock": 0,
+      "machines": 26783,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 9698,
+      "bankLoans": 5917,
+      "otherDebts": 0,
+      "ownersValue": 333092
+    },
+    "2025": {
+      "cash": 268738,
+      "owedByCustomers": 24564,
+      "stock": 0,
+      "machines": 24402,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 8836,
+      "bankLoans": 5391,
+      "otherDebts": 0,
+      "ownersValue": 303477
+    }
+  },
+  "bank": {
+    "name": "Willowbend Test Bank",
+    "account": "TEST-0000068",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 279478,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 30273,
+        "balance": 309751
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -6907,
+        "balance": 302844
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -4775,
+        "balance": 298069
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 30272,
+        "balance": 328341
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -41321,
+        "balance": 287020
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 30272,
+        "balance": 317292
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -4774,
+        "balance": 312518
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 30272,
+        "balance": 342790
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -41321,
+        "balance": 301469
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -32731,
+        "balance": 268738
+      }
+    ],
+    "closing": 268738
+  },
+  "salesIds": [
+    "co-0000068-inv-0019",
+    "co-0000068-inv-0007",
+    "co-0000068-inv-0011",
+    "co-0000068-inv-0013",
+    "co-0000068-inv-0015"
+  ],
+  "billIds": [
+    "co-0000731-inv-0016",
+    "co-0001356-inv-0025",
+    "vendor-0000068-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000068-1",
+      "name": "Valley Lane Business Supply, LLC",
+      "annualAmount": 68177,
+      "outstanding": 4483,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000068-1-bill",
+        "sellerId": "vendor-0000068-1",
+        "customerId": "co-0000068",
+        "customerName": "Rivera Physical Therapy, Inc.",
+        "issued": "2025-12-22",
+        "due": "2026-01-21",
+        "amount": 4483,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000068-1",
+      "ordered": "2025-12-12",
+      "deliveryId": "DN-0000068-1",
+      "delivered": "2025-12-22",
+      "invoiceId": "co-0000731-inv-0016"
+    },
+    {
+      "orderId": "PO-0000068-2",
+      "ordered": "2025-12-15",
+      "deliveryId": "DN-0000068-2",
+      "delivered": "2025-12-29",
+      "invoiceId": "co-0001356-inv-0025"
+    }
+  ]
+}

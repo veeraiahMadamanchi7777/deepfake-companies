@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000677",
+  "source": "gpt-v2/dataset/companies/001/co-0000677.json",
+  "design": 5,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 110704,
+      "owedByCustomers": 6599,
+      "stock": 2120,
+      "machines": 21836,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 19907,
+      "bankLoans": 0,
+      "otherDebts": 0,
+      "ownersValue": 121352
+    },
+    "2024": {
+      "cash": 119702,
+      "owedByCustomers": 7136,
+      "stock": 2292,
+      "machines": 23611,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 21525,
+      "bankLoans": 0,
+      "otherDebts": 0,
+      "ownersValue": 131216
+    },
+    "2025": {
+      "cash": 136669,
+      "owedByCustomers": 8147,
+      "stock": 2617,
+      "machines": 26958,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 24576,
+      "bankLoans": 0,
+      "otherDebts": 0,
+      "ownersValue": 149815
+    }
+  },
+  "bank": {
+    "name": "Stonefield Test Bank",
+    "account": "TEST-0000677",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 142733,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 32180,
+        "balance": 174913
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -13252,
+        "balance": 161661
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -9952,
+        "balance": 151709
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 32180,
+        "balance": 183889
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -36258,
+        "balance": 147631
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 32180,
+        "balance": 179811
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -9951,
+        "balance": 169860
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 32180,
+        "balance": 202040
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -36258,
+        "balance": 165782
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -29113,
+        "balance": 136669
+      }
+    ],
+    "closing": 136669
+  },
+  "salesIds": [
+    "co-0000677-inv-0007",
+    "co-0000677-inv-0001",
+    "co-0000677-inv-0003",
+    "co-0000677-inv-0005",
+    "co-0000677-inv-0009"
+  ],
+  "billIds": [
+    "co-0000048-inv-0021",
+    "co-0000049-inv-0005",
+    "vendor-0000677-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000677-1",
+      "name": "Laurel Bridge Business Supply, LLC",
+      "annualAmount": 157353,
+      "outstanding": 17244,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000677-1-bill",
+        "sellerId": "vendor-0000677-1",
+        "customerId": "co-0000677",
+        "customerName": "Silver Glen Learning Center, LLC",
+        "issued": "2025-12-12",
+        "due": "2026-01-11",
+        "amount": 17244,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000677-1",
+      "ordered": "2025-12-12",
+      "deliveryId": "DN-0000677-1",
+      "delivered": "2025-12-24",
+      "invoiceId": "co-0000048-inv-0021"
+    },
+    {
+      "orderId": "PO-0000677-2",
+      "ordered": "2025-12-06",
+      "deliveryId": "DN-0000677-2",
+      "delivered": "2025-12-21",
+      "invoiceId": "co-0000049-inv-0005"
+    }
+  ]
+}

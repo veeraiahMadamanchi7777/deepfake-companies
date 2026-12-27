@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000694",
+  "source": "gpt-v2/dataset/companies/001/co-0000694.json",
+  "design": 6,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 82991,
+      "owedByCustomers": 270233,
+      "stock": 17800,
+      "machines": 82000,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 196959,
+      "bankLoans": 56203,
+      "otherDebts": 0,
+      "ownersValue": 199862
+    },
+    "2024": {
+      "cash": 91295,
+      "owedByCustomers": 297272,
+      "stock": 19581,
+      "machines": 90205,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 216666,
+      "bankLoans": 61827,
+      "otherDebts": 0,
+      "ownersValue": 219860
+    },
+    "2025": {
+      "cash": 87001,
+      "owedByCustomers": 283290,
+      "stock": 18660,
+      "machines": 85962,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 206476,
+      "bankLoans": 58919,
+      "otherDebts": 0,
+      "ownersValue": 209518
+    }
+  },
+  "bank": {
+    "name": "Foxhaven Test Bank",
+    "account": "TEST-0000694",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 93221,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 47011,
+        "balance": 140232
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -5269,
+        "balance": 134963
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -70947,
+        "balance": 64016
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 47011,
+        "balance": 111027
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -15817,
+        "balance": 95210
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 47011,
+        "balance": 142221
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -70946,
+        "balance": 71275
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 47011,
+        "balance": 118286
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -15817,
+        "balance": 102469
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -15468,
+        "balance": 87001
+      }
+    ],
+    "closing": 87001
+  },
+  "salesIds": [
+    "co-0000694-inv-0002",
+    "co-0000694-inv-0001",
+    "co-0000694-inv-0023",
+    "co-0000694-inv-0020",
+    "co-0000694-inv-0009"
+  ],
+  "billIds": [
+    "co-0000692-inv-0008",
+    "co-0000692-inv-0007",
+    "vendor-0000694-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000694-1",
+      "name": "Haven Point Business Supply, LLC",
+      "annualAmount": 1378578,
+      "outstanding": 169962,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000694-1-bill",
+        "sellerId": "vendor-0000694-1",
+        "customerId": "co-0000694",
+        "customerName": "Walnut Ridge Produce Supply, LLC",
+        "issued": "2025-12-16",
+        "due": "2026-01-15",
+        "amount": 169962,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000694-1",
+      "ordered": "2025-12-16",
+      "deliveryId": "DN-0000694-1",
+      "delivered": "2025-12-22",
+      "invoiceId": "co-0000692-inv-0008"
+    },
+    {
+      "orderId": "PO-0000694-2",
+      "ordered": "2025-10-03",
+      "deliveryId": "DN-0000694-2",
+      "delivered": "2025-10-15",
+      "invoiceId": "co-0000692-inv-0007"
+    }
+  ]
+}

@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001602",
+  "source": "gpt-v2/dataset/companies/003/co-0001602.json",
+  "design": 2,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 63614,
+      "owedByCustomers": 9591,
+      "stock": 2703,
+      "machines": 26906,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 20607,
+      "bankLoans": 9774,
+      "otherDebts": 0,
+      "ownersValue": 72433
+    },
+    "2024": {
+      "cash": 69341,
+      "owedByCustomers": 10454,
+      "stock": 2946,
+      "machines": 29329,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 22463,
+      "bankLoans": 10654,
+      "otherDebts": 0,
+      "ownersValue": 78953
+    },
+    "2025": {
+      "cash": 73299,
+      "owedByCustomers": 11051,
+      "stock": 3114,
+      "machines": 31003,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 23745,
+      "bankLoans": 11262,
+      "otherDebts": 0,
+      "ownersValue": 83460
+    }
+  },
+  "bank": {
+    "name": "Foxhaven Test Bank",
+    "account": "TEST-0001602",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 79403,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 37076,
+        "balance": 116479
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -18240,
+        "balance": 98239
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -11841,
+        "balance": 86398
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 37076,
+        "balance": 123474
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -39412,
+        "balance": 84062
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 37076,
+        "balance": 121138
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -11840,
+        "balance": 109298
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 37076,
+        "balance": 146374
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -39412,
+        "balance": 106962
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -33663,
+        "balance": 73299
+      }
+    ],
+    "closing": 73299
+  },
+  "salesIds": [
+    "co-0001602-inv-0011",
+    "co-0001602-inv-0013",
+    "co-0001602-inv-0007",
+    "co-0001602-inv-0017",
+    "co-0001602-inv-0009"
+  ],
+  "billIds": [
+    "co-0001603-inv-0006",
+    "co-0001603-inv-0005",
+    "vendor-0001602-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001602-1",
+      "name": "West Bridge Business Supply, LLC",
+      "annualAmount": 170804,
+      "outstanding": 10295,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001602-1-bill",
+        "sellerId": "vendor-0001602-1",
+        "customerId": "co-0001602",
+        "customerName": "Aspen Crossing Learning Center, LLC",
+        "issued": "2025-12-14",
+        "due": "2026-01-13",
+        "amount": 10295,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001602-1",
+      "ordered": "2025-12-10",
+      "deliveryId": "DN-0001602-1",
+      "delivered": "2025-12-15",
+      "invoiceId": "co-0001603-inv-0006"
+    },
+    {
+      "orderId": "PO-0001602-2",
+      "ordered": "2025-10-08",
+      "deliveryId": "DN-0001602-2",
+      "delivered": "2025-10-13",
+      "invoiceId": "co-0001603-inv-0005"
+    }
+  ]
+}

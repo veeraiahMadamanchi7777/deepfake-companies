@@ -1,0 +1,180 @@
+{
+  "companyId": "co-0000131",
+  "source": "gpt-v2/dataset/companies/000/co-0000131.json",
+  "design": 3,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 290203,
+      "owedByCustomers": 104919,
+      "stock": 116460,
+      "machines": 320305,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 86788,
+      "bankLoans": 110423,
+      "otherDebts": 0,
+      "ownersValue": 634676
+    },
+    "2024": {
+      "cash": 290395,
+      "owedByCustomers": 104989,
+      "stock": 116538,
+      "machines": 320517,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 86845,
+      "bankLoans": 110496,
+      "otherDebts": 0,
+      "ownersValue": 635098
+    },
+    "2025": {
+      "cash": 229326,
+      "owedByCustomers": 82910,
+      "stock": 92030,
+      "machines": 253113,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 68582,
+      "bankLoans": 87259,
+      "otherDebts": 0,
+      "ownersValue": 501538
+    }
+  },
+  "bank": {
+    "name": "Alderbrook Test Bank",
+    "account": "TEST-0000131",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 211201,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 114155,
+        "balance": 325356
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -16240,
+        "balance": 309116
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -45149,
+        "balance": 263967
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 114154,
+        "balance": 378121
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -109675,
+        "balance": 268446
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 114154,
+        "balance": 382600
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -45149,
+        "balance": 337451
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 114154,
+        "balance": 451605
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -109675,
+        "balance": 341930
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -112604,
+        "balance": 229326
+      }
+    ],
+    "closing": 229326
+  },
+  "salesIds": [
+    "co-0000131-inv-0013",
+    "co-0000131-inv-0003",
+    "co-0000131-inv-0019",
+    "co-0000131-inv-0007",
+    "co-0000131-inv-0005"
+  ],
+  "billIds": [
+    "co-0001425-inv-0028",
+    "vendor-0000131-1-bill",
+    "vendor-0000131-2-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000131-1",
+      "name": "Stone Point Business Supply, LLC",
+      "annualAmount": 384602,
+      "outstanding": 17913,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000131-1-bill",
+        "sellerId": "vendor-0000131-1",
+        "customerId": "co-0000131",
+        "customerName": "Birch Hill Animal Hospital, LLC",
+        "issued": "2025-12-16",
+        "due": "2026-01-15",
+        "amount": 17913,
+        "description": "Operating supplies"
+      }
+    },
+    {
+      "companyId": "vendor-0000131-2",
+      "name": "Pine Lane Equipment Care, LLC",
+      "annualAmount": 384601,
+      "outstanding": 17913,
+      "supplies": "Equipment servicing",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000131-2-bill",
+        "sellerId": "vendor-0000131-2",
+        "customerId": "co-0000131",
+        "customerName": "Birch Hill Animal Hospital, LLC",
+        "issued": "2025-12-04",
+        "due": "2026-01-03",
+        "amount": 17913,
+        "description": "Equipment servicing"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000131-1",
+      "ordered": "2025-12-18",
+      "deliveryId": "DN-0000131-1",
+      "delivered": "2025-12-25",
+      "invoiceId": "co-0001425-inv-0028"
+    },
+    {
+      "orderId": "PO-0000131-2",
+      "ordered": "2025-12-11",
+      "deliveryId": "DN-0000131-2",
+      "delivered": "2025-12-16",
+      "invoiceId": "vendor-0000131-1-bill"
+    }
+  ]
+}

@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001553",
+  "source": "gpt-v2/dataset/companies/003/co-0001553.json",
+  "design": 1,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 463670,
+      "owedByCustomers": 429178,
+      "stock": 173164,
+      "machines": 238968,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 144756,
+      "bankLoans": 117858,
+      "otherDebts": 0,
+      "ownersValue": 1042366
+    },
+    "2024": {
+      "cash": 462199,
+      "owedByCustomers": 427816,
+      "stock": 172614,
+      "machines": 238210,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 144297,
+      "bankLoans": 117484,
+      "otherDebts": 0,
+      "ownersValue": 1039058
+    },
+    "2025": {
+      "cash": 483180,
+      "owedByCustomers": 447236,
+      "stock": 180450,
+      "machines": 249023,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 150847,
+      "bankLoans": 122817,
+      "otherDebts": 0,
+      "ownersValue": 1086225
+    }
+  },
+  "bank": {
+    "name": "Stonefield Test Bank",
+    "account": "TEST-0001553",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 459346,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 93940,
+        "balance": 553286
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -19288,
+        "balance": 533998
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -76232,
+        "balance": 457766
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 93940,
+        "balance": 551706
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -59671,
+        "balance": 492035
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 93940,
+        "balance": 585975
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -76231,
+        "balance": 509744
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 93940,
+        "balance": 603684
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -59671,
+        "balance": 544013
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -60833,
+        "balance": 483180
+      }
+    ],
+    "closing": 483180
+  },
+  "salesIds": [
+    "co-0001553-inv-0003",
+    "co-0001553-inv-0005",
+    "co-0001553-inv-0008",
+    "co-0001553-inv-0012",
+    "co-0001553-inv-0014"
+  ],
+  "billIds": [
+    "co-0000926-inv-0004",
+    "co-0000926-inv-0003",
+    "vendor-0001553-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001553-1",
+      "name": "Haven Bridge Business Supply, LLC",
+      "annualAmount": 1285394,
+      "outstanding": 112692,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001553-1-bill",
+        "sellerId": "vendor-0001553-1",
+        "customerId": "co-0001553",
+        "customerName": "Cypress Dale Fleet Repair, LLC",
+        "issued": "2025-12-09",
+        "due": "2026-01-08",
+        "amount": 112692,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001553-1",
+      "ordered": "2025-12-10",
+      "deliveryId": "DN-0001553-1",
+      "delivered": "2025-12-23",
+      "invoiceId": "co-0000926-inv-0004"
+    },
+    {
+      "orderId": "PO-0001553-2",
+      "ordered": "2025-11-13",
+      "deliveryId": "DN-0001553-2",
+      "delivered": "2025-11-22",
+      "invoiceId": "co-0000926-inv-0003"
+    }
+  ]
+}

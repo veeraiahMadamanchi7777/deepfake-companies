@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001926",
+  "source": "gpt-v2/dataset/companies/003/co-0001926.json",
+  "design": 6,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 264781,
+      "owedByCustomers": 221885,
+      "stock": 0,
+      "machines": 1230012,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 84130,
+      "bankLoans": 579464,
+      "otherDebts": 0,
+      "ownersValue": 1053084
+    },
+    "2024": {
+      "cash": 282161,
+      "owedByCustomers": 236449,
+      "stock": 0,
+      "machines": 1310748,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 89653,
+      "bankLoans": 617499,
+      "otherDebts": 0,
+      "ownersValue": 1122206
+    },
+    "2025": {
+      "cash": 332352,
+      "owedByCustomers": 278509,
+      "stock": 0,
+      "machines": 1543905,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 105600,
+      "bankLoans": 727340,
+      "otherDebts": 0,
+      "ownersValue": 1321826
+    }
+  },
+  "bank": {
+    "name": "Foxhaven Test Bank",
+    "account": "TEST-0001926",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 360875,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 43634,
+        "balance": 404509
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -6654,
+        "balance": 397855
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -49670,
+        "balance": 348185
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 43633,
+        "balance": 391818
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -31454,
+        "balance": 360364
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 43633,
+        "balance": 403997
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -49670,
+        "balance": 354327
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 43633,
+        "balance": 397960
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -31454,
+        "balance": 366506
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -34154,
+        "balance": 332352
+      }
+    ],
+    "closing": 332352
+  },
+  "salesIds": [
+    "co-0001926-inv-0001",
+    "co-0001926-inv-0013",
+    "co-0001926-inv-0003",
+    "co-0001926-inv-0007",
+    "co-0001926-inv-0009"
+  ],
+  "billIds": [
+    "co-0001309-inv-0005",
+    "co-0001309-inv-0004",
+    "vendor-0001926-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001926-1",
+      "name": "Stone Park Business Supply, LLC",
+      "annualAmount": 1009120,
+      "outstanding": 94000,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001926-1-bill",
+        "sellerId": "vendor-0001926-1",
+        "customerId": "co-0001926",
+        "customerName": "Green Mills Transport, LLC",
+        "issued": "2025-12-08",
+        "due": "2026-01-07",
+        "amount": 94000,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001926-1",
+      "ordered": "2025-12-10",
+      "deliveryId": "DN-0001926-1",
+      "delivered": "2025-12-17",
+      "invoiceId": "co-0001309-inv-0005"
+    },
+    {
+      "orderId": "PO-0001926-2",
+      "ordered": "2025-11-27",
+      "deliveryId": "DN-0001926-2",
+      "delivered": "2025-12-02",
+      "invoiceId": "co-0001309-inv-0004"
+    }
+  ]
+}

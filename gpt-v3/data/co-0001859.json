@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001859",
+  "source": "gpt-v2/dataset/companies/003/co-0001859.json",
+  "design": 3,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 252626,
+      "owedByCustomers": 102880,
+      "stock": 7321,
+      "machines": 8464,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 13177,
+      "bankLoans": 29100,
+      "otherDebts": 0,
+      "ownersValue": 329014
+    },
+    "2024": {
+      "cash": 253307,
+      "owedByCustomers": 103157,
+      "stock": 7341,
+      "machines": 8487,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 13212,
+      "bankLoans": 29178,
+      "otherDebts": 0,
+      "ownersValue": 329902
+    },
+    "2025": {
+      "cash": 271284,
+      "owedByCustomers": 110478,
+      "stock": 7862,
+      "machines": 9089,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 14150,
+      "bankLoans": 31249,
+      "otherDebts": 0,
+      "ownersValue": 353314
+    }
+  },
+  "bank": {
+    "name": "Alderbrook Test Bank",
+    "account": "TEST-0001859",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 259953,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 35826,
+        "balance": 295779
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -2888,
+        "balance": 292891
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -7971,
+        "balance": 284920
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 35826,
+        "balance": 320746
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -40671,
+        "balance": 280075
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 35826,
+        "balance": 315901
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -7971,
+        "balance": 307930
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 35825,
+        "balance": 343755
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -40671,
+        "balance": 303084
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -31800,
+        "balance": 271284
+      }
+    ],
+    "closing": 271284
+  },
+  "salesIds": [
+    "co-0001859-inv-0022",
+    "co-0001859-inv-0002",
+    "co-0001859-inv-0006",
+    "co-0001859-inv-0007",
+    "co-0001859-inv-0021"
+  ],
+  "billIds": [
+    "co-0001239-inv-0030",
+    "co-0000577-inv-0012",
+    "vendor-0001859-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001859-1",
+      "name": "West Bridge Business Supply, LLC",
+      "annualAmount": 118389,
+      "outstanding": 8109,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001859-1-bill",
+        "sellerId": "vendor-0001859-1",
+        "customerId": "co-0001859",
+        "customerName": "Fair Ridge Cleaning Services, Inc.",
+        "issued": "2025-12-11",
+        "due": "2026-01-10",
+        "amount": 8109,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001859-1",
+      "ordered": "2025-12-03",
+      "deliveryId": "DN-0001859-1",
+      "delivered": "2025-12-19",
+      "invoiceId": "co-0001239-inv-0030"
+    },
+    {
+      "orderId": "PO-0001859-2",
+      "ordered": "2025-12-19",
+      "deliveryId": "DN-0001859-2",
+      "delivered": "2025-12-24",
+      "invoiceId": "co-0000577-inv-0012"
+    }
+  ]
+}

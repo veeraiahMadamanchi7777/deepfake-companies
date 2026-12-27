@@ -1,0 +1,180 @@
+{
+  "companyId": "co-0001662",
+  "source": "gpt-v2/dataset/companies/003/co-0001662.json",
+  "design": 6,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 195980,
+      "owedByCustomers": 151236,
+      "stock": 77479,
+      "machines": 453886,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 51521,
+      "bankLoans": 82652,
+      "otherDebts": 0,
+      "ownersValue": 744408
+    },
+    "2024": {
+      "cash": 205790,
+      "owedByCustomers": 158807,
+      "stock": 81357,
+      "machines": 476607,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 54100,
+      "bankLoans": 86789,
+      "otherDebts": 0,
+      "ownersValue": 781672
+    },
+    "2025": {
+      "cash": 211746,
+      "owedByCustomers": 163403,
+      "stock": 83712,
+      "machines": 490401,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 55666,
+      "bankLoans": 89301,
+      "otherDebts": 0,
+      "ownersValue": 804295
+    }
+  },
+  "bank": {
+    "name": "Foxhaven Test Bank",
+    "account": "TEST-0001662",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 193669,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 42243,
+        "balance": 235912
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -6428,
+        "balance": 229484
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -25982,
+        "balance": 203502
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 42242,
+        "balance": 245744
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -29933,
+        "balance": 215811
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 42242,
+        "balance": 258053
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -25982,
+        "balance": 232071
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 42242,
+        "balance": 274313
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -29933,
+        "balance": 244380
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -32634,
+        "balance": 211746
+      }
+    ],
+    "closing": 211746
+  },
+  "salesIds": [
+    "co-0001662-inv-0009",
+    "co-0001662-inv-0007",
+    "co-0001662-inv-0002",
+    "co-0001662-inv-0004",
+    "co-0001662-inv-0005"
+  ],
+  "billIds": [
+    "co-0001650-inv-0021",
+    "vendor-0001662-1-bill",
+    "vendor-0001662-2-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001662-1",
+      "name": "Stone Bridge Business Supply, LLC",
+      "annualAmount": 163893,
+      "outstanding": 10777,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001662-1-bill",
+        "sellerId": "vendor-0001662-1",
+        "customerId": "co-0001662",
+        "customerName": "Barton Crossing Machine Works, LLC",
+        "issued": "2025-12-10",
+        "due": "2026-01-09",
+        "amount": 10777,
+        "description": "Operating supplies"
+      }
+    },
+    {
+      "companyId": "vendor-0001662-2",
+      "name": "West Creek Equipment Care, LLC",
+      "annualAmount": 163893,
+      "outstanding": 10776,
+      "supplies": "Equipment servicing",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001662-2-bill",
+        "sellerId": "vendor-0001662-2",
+        "customerId": "co-0001662",
+        "customerName": "Barton Crossing Machine Works, LLC",
+        "issued": "2025-12-17",
+        "due": "2026-01-16",
+        "amount": 10776,
+        "description": "Equipment servicing"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001662-1",
+      "ordered": "2025-10-31",
+      "deliveryId": "DN-0001662-1",
+      "delivered": "2025-11-15",
+      "invoiceId": "co-0001650-inv-0021"
+    },
+    {
+      "orderId": "PO-0001662-2",
+      "ordered": "2025-11-25",
+      "deliveryId": "DN-0001662-2",
+      "delivered": "2025-12-10",
+      "invoiceId": "vendor-0001662-1-bill"
+    }
+  ]
+}

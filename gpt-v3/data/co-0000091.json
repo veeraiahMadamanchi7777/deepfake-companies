@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000091",
+  "source": "gpt-v2/dataset/companies/000/co-0000091.json",
+  "design": 3,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 235488,
+      "owedByCustomers": 215935,
+      "stock": 0,
+      "machines": 11933,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 70842,
+      "bankLoans": 71785,
+      "otherDebts": 0,
+      "ownersValue": 320729
+    },
+    "2024": {
+      "cash": 250677,
+      "owedByCustomers": 229863,
+      "stock": 0,
+      "machines": 12703,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 75411,
+      "bankLoans": 76415,
+      "otherDebts": 0,
+      "ownersValue": 341417
+    },
+    "2025": {
+      "cash": 215198,
+      "owedByCustomers": 197330,
+      "stock": 0,
+      "machines": 10905,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 64738,
+      "bankLoans": 65600,
+      "otherDebts": 0,
+      "ownersValue": 293095
+    }
+  },
+  "bank": {
+    "name": "Alderbrook Test Bank",
+    "account": "TEST-0000091",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 209748,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 61580,
+        "balance": 271328
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -6667,
+        "balance": 264661
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -21327,
+        "balance": 243334
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 61579,
+        "balance": 304913
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -70212,
+        "balance": 234701
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 61579,
+        "balance": 296280
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -21326,
+        "balance": 274954
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 61579,
+        "balance": 336533
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -70212,
+        "balance": 266321
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -51123,
+        "balance": 215198
+      }
+    ],
+    "closing": 215198
+  },
+  "salesIds": [
+    "co-0000091-inv-0009",
+    "co-0000091-inv-0003",
+    "co-0000091-inv-0011",
+    "co-0000091-inv-0007",
+    "co-0000091-inv-0005"
+  ],
+  "billIds": [
+    "co-0000074-inv-0017",
+    "co-0000071-inv-0008",
+    "vendor-0000091-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000091-1",
+      "name": "West Creek Business Supply, LLC",
+      "annualAmount": 370750,
+      "outstanding": 44693,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000091-1-bill",
+        "sellerId": "vendor-0000091-1",
+        "customerId": "co-0000091",
+        "customerName": "Midtown IT Services, LLC",
+        "issued": "2025-12-13",
+        "due": "2026-01-12",
+        "amount": 44693,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000091-1",
+      "ordered": "2025-11-27",
+      "deliveryId": "DN-0000091-1",
+      "delivered": "2025-12-06",
+      "invoiceId": "co-0000074-inv-0017"
+    },
+    {
+      "orderId": "PO-0000091-2",
+      "ordered": "2025-12-13",
+      "deliveryId": "DN-0000091-2",
+      "delivered": "2025-12-26",
+      "invoiceId": "co-0000071-inv-0008"
+    }
+  ]
+}

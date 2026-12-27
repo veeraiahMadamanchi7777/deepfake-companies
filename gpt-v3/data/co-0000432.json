@@ -1,0 +1,180 @@
+{
+  "companyId": "co-0000432",
+  "source": "gpt-v2/dataset/companies/000/co-0000432.json",
+  "design": 8,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 64723,
+      "owedByCustomers": 61609,
+      "stock": 48290,
+      "machines": 109629,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 87196,
+      "bankLoans": 46151,
+      "otherDebts": 0,
+      "ownersValue": 150904
+    },
+    "2024": {
+      "cash": 69657,
+      "owedByCustomers": 66305,
+      "stock": 51971,
+      "machines": 117986,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 93843,
+      "bankLoans": 49669,
+      "otherDebts": 0,
+      "ownersValue": 162407
+    },
+    "2025": {
+      "cash": 64424,
+      "owedByCustomers": 61324,
+      "stock": 48067,
+      "machines": 109122,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 86793,
+      "bankLoans": 45938,
+      "otherDebts": 0,
+      "ownersValue": 150206
+    }
+  },
+  "bank": {
+    "name": "Willowbend Test Bank",
+    "account": "TEST-0000432",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 61073,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 54320,
+        "balance": 115393
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -6307,
+        "balance": 109086
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -43001,
+        "balance": 66085
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 54320,
+        "balance": 120405
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -44171,
+        "balance": 76234
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 54319,
+        "balance": 130553
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -43001,
+        "balance": 87552
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 54319,
+        "balance": 141871
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -44171,
+        "balance": 97700
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -33276,
+        "balance": 64424
+      }
+    ],
+    "closing": 64424
+  },
+  "salesIds": [
+    "co-0000432-inv-0001",
+    "co-0000432-inv-0006",
+    "co-0000432-inv-0004",
+    "co-0000432-inv-0002",
+    "co-0000432-inv-0012"
+  ],
+  "billIds": [
+    "co-0001723-inv-0023",
+    "vendor-0000432-1-bill",
+    "vendor-0000432-2-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000432-1",
+      "name": "West Bridge Business Supply, LLC",
+      "annualAmount": 336083,
+      "outstanding": 28544,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000432-1-bill",
+        "sellerId": "vendor-0000432-1",
+        "customerId": "co-0000432",
+        "customerName": "Copper Run Roofing, Inc.",
+        "issued": "2025-12-13",
+        "due": "2026-01-12",
+        "amount": 28544,
+        "description": "Operating supplies"
+      }
+    },
+    {
+      "companyId": "vendor-0000432-2",
+      "name": "Highland Park Equipment Care, LLC",
+      "annualAmount": 336083,
+      "outstanding": 28544,
+      "supplies": "Equipment servicing",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000432-2-bill",
+        "sellerId": "vendor-0000432-2",
+        "customerId": "co-0000432",
+        "customerName": "Copper Run Roofing, Inc.",
+        "issued": "2025-12-05",
+        "due": "2026-01-04",
+        "amount": 28544,
+        "description": "Equipment servicing"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000432-1",
+      "ordered": "2025-11-06",
+      "deliveryId": "DN-0000432-1",
+      "delivered": "2025-11-18",
+      "invoiceId": "co-0001723-inv-0023"
+    },
+    {
+      "orderId": "PO-0000432-2",
+      "ordered": "2025-11-28",
+      "deliveryId": "DN-0000432-2",
+      "delivered": "2025-12-13",
+      "invoiceId": "vendor-0000432-1-bill"
+    }
+  ]
+}

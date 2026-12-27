@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001575",
+  "source": "gpt-v2/dataset/companies/003/co-0001575.json",
+  "design": 7,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 1257278,
+      "owedByCustomers": 809469,
+      "stock": 0,
+      "machines": 3767493,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 164373,
+      "bankLoans": 1553373,
+      "otherDebts": 0,
+      "ownersValue": 4116494
+    },
+    "2024": {
+      "cash": 1345161,
+      "owedByCustomers": 866050,
+      "stock": 0,
+      "machines": 4030840,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 175863,
+      "bankLoans": 1661954,
+      "otherDebts": 0,
+      "ownersValue": 4404234
+    },
+    "2025": {
+      "cash": 1477886,
+      "owedByCustomers": 951502,
+      "stock": 0,
+      "machines": 4428556,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 193215,
+      "bankLoans": 1825936,
+      "otherDebts": 0,
+      "ownersValue": 4838793
+    }
+  },
+  "bank": {
+    "name": "Alderbrook Test Bank",
+    "account": "TEST-0001575",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 1415442,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 183816,
+        "balance": 1599258
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -29917,
+        "balance": 1569341
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -140625,
+        "balance": 1428716
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 183816,
+        "balance": 1612532
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -114412,
+        "balance": 1498120
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 183816,
+        "balance": 1681936
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -140625,
+        "balance": 1541311
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 183816,
+        "balance": 1725127
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -114412,
+        "balance": 1610715
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -132829,
+        "balance": 1477886
+      }
+    ],
+    "closing": 1477886
+  },
+  "salesIds": [
+    "co-0001575-inv-0002",
+    "co-0001575-inv-0005",
+    "co-0001575-inv-0003",
+    "co-0001575-inv-0008",
+    "co-0001575-inv-0006"
+  ],
+  "billIds": [
+    "co-0000947-inv-0002",
+    "co-0000947-inv-0001",
+    "vendor-0001575-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001575-1",
+      "name": "West Creek Business Supply, LLC",
+      "annualAmount": 2769047,
+      "outstanding": 136556,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001575-1-bill",
+        "sellerId": "vendor-0001575-1",
+        "customerId": "co-0001575",
+        "customerName": "Philadelphia Transport, LLC",
+        "issued": "2025-12-21",
+        "due": "2026-01-20",
+        "amount": 136556,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001575-1",
+      "ordered": "2025-12-03",
+      "deliveryId": "DN-0001575-1",
+      "delivered": "2025-12-15",
+      "invoiceId": "co-0000947-inv-0002"
+    },
+    {
+      "orderId": "PO-0001575-2",
+      "ordered": "2025-11-16",
+      "deliveryId": "DN-0001575-2",
+      "delivered": "2025-11-27",
+      "invoiceId": "co-0000947-inv-0001"
+    }
+  ]
+}

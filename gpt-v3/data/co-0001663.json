@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001663",
+  "source": "gpt-v2/dataset/companies/003/co-0001663.json",
+  "design": 7,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 78418,
+      "owedByCustomers": 149242,
+      "stock": 5887,
+      "machines": 11683,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 14923,
+      "bankLoans": 46947,
+      "otherDebts": 0,
+      "ownersValue": 183360
+    },
+    "2024": {
+      "cash": 82041,
+      "owedByCustomers": 156136,
+      "stock": 6159,
+      "machines": 12222,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 15613,
+      "bankLoans": 49116,
+      "otherDebts": 0,
+      "ownersValue": 191829
+    },
+    "2025": {
+      "cash": 76871,
+      "owedByCustomers": 146297,
+      "stock": 5771,
+      "machines": 11452,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 14629,
+      "bankLoans": 46021,
+      "otherDebts": 0,
+      "ownersValue": 179741
+    }
+  },
+  "bank": {
+    "name": "Alderbrook Test Bank",
+    "account": "TEST-0001663",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 76571,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 27319,
+        "balance": 103890
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -1969,
+        "balance": 101921
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -5851,
+        "balance": 96070
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 27319,
+        "balance": 123389
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -35346,
+        "balance": 88043
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 27318,
+        "balance": 115361
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -5851,
+        "balance": 109510
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 27318,
+        "balance": 136828
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -35346,
+        "balance": 101482
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -24611,
+        "balance": 76871
+      }
+    ],
+    "closing": 76871
+  },
+  "salesIds": [
+    "co-0001663-inv-0003",
+    "co-0001663-inv-0021",
+    "co-0001663-inv-0017",
+    "co-0001663-inv-0012",
+    "co-0001663-inv-0005"
+  ],
+  "billIds": [
+    "co-0000371-inv-0058",
+    "co-0001008-inv-0027",
+    "vendor-0001663-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001663-1",
+      "name": "Highland Lane Business Supply, LLC",
+      "annualAmount": 107012,
+      "outstanding": 10555,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001663-1-bill",
+        "sellerId": "vendor-0001663-1",
+        "customerId": "co-0001663",
+        "customerName": "Milwaukee Cleaning Services, Inc.",
+        "issued": "2025-12-14",
+        "due": "2026-01-13",
+        "amount": 10555,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001663-1",
+      "ordered": "2025-12-09",
+      "deliveryId": "DN-0001663-1",
+      "delivered": "2025-12-24",
+      "invoiceId": "co-0000371-inv-0058"
+    },
+    {
+      "orderId": "PO-0001663-2",
+      "ordered": "2025-10-02",
+      "deliveryId": "DN-0001663-2",
+      "delivered": "2025-10-09",
+      "invoiceId": "co-0001008-inv-0027"
+    }
+  ]
+}

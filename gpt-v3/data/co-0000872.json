@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000872",
+  "source": "gpt-v2/dataset/companies/001/co-0000872.json",
+  "design": 8,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 199029,
+      "owedByCustomers": 10576,
+      "stock": 21426,
+      "machines": 53662,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 28446,
+      "bankLoans": 7063,
+      "otherDebts": 0,
+      "ownersValue": 249184
+    },
+    "2024": {
+      "cash": 199452,
+      "owedByCustomers": 10598,
+      "stock": 21471,
+      "machines": 53776,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 28507,
+      "bankLoans": 7078,
+      "otherDebts": 0,
+      "ownersValue": 249712
+    },
+    "2025": {
+      "cash": 205190,
+      "owedByCustomers": 10903,
+      "stock": 22089,
+      "machines": 55323,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 29327,
+      "bankLoans": 7282,
+      "otherDebts": 0,
+      "ownersValue": 256896
+    }
+  },
+  "bank": {
+    "name": "Willowbend Test Bank",
+    "account": "TEST-0000872",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 218996,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 19823,
+        "balance": 238819
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -2983,
+        "balance": 235836
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -10837,
+        "balance": 224999
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 19823,
+        "balance": 244822
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -24296,
+        "balance": 220526
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 19823,
+        "balance": 240349
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -10837,
+        "balance": 229512
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 19822,
+        "balance": 249334
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -24296,
+        "balance": 225038
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -19848,
+        "balance": 205190
+      }
+    ],
+    "closing": 205190
+  },
+  "salesIds": [
+    "co-0000872-inv-0006",
+    "co-0000872-inv-0001",
+    "co-0000872-inv-0003",
+    "co-0000872-inv-0004",
+    "co-0000872-inv-0008"
+  ],
+  "billIds": [
+    "co-0000256-inv-0006",
+    "co-0000256-inv-0005",
+    "vendor-0000872-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000872-1",
+      "name": "Laurel Point Business Supply, LLC",
+      "annualAmount": 187816,
+      "outstanding": 23155,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000872-1-bill",
+        "sellerId": "vendor-0000872-1",
+        "customerId": "co-0000872",
+        "customerName": "Brook Crossing Animal Hospital, Inc.",
+        "issued": "2025-12-08",
+        "due": "2026-01-07",
+        "amount": 23155,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000872-1",
+      "ordered": "2025-12-11",
+      "deliveryId": "DN-0000872-1",
+      "delivered": "2025-12-22",
+      "invoiceId": "co-0000256-inv-0006"
+    },
+    {
+      "orderId": "PO-0000872-2",
+      "ordered": "2025-11-08",
+      "deliveryId": "DN-0000872-2",
+      "delivered": "2025-11-17",
+      "invoiceId": "co-0000256-inv-0005"
+    }
+  ]
+}

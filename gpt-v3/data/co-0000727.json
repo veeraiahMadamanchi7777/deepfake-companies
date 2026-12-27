@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000727",
+  "source": "gpt-v2/dataset/companies/001/co-0000727.json",
+  "design": 7,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 638269,
+      "owedByCustomers": 72074,
+      "stock": 28584,
+      "machines": 82213,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 156648,
+      "bankLoans": 26795,
+      "otherDebts": 0,
+      "ownersValue": 637697
+    },
+    "2024": {
+      "cash": 638933,
+      "owedByCustomers": 72149,
+      "stock": 28614,
+      "machines": 82298,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 156810,
+      "bankLoans": 26823,
+      "otherDebts": 0,
+      "ownersValue": 638361
+    },
+    "2025": {
+      "cash": 717305,
+      "owedByCustomers": 80999,
+      "stock": 32124,
+      "machines": 92393,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 176045,
+      "bankLoans": 30113,
+      "otherDebts": 0,
+      "ownersValue": 716663
+    }
+  },
+  "bank": {
+    "name": "Alderbrook Test Bank",
+    "account": "TEST-0000727",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 773075,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 94132,
+        "balance": 867207
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -18933,
+        "balance": 848274
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -81427,
+        "balance": 766847
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 94132,
+        "balance": 860979
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -88738,
+        "balance": 772241
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 94131,
+        "balance": 866372
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -81426,
+        "balance": 784946
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 94131,
+        "balance": 879077
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -88738,
+        "balance": 790339
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -73034,
+        "balance": 717305
+      }
+    ],
+    "closing": 717305
+  },
+  "salesIds": [
+    "co-0000727-inv-0007",
+    "co-0000727-inv-0013",
+    "co-0000727-inv-0009",
+    "co-0000727-inv-0005",
+    "co-0000727-inv-0011"
+  ],
+  "billIds": [
+    "co-0000723-inv-0015",
+    "co-0001368-inv-0009",
+    "vendor-0000727-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000727-1",
+      "name": "Valley Creek Business Supply, LLC",
+      "annualAmount": 416215,
+      "outstanding": 46753,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000727-1-bill",
+        "sellerId": "vendor-0000727-1",
+        "customerId": "co-0000727",
+        "customerName": "Gomez Family Kitchen, LLC",
+        "issued": "2025-12-16",
+        "due": "2026-01-15",
+        "amount": 46753,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000727-1",
+      "ordered": "2025-11-28",
+      "deliveryId": "DN-0000727-1",
+      "delivered": "2025-12-08",
+      "invoiceId": "co-0000723-inv-0015"
+    },
+    {
+      "orderId": "PO-0000727-2",
+      "ordered": "2025-12-01",
+      "deliveryId": "DN-0000727-2",
+      "delivered": "2025-12-15",
+      "invoiceId": "co-0001368-inv-0009"
+    }
+  ]
+}

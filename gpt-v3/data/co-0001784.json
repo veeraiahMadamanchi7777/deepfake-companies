@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001784",
+  "source": "gpt-v2/dataset/companies/003/co-0001784.json",
+  "design": 8,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 68640,
+      "owedByCustomers": 181185,
+      "stock": 44428,
+      "machines": 115190,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 32872,
+      "bankLoans": 85700,
+      "otherDebts": 0,
+      "ownersValue": 290871
+    },
+    "2024": {
+      "cash": 75719,
+      "owedByCustomers": 199870,
+      "stock": 49009,
+      "machines": 127069,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 36262,
+      "bankLoans": 94537,
+      "otherDebts": 0,
+      "ownersValue": 320868
+    },
+    "2025": {
+      "cash": 80906,
+      "owedByCustomers": 213563,
+      "stock": 52367,
+      "machines": 135774,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 38746,
+      "bankLoans": 101014,
+      "otherDebts": 0,
+      "ownersValue": 342850
+    }
+  },
+  "bank": {
+    "name": "Willowbend Test Bank",
+    "account": "TEST-0001784",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 84405,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 34336,
+        "balance": 118741
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -7035,
+        "balance": 111706
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -26548,
+        "balance": 85158
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 34336,
+        "balance": 119494
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -27404,
+        "balance": 92090
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 34336,
+        "balance": 126426
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -26547,
+        "balance": 99879
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 34336,
+        "balance": 134215
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -27404,
+        "balance": 106811
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -25905,
+        "balance": 80906
+      }
+    ],
+    "closing": 80906
+  },
+  "salesIds": [
+    "co-0001784-inv-0001",
+    "co-0001784-inv-0007",
+    "co-0001784-inv-0012",
+    "co-0001784-inv-0018",
+    "co-0001784-inv-0010"
+  ],
+  "billIds": [
+    "co-0001766-inv-0014",
+    "co-0000490-inv-0021",
+    "vendor-0001784-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001784-1",
+      "name": "Stone Point Business Supply, LLC",
+      "annualAmount": 461975,
+      "outstanding": 20251,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001784-1-bill",
+        "sellerId": "vendor-0001784-1",
+        "customerId": "co-0001784",
+        "customerName": "Willow Springs Printing, Inc.",
+        "issued": "2025-12-22",
+        "due": "2026-01-21",
+        "amount": 20251,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001784-1",
+      "ordered": "2025-12-21",
+      "deliveryId": "DN-0001784-1",
+      "delivered": "2025-12-30",
+      "invoiceId": "co-0001766-inv-0014"
+    },
+    {
+      "orderId": "PO-0001784-2",
+      "ordered": "2025-11-22",
+      "deliveryId": "DN-0001784-2",
+      "delivered": "2025-11-29",
+      "invoiceId": "co-0000490-inv-0021"
+    }
+  ]
+}

@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001613",
+  "source": "gpt-v2/dataset/companies/003/co-0001613.json",
+  "design": 5,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 589861,
+      "owedByCustomers": 27290,
+      "stock": 62153,
+      "machines": 83695,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 78695,
+      "bankLoans": 2539,
+      "otherDebts": 0,
+      "ownersValue": 681765
+    },
+    "2024": {
+      "cash": 649075,
+      "owedByCustomers": 30030,
+      "stock": 68392,
+      "machines": 92097,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 86595,
+      "bankLoans": 2794,
+      "otherDebts": 0,
+      "ownersValue": 750205
+    },
+    "2025": {
+      "cash": 580583,
+      "owedByCustomers": 26861,
+      "stock": 61175,
+      "machines": 82379,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 77457,
+      "bankLoans": 2499,
+      "otherDebts": 0,
+      "ownersValue": 671042
+    }
+  },
+  "bank": {
+    "name": "Stonefield Test Bank",
+    "account": "TEST-0001613",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 553488,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 70052,
+        "balance": 623540
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -12427,
+        "balance": 611113
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -30012,
+        "balance": 581101
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 70051,
+        "balance": 651152
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -62458,
+        "balance": 588694
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 70051,
+        "balance": 658745
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -30012,
+        "balance": 628733
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 70051,
+        "balance": 698784
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -62458,
+        "balance": 636326
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -55743,
+        "balance": 580583
+      }
+    ],
+    "closing": 580583
+  },
+  "salesIds": [
+    "co-0001613-inv-0002",
+    "co-0001613-inv-0004",
+    "co-0001613-inv-0007",
+    "co-0001613-inv-0001",
+    "co-0001613-inv-0006"
+  ],
+  "billIds": [
+    "co-0000986-inv-0004",
+    "co-0000986-inv-0003",
+    "vendor-0001613-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001613-1",
+      "name": "Laurel Park Business Supply, LLC",
+      "annualAmount": 440915,
+      "outstanding": 48319,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001613-1-bill",
+        "sellerId": "vendor-0001613-1",
+        "customerId": "co-0001613",
+        "customerName": "Summit Ridge Animal Hospital, Inc.",
+        "issued": "2025-12-21",
+        "due": "2026-01-20",
+        "amount": 48319,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001613-1",
+      "ordered": "2025-12-11",
+      "deliveryId": "DN-0001613-1",
+      "delivered": "2025-12-25",
+      "invoiceId": "co-0000986-inv-0004"
+    },
+    {
+      "orderId": "PO-0001613-2",
+      "ordered": "2025-10-03",
+      "deliveryId": "DN-0001613-2",
+      "delivered": "2025-10-08",
+      "invoiceId": "co-0000986-inv-0003"
+    }
+  ]
+}

@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000682",
+  "source": "gpt-v2/dataset/companies/001/co-0000682.json",
+  "design": 2,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 73238,
+      "owedByCustomers": 136329,
+      "stock": 77766,
+      "machines": 316207,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 36149,
+      "bankLoans": 88108,
+      "otherDebts": 0,
+      "ownersValue": 479283
+    },
+    "2024": {
+      "cash": 79519,
+      "owedByCustomers": 148020,
+      "stock": 84435,
+      "machines": 343325,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 39249,
+      "bankLoans": 95664,
+      "otherDebts": 0,
+      "ownersValue": 520386
+    },
+    "2025": {
+      "cash": 86854,
+      "owedByCustomers": 161674,
+      "stock": 92224,
+      "machines": 374995,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 42870,
+      "bankLoans": 104488,
+      "otherDebts": 0,
+      "ownersValue": 568389
+    }
+  },
+  "bank": {
+    "name": "Foxhaven Test Bank",
+    "account": "TEST-0000682",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 81993,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 38824,
+        "balance": 120817
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -8168,
+        "balance": 112649
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -28624,
+        "balance": 84025
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 38824,
+        "balance": 122849
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -30100,
+        "balance": 92749
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 38823,
+        "balance": 131572
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -28624,
+        "balance": 102948
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 38823,
+        "balance": 141771
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -30100,
+        "balance": 111671
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -24817,
+        "balance": 86854
+      }
+    ],
+    "closing": 86854
+  },
+  "salesIds": [
+    "co-0000682-inv-0005",
+    "co-0000682-inv-0011",
+    "co-0000682-inv-0008",
+    "co-0000682-inv-0002",
+    "co-0000682-inv-0013"
+  ],
+  "billIds": [
+    "co-0001320-inv-0067",
+    "co-0000038-inv-0005",
+    "vendor-0000682-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000682-1",
+      "name": "Pine Lane Business Supply, LLC",
+      "annualAmount": 467845,
+      "outstanding": 19227,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000682-1-bill",
+        "sellerId": "vendor-0000682-1",
+        "customerId": "co-0000682",
+        "customerName": "Summit Falls Machine Works, Inc.",
+        "issued": "2025-12-07",
+        "due": "2026-01-06",
+        "amount": 19227,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000682-1",
+      "ordered": "2025-12-07",
+      "deliveryId": "DN-0000682-1",
+      "delivered": "2025-12-14",
+      "invoiceId": "co-0001320-inv-0067"
+    },
+    {
+      "orderId": "PO-0000682-2",
+      "ordered": "2025-12-14",
+      "deliveryId": "DN-0000682-2",
+      "delivered": "2025-12-20",
+      "invoiceId": "co-0000038-inv-0005"
+    }
+  ]
+}

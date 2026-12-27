@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001168",
+  "source": "gpt-v2/dataset/companies/002/co-0001168.json",
+  "design": 8,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 140859,
+      "owedByCustomers": 7489,
+      "stock": 15387,
+      "machines": 74897,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 19706,
+      "bankLoans": 35666,
+      "otherDebts": 0,
+      "ownersValue": 183260
+    },
+    "2024": {
+      "cash": 154138,
+      "owedByCustomers": 8195,
+      "stock": 16837,
+      "machines": 81957,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 21564,
+      "bankLoans": 39029,
+      "otherDebts": 0,
+      "ownersValue": 200534
+    },
+    "2025": {
+      "cash": 157220,
+      "owedByCustomers": 8359,
+      "stock": 17174,
+      "machines": 83596,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 21995,
+      "bankLoans": 39809,
+      "otherDebts": 0,
+      "ownersValue": 204545
+    }
+  },
+  "bank": {
+    "name": "Willowbend Test Bank",
+    "account": "TEST-0001168",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 165411,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 15878,
+        "balance": 181289
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -2507,
+        "balance": 178782
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -8426,
+        "balance": 170356
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 15878,
+        "balance": 186234
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -18308,
+        "balance": 167926
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 15877,
+        "balance": 183803
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -8425,
+        "balance": 175378
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 15877,
+        "balance": 191255
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -18308,
+        "balance": 172947
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -15727,
+        "balance": 157220
+      }
+    ],
+    "closing": 157220
+  },
+  "salesIds": [
+    "co-0001168-inv-0008",
+    "co-0001168-inv-0004",
+    "co-0001168-inv-0010",
+    "co-0001168-inv-0006",
+    "co-0001168-inv-0001"
+  ],
+  "billIds": [
+    "co-0000527-inv-0015",
+    "co-0000533-inv-0011",
+    "vendor-0001168-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001168-1",
+      "name": "Pine Point Business Supply, LLC",
+      "annualAmount": 132272,
+      "outstanding": 13771,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001168-1-bill",
+        "sellerId": "vendor-0001168-1",
+        "customerId": "co-0001168",
+        "customerName": "Brook Ridge Animal Hospital, LLC",
+        "issued": "2025-12-05",
+        "due": "2026-01-04",
+        "amount": 13771,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001168-1",
+      "ordered": "2025-12-21",
+      "deliveryId": "DN-0001168-1",
+      "delivered": "2025-12-28",
+      "invoiceId": "co-0000527-inv-0015"
+    },
+    {
+      "orderId": "PO-0001168-2",
+      "ordered": "2025-12-02",
+      "deliveryId": "DN-0001168-2",
+      "delivered": "2025-12-08",
+      "invoiceId": "co-0000533-inv-0011"
+    }
+  ]
+}

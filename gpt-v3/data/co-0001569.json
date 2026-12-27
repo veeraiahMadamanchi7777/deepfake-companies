@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001569",
+  "source": "gpt-v2/dataset/companies/003/co-0001569.json",
+  "design": 1,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 114310,
+      "owedByCustomers": 63459,
+      "stock": 7281,
+      "machines": 25380,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 14567,
+      "bankLoans": 15004,
+      "otherDebts": 0,
+      "ownersValue": 180859
+    },
+    "2024": {
+      "cash": 113872,
+      "owedByCustomers": 63216,
+      "stock": 7253,
+      "machines": 25282,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 14511,
+      "bankLoans": 14946,
+      "otherDebts": 0,
+      "ownersValue": 180166
+    },
+    "2025": {
+      "cash": 122600,
+      "owedByCustomers": 68061,
+      "stock": 7809,
+      "machines": 27220,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 15623,
+      "bankLoans": 16092,
+      "otherDebts": 0,
+      "ownersValue": 193975
+    }
+  },
+  "bank": {
+    "name": "Stonefield Test Bank",
+    "account": "TEST-0001569",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 116309,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 16072,
+        "balance": 132381
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -4878,
+        "balance": 127503
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -9136,
+        "balance": 118367
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 16072,
+        "balance": 134439
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -12425,
+        "balance": 122014
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 16072,
+        "balance": 138086
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -9135,
+        "balance": 128951
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 16072,
+        "balance": 145023
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -12425,
+        "balance": 132598
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -9998,
+        "balance": 122600
+      }
+    ],
+    "closing": 122600
+  },
+  "salesIds": [
+    "co-0001569-inv-0002",
+    "co-0001569-inv-0001",
+    "co-0001569-inv-0011",
+    "co-0001569-inv-0014",
+    "co-0001569-inv-0018"
+  ],
+  "billIds": [
+    "co-0001600-inv-0005",
+    "co-0001600-inv-0004",
+    "vendor-0001569-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001569-1",
+      "name": "Pine Bridge Business Supply, LLC",
+      "annualAmount": 180151,
+      "outstanding": 11352,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001569-1-bill",
+        "sellerId": "vendor-0001569-1",
+        "customerId": "co-0001569",
+        "customerName": "Chestnut Brook Greenhouses, Inc.",
+        "issued": "2025-12-17",
+        "due": "2026-01-16",
+        "amount": 11352,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001569-1",
+      "ordered": "2025-12-01",
+      "deliveryId": "DN-0001569-1",
+      "delivered": "2025-12-11",
+      "invoiceId": "co-0001600-inv-0005"
+    },
+    {
+      "orderId": "PO-0001569-2",
+      "ordered": "2025-10-21",
+      "deliveryId": "DN-0001569-2",
+      "delivered": "2025-10-28",
+      "invoiceId": "co-0001600-inv-0004"
+    }
+  ]
+}

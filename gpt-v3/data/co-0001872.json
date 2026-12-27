@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001872",
+  "source": "gpt-v2/dataset/companies/003/co-0001872.json",
+  "design": 8,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 206666,
+      "owedByCustomers": 6846,
+      "stock": 2052,
+      "machines": 39953,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 17744,
+      "bankLoans": 11140,
+      "otherDebts": 0,
+      "ownersValue": 226633
+    },
+    "2024": {
+      "cash": 220923,
+      "owedByCustomers": 7318,
+      "stock": 2194,
+      "machines": 42709,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 18968,
+      "bankLoans": 11908,
+      "otherDebts": 0,
+      "ownersValue": 242268
+    },
+    "2025": {
+      "cash": 234661,
+      "owedByCustomers": 7773,
+      "stock": 2330,
+      "machines": 45365,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 20148,
+      "bankLoans": 12649,
+      "otherDebts": 0,
+      "ownersValue": 257332
+    }
+  },
+  "bank": {
+    "name": "Willowbend Test Bank",
+    "account": "TEST-0001872",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 232639,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 32721,
+        "balance": 265360
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -14192,
+        "balance": 251168
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -8860,
+        "balance": 242308
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 32720,
+        "balance": 275028
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -31692,
+        "balance": 243336
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 32720,
+        "balance": 276056
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -8860,
+        "balance": 267196
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 32720,
+        "balance": 299916
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -31692,
+        "balance": 268224
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -33563,
+        "balance": 234661
+      }
+    ],
+    "closing": 234661
+  },
+  "salesIds": [
+    "co-0001872-inv-0004",
+    "co-0001872-inv-0009",
+    "co-0001872-inv-0002",
+    "co-0001872-inv-0006",
+    "co-0001872-inv-0001"
+  ],
+  "billIds": [
+    "co-0001859-inv-0002",
+    "co-0001869-inv-0004",
+    "vendor-0001872-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001872-1",
+      "name": "Highland Point Business Supply, LLC",
+      "annualAmount": 129123,
+      "outstanding": 13797,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001872-1-bill",
+        "sellerId": "vendor-0001872-1",
+        "customerId": "co-0001872",
+        "customerName": "Barton Run Learning Center, Inc.",
+        "issued": "2025-12-10",
+        "due": "2026-01-09",
+        "amount": 13797,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001872-1",
+      "ordered": "2025-11-28",
+      "deliveryId": "DN-0001872-1",
+      "delivered": "2025-12-05",
+      "invoiceId": "co-0001859-inv-0002"
+    },
+    {
+      "orderId": "PO-0001872-2",
+      "ordered": "2025-12-10",
+      "deliveryId": "DN-0001872-2",
+      "delivered": "2025-12-18",
+      "invoiceId": "co-0001869-inv-0004"
+    }
+  ]
+}

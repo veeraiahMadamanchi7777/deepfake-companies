@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000754",
+  "source": "gpt-v2/dataset/companies/001/co-0000754.json",
+  "design": 2,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 267992,
+      "owedByCustomers": 253789,
+      "stock": 0,
+      "machines": 259964,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 32118,
+      "bankLoans": 166321,
+      "otherDebts": 0,
+      "ownersValue": 583306
+    },
+    "2024": {
+      "cash": 279942,
+      "owedByCustomers": 265105,
+      "stock": 0,
+      "machines": 271555,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 33550,
+      "bankLoans": 173737,
+      "otherDebts": 0,
+      "ownersValue": 609315
+    },
+    "2025": {
+      "cash": 303793,
+      "owedByCustomers": 287692,
+      "stock": 0,
+      "machines": 294692,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 36409,
+      "bankLoans": 188540,
+      "otherDebts": 0,
+      "ownersValue": 661228
+    }
+  },
+  "bank": {
+    "name": "Foxhaven Test Bank",
+    "account": "TEST-0000754",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 290103,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 44538,
+        "balance": 334641
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -7883,
+        "balance": 326758
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -23763,
+        "balance": 302995
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 44538,
+        "balance": 347533
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -39108,
+        "balance": 308425
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 44538,
+        "balance": 352963
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -23763,
+        "balance": 329200
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 44537,
+        "balance": 373737
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -39108,
+        "balance": 334629
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -30836,
+        "balance": 303793
+      }
+    ],
+    "closing": 303793
+  },
+  "salesIds": [
+    "co-0000754-inv-0011",
+    "co-0000754-inv-0003",
+    "co-0000754-inv-0021",
+    "co-0000754-inv-0009",
+    "co-0000754-inv-0005"
+  ],
+  "billIds": [
+    "co-0000749-inv-0005",
+    "co-0000749-inv-0004",
+    "vendor-0000754-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000754-1",
+      "name": "Valley Point Business Supply, LLC",
+      "annualAmount": 493118,
+      "outstanding": 29722,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000754-1-bill",
+        "sellerId": "vendor-0000754-1",
+        "customerId": "co-0000754",
+        "customerName": "Iron Lake Courier Service, Inc.",
+        "issued": "2025-12-06",
+        "due": "2026-01-05",
+        "amount": 29722,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000754-1",
+      "ordered": "2025-12-11",
+      "deliveryId": "DN-0000754-1",
+      "delivered": "2025-12-20",
+      "invoiceId": "co-0000749-inv-0005"
+    },
+    {
+      "orderId": "PO-0000754-2",
+      "ordered": "2025-11-06",
+      "deliveryId": "DN-0000754-2",
+      "delivered": "2025-11-19",
+      "invoiceId": "co-0000749-inv-0004"
+    }
+  ]
+}

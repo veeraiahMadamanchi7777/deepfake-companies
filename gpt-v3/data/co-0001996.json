@@ -1,0 +1,180 @@
+{
+  "companyId": "co-0001996",
+  "source": "gpt-v2/dataset/companies/003/co-0001996.json",
+  "design": 4,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 135876,
+      "owedByCustomers": 420038,
+      "stock": 154890,
+      "machines": 1285661,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 111761,
+      "bankLoans": 605475,
+      "otherDebts": 0,
+      "ownersValue": 1279229
+    },
+    "2024": {
+      "cash": 149805,
+      "owedByCustomers": 463097,
+      "stock": 170768,
+      "machines": 1417454,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 123218,
+      "bankLoans": 667542,
+      "otherDebts": 0,
+      "ownersValue": 1410364
+    },
+    "2025": {
+      "cash": 136103,
+      "owedByCustomers": 420740,
+      "stock": 155149,
+      "machines": 1287808,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 111948,
+      "bankLoans": 606486,
+      "otherDebts": 0,
+      "ownersValue": 1281366
+    }
+  },
+  "bank": {
+    "name": "Willowbend Test Bank",
+    "account": "TEST-0001996",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 131126,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 74531,
+        "balance": 205657
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -23481,
+        "balance": 182176
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -48154,
+        "balance": 134022
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 74531,
+        "balance": 208553
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -58788,
+        "balance": 149765
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 74531,
+        "balance": 224296
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -48154,
+        "balance": 176142
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 74531,
+        "balance": 250673
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -58788,
+        "balance": 191885
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -55782,
+        "balance": 136103
+      }
+    ],
+    "closing": 136103
+  },
+  "salesIds": [
+    "co-0001996-inv-0006",
+    "co-0001996-inv-0013",
+    "co-0001996-inv-0004",
+    "co-0001996-inv-0011",
+    "co-0001996-inv-0015"
+  ],
+  "billIds": [
+    "co-0001359-inv-0020",
+    "vendor-0001996-1-bill",
+    "vendor-0001996-2-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001996-1",
+      "name": "Highland Creek Business Supply, LLC",
+      "annualAmount": 393875,
+      "outstanding": 44244,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001996-1-bill",
+        "sellerId": "vendor-0001996-1",
+        "customerId": "co-0001996",
+        "customerName": "Park Terrace Machine Works, Inc.",
+        "issued": "2025-12-04",
+        "due": "2026-01-03",
+        "amount": 44244,
+        "description": "Operating supplies"
+      }
+    },
+    {
+      "companyId": "vendor-0001996-2",
+      "name": "Valley Lane Equipment Care, LLC",
+      "annualAmount": 393875,
+      "outstanding": 44243,
+      "supplies": "Equipment servicing",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001996-2-bill",
+        "sellerId": "vendor-0001996-2",
+        "customerId": "co-0001996",
+        "customerName": "Park Terrace Machine Works, Inc.",
+        "issued": "2025-12-15",
+        "due": "2026-01-14",
+        "amount": 44243,
+        "description": "Equipment servicing"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001996-1",
+      "ordered": "2025-12-16",
+      "deliveryId": "DN-0001996-1",
+      "delivered": "2025-12-30",
+      "invoiceId": "co-0001359-inv-0020"
+    },
+    {
+      "orderId": "PO-0001996-2",
+      "ordered": "2025-11-26",
+      "deliveryId": "DN-0001996-2",
+      "delivered": "2025-12-04",
+      "invoiceId": "vendor-0001996-1-bill"
+    }
+  ]
+}

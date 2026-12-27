@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001248",
+  "source": "gpt-v2/dataset/companies/002/co-0001248.json",
+  "design": 8,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 109370,
+      "owedByCustomers": 185481,
+      "stock": 14983,
+      "machines": 38062,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 33340,
+      "bankLoans": 40735,
+      "otherDebts": 0,
+      "ownersValue": 273821
+    },
+    "2024": {
+      "cash": 112774,
+      "owedByCustomers": 191254,
+      "stock": 15450,
+      "machines": 39247,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 34378,
+      "bankLoans": 42003,
+      "otherDebts": 0,
+      "ownersValue": 282344
+    },
+    "2025": {
+      "cash": 116587,
+      "owedByCustomers": 197720,
+      "stock": 15972,
+      "machines": 40574,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 35540,
+      "bankLoans": 43423,
+      "otherDebts": 0,
+      "ownersValue": 291890
+    }
+  },
+  "bank": {
+    "name": "Willowbend Test Bank",
+    "account": "TEST-0001248",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 116573,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 29167,
+        "balance": 145740
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -11259,
+        "balance": 134481
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -18685,
+        "balance": 115796
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 29167,
+        "balance": 144963
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -23429,
+        "balance": 121534
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 29167,
+        "balance": 150701
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -18685,
+        "balance": 132016
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 29166,
+        "balance": 161182
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -23429,
+        "balance": 137753
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -21166,
+        "balance": 116587
+      }
+    ],
+    "closing": 116587
+  },
+  "salesIds": [
+    "co-0001248-inv-0002",
+    "co-0001248-inv-0001",
+    "co-0001248-inv-0016",
+    "co-0001248-inv-0024",
+    "co-0001248-inv-0018"
+  ],
+  "billIds": [
+    "co-0000588-inv-0006",
+    "co-0000588-inv-0005",
+    "vendor-0001248-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001248-1",
+      "name": "Haven Park Business Supply, LLC",
+      "annualAmount": 357102,
+      "outstanding": 27394,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001248-1-bill",
+        "sellerId": "vendor-0001248-1",
+        "customerId": "co-0001248",
+        "customerName": "Reed Family Greenhouses, LLC",
+        "issued": "2025-12-10",
+        "due": "2026-01-09",
+        "amount": 27394,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001248-1",
+      "ordered": "2025-12-10",
+      "deliveryId": "DN-0001248-1",
+      "delivered": "2025-12-20",
+      "invoiceId": "co-0000588-inv-0006"
+    },
+    {
+      "orderId": "PO-0001248-2",
+      "ordered": "2025-10-15",
+      "deliveryId": "DN-0001248-2",
+      "delivered": "2025-10-29",
+      "invoiceId": "co-0000588-inv-0005"
+    }
+  ]
+}

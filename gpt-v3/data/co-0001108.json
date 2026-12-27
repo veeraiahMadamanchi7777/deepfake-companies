@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001108",
+  "source": "gpt-v2/dataset/companies/002/co-0001108.json",
+  "design": 4,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 65745,
+      "owedByCustomers": 181461,
+      "stock": 0,
+      "machines": 304768,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 18791,
+      "bankLoans": 149148,
+      "otherDebts": 0,
+      "ownersValue": 384035
+    },
+    "2024": {
+      "cash": 69515,
+      "owedByCustomers": 191866,
+      "stock": 0,
+      "machines": 322243,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 19869,
+      "bankLoans": 157700,
+      "otherDebts": 0,
+      "ownersValue": 406055
+    },
+    "2025": {
+      "cash": 78700,
+      "owedByCustomers": 217216,
+      "stock": 0,
+      "machines": 364820,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 22494,
+      "bankLoans": 178536,
+      "otherDebts": 0,
+      "ownersValue": 459706
+    }
+  },
+  "bank": {
+    "name": "Willowbend Test Bank",
+    "account": "TEST-0001108",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 74783,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 38209,
+        "balance": 112992
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -9048,
+        "balance": 103944
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -20658,
+        "balance": 83286
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 38209,
+        "balance": 121495
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -34029,
+        "balance": 87466
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 38209,
+        "balance": 125675
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -20658,
+        "balance": 105017
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 38208,
+        "balance": 143225
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -34029,
+        "balance": 109196
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -30496,
+        "balance": 78700
+      }
+    ],
+    "closing": 78700
+  },
+  "salesIds": [
+    "co-0001108-inv-0015",
+    "co-0001108-inv-0008",
+    "co-0001108-inv-0005",
+    "co-0001108-inv-0012",
+    "co-0001108-inv-0014"
+  ],
+  "billIds": [
+    "co-0001119-inv-0014",
+    "co-0001116-inv-0003",
+    "vendor-0001108-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001108-1",
+      "name": "Stone Point Business Supply, LLC",
+      "annualAmount": 421696,
+      "outstanding": 17330,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001108-1-bill",
+        "sellerId": "vendor-0001108-1",
+        "customerId": "co-0001108",
+        "customerName": "Cypress Heights Courier Service, LLC",
+        "issued": "2025-12-09",
+        "due": "2026-01-08",
+        "amount": 17330,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001108-1",
+      "ordered": "2025-12-12",
+      "deliveryId": "DN-0001108-1",
+      "delivered": "2025-12-18",
+      "invoiceId": "co-0001119-inv-0014"
+    },
+    {
+      "orderId": "PO-0001108-2",
+      "ordered": "2025-12-12",
+      "deliveryId": "DN-0001108-2",
+      "delivered": "2025-12-19",
+      "invoiceId": "co-0001116-inv-0003"
+    }
+  ]
+}

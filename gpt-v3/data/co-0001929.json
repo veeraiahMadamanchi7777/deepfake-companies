@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001929",
+  "source": "gpt-v2/dataset/companies/003/co-0001929.json",
+  "design": 1,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 300994,
+      "owedByCustomers": 429024,
+      "stock": 0,
+      "machines": 522845,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 99756,
+      "bankLoans": 213645,
+      "otherDebts": 0,
+      "ownersValue": 939462
+    },
+    "2024": {
+      "cash": 306256,
+      "owedByCustomers": 436525,
+      "stock": 0,
+      "machines": 531987,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 101500,
+      "bankLoans": 217381,
+      "otherDebts": 0,
+      "ownersValue": 955887
+    },
+    "2025": {
+      "cash": 326836,
+      "owedByCustomers": 465859,
+      "stock": 0,
+      "machines": 567735,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 108321,
+      "bankLoans": 231988,
+      "otherDebts": 0,
+      "ownersValue": 1020121
+    }
+  },
+  "bank": {
+    "name": "Stonefield Test Bank",
+    "account": "TEST-0001929",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 319640,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 93351,
+        "balance": 412991
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -15583,
+        "balance": 397408
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -48917,
+        "balance": 348491
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 93351,
+        "balance": 441842
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -92921,
+        "balance": 348921
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 93350,
+        "balance": 442271
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -48916,
+        "balance": 393355
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 93350,
+        "balance": 486705
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -92921,
+        "balance": 393784
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -66948,
+        "balance": 326836
+      }
+    ],
+    "closing": 326836
+  },
+  "salesIds": [
+    "co-0001929-inv-0003",
+    "co-0001929-inv-0004",
+    "co-0001929-inv-0002",
+    "co-0001929-inv-0015",
+    "co-0001929-inv-0006"
+  ],
+  "billIds": [
+    "co-0000025-inv-0004",
+    "co-0000025-inv-0003",
+    "vendor-0001929-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001929-1",
+      "name": "Valley Lane Business Supply, LLC",
+      "annualAmount": 1040495,
+      "outstanding": 94072,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001929-1-bill",
+        "sellerId": "vendor-0001929-1",
+        "customerId": "co-0001929",
+        "customerName": "James Family Courier Service, LLC",
+        "issued": "2025-12-06",
+        "due": "2026-01-05",
+        "amount": 94072,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001929-1",
+      "ordered": "2025-11-29",
+      "deliveryId": "DN-0001929-1",
+      "delivered": "2025-12-09",
+      "invoiceId": "co-0000025-inv-0004"
+    },
+    {
+      "orderId": "PO-0001929-2",
+      "ordered": "2025-10-27",
+      "deliveryId": "DN-0001929-2",
+      "delivered": "2025-11-10",
+      "invoiceId": "co-0000025-inv-0003"
+    }
+  ]
+}

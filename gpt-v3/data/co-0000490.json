@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000490",
+  "source": "gpt-v2/dataset/companies/000/co-0000490.json",
+  "design": 2,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 730586,
+      "owedByCustomers": 431864,
+      "stock": 0,
+      "machines": 661308,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 83095,
+      "bankLoans": 32577,
+      "otherDebts": 0,
+      "ownersValue": 1708086
+    },
+    "2024": {
+      "cash": 764475,
+      "owedByCustomers": 451896,
+      "stock": 0,
+      "machines": 691984,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 86949,
+      "bankLoans": 34088,
+      "otherDebts": 0,
+      "ownersValue": 1787318
+    },
+    "2025": {
+      "cash": 814932,
+      "owedByCustomers": 481722,
+      "stock": 0,
+      "machines": 737656,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 92688,
+      "bankLoans": 36338,
+      "otherDebts": 0,
+      "ownersValue": 1905284
+    }
+  },
+  "bank": {
+    "name": "Foxhaven Test Bank",
+    "account": "TEST-0000490",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 836449,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 77626,
+        "balance": 914075
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -22688,
+        "balance": 891387
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -41951,
+        "balance": 849436
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 77626,
+        "balance": 927062
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -86475,
+        "balance": 840587
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 77626,
+        "balance": 918213
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -41951,
+        "balance": 876262
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 77626,
+        "balance": 953888
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -86475,
+        "balance": 867413
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -52481,
+        "balance": 814932
+      }
+    ],
+    "closing": 814932
+  },
+  "salesIds": [
+    "co-0000490-inv-0003",
+    "co-0000490-inv-0020",
+    "co-0000490-inv-0011",
+    "co-0000490-inv-0021",
+    "co-0000490-inv-0007"
+  ],
+  "billIds": [
+    "co-0001762-inv-0041",
+    "co-0001762-inv-0040",
+    "vendor-0000490-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000490-1",
+      "name": "West Bridge Business Supply, LLC",
+      "annualAmount": 758190,
+      "outstanding": 66471,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000490-1-bill",
+        "sellerId": "vendor-0000490-1",
+        "customerId": "co-0000490",
+        "customerName": "West Valley Courier Service, LLC",
+        "issued": "2025-12-12",
+        "due": "2026-01-11",
+        "amount": 66471,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000490-1",
+      "ordered": "2025-12-14",
+      "deliveryId": "DN-0000490-1",
+      "delivered": "2025-12-18",
+      "invoiceId": "co-0001762-inv-0041"
+    },
+    {
+      "orderId": "PO-0000490-2",
+      "ordered": "2025-09-23",
+      "deliveryId": "DN-0000490-2",
+      "delivered": "2025-10-07",
+      "invoiceId": "co-0001762-inv-0040"
+    }
+  ]
+}

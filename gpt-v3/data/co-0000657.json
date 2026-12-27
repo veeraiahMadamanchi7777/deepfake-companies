@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000657",
+  "source": "gpt-v2/dataset/companies/001/co-0000657.json",
+  "design": 1,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 337253,
+      "owedByCustomers": 107686,
+      "stock": 43334,
+      "machines": 65733,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 55668,
+      "bankLoans": 66110,
+      "otherDebts": 0,
+      "ownersValue": 432228
+    },
+    "2024": {
+      "cash": 362384,
+      "owedByCustomers": 115711,
+      "stock": 46563,
+      "machines": 70631,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 59816,
+      "bankLoans": 71036,
+      "otherDebts": 0,
+      "ownersValue": 464437
+    },
+    "2025": {
+      "cash": 396324,
+      "owedByCustomers": 126548,
+      "stock": 50924,
+      "machines": 77246,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 65418,
+      "bankLoans": 77689,
+      "otherDebts": 0,
+      "ownersValue": 507935
+    }
+  },
+  "bank": {
+    "name": "Stonefield Test Bank",
+    "account": "TEST-0000657",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 381593,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 53024,
+        "balance": 434617
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -6913,
+        "balance": 427704
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -45557,
+        "balance": 382147
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 53024,
+        "balance": 435171
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -33654,
+        "balance": 401517
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 53024,
+        "balance": 454541
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -45557,
+        "balance": 408984
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 53023,
+        "balance": 462007
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -33654,
+        "balance": 428353
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -32029,
+        "balance": 396324
+      }
+    ],
+    "closing": 396324
+  },
+  "salesIds": [
+    "co-0000657-inv-0002",
+    "co-0000657-inv-0024",
+    "co-0000657-inv-0014",
+    "co-0000657-inv-0016",
+    "co-0000657-inv-0020"
+  ],
+  "billIds": [
+    "co-0001282-inv-0005",
+    "co-0001290-inv-0014",
+    "vendor-0000657-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000657-1",
+      "name": "Pine Point Business Supply, LLC",
+      "annualAmount": 823183,
+      "outstanding": 45106,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000657-1-bill",
+        "sellerId": "vendor-0000657-1",
+        "customerId": "co-0000657",
+        "customerName": "Barton Rock Roofing, Inc.",
+        "issued": "2025-12-21",
+        "due": "2026-01-20",
+        "amount": 45106,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000657-1",
+      "ordered": "2025-11-21",
+      "deliveryId": "DN-0000657-1",
+      "delivered": "2025-12-02",
+      "invoiceId": "co-0001282-inv-0005"
+    },
+    {
+      "orderId": "PO-0000657-2",
+      "ordered": "2025-12-13",
+      "deliveryId": "DN-0000657-2",
+      "delivered": "2025-12-18",
+      "invoiceId": "co-0001290-inv-0014"
+    }
+  ]
+}

@@ -1,0 +1,180 @@
+{
+  "companyId": "co-0000383",
+  "source": "gpt-v2/dataset/companies/000/co-0000383.json",
+  "design": 7,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 1790815,
+      "owedByCustomers": 54648,
+      "stock": 379128,
+      "machines": 136934,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 382031,
+      "bankLoans": 30347,
+      "otherDebts": 0,
+      "ownersValue": 1949147
+    },
+    "2024": {
+      "cash": 1821867,
+      "owedByCustomers": 55595,
+      "stock": 385703,
+      "machines": 139308,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 388655,
+      "bankLoans": 30873,
+      "otherDebts": 0,
+      "ownersValue": 1982945
+    },
+    "2025": {
+      "cash": 1887460,
+      "owedByCustomers": 57597,
+      "stock": 399589,
+      "machines": 144324,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 402648,
+      "bankLoans": 31985,
+      "otherDebts": 0,
+      "ownersValue": 2054337
+    }
+  },
+  "bank": {
+    "name": "Alderbrook Test Bank",
+    "account": "TEST-0000383",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 1788824,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 254815,
+        "balance": 2043639
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -25128,
+        "balance": 2018511
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -337616,
+        "balance": 1680895
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 254815,
+        "balance": 1935710
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -81979,
+        "balance": 1853731
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 254815,
+        "balance": 2108546
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -337615,
+        "balance": 1770931
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 254814,
+        "balance": 2025745
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -81979,
+        "balance": 1943766
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -56306,
+        "balance": 1887460
+      }
+    ],
+    "closing": 1887460
+  },
+  "salesIds": [
+    "co-0000383-inv-0004",
+    "co-0000383-inv-0002",
+    "co-0000383-inv-0006",
+    "co-0000383-inv-0003",
+    "co-0000383-inv-0001"
+  ],
+  "billIds": [
+    "co-0000361-inv-0001",
+    "vendor-0000383-1-bill",
+    "vendor-0000383-2-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000383-1",
+      "name": "Haven Point Business Supply, LLC",
+      "annualAmount": 3571934,
+      "outstanding": 156578,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000383-1-bill",
+        "sellerId": "vendor-0000383-1",
+        "customerId": "co-0000383",
+        "customerName": "River Oaks Market, LLC",
+        "issued": "2025-12-04",
+        "due": "2026-01-03",
+        "amount": 156578,
+        "description": "Operating supplies"
+      }
+    },
+    {
+      "companyId": "vendor-0000383-2",
+      "name": "Valley Park Equipment Care, LLC",
+      "annualAmount": 3571933,
+      "outstanding": 156578,
+      "supplies": "Equipment servicing",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000383-2-bill",
+        "sellerId": "vendor-0000383-2",
+        "customerId": "co-0000383",
+        "customerName": "River Oaks Market, LLC",
+        "issued": "2025-12-15",
+        "due": "2026-01-14",
+        "amount": 156578,
+        "description": "Equipment servicing"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000383-1",
+      "ordered": "2025-12-15",
+      "deliveryId": "DN-0000383-1",
+      "delivered": "2025-12-28",
+      "invoiceId": "co-0000361-inv-0001"
+    },
+    {
+      "orderId": "PO-0000383-2",
+      "ordered": "2025-11-27",
+      "deliveryId": "DN-0000383-2",
+      "delivered": "2025-12-04",
+      "invoiceId": "vendor-0000383-1-bill"
+    }
+  ]
+}

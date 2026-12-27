@@ -1,0 +1,180 @@
+{
+  "companyId": "co-0000311",
+  "source": "gpt-v2/dataset/companies/000/co-0000311.json",
+  "design": 7,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 687808,
+      "owedByCustomers": 384497,
+      "stock": 108678,
+      "machines": 409012,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 170325,
+      "bankLoans": 68556,
+      "otherDebts": 0,
+      "ownersValue": 1351114
+    },
+    "2024": {
+      "cash": 684661,
+      "owedByCustomers": 382738,
+      "stock": 108181,
+      "machines": 407141,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 169545,
+      "bankLoans": 68242,
+      "otherDebts": 0,
+      "ownersValue": 1344934
+    },
+    "2025": {
+      "cash": 688080,
+      "owedByCustomers": 384649,
+      "stock": 108721,
+      "machines": 409174,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 170392,
+      "bankLoans": 68583,
+      "otherDebts": 0,
+      "ownersValue": 1351649
+    }
+  },
+  "bank": {
+    "name": "Alderbrook Test Bank",
+    "account": "TEST-0000311",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 675279,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 73072,
+        "balance": 748351
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -11848,
+        "balance": 736503
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -55116,
+        "balance": 681387
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 73071,
+        "balance": 754458
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -52417,
+        "balance": 702041
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 73071,
+        "balance": 775112
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -55115,
+        "balance": 719997
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 73071,
+        "balance": 793068
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -52417,
+        "balance": 740651
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -52571,
+        "balance": 688080
+      }
+    ],
+    "closing": 688080
+  },
+  "salesIds": [
+    "co-0000311-inv-0052",
+    "co-0000311-inv-0005",
+    "co-0000311-inv-0043",
+    "co-0000311-inv-0006",
+    "co-0000311-inv-0034"
+  ],
+  "billIds": [
+    "co-0001578-inv-0039",
+    "vendor-0000311-1-bill",
+    "vendor-0000311-2-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000311-1",
+      "name": "Stone Bridge Business Supply, LLC",
+      "annualAmount": 469404,
+      "outstanding": 55300,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000311-1-bill",
+        "sellerId": "vendor-0000311-1",
+        "customerId": "co-0000311",
+        "customerName": "Philadelphia Printing, Inc.",
+        "issued": "2025-12-12",
+        "due": "2026-01-11",
+        "amount": 55300,
+        "description": "Operating supplies"
+      }
+    },
+    {
+      "companyId": "vendor-0000311-2",
+      "name": "Haven Creek Equipment Care, LLC",
+      "annualAmount": 469404,
+      "outstanding": 55299,
+      "supplies": "Equipment servicing",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000311-2-bill",
+        "sellerId": "vendor-0000311-2",
+        "customerId": "co-0000311",
+        "customerName": "Philadelphia Printing, Inc.",
+        "issued": "2025-12-03",
+        "due": "2026-01-02",
+        "amount": 55299,
+        "description": "Equipment servicing"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000311-1",
+      "ordered": "2025-11-30",
+      "deliveryId": "DN-0000311-1",
+      "delivered": "2025-12-16",
+      "invoiceId": "co-0001578-inv-0039"
+    },
+    {
+      "orderId": "PO-0000311-2",
+      "ordered": "2025-12-02",
+      "deliveryId": "DN-0000311-2",
+      "delivered": "2025-12-12",
+      "invoiceId": "vendor-0000311-1-bill"
+    }
+  ]
+}

@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001979",
+  "source": "gpt-v2/dataset/companies/003/co-0001979.json",
+  "design": 3,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 211317,
+      "owedByCustomers": 230544,
+      "stock": 88231,
+      "machines": 315193,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 70125,
+      "bankLoans": 168434,
+      "otherDebts": 0,
+      "ownersValue": 606726
+    },
+    "2024": {
+      "cash": 212160,
+      "owedByCustomers": 231464,
+      "stock": 88583,
+      "machines": 316451,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 70405,
+      "bankLoans": 169106,
+      "otherDebts": 0,
+      "ownersValue": 609147
+    },
+    "2025": {
+      "cash": 229340,
+      "owedByCustomers": 250207,
+      "stock": 95756,
+      "machines": 342076,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 76106,
+      "bankLoans": 182800,
+      "otherDebts": 0,
+      "ownersValue": 658473
+    }
+  },
+  "bank": {
+    "name": "Alderbrook Test Bank",
+    "account": "TEST-0001979",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 215240,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 70041,
+        "balance": 285281
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -10781,
+        "balance": 274500
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -48543,
+        "balance": 225957
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 70040,
+        "balance": 295997
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -51875,
+        "balance": 244122
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 70040,
+        "balance": 314162
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -48543,
+        "balance": 265619
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 70040,
+        "balance": 335659
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -51875,
+        "balance": 283784
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -54444,
+        "balance": 229340
+      }
+    ],
+    "closing": 229340
+  },
+  "salesIds": [
+    "co-0001979-inv-0004",
+    "co-0001979-inv-0006",
+    "co-0001979-inv-0003",
+    "co-0001979-inv-0008",
+    "co-0001979-inv-0001"
+  ],
+  "billIds": [
+    "co-0001337-inv-0005",
+    "co-0001331-inv-0013",
+    "vendor-0001979-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001979-1",
+      "name": "Valley Point Business Supply, LLC",
+      "annualAmount": 820863,
+      "outstanding": 47228,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001979-1-bill",
+        "sellerId": "vendor-0001979-1",
+        "customerId": "co-0001979",
+        "customerName": "Red Springs Printing, LLC",
+        "issued": "2025-12-07",
+        "due": "2026-01-06",
+        "amount": 47228,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001979-1",
+      "ordered": "2025-12-02",
+      "deliveryId": "DN-0001979-1",
+      "delivered": "2025-12-17",
+      "invoiceId": "co-0001337-inv-0005"
+    },
+    {
+      "orderId": "PO-0001979-2",
+      "ordered": "2025-11-20",
+      "deliveryId": "DN-0001979-2",
+      "delivered": "2025-12-05",
+      "invoiceId": "co-0001331-inv-0013"
+    }
+  ]
+}

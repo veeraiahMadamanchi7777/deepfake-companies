@@ -1,0 +1,180 @@
+{
+  "companyId": "co-0000648",
+  "source": "gpt-v2/dataset/companies/001/co-0000648.json",
+  "design": 8,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 146683,
+      "owedByCustomers": 117713,
+      "stock": 25844,
+      "machines": 122518,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 22612,
+      "bankLoans": 131077,
+      "otherDebts": 0,
+      "ownersValue": 259069
+    },
+    "2024": {
+      "cash": 153346,
+      "owedByCustomers": 123059,
+      "stock": 27018,
+      "machines": 128083,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 23639,
+      "bankLoans": 137030,
+      "otherDebts": 0,
+      "ownersValue": 270837
+    },
+    "2025": {
+      "cash": 165258,
+      "owedByCustomers": 132619,
+      "stock": 29117,
+      "machines": 138033,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 25475,
+      "bankLoans": 147675,
+      "otherDebts": 0,
+      "ownersValue": 291877
+    }
+  },
+  "bank": {
+    "name": "Willowbend Test Bank",
+    "account": "TEST-0000648",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 159336,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 20381,
+        "balance": 179717
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -2626,
+        "balance": 177091
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -14761,
+        "balance": 162330
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 20380,
+        "balance": 182710
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -15508,
+        "balance": 167202
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 20380,
+        "balance": 187582
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -14760,
+        "balance": 172822
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 20380,
+        "balance": 193202
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -15508,
+        "balance": 177694
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -12436,
+        "balance": 165258
+      }
+    ],
+    "closing": 165258
+  },
+  "salesIds": [
+    "co-0000648-inv-0002",
+    "co-0000648-inv-0001",
+    "co-0000648-inv-0009",
+    "co-0000648-inv-0007",
+    "co-0000648-inv-0013"
+  ],
+  "billIds": [
+    "co-0000670-inv-0019",
+    "vendor-0000648-1-bill",
+    "vendor-0000648-2-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000648-1",
+      "name": "Highland Point Business Supply, LLC",
+      "annualAmount": 104403,
+      "outstanding": 7151,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000648-1-bill",
+        "sellerId": "vendor-0000648-1",
+        "customerId": "co-0000648",
+        "customerName": "Gonzalez & Bailey Printing, Inc.",
+        "issued": "2025-12-15",
+        "due": "2026-01-14",
+        "amount": 7151,
+        "description": "Operating supplies"
+      }
+    },
+    {
+      "companyId": "vendor-0000648-2",
+      "name": "Valley Bridge Equipment Care, LLC",
+      "annualAmount": 104402,
+      "outstanding": 7151,
+      "supplies": "Equipment servicing",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000648-2-bill",
+        "sellerId": "vendor-0000648-2",
+        "customerId": "co-0000648",
+        "customerName": "Gonzalez & Bailey Printing, Inc.",
+        "issued": "2025-12-03",
+        "due": "2026-01-02",
+        "amount": 7151,
+        "description": "Equipment servicing"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000648-1",
+      "ordered": "2025-12-01",
+      "deliveryId": "DN-0000648-1",
+      "delivered": "2025-12-12",
+      "invoiceId": "co-0000670-inv-0019"
+    },
+    {
+      "orderId": "PO-0000648-2",
+      "ordered": "2025-11-29",
+      "deliveryId": "DN-0000648-2",
+      "delivered": "2025-12-15",
+      "invoiceId": "vendor-0000648-1-bill"
+    }
+  ]
+}

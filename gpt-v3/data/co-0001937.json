@@ -1,0 +1,180 @@
+{
+  "companyId": "co-0001937",
+  "source": "gpt-v2/dataset/companies/003/co-0001937.json",
+  "design": 1,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 199421,
+      "owedByCustomers": 426475,
+      "stock": 48649,
+      "machines": 300713,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 83197,
+      "bankLoans": 161340,
+      "otherDebts": 0,
+      "ownersValue": 730721
+    },
+    "2024": {
+      "cash": 213499,
+      "owedByCustomers": 456582,
+      "stock": 52083,
+      "machines": 321942,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 89070,
+      "bankLoans": 172730,
+      "otherDebts": 0,
+      "ownersValue": 782306
+    },
+    "2025": {
+      "cash": 242718,
+      "owedByCustomers": 519069,
+      "stock": 59211,
+      "machines": 366002,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 101260,
+      "bankLoans": 196370,
+      "otherDebts": 0,
+      "ownersValue": 889370
+    }
+  },
+  "bank": {
+    "name": "Stonefield Test Bank",
+    "account": "TEST-0001937",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 250946,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 88392,
+        "balance": 339338
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -29849,
+        "balance": 309489
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -47395,
+        "balance": 262094
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 88392,
+        "balance": 350486
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -84562,
+        "balance": 265924
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 88392,
+        "balance": 354316
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -47395,
+        "balance": 306921
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 88391,
+        "balance": 395312
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -84562,
+        "balance": 310750
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -68032,
+        "balance": 242718
+      }
+    ],
+    "closing": 242718
+  },
+  "salesIds": [
+    "co-0001937-inv-0003",
+    "co-0001937-inv-0030",
+    "co-0001937-inv-0001",
+    "co-0001937-inv-0023",
+    "co-0001937-inv-0025"
+  ],
+  "billIds": [
+    "co-0000009-inv-0002",
+    "vendor-0001937-1-bill",
+    "vendor-0001937-2-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001937-1",
+      "name": "Highland Bridge Business Supply, LLC",
+      "annualAmount": 445743,
+      "outstanding": 37858,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001937-1-bill",
+        "sellerId": "vendor-0001937-1",
+        "customerId": "co-0001937",
+        "customerName": "Kansas City Linen Service, LLC",
+        "issued": "2025-12-22",
+        "due": "2026-01-21",
+        "amount": 37858,
+        "description": "Operating supplies"
+      }
+    },
+    {
+      "companyId": "vendor-0001937-2",
+      "name": "West Lane Equipment Care, LLC",
+      "annualAmount": 445743,
+      "outstanding": 37857,
+      "supplies": "Equipment servicing",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001937-2-bill",
+        "sellerId": "vendor-0001937-2",
+        "customerId": "co-0001937",
+        "customerName": "Kansas City Linen Service, LLC",
+        "issued": "2025-12-19",
+        "due": "2026-01-18",
+        "amount": 37857,
+        "description": "Equipment servicing"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001937-1",
+      "ordered": "2025-12-20",
+      "deliveryId": "DN-0001937-1",
+      "delivered": "2025-12-29",
+      "invoiceId": "co-0000009-inv-0002"
+    },
+    {
+      "orderId": "PO-0001937-2",
+      "ordered": "2025-12-11",
+      "deliveryId": "DN-0001937-2",
+      "delivered": "2025-12-22",
+      "invoiceId": "vendor-0001937-1-bill"
+    }
+  ]
+}

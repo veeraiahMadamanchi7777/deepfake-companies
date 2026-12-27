@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001040",
+  "source": "gpt-v2/dataset/companies/002/co-0001040.json",
+  "design": 8,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 294908,
+      "owedByCustomers": 378882,
+      "stock": 47790,
+      "machines": 184390,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 56237,
+      "bankLoans": 185565,
+      "otherDebts": 0,
+      "ownersValue": 664168
+    },
+    "2024": {
+      "cash": 309599,
+      "owedByCustomers": 397757,
+      "stock": 50171,
+      "machines": 193576,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 59039,
+      "bankLoans": 194809,
+      "otherDebts": 0,
+      "ownersValue": 697255
+    },
+    "2025": {
+      "cash": 274674,
+      "owedByCustomers": 352887,
+      "stock": 44511,
+      "machines": 171739,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 52379,
+      "bankLoans": 172833,
+      "otherDebts": 0,
+      "ownersValue": 618599
+    }
+  },
+  "bank": {
+    "name": "Willowbend Test Bank",
+    "account": "TEST-0001040",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 277804,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 85300,
+        "balance": 363104
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -34562,
+        "balance": 328542
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -35629,
+        "balance": 292913
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 85300,
+        "balance": 378213
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -83846,
+        "balance": 294367
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 85300,
+        "balance": 379667
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -35628,
+        "balance": 344039
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 85300,
+        "balance": 429339
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -83846,
+        "balance": 345493
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -70819,
+        "balance": 274674
+      }
+    ],
+    "closing": 274674
+  },
+  "salesIds": [
+    "co-0001040-inv-0006",
+    "co-0001040-inv-0003",
+    "co-0001040-inv-0011",
+    "co-0001040-inv-0008",
+    "co-0001040-inv-0001"
+  ],
+  "billIds": [
+    "co-0001055-inv-0004",
+    "co-0000389-inv-0004",
+    "vendor-0001040-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001040-1",
+      "name": "Haven Park Business Supply, LLC",
+      "annualAmount": 675821,
+      "outstanding": 35180,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001040-1-bill",
+        "sellerId": "vendor-0001040-1",
+        "customerId": "co-0001040",
+        "customerName": "Carter Family Linen Service, LLC",
+        "issued": "2025-12-18",
+        "due": "2026-01-17",
+        "amount": 35180,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001040-1",
+      "ordered": "2025-12-17",
+      "deliveryId": "DN-0001040-1",
+      "delivered": "2025-12-24",
+      "invoiceId": "co-0001055-inv-0004"
+    },
+    {
+      "orderId": "PO-0001040-2",
+      "ordered": "2025-12-10",
+      "deliveryId": "DN-0001040-2",
+      "delivered": "2025-12-22",
+      "invoiceId": "co-0000389-inv-0004"
+    }
+  ]
+}

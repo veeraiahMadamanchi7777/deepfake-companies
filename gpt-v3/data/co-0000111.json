@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000111",
+  "source": "gpt-v2/dataset/companies/000/co-0000111.json",
+  "design": 7,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 48484,
+      "owedByCustomers": 50038,
+      "stock": 2340,
+      "machines": 4455,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 5343,
+      "bankLoans": 9815,
+      "otherDebts": 0,
+      "ownersValue": 90159
+    },
+    "2024": {
+      "cash": 51694,
+      "owedByCustomers": 53351,
+      "stock": 2495,
+      "machines": 4750,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 5697,
+      "bankLoans": 10464,
+      "otherDebts": 0,
+      "ownersValue": 96129
+    },
+    "2025": {
+      "cash": 46035,
+      "owedByCustomers": 47511,
+      "stock": 2222,
+      "machines": 4230,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 5073,
+      "bankLoans": 9319,
+      "otherDebts": 0,
+      "ownersValue": 85606
+    }
+  },
+  "bank": {
+    "name": "Alderbrook Test Bank",
+    "account": "TEST-0000111",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 49515,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 9997,
+        "balance": 59512
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -617,
+        "balance": 58895
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -2253,
+        "balance": 56642
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 9996,
+        "balance": 66638
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -13454,
+        "balance": 53184
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 9996,
+        "balance": 63180
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -2252,
+        "balance": 60928
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 9996,
+        "balance": 70924
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -13454,
+        "balance": 57470
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -11435,
+        "balance": 46035
+      }
+    ],
+    "closing": 46035
+  },
+  "salesIds": [
+    "co-0000111-inv-0001",
+    "co-0000111-inv-0002",
+    "co-0000111-inv-0004",
+    "co-0000111-inv-0012",
+    "co-0000111-inv-0014"
+  ],
+  "billIds": [
+    "co-0001392-inv-0018",
+    "co-0001396-inv-0044",
+    "vendor-0000111-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000111-1",
+      "name": "West Park Business Supply, LLC",
+      "annualAmount": 37880,
+      "outstanding": 3529,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000111-1-bill",
+        "sellerId": "vendor-0000111-1",
+        "customerId": "co-0000111",
+        "customerName": "Johnson & Lee Cleaning Services, Inc.",
+        "issued": "2025-12-02",
+        "due": "2026-01-01",
+        "amount": 3529,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000111-1",
+      "ordered": "2025-11-26",
+      "deliveryId": "DN-0000111-1",
+      "delivered": "2025-12-09",
+      "invoiceId": "co-0001392-inv-0018"
+    },
+    {
+      "orderId": "PO-0000111-2",
+      "ordered": "2025-12-08",
+      "deliveryId": "DN-0000111-2",
+      "delivered": "2025-12-23",
+      "invoiceId": "co-0001396-inv-0044"
+    }
+  ]
+}

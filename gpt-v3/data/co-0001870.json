@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001870",
+  "source": "gpt-v2/dataset/companies/003/co-0001870.json",
+  "design": 6,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 323273,
+      "owedByCustomers": 189815,
+      "stock": 27927,
+      "machines": 183248,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 50791,
+      "bankLoans": 70421,
+      "otherDebts": 0,
+      "ownersValue": 603051
+    },
+    "2024": {
+      "cash": 331747,
+      "owedByCustomers": 194790,
+      "stock": 28659,
+      "machines": 188051,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 52122,
+      "bankLoans": 72267,
+      "otherDebts": 0,
+      "ownersValue": 618858
+    },
+    "2025": {
+      "cash": 351160,
+      "owedByCustomers": 206189,
+      "stock": 30336,
+      "machines": 199055,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 55172,
+      "bankLoans": 76496,
+      "otherDebts": 0,
+      "ownersValue": 655072
+    }
+  },
+  "bank": {
+    "name": "Foxhaven Test Bank",
+    "account": "TEST-0001870",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 363785,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 50930,
+        "balance": 414715
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -22750,
+        "balance": 391965
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -24283,
+        "balance": 367682
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 50930,
+        "balance": 418612
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -53246,
+        "balance": 365366
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 50929,
+        "balance": 416295
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -24282,
+        "balance": 392013
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 50929,
+        "balance": 442942
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -53246,
+        "balance": 389696
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -38536,
+        "balance": 351160
+      }
+    ],
+    "closing": 351160
+  },
+  "salesIds": [
+    "co-0001870-inv-0007",
+    "co-0001870-inv-0010",
+    "co-0001870-inv-0004",
+    "co-0001870-inv-0013",
+    "co-0001870-inv-0002"
+  ],
+  "billIds": [
+    "co-0001237-inv-0002",
+    "co-0000588-inv-0001",
+    "vendor-0001870-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001870-1",
+      "name": "Stone Bridge Business Supply, LLC",
+      "annualAmount": 443937,
+      "outstanding": 36488,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001870-1-bill",
+        "sellerId": "vendor-0001870-1",
+        "customerId": "co-0001870",
+        "customerName": "Red Bridge Linen Service, LLC",
+        "issued": "2025-12-05",
+        "due": "2026-01-04",
+        "amount": 36488,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001870-1",
+      "ordered": "2025-11-02",
+      "deliveryId": "DN-0001870-1",
+      "delivered": "2025-11-17",
+      "invoiceId": "co-0001237-inv-0002"
+    },
+    {
+      "orderId": "PO-0001870-2",
+      "ordered": "2025-12-10",
+      "deliveryId": "DN-0001870-2",
+      "delivered": "2025-12-17",
+      "invoiceId": "co-0000588-inv-0001"
+    }
+  ]
+}

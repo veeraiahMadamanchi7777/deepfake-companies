@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001349",
+  "source": "gpt-v2/dataset/companies/002/co-0001349.json",
+  "design": 5,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 217373,
+      "owedByCustomers": 442467,
+      "stock": 35342,
+      "machines": 93459,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 82122,
+      "bankLoans": 53779,
+      "otherDebts": 0,
+      "ownersValue": 652740
+    },
+    "2024": {
+      "cash": 229612,
+      "owedByCustomers": 467381,
+      "stock": 37331,
+      "machines": 98721,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 86745,
+      "bankLoans": 56807,
+      "otherDebts": 0,
+      "ownersValue": 689493
+    },
+    "2025": {
+      "cash": 247354,
+      "owedByCustomers": 503494,
+      "stock": 40216,
+      "machines": 106349,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 93448,
+      "bankLoans": 61196,
+      "otherDebts": 0,
+      "ownersValue": 742769
+    }
+  },
+  "bank": {
+    "name": "Stonefield Test Bank",
+    "account": "TEST-0001349",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 258395,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 78735,
+        "balance": 337130
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -42786,
+        "balance": 294344
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -47048,
+        "balance": 247296
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 78735,
+        "balance": 326031
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -64212,
+        "balance": 261819
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 78735,
+        "balance": 340554
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -47048,
+        "balance": 293506
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 78734,
+        "balance": 372240
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -64212,
+        "balance": 308028
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -60674,
+        "balance": 247354
+      }
+    ],
+    "closing": 247354
+  },
+  "salesIds": [
+    "co-0001349-inv-0001",
+    "co-0001349-inv-0002",
+    "co-0001349-inv-0019",
+    "co-0001349-inv-0007",
+    "co-0001349-inv-0003"
+  ],
+  "billIds": [
+    "co-0001375-inv-0002",
+    "co-0001375-inv-0001",
+    "vendor-0001349-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001349-1",
+      "name": "West Creek Business Supply, LLC",
+      "annualAmount": 919763,
+      "outstanding": 65517,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001349-1-bill",
+        "sellerId": "vendor-0001349-1",
+        "customerId": "co-0001349",
+        "customerName": "Barton Park Greenhouses, LLC",
+        "issued": "2025-12-23",
+        "due": "2026-01-22",
+        "amount": 65517,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001349-1",
+      "ordered": "2025-11-06",
+      "deliveryId": "DN-0001349-1",
+      "delivered": "2025-11-11",
+      "invoiceId": "co-0001375-inv-0002"
+    },
+    {
+      "orderId": "PO-0001349-2",
+      "ordered": "2025-09-18",
+      "deliveryId": "DN-0001349-2",
+      "delivered": "2025-10-04",
+      "invoiceId": "co-0001375-inv-0001"
+    }
+  ]
+}

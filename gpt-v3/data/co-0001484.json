@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001484",
+  "source": "gpt-v2/dataset/companies/002/co-0001484.json",
+  "design": 4,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 154438,
+      "owedByCustomers": 101562,
+      "stock": 6486,
+      "machines": 524234,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 27854,
+      "bankLoans": 225986,
+      "otherDebts": 0,
+      "ownersValue": 532880
+    },
+    "2024": {
+      "cash": 168321,
+      "owedByCustomers": 110692,
+      "stock": 7069,
+      "machines": 571361,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 30358,
+      "bankLoans": 246301,
+      "otherDebts": 0,
+      "ownersValue": 580784
+    },
+    "2025": {
+      "cash": 153652,
+      "owedByCustomers": 101045,
+      "stock": 6453,
+      "machines": 521567,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 27712,
+      "bankLoans": 224836,
+      "otherDebts": 0,
+      "ownersValue": 530169
+    }
+  },
+  "bank": {
+    "name": "Willowbend Test Bank",
+    "account": "TEST-0001484",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 153780,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 44086,
+        "balance": 197866
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -51667,
+        "balance": 146199
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -14020,
+        "balance": 132179
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 44085,
+        "balance": 176264
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -33417,
+        "balance": 142847
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 44085,
+        "balance": 186932
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -14020,
+        "balance": 172912
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 44085,
+        "balance": 216997
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -33417,
+        "balance": 183580
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -29928,
+        "balance": 153652
+      }
+    ],
+    "closing": 153652
+  },
+  "salesIds": [
+    "co-0001484-inv-0013",
+    "co-0001484-inv-0005",
+    "co-0001484-inv-0011",
+    "co-0001484-inv-0003",
+    "co-0001484-inv-0007"
+  ],
+  "billIds": [
+    "co-0001494-inv-0020",
+    "co-0001474-inv-0008",
+    "vendor-0001484-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001484-1",
+      "name": "Laurel Point Business Supply, LLC",
+      "annualAmount": 112895,
+      "outstanding": 6186,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001484-1-bill",
+        "sellerId": "vendor-0001484-1",
+        "customerId": "co-0001484",
+        "customerName": "Stewart Inn, LLC",
+        "issued": "2025-12-05",
+        "due": "2026-01-04",
+        "amount": 6186,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001484-1",
+      "ordered": "2025-12-09",
+      "deliveryId": "DN-0001484-1",
+      "delivered": "2025-12-17",
+      "invoiceId": "co-0001494-inv-0020"
+    },
+    {
+      "orderId": "PO-0001484-2",
+      "ordered": "2025-10-19",
+      "deliveryId": "DN-0001484-2",
+      "delivered": "2025-11-01",
+      "invoiceId": "co-0001474-inv-0008"
+    }
+  ]
+}

@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000556",
+  "source": "gpt-v2/dataset/companies/001/co-0000556.json",
+  "design": 4,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 839064,
+      "owedByCustomers": 496147,
+      "stock": 267241,
+      "machines": 152429,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 294811,
+      "bankLoans": 147364,
+      "otherDebts": 0,
+      "ownersValue": 1312706
+    },
+    "2024": {
+      "cash": 879150,
+      "owedByCustomers": 519851,
+      "stock": 280009,
+      "machines": 159711,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 308896,
+      "bankLoans": 154404,
+      "otherDebts": 0,
+      "ownersValue": 1375421
+    },
+    "2025": {
+      "cash": 1001386,
+      "owedByCustomers": 592130,
+      "stock": 318941,
+      "machines": 181917,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 351844,
+      "bankLoans": 175872,
+      "otherDebts": 0,
+      "ownersValue": 1566658
+    }
+  },
+  "bank": {
+    "name": "Willowbend Test Bank",
+    "account": "TEST-0000556",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 1011943,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 145341,
+        "balance": 1157284
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -32640,
+        "balance": 1124644
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -124374,
+        "balance": 1000270
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 145340,
+        "balance": 1145610
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -114754,
+        "balance": 1030856
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 145340,
+        "balance": 1176196
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -124373,
+        "balance": 1051823
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 145340,
+        "balance": 1197163
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -114754,
+        "balance": 1082409
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -81023,
+        "balance": 1001386
+      }
+    ],
+    "closing": 1001386
+  },
+  "salesIds": [
+    "co-0000556-inv-0001",
+    "co-0000556-inv-0014",
+    "co-0000556-inv-0010",
+    "co-0000556-inv-0019",
+    "co-0000556-inv-0012"
+  ],
+  "billIds": [
+    "co-0001835-inv-0008",
+    "co-0000566-inv-0021",
+    "vendor-0000556-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000556-1",
+      "name": "Valley Park Business Supply, LLC",
+      "annualAmount": 2169403,
+      "outstanding": 267461,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000556-1-bill",
+        "sellerId": "vendor-0000556-1",
+        "customerId": "co-0000556",
+        "customerName": "Chestnut Run Cabinetry, Inc.",
+        "issued": "2025-12-06",
+        "due": "2026-01-05",
+        "amount": 267461,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000556-1",
+      "ordered": "2025-12-12",
+      "deliveryId": "DN-0000556-1",
+      "delivered": "2025-12-24",
+      "invoiceId": "co-0001835-inv-0008"
+    },
+    {
+      "orderId": "PO-0000556-2",
+      "ordered": "2025-11-07",
+      "deliveryId": "DN-0000556-2",
+      "delivered": "2025-11-21",
+      "invoiceId": "co-0000566-inv-0021"
+    }
+  ]
+}

@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001597",
+  "source": "gpt-v2/dataset/companies/003/co-0001597.json",
+  "design": 5,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 366632,
+      "owedByCustomers": 267455,
+      "stock": 107735,
+      "machines": 86418,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 91644,
+      "bankLoans": 169170,
+      "otherDebts": 0,
+      "ownersValue": 567426
+    },
+    "2024": {
+      "cash": 392490,
+      "owedByCustomers": 286318,
+      "stock": 115334,
+      "machines": 92513,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 98108,
+      "bankLoans": 181101,
+      "otherDebts": 0,
+      "ownersValue": 607446
+    },
+    "2025": {
+      "cash": 428176,
+      "owedByCustomers": 312351,
+      "stock": 125820,
+      "machines": 100925,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 107028,
+      "bankLoans": 197567,
+      "otherDebts": 0,
+      "ownersValue": 662677
+    }
+  },
+  "bank": {
+    "name": "Stonefield Test Bank",
+    "account": "TEST-0001597",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 400850,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 55693,
+        "balance": 456543
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -9942,
+        "balance": 446601
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -45560,
+        "balance": 401041
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 55692,
+        "balance": 456733
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -33075,
+        "balance": 423658
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 55692,
+        "balance": 479350
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -45560,
+        "balance": 433790
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 55692,
+        "balance": 489482
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -33075,
+        "balance": 456407
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -28231,
+        "balance": 428176
+      }
+    ],
+    "closing": 428176
+  },
+  "salesIds": [
+    "co-0001597-inv-0009",
+    "co-0001597-inv-0011",
+    "co-0001597-inv-0007",
+    "co-0001597-inv-0013",
+    "co-0001597-inv-0003"
+  ],
+  "billIds": [
+    "co-0000953-inv-0001",
+    "co-0000315-inv-0042",
+    "vendor-0001597-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001597-1",
+      "name": "Pine Bridge Business Supply, LLC",
+      "annualAmount": 729437,
+      "outstanding": 73943,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001597-1-bill",
+        "sellerId": "vendor-0001597-1",
+        "customerId": "co-0001597",
+        "customerName": "Maple Lake Steel Fabrication, LLC",
+        "issued": "2025-12-02",
+        "due": "2026-01-01",
+        "amount": 73943,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001597-1",
+      "ordered": "2025-11-21",
+      "deliveryId": "DN-0001597-1",
+      "delivered": "2025-12-05",
+      "invoiceId": "co-0000953-inv-0001"
+    },
+    {
+      "orderId": "PO-0001597-2",
+      "ordered": "2025-11-28",
+      "deliveryId": "DN-0001597-2",
+      "delivered": "2025-12-08",
+      "invoiceId": "co-0000315-inv-0042"
+    }
+  ]
+}

@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001059",
+  "source": "gpt-v2/dataset/companies/002/co-0001059.json",
+  "design": 3,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 362800,
+      "owedByCustomers": 702522,
+      "stock": 264467,
+      "machines": 331630,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 255219,
+      "bankLoans": 425943,
+      "otherDebts": 0,
+      "ownersValue": 980257
+    },
+    "2024": {
+      "cash": 377121,
+      "owedByCustomers": 730253,
+      "stock": 274906,
+      "machines": 344721,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 265293,
+      "bankLoans": 442756,
+      "otherDebts": 0,
+      "ownersValue": 1018952
+    },
+    "2025": {
+      "cash": 427272,
+      "owedByCustomers": 827364,
+      "stock": 311464,
+      "machines": 390563,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 300573,
+      "bankLoans": 501635,
+      "otherDebts": 0,
+      "ownersValue": 1154455
+    }
+  },
+  "bank": {
+    "name": "Alderbrook Test Bank",
+    "account": "TEST-0001059",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 395686,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 155134,
+        "balance": 550820
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -24361,
+        "balance": 526459
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -131579,
+        "balance": 394880
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 155134,
+        "balance": 550014
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -96067,
+        "balance": 453947
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 155133,
+        "balance": 609080
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -131579,
+        "balance": 477501
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 155133,
+        "balance": 632634
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -96067,
+        "balance": 536567
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -109295,
+        "balance": 427272
+      }
+    ],
+    "closing": 427272
+  },
+  "salesIds": [
+    "co-0001059-inv-0004",
+    "co-0001059-inv-0002",
+    "co-0001059-inv-0003",
+    "co-0001059-inv-0001",
+    "co-0001059-inv-0007"
+  ],
+  "billIds": [
+    "co-0001708-inv-0002",
+    "co-0001708-inv-0001",
+    "vendor-0001059-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001059-1",
+      "name": "Haven Lane Business Supply, LLC",
+      "annualAmount": 2641551,
+      "outstanding": 238825,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001059-1-bill",
+        "sellerId": "vendor-0001059-1",
+        "customerId": "co-0001059",
+        "customerName": "Walnut Mills Fleet Repair, Inc.",
+        "issued": "2025-12-23",
+        "due": "2026-01-22",
+        "amount": 238825,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001059-1",
+      "ordered": "2025-12-12",
+      "deliveryId": "DN-0001059-1",
+      "delivered": "2025-12-25",
+      "invoiceId": "co-0001708-inv-0002"
+    },
+    {
+      "orderId": "PO-0001059-2",
+      "ordered": "2025-10-30",
+      "deliveryId": "DN-0001059-2",
+      "delivered": "2025-11-11",
+      "invoiceId": "co-0001708-inv-0001"
+    }
+  ]
+}

@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001474",
+  "source": "gpt-v2/dataset/companies/002/co-0001474.json",
+  "design": 2,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 976671,
+      "owedByCustomers": 530456,
+      "stock": 43226,
+      "machines": 211448,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 110575,
+      "bankLoans": 163699,
+      "otherDebts": 0,
+      "ownersValue": 1487527
+    },
+    "2024": {
+      "cash": 1012526,
+      "owedByCustomers": 549929,
+      "stock": 44813,
+      "machines": 219211,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 114635,
+      "bankLoans": 169709,
+      "otherDebts": 0,
+      "ownersValue": 1542135
+    },
+    "2025": {
+      "cash": 1003590,
+      "owedByCustomers": 545076,
+      "stock": 44417,
+      "machines": 217276,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 113623,
+      "bankLoans": 168211,
+      "otherDebts": 0,
+      "ownersValue": 1528525
+    }
+  },
+  "bank": {
+    "name": "Foxhaven Test Bank",
+    "account": "TEST-0001474",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 935224,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 123778,
+        "balance": 1059002
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -30080,
+        "balance": 1028922
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -75057,
+        "balance": 953865
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 123778,
+        "balance": 1077643
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -80650,
+        "balance": 996993
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 123777,
+        "balance": 1120770
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -75057,
+        "balance": 1045713
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 123777,
+        "balance": 1169490
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -80650,
+        "balance": 1088840
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -85250,
+        "balance": 1003590
+      }
+    ],
+    "closing": 1003590
+  },
+  "salesIds": [
+    "co-0001474-inv-0003",
+    "co-0001474-inv-0011",
+    "co-0001474-inv-0001",
+    "co-0001474-inv-0010",
+    "co-0001474-inv-0008"
+  ],
+  "billIds": [
+    "co-0000833-inv-0005",
+    "co-0000833-inv-0004",
+    "vendor-0001474-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001474-1",
+      "name": "Haven Creek Business Supply, LLC",
+      "annualAmount": 1081716,
+      "outstanding": 65199,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001474-1-bill",
+        "sellerId": "vendor-0001474-1",
+        "customerId": "co-0001474",
+        "customerName": "Highland Run Baking Co., LLC",
+        "issued": "2025-12-23",
+        "due": "2026-01-22",
+        "amount": 65199,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001474-1",
+      "ordered": "2025-12-16",
+      "deliveryId": "DN-0001474-1",
+      "delivered": "2025-12-20",
+      "invoiceId": "co-0000833-inv-0005"
+    },
+    {
+      "orderId": "PO-0001474-2",
+      "ordered": "2025-11-15",
+      "deliveryId": "DN-0001474-2",
+      "delivered": "2025-11-22",
+      "invoiceId": "co-0000833-inv-0004"
+    }
+  ]
+}

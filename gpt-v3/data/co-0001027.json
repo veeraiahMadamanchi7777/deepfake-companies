@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001027",
+  "source": "gpt-v2/dataset/companies/002/co-0001027.json",
+  "design": 3,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 232322,
+      "owedByCustomers": 156881,
+      "stock": 9512,
+      "machines": 88788,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 40577,
+      "bankLoans": 61533,
+      "otherDebts": 0,
+      "ownersValue": 385393
+    },
+    "2024": {
+      "cash": 254258,
+      "owedByCustomers": 171694,
+      "stock": 10411,
+      "machines": 97172,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 44408,
+      "bankLoans": 67343,
+      "otherDebts": 0,
+      "ownersValue": 421784
+    },
+    "2025": {
+      "cash": 287408,
+      "owedByCustomers": 194079,
+      "stock": 11768,
+      "machines": 109841,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 50198,
+      "bankLoans": 76123,
+      "otherDebts": 0,
+      "ownersValue": 476775
+    }
+  },
+  "bank": {
+    "name": "Alderbrook Test Bank",
+    "account": "TEST-0001027",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 298663,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 33098,
+        "balance": 331761
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -5083,
+        "balance": 326678
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -19886,
+        "balance": 306792
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 33098,
+        "balance": 339890
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -34467,
+        "balance": 305423
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 33097,
+        "balance": 338520
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -19885,
+        "balance": 318635
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 33097,
+        "balance": 351732
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -34467,
+        "balance": 317265
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -29857,
+        "balance": 287408
+      }
+    ],
+    "closing": 287408
+  },
+  "salesIds": [
+    "co-0001027-inv-0005",
+    "co-0001027-inv-0001",
+    "co-0001027-inv-0011",
+    "co-0001027-inv-0003",
+    "co-0001027-inv-0009"
+  ],
+  "billIds": [
+    "co-0001686-inv-0008",
+    "co-0001686-inv-0007",
+    "vendor-0001027-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001027-1",
+      "name": "Valley Park Business Supply, LLC",
+      "annualAmount": 331899,
+      "outstanding": 30917,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001027-1-bill",
+        "sellerId": "vendor-0001027-1",
+        "customerId": "co-0001027",
+        "customerName": "Harbor Run Landscaping, LLC",
+        "issued": "2025-12-09",
+        "due": "2026-01-08",
+        "amount": 30917,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001027-1",
+      "ordered": "2025-11-30",
+      "deliveryId": "DN-0001027-1",
+      "delivered": "2025-12-09",
+      "invoiceId": "co-0001686-inv-0008"
+    },
+    {
+      "orderId": "PO-0001027-2",
+      "ordered": "2025-11-01",
+      "deliveryId": "DN-0001027-2",
+      "delivered": "2025-11-14",
+      "invoiceId": "co-0001686-inv-0007"
+    }
+  ]
+}

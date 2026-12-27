@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001017",
+  "source": "gpt-v2/dataset/companies/002/co-0001017.json",
+  "design": 1,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 77436,
+      "owedByCustomers": 238160,
+      "stock": 0,
+      "machines": 440240,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 71224,
+      "bankLoans": 73545,
+      "otherDebts": 0,
+      "ownersValue": 611067
+    },
+    "2024": {
+      "cash": 80003,
+      "owedByCustomers": 246054,
+      "stock": 0,
+      "machines": 454833,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 73585,
+      "bankLoans": 75983,
+      "otherDebts": 0,
+      "ownersValue": 631322
+    },
+    "2025": {
+      "cash": 82891,
+      "owedByCustomers": 254938,
+      "stock": 0,
+      "machines": 471254,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 76242,
+      "bankLoans": 78726,
+      "otherDebts": 0,
+      "ownersValue": 654115
+    }
+  },
+  "bank": {
+    "name": "Stonefield Test Bank",
+    "account": "TEST-0001017",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 80685,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 43774,
+        "balance": 124459
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -6202,
+        "balance": 118257
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -40022,
+        "balance": 78235
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 43774,
+        "balance": 122009
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -32325,
+        "balance": 89684
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 43774,
+        "balance": 133458
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -40021,
+        "balance": 93437
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 43773,
+        "balance": 137210
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -32325,
+        "balance": 104885
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -21994,
+        "balance": 82891
+      }
+    ],
+    "closing": 82891
+  },
+  "salesIds": [
+    "co-0001017-inv-0003",
+    "co-0001017-inv-0001",
+    "co-0001017-inv-0002",
+    "co-0001017-inv-0004",
+    "co-0001017-inv-0012"
+  ],
+  "billIds": [
+    "co-0001659-inv-0034",
+    "co-0001640-inv-0006",
+    "vendor-0001017-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001017-1",
+      "name": "Laurel Lane Business Supply, LLC",
+      "annualAmount": 723619,
+      "outstanding": 51545,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001017-1-bill",
+        "sellerId": "vendor-0001017-1",
+        "customerId": "co-0001017",
+        "customerName": "Lake Meadow Transport, LLC",
+        "issued": "2025-12-16",
+        "due": "2026-01-15",
+        "amount": 51545,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001017-1",
+      "ordered": "2025-09-09",
+      "deliveryId": "DN-0001017-1",
+      "delivered": "2025-09-19",
+      "invoiceId": "co-0001659-inv-0034"
+    },
+    {
+      "orderId": "PO-0001017-2",
+      "ordered": "2025-12-07",
+      "deliveryId": "DN-0001017-2",
+      "delivered": "2025-12-16",
+      "invoiceId": "co-0001640-inv-0006"
+    }
+  ]
+}

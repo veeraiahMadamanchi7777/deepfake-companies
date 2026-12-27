@@ -1,0 +1,180 @@
+{
+  "companyId": "co-0000292",
+  "source": "gpt-v2/dataset/companies/000/co-0000292.json",
+  "design": 4,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 167302,
+      "owedByCustomers": 337440,
+      "stock": 146815,
+      "machines": 138017,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 126727,
+      "bankLoans": 83726,
+      "otherDebts": 0,
+      "ownersValue": 579121
+    },
+    "2024": {
+      "cash": 184856,
+      "owedByCustomers": 372845,
+      "stock": 162219,
+      "machines": 152498,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 140023,
+      "bankLoans": 92511,
+      "otherDebts": 0,
+      "ownersValue": 639884
+    },
+    "2025": {
+      "cash": 214521,
+      "owedByCustomers": 432678,
+      "stock": 188252,
+      "machines": 176971,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 162494,
+      "bankLoans": 107357,
+      "otherDebts": 0,
+      "ownersValue": 742571
+    }
+  },
+  "bank": {
+    "name": "Willowbend Test Bank",
+    "account": "TEST-0000292",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 200429,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 92079,
+        "balance": 292508
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -19431,
+        "balance": 273077
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -73410,
+        "balance": 199667
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 92079,
+        "balance": 291746
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -66471,
+        "balance": 225275
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 92078,
+        "balance": 317353
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -73410,
+        "balance": 243943
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 92078,
+        "balance": 336021
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -66471,
+        "balance": 269550
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -55029,
+        "balance": 214521
+      }
+    ],
+    "closing": 214521
+  },
+  "salesIds": [
+    "co-0000292-inv-0003",
+    "co-0000292-inv-0016",
+    "co-0000292-inv-0011",
+    "co-0000292-inv-0018",
+    "co-0000292-inv-0020"
+  ],
+  "billIds": [
+    "co-0000929-inv-0002",
+    "vendor-0000292-1-bill",
+    "vendor-0000292-2-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000292-1",
+      "name": "West Creek Business Supply, LLC",
+      "annualAmount": 581167,
+      "outstanding": 44583,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000292-1-bill",
+        "sellerId": "vendor-0000292-1",
+        "customerId": "co-0000292",
+        "customerName": "Hickory Terrace Cabinetry, LLC",
+        "issued": "2025-12-19",
+        "due": "2026-01-18",
+        "amount": 44583,
+        "description": "Operating supplies"
+      }
+    },
+    {
+      "companyId": "vendor-0000292-2",
+      "name": "Valley Lane Equipment Care, LLC",
+      "annualAmount": 581166,
+      "outstanding": 44582,
+      "supplies": "Equipment servicing",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000292-2-bill",
+        "sellerId": "vendor-0000292-2",
+        "customerId": "co-0000292",
+        "customerName": "Hickory Terrace Cabinetry, LLC",
+        "issued": "2025-12-14",
+        "due": "2026-01-13",
+        "amount": 44582,
+        "description": "Equipment servicing"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000292-1",
+      "ordered": "2025-11-17",
+      "deliveryId": "DN-0000292-1",
+      "delivered": "2025-12-03",
+      "invoiceId": "co-0000929-inv-0002"
+    },
+    {
+      "orderId": "PO-0000292-2",
+      "ordered": "2025-12-03",
+      "deliveryId": "DN-0000292-2",
+      "delivered": "2025-12-19",
+      "invoiceId": "vendor-0000292-1-bill"
+    }
+  ]
+}

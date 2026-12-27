@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001451",
+  "source": "gpt-v2/dataset/companies/002/co-0001451.json",
+  "design": 3,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 131454,
+      "owedByCustomers": 150830,
+      "stock": 0,
+      "machines": 1934,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 6864,
+      "bankLoans": 53760,
+      "otherDebts": 0,
+      "ownersValue": 223594
+    },
+    "2024": {
+      "cash": 130843,
+      "owedByCustomers": 150128,
+      "stock": 0,
+      "machines": 1925,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 6832,
+      "bankLoans": 53510,
+      "otherDebts": 0,
+      "ownersValue": 222554
+    },
+    "2025": {
+      "cash": 147433,
+      "owedByCustomers": 169164,
+      "stock": 0,
+      "machines": 2169,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 7698,
+      "bankLoans": 60295,
+      "otherDebts": 0,
+      "ownersValue": 250773
+    }
+  },
+  "bank": {
+    "name": "Alderbrook Test Bank",
+    "account": "TEST-0001451",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 160315,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 18354,
+        "balance": 178669
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -2160,
+        "balance": 176509
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -3803,
+        "balance": 172706
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 18354,
+        "balance": 191060
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -26742,
+        "balance": 164318
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 18354,
+        "balance": 182672
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -3802,
+        "balance": 178870
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 18354,
+        "balance": 197224
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -26742,
+        "balance": 170482
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -23049,
+        "balance": 147433
+      }
+    ],
+    "closing": 147433
+  },
+  "salesIds": [
+    "co-0001451-inv-0002",
+    "co-0001451-inv-0007",
+    "co-0001451-inv-0015",
+    "co-0001451-inv-0005",
+    "co-0001451-inv-0019"
+  ],
+  "billIds": [
+    "co-0000818-inv-0028",
+    "co-0000177-inv-0047",
+    "vendor-0001451-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001451-1",
+      "name": "Pine Point Business Supply, LLC",
+      "annualAmount": 58369,
+      "outstanding": 4797,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001451-1-bill",
+        "sellerId": "vendor-0001451-1",
+        "customerId": "co-0001451",
+        "customerName": "Boston Protective Services, LLC",
+        "issued": "2025-12-13",
+        "due": "2026-01-12",
+        "amount": 4797,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001451-1",
+      "ordered": "2025-12-27",
+      "deliveryId": "DN-0001451-1",
+      "delivered": "2025-12-31",
+      "invoiceId": "co-0000818-inv-0028"
+    },
+    {
+      "orderId": "PO-0001451-2",
+      "ordered": "2025-11-28",
+      "deliveryId": "DN-0001451-2",
+      "delivered": "2025-12-07",
+      "invoiceId": "co-0000177-inv-0047"
+    }
+  ]
+}

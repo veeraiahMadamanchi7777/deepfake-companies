@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000418",
+  "source": "gpt-v2/dataset/companies/000/co-0000418.json",
+  "design": 2,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 122119,
+      "owedByCustomers": 17126,
+      "stock": 0,
+      "machines": 32471,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 16545,
+      "bankLoans": 10215,
+      "otherDebts": 0,
+      "ownersValue": 144956
+    },
+    "2024": {
+      "cash": 124812,
+      "owedByCustomers": 17503,
+      "stock": 0,
+      "machines": 33187,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 16910,
+      "bankLoans": 10440,
+      "otherDebts": 0,
+      "ownersValue": 148152
+    },
+    "2025": {
+      "cash": 146460,
+      "owedByCustomers": 20539,
+      "stock": 0,
+      "machines": 38943,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 19843,
+      "bankLoans": 12251,
+      "otherDebts": 0,
+      "ownersValue": 173848
+    }
+  },
+  "bank": {
+    "name": "Foxhaven Test Bank",
+    "account": "TEST-0000418",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 158093,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 39046,
+        "balance": 197139
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -5053,
+        "balance": 192086
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -7781,
+        "balance": 184305
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 39046,
+        "balance": 223351
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -48996,
+        "balance": 174355
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 39046,
+        "balance": 213401
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -7780,
+        "balance": 205621
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 39045,
+        "balance": 244666
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -48996,
+        "balance": 195670
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -49210,
+        "balance": 146460
+      }
+    ],
+    "closing": 146460
+  },
+  "salesIds": [
+    "co-0000418-inv-0006",
+    "co-0000418-inv-0009",
+    "co-0000418-inv-0004",
+    "co-0000418-inv-0002",
+    "co-0000418-inv-0008"
+  ],
+  "billIds": [
+    "co-0000426-inv-0006",
+    "co-0000433-inv-0023",
+    "vendor-0000418-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000418-1",
+      "name": "West Bridge Business Supply, LLC",
+      "annualAmount": 112859,
+      "outstanding": 11750,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000418-1-bill",
+        "sellerId": "vendor-0000418-1",
+        "customerId": "co-0000418",
+        "customerName": "Walnut Bend Physical Therapy, Inc.",
+        "issued": "2025-12-04",
+        "due": "2026-01-03",
+        "amount": 11750,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000418-1",
+      "ordered": "2025-11-09",
+      "deliveryId": "DN-0000418-1",
+      "delivered": "2025-11-22",
+      "invoiceId": "co-0000426-inv-0006"
+    },
+    {
+      "orderId": "PO-0000418-2",
+      "ordered": "2025-11-24",
+      "deliveryId": "DN-0000418-2",
+      "delivered": "2025-12-02",
+      "invoiceId": "co-0000433-inv-0023"
+    }
+  ]
+}

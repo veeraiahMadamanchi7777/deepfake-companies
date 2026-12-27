@@ -1,0 +1,180 @@
+{
+  "companyId": "co-0000127",
+  "source": "gpt-v2/dataset/companies/000/co-0000127.json",
+  "design": 7,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 348581,
+      "owedByCustomers": 360626,
+      "stock": 114712,
+      "machines": 406097,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 187401,
+      "bankLoans": 63745,
+      "otherDebts": 0,
+      "ownersValue": 978870
+    },
+    "2024": {
+      "cash": 375517,
+      "owedByCustomers": 388493,
+      "stock": 123576,
+      "machines": 437477,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 201882,
+      "bankLoans": 68671,
+      "otherDebts": 0,
+      "ownersValue": 1054510
+    },
+    "2025": {
+      "cash": 323940,
+      "owedByCustomers": 335134,
+      "stock": 106603,
+      "machines": 377390,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 174154,
+      "bankLoans": 59239,
+      "otherDebts": 0,
+      "ownersValue": 909674
+    }
+  },
+  "bank": {
+    "name": "Alderbrook Test Bank",
+    "account": "TEST-0000127",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 321411,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 82982,
+        "balance": 404393
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -11617,
+        "balance": 392776
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -62356,
+        "balance": 330420
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 82981,
+        "balance": 413401
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -70179,
+        "balance": 343222
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 82981,
+        "balance": 426203
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -62356,
+        "balance": 363847
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 82981,
+        "balance": 446828
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -70179,
+        "balance": 376649
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -52709,
+        "balance": 323940
+      }
+    ],
+    "closing": 323940
+  },
+  "salesIds": [
+    "co-0000127-inv-0025",
+    "co-0000127-inv-0021",
+    "co-0000127-inv-0009",
+    "co-0000127-inv-0007",
+    "co-0000127-inv-0015"
+  ],
+  "billIds": [
+    "co-0001390-inv-0009",
+    "vendor-0000127-1-bill",
+    "vendor-0000127-2-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000127-1",
+      "name": "Highland Park Business Supply, LLC",
+      "annualAmount": 485351,
+      "outstanding": 45211,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000127-1-bill",
+        "sellerId": "vendor-0000127-1",
+        "customerId": "co-0000127",
+        "customerName": "Maple River Heating & Air, Inc.",
+        "issued": "2025-12-13",
+        "due": "2026-01-12",
+        "amount": 45211,
+        "description": "Operating supplies"
+      }
+    },
+    {
+      "companyId": "vendor-0000127-2",
+      "name": "Laurel Park Equipment Care, LLC",
+      "annualAmount": 485350,
+      "outstanding": 45210,
+      "supplies": "Equipment servicing",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000127-2-bill",
+        "sellerId": "vendor-0000127-2",
+        "customerId": "co-0000127",
+        "customerName": "Maple River Heating & Air, Inc.",
+        "issued": "2025-12-23",
+        "due": "2026-01-22",
+        "amount": 45210,
+        "description": "Equipment servicing"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000127-1",
+      "ordered": "2025-11-26",
+      "deliveryId": "DN-0000127-1",
+      "delivered": "2025-12-07",
+      "invoiceId": "co-0001390-inv-0009"
+    },
+    {
+      "orderId": "PO-0000127-2",
+      "ordered": "2025-12-07",
+      "deliveryId": "DN-0000127-2",
+      "delivered": "2025-12-13",
+      "invoiceId": "vendor-0000127-1-bill"
+    }
+  ]
+}

@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000783",
+  "source": "gpt-v2/dataset/companies/001/co-0000783.json",
+  "design": 7,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 974690,
+      "owedByCustomers": 626286,
+      "stock": 47980,
+      "machines": 418577,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 356104,
+      "bankLoans": 168665,
+      "otherDebts": 0,
+      "ownersValue": 1542764
+    },
+    "2024": {
+      "cash": 999790,
+      "owedByCustomers": 642414,
+      "stock": 49216,
+      "machines": 429356,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 365274,
+      "bankLoans": 173008,
+      "otherDebts": 0,
+      "ownersValue": 1582494
+    },
+    "2025": {
+      "cash": 1032700,
+      "owedByCustomers": 663560,
+      "stock": 50836,
+      "machines": 443489,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 377298,
+      "bankLoans": 178703,
+      "otherDebts": 0,
+      "ownersValue": 1634584
+    }
+  },
+  "bank": {
+    "name": "Alderbrook Test Bank",
+    "account": "TEST-0000783",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 997532,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 136117,
+        "balance": 1133649
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -15275,
+        "balance": 1118374
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -193282,
+        "balance": 925092
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 136116,
+        "balance": 1061208
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -37179,
+        "balance": 1024029
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 136116,
+        "balance": 1160145
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -193282,
+        "balance": 966863
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 136116,
+        "balance": 1102979
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -37179,
+        "balance": 1065800
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -33100,
+        "balance": 1032700
+      }
+    ],
+    "closing": 1032700
+  },
+  "salesIds": [
+    "co-0000783-inv-0013",
+    "co-0000783-inv-0015",
+    "co-0000783-inv-0008",
+    "co-0000783-inv-0001",
+    "co-0000783-inv-0004"
+  ],
+  "billIds": [
+    "co-0001411-inv-0004",
+    "co-0001411-inv-0003",
+    "vendor-0000783-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000783-1",
+      "name": "West Bridge Business Supply, LLC",
+      "annualAmount": 3850524,
+      "outstanding": 295383,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000783-1-bill",
+        "sellerId": "vendor-0000783-1",
+        "customerId": "co-0000783",
+        "customerName": "Cedar Dale Produce Supply, Inc.",
+        "issued": "2025-12-08",
+        "due": "2026-01-07",
+        "amount": 295383,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000783-1",
+      "ordered": "2025-11-04",
+      "deliveryId": "DN-0000783-1",
+      "delivered": "2025-11-12",
+      "invoiceId": "co-0001411-inv-0004"
+    },
+    {
+      "orderId": "PO-0000783-2",
+      "ordered": "2025-08-02",
+      "deliveryId": "DN-0000783-2",
+      "delivered": "2025-08-10",
+      "invoiceId": "co-0001411-inv-0003"
+    }
+  ]
+}

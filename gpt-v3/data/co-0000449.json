@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000449",
+  "source": "gpt-v2/dataset/companies/000/co-0000449.json",
+  "design": 1,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 46017,
+      "owedByCustomers": 142345,
+      "stock": 15697,
+      "machines": 93356,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 32375,
+      "bankLoans": 60417,
+      "otherDebts": 0,
+      "ownersValue": 204623
+    },
+    "2024": {
+      "cash": 50255,
+      "owedByCustomers": 155453,
+      "stock": 17142,
+      "machines": 101953,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 35356,
+      "bankLoans": 65981,
+      "otherDebts": 0,
+      "ownersValue": 223466
+    },
+    "2025": {
+      "cash": 54811,
+      "owedByCustomers": 169546,
+      "stock": 18696,
+      "machines": 111195,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 38561,
+      "bankLoans": 71962,
+      "otherDebts": 0,
+      "ownersValue": 243725
+    }
+  },
+  "bank": {
+    "name": "Stonefield Test Bank",
+    "account": "TEST-0000449",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 52020,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 32929,
+        "balance": 84949
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -14788,
+        "balance": 70161
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -14966,
+        "balance": 55195
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 32929,
+        "balance": 88124
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -28267,
+        "balance": 59857
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 32928,
+        "balance": 92785
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -14965,
+        "balance": 77820
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 32928,
+        "balance": 110748
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -28267,
+        "balance": 82481
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -27670,
+        "balance": 54811
+      }
+    ],
+    "closing": 54811
+  },
+  "salesIds": [
+    "co-0000449-inv-0007",
+    "co-0000449-inv-0001",
+    "co-0000449-inv-0004",
+    "co-0000449-inv-0006",
+    "co-0000449-inv-0003"
+  ],
+  "billIds": [
+    "co-0000456-inv-0006",
+    "co-0000456-inv-0005",
+    "vendor-0000449-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000449-1",
+      "name": "Laurel Point Business Supply, LLC",
+      "annualAmount": 265494,
+      "outstanding": 30550,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000449-1-bill",
+        "sellerId": "vendor-0000449-1",
+        "customerId": "co-0000449",
+        "customerName": "Wind Grove Linen Service, LLC",
+        "issued": "2025-12-14",
+        "due": "2026-01-13",
+        "amount": 30550,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000449-1",
+      "ordered": "2025-12-13",
+      "deliveryId": "DN-0000449-1",
+      "delivered": "2025-12-29",
+      "invoiceId": "co-0000456-inv-0006"
+    },
+    {
+      "orderId": "PO-0000449-2",
+      "ordered": "2025-10-30",
+      "deliveryId": "DN-0000449-2",
+      "delivered": "2025-11-12",
+      "invoiceId": "co-0000456-inv-0005"
+    }
+  ]
+}

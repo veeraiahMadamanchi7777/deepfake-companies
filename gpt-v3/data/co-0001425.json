@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001425",
+  "source": "gpt-v2/dataset/companies/002/co-0001425.json",
+  "design": 1,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 214487,
+      "owedByCustomers": 516012,
+      "stock": 46257,
+      "machines": 390284,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 77576,
+      "bankLoans": 227679,
+      "otherDebts": 0,
+      "ownersValue": 861785
+    },
+    "2024": {
+      "cash": 221834,
+      "owedByCustomers": 533687,
+      "stock": 47842,
+      "machines": 403652,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 80233,
+      "bankLoans": 235477,
+      "otherDebts": 0,
+      "ownersValue": 891305
+    },
+    "2025": {
+      "cash": 210285,
+      "owedByCustomers": 505902,
+      "stock": 45351,
+      "machines": 382637,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 76056,
+      "bankLoans": 223218,
+      "otherDebts": 0,
+      "ownersValue": 844901
+    }
+  },
+  "bank": {
+    "name": "Stonefield Test Bank",
+    "account": "TEST-0001425",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 203007,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 89913,
+        "balance": 292920
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -34492,
+        "balance": 258428
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -36301,
+        "balance": 222127
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 89913,
+        "balance": 312040
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -83117,
+        "balance": 228923
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 89912,
+        "balance": 318835
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -36301,
+        "balance": 282534
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 89912,
+        "balance": 372446
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -83117,
+        "balance": 289329
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -79044,
+        "balance": 210285
+      }
+    ],
+    "closing": 210285
+  },
+  "salesIds": [
+    "co-0001425-inv-0018",
+    "co-0001425-inv-0002",
+    "co-0001425-inv-0020",
+    "co-0001425-inv-0028",
+    "co-0001425-inv-0012"
+  ],
+  "billIds": [
+    "co-0001435-inv-0016",
+    "co-0000147-inv-0011",
+    "vendor-0001425-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001425-1",
+      "name": "Highland Park Business Supply, LLC",
+      "annualAmount": 609638,
+      "outstanding": 55118,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001425-1-bill",
+        "sellerId": "vendor-0001425-1",
+        "customerId": "co-0001425",
+        "customerName": "South Creek Linen Service, LLC",
+        "issued": "2025-12-17",
+        "due": "2026-01-16",
+        "amount": 55118,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001425-1",
+      "ordered": "2025-12-02",
+      "deliveryId": "DN-0001425-1",
+      "delivered": "2025-12-14",
+      "invoiceId": "co-0001435-inv-0016"
+    },
+    {
+      "orderId": "PO-0001425-2",
+      "ordered": "2025-11-18",
+      "deliveryId": "DN-0001425-2",
+      "delivered": "2025-12-01",
+      "invoiceId": "co-0000147-inv-0011"
+    }
+  ]
+}

@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000293",
+  "source": "gpt-v2/dataset/companies/000/co-0000293.json",
+  "design": 5,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 557651,
+      "owedByCustomers": 240063,
+      "stock": 0,
+      "machines": 316437,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 73532,
+      "bankLoans": 212043,
+      "otherDebts": 0,
+      "ownersValue": 828576
+    },
+    "2024": {
+      "cash": 567855,
+      "owedByCustomers": 244456,
+      "stock": 0,
+      "machines": 322227,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 74878,
+      "bankLoans": 215922,
+      "otherDebts": 0,
+      "ownersValue": 843738
+    },
+    "2025": {
+      "cash": 622671,
+      "owedByCustomers": 268054,
+      "stock": 0,
+      "machines": 353332,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 82106,
+      "bankLoans": 236766,
+      "otherDebts": 0,
+      "ownersValue": 925185
+    }
+  },
+  "bank": {
+    "name": "Stonefield Test Bank",
+    "account": "TEST-0000293",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 675452,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 48011,
+        "balance": 723463
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -11312,
+        "balance": 712151
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -32346,
+        "balance": 679805
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 48011,
+        "balance": 727816
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -54812,
+        "balance": 673004
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 48010,
+        "balance": 721014
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -32345,
+        "balance": 688669
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 48010,
+        "balance": 736679
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -54812,
+        "balance": 681867
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -59196,
+        "balance": 622671
+      }
+    ],
+    "closing": 622671
+  },
+  "salesIds": [
+    "co-0000293-inv-0013",
+    "co-0000293-inv-0015",
+    "co-0000293-inv-0006",
+    "co-0000293-inv-0017",
+    "co-0000293-inv-0002"
+  ],
+  "billIds": [
+    "co-0000294-inv-0002",
+    "co-0000299-inv-0002",
+    "vendor-0000293-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000293-1",
+      "name": "Valley Bridge Business Supply, LLC",
+      "annualAmount": 613251,
+      "outstanding": 70566,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000293-1-bill",
+        "sellerId": "vendor-0000293-1",
+        "customerId": "co-0000293",
+        "customerName": "Harbor Point Courier Service, Inc.",
+        "issued": "2025-12-05",
+        "due": "2026-01-04",
+        "amount": 70566,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000293-1",
+      "ordered": "2025-11-26",
+      "deliveryId": "DN-0000293-1",
+      "delivered": "2025-12-01",
+      "invoiceId": "co-0000294-inv-0002"
+    },
+    {
+      "orderId": "PO-0000293-2",
+      "ordered": "2025-11-02",
+      "deliveryId": "DN-0000293-2",
+      "delivered": "2025-11-06",
+      "invoiceId": "co-0000299-inv-0002"
+    }
+  ]
+}

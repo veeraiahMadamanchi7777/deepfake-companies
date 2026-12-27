@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000573",
+  "source": "gpt-v2/dataset/companies/001/co-0000573.json",
+  "design": 5,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 199852,
+      "owedByCustomers": 267589,
+      "stock": 29598,
+      "machines": 108255,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 103352,
+      "bankLoans": 73607,
+      "otherDebts": 0,
+      "ownersValue": 428335
+    },
+    "2024": {
+      "cash": 203109,
+      "owedByCustomers": 271951,
+      "stock": 30081,
+      "machines": 110019,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 105036,
+      "bankLoans": 74807,
+      "otherDebts": 0,
+      "ownersValue": 435317
+    },
+    "2025": {
+      "cash": 218683,
+      "owedByCustomers": 292803,
+      "stock": 32387,
+      "machines": 118455,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 113090,
+      "bankLoans": 80543,
+      "otherDebts": 0,
+      "ownersValue": 468695
+    }
+  },
+  "bank": {
+    "name": "Stonefield Test Bank",
+    "account": "TEST-0000573",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 217111,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 59737,
+        "balance": 276848
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -24308,
+        "balance": 252540
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -37889,
+        "balance": 214651
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 59737,
+        "balance": 274388
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -45846,
+        "balance": 228542
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 59737,
+        "balance": 288279
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -37888,
+        "balance": 250391
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 59737,
+        "balance": 310128
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -45846,
+        "balance": 264282
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -45599,
+        "balance": 218683
+      }
+    ],
+    "closing": 218683
+  },
+  "salesIds": [
+    "co-0000573-inv-0001",
+    "co-0000573-inv-0003",
+    "co-0000573-inv-0002",
+    "co-0000573-inv-0004",
+    "co-0000573-inv-0017"
+  ],
+  "billIds": [
+    "co-0001844-inv-0004",
+    "co-0001844-inv-0003",
+    "vendor-0000573-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000573-1",
+      "name": "Valley Point Business Supply, LLC",
+      "annualAmount": 652786,
+      "outstanding": 73327,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000573-1-bill",
+        "sellerId": "vendor-0000573-1",
+        "customerId": "co-0000573",
+        "customerName": "South Bend Greenhouses, LLC",
+        "issued": "2025-12-23",
+        "due": "2026-01-22",
+        "amount": 73327,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000573-1",
+      "ordered": "2025-11-15",
+      "deliveryId": "DN-0000573-1",
+      "delivered": "2025-11-29",
+      "invoiceId": "co-0001844-inv-0004"
+    },
+    {
+      "orderId": "PO-0000573-2",
+      "ordered": "2025-09-13",
+      "deliveryId": "DN-0000573-2",
+      "delivered": "2025-09-24",
+      "invoiceId": "co-0001844-inv-0003"
+    }
+  ]
+}

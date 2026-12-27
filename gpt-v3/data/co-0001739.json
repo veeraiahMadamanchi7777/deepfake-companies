@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001739",
+  "source": "gpt-v2/dataset/companies/003/co-0001739.json",
+  "design": 3,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 563542,
+      "owedByCustomers": 547376,
+      "stock": 0,
+      "machines": 3948945,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 238278,
+      "bankLoans": 1003949,
+      "otherDebts": 0,
+      "ownersValue": 3817636
+    },
+    "2024": {
+      "cash": 564549,
+      "owedByCustomers": 548355,
+      "stock": 0,
+      "machines": 3956003,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 238704,
+      "bankLoans": 1005743,
+      "otherDebts": 0,
+      "ownersValue": 3824460
+    },
+    "2025": {
+      "cash": 451275,
+      "owedByCustomers": 438330,
+      "stock": 0,
+      "machines": 3162251,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 190809,
+      "bankLoans": 803946,
+      "otherDebts": 0,
+      "ownersValue": 3057101
+    }
+  },
+  "bank": {
+    "name": "Alderbrook Test Bank",
+    "account": "TEST-0001739",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 466991,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 112855,
+        "balance": 579846
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -22898,
+        "balance": 556948
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -87151,
+        "balance": 469797
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 112854,
+        "balance": 582651
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -86521,
+        "balance": 496130
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 112854,
+        "balance": 608984
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -87151,
+        "balance": 521833
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 112854,
+        "balance": 634687
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -86521,
+        "balance": 548166
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -96891,
+        "balance": 451275
+      }
+    ],
+    "closing": 451275
+  },
+  "salesIds": [
+    "co-0001739-inv-0002",
+    "co-0001739-inv-0001",
+    "co-0001739-inv-0003",
+    "co-0001739-inv-0015",
+    "co-0001739-inv-0006"
+  ],
+  "billIds": [
+    "co-0001092-inv-0003",
+    "co-0001092-inv-0002",
+    "vendor-0001739-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001739-1",
+      "name": "Haven Bridge Business Supply, LLC",
+      "annualAmount": 1645923,
+      "outstanding": 121753,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001739-1-bill",
+        "sellerId": "vendor-0001739-1",
+        "customerId": "co-0001739",
+        "customerName": "Clear View Transport, LLC",
+        "issued": "2025-12-20",
+        "due": "2026-01-19",
+        "amount": 121753,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001739-1",
+      "ordered": "2025-12-19",
+      "deliveryId": "DN-0001739-1",
+      "delivered": "2025-12-24",
+      "invoiceId": "co-0001092-inv-0003"
+    },
+    {
+      "orderId": "PO-0001739-2",
+      "ordered": "2025-11-12",
+      "deliveryId": "DN-0001739-2",
+      "delivered": "2025-11-22",
+      "invoiceId": "co-0001092-inv-0002"
+    }
+  ]
+}

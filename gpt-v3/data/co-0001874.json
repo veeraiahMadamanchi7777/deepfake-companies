@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001874",
+  "source": "gpt-v2/dataset/companies/003/co-0001874.json",
+  "design": 2,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 176088,
+      "owedByCustomers": 94644,
+      "stock": 7963,
+      "machines": 104489,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 35081,
+      "bankLoans": 45238,
+      "otherDebts": 0,
+      "ownersValue": 302865
+    },
+    "2024": {
+      "cash": 178867,
+      "owedByCustomers": 96137,
+      "stock": 8089,
+      "machines": 106138,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 35635,
+      "bankLoans": 45951,
+      "otherDebts": 0,
+      "ownersValue": 307645
+    },
+    "2025": {
+      "cash": 190087,
+      "owedByCustomers": 102168,
+      "stock": 8596,
+      "machines": 112796,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 37870,
+      "bankLoans": 48834,
+      "otherDebts": 0,
+      "ownersValue": 326943
+    }
+  },
+  "bank": {
+    "name": "Foxhaven Test Bank",
+    "account": "TEST-0001874",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 184350,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 28449,
+        "balance": 212799
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -3168,
+        "balance": 209631
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -14525,
+        "balance": 195106
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 28448,
+        "balance": 223554
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -27796,
+        "balance": 195758
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 28448,
+        "balance": 224206
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -14525,
+        "balance": 209681
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 28448,
+        "balance": 238129
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -27796,
+        "balance": 210333
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -20246,
+        "balance": 190087
+      }
+    ],
+    "closing": 190087
+  },
+  "salesIds": [
+    "co-0001874-inv-0007",
+    "co-0001874-inv-0003",
+    "co-0001874-inv-0011",
+    "co-0001874-inv-0005",
+    "co-0001874-inv-0001"
+  ],
+  "billIds": [
+    "co-0000596-inv-0006",
+    "co-0000596-inv-0007",
+    "vendor-0001874-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001874-1",
+      "name": "West Lane Business Supply, LLC",
+      "annualAmount": 244974,
+      "outstanding": 26175,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001874-1-bill",
+        "sellerId": "vendor-0001874-1",
+        "customerId": "co-0001874",
+        "customerName": "Walker Landscaping, Inc.",
+        "issued": "2025-12-12",
+        "due": "2026-01-11",
+        "amount": 26175,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001874-1",
+      "ordered": "2025-10-05",
+      "deliveryId": "DN-0001874-1",
+      "delivered": "2025-10-11",
+      "invoiceId": "co-0000596-inv-0006"
+    },
+    {
+      "orderId": "PO-0001874-2",
+      "ordered": "2025-10-18",
+      "deliveryId": "DN-0001874-2",
+      "delivered": "2025-11-02",
+      "invoiceId": "co-0000596-inv-0007"
+    }
+  ]
+}

@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000301",
+  "source": "gpt-v2/dataset/companies/000/co-0000301.json",
+  "design": 5,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 143458,
+      "owedByCustomers": 55663,
+      "stock": 84712,
+      "machines": 202611,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 103540,
+      "bankLoans": 40238,
+      "otherDebts": 0,
+      "ownersValue": 342666
+    },
+    "2024": {
+      "cash": 154499,
+      "owedByCustomers": 59947,
+      "stock": 91232,
+      "machines": 218205,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 111509,
+      "bankLoans": 43334,
+      "otherDebts": 0,
+      "ownersValue": 369040
+    },
+    "2025": {
+      "cash": 162181,
+      "owedByCustomers": 62928,
+      "stock": 95768,
+      "machines": 229054,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 117053,
+      "bankLoans": 45489,
+      "otherDebts": 0,
+      "ownersValue": 387389
+    }
+  },
+  "bank": {
+    "name": "Stonefield Test Bank",
+    "account": "TEST-0000301",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 153783,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 100360,
+        "balance": 254143
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -17783,
+        "balance": 236360
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -46983,
+        "balance": 189377
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 100359,
+        "balance": 289736
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -105167,
+        "balance": 184569
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 100359,
+        "balance": 284928
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -46983,
+        "balance": 237945
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 100359,
+        "balance": 338304
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -105167,
+        "balance": 233137
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -70956,
+        "balance": 162181
+      }
+    ],
+    "closing": 162181
+  },
+  "salesIds": [
+    "co-0000301-inv-0006",
+    "co-0000301-inv-0021",
+    "co-0000301-inv-0016",
+    "co-0000301-inv-0004",
+    "co-0000301-inv-0008"
+  ],
+  "billIds": [
+    "co-0000957-inv-0011",
+    "co-0000299-inv-0012",
+    "vendor-0000301-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000301-1",
+      "name": "West Creek Business Supply, LLC",
+      "annualAmount": 752755,
+      "outstanding": 80431,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000301-1-bill",
+        "sellerId": "vendor-0000301-1",
+        "customerId": "co-0000301",
+        "customerName": "Philadelphia Animal Hospital, LLC",
+        "issued": "2025-12-11",
+        "due": "2026-01-10",
+        "amount": 80431,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000301-1",
+      "ordered": "2025-12-04",
+      "deliveryId": "DN-0000301-1",
+      "delivered": "2025-12-08",
+      "invoiceId": "co-0000957-inv-0011"
+    },
+    {
+      "orderId": "PO-0000301-2",
+      "ordered": "2025-12-01",
+      "deliveryId": "DN-0000301-2",
+      "delivered": "2025-12-14",
+      "invoiceId": "co-0000299-inv-0012"
+    }
+  ]
+}

@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001367",
+  "source": "gpt-v2/dataset/companies/002/co-0001367.json",
+  "design": 7,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 187396,
+      "owedByCustomers": 183122,
+      "stock": 0,
+      "machines": 1026726,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 83841,
+      "bankLoans": 274262,
+      "otherDebts": 0,
+      "ownersValue": 1039141
+    },
+    "2024": {
+      "cash": 195274,
+      "owedByCustomers": 190820,
+      "stock": 0,
+      "machines": 1069890,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 87366,
+      "bankLoans": 285791,
+      "otherDebts": 0,
+      "ownersValue": 1082827
+    },
+    "2025": {
+      "cash": 208518,
+      "owedByCustomers": 203762,
+      "stock": 0,
+      "machines": 1142450,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 93291,
+      "bankLoans": 305174,
+      "otherDebts": 0,
+      "ownersValue": 1156265
+    }
+  },
+  "bank": {
+    "name": "Alderbrook Test Bank",
+    "account": "TEST-0001367",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 191329,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 55523,
+        "balance": 246852
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -10003,
+        "balance": 236849
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -46254,
+        "balance": 190595
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 55523,
+        "balance": 246118
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -33942,
+        "balance": 212176
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 55523,
+        "balance": 267699
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -46254,
+        "balance": 221445
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 55522,
+        "balance": 276967
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -33942,
+        "balance": 243025
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -34507,
+        "balance": 208518
+      }
+    ],
+    "closing": 208518
+  },
+  "salesIds": [
+    "co-0001367-inv-0002",
+    "co-0001367-inv-0021",
+    "co-0001367-inv-0010",
+    "co-0001367-inv-0006",
+    "co-0001367-inv-0016"
+  ],
+  "billIds": [
+    "co-0001365-inv-0020",
+    "co-0001345-inv-0002",
+    "vendor-0001367-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001367-1",
+      "name": "West Bridge Business Supply, LLC",
+      "annualAmount": 936595,
+      "outstanding": 79546,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001367-1-bill",
+        "sellerId": "vendor-0001367-1",
+        "customerId": "co-0001367",
+        "customerName": "Laurel Landing Transport, LLC",
+        "issued": "2025-12-17",
+        "due": "2026-01-16",
+        "amount": 79546,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001367-1",
+      "ordered": "2025-12-11",
+      "deliveryId": "DN-0001367-1",
+      "delivered": "2025-12-25",
+      "invoiceId": "co-0001365-inv-0020"
+    },
+    {
+      "orderId": "PO-0001367-2",
+      "ordered": "2025-12-13",
+      "deliveryId": "DN-0001367-2",
+      "delivered": "2025-12-26",
+      "invoiceId": "co-0001345-inv-0002"
+    }
+  ]
+}

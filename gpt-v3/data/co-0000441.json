@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000441",
+  "source": "gpt-v2/dataset/companies/000/co-0000441.json",
+  "design": 1,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 182492,
+      "owedByCustomers": 442432,
+      "stock": 37488,
+      "machines": 172470,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 65548,
+      "bankLoans": 237315,
+      "otherDebts": 0,
+      "ownersValue": 532019
+    },
+    "2024": {
+      "cash": 184232,
+      "owedByCustomers": 446650,
+      "stock": 37846,
+      "machines": 174115,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 66173,
+      "bankLoans": 239578,
+      "otherDebts": 0,
+      "ownersValue": 537092
+    },
+    "2025": {
+      "cash": 198526,
+      "owedByCustomers": 481305,
+      "stock": 40782,
+      "machines": 187624,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 71307,
+      "bankLoans": 258166,
+      "otherDebts": 0,
+      "ownersValue": 578764
+    }
+  },
+  "bank": {
+    "name": "Stonefield Test Bank",
+    "account": "TEST-0000441",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 214202,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 57169,
+        "balance": 271371
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -20667,
+        "balance": 250704
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -32644,
+        "balance": 218060
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 57169,
+        "balance": 275229
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -56808,
+        "balance": 218421
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 57169,
+        "balance": 275590
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -32643,
+        "balance": 242947
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 57168,
+        "balance": 300115
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -56808,
+        "balance": 243307
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -44781,
+        "balance": 198526
+      }
+    ],
+    "closing": 198526
+  },
+  "salesIds": [
+    "co-0000441-inv-0001",
+    "co-0000441-inv-0021",
+    "co-0000441-inv-0009",
+    "co-0000441-inv-0019",
+    "co-0000441-inv-0005"
+  ],
+  "billIds": [
+    "co-0000442-inv-0004",
+    "co-0000442-inv-0003",
+    "vendor-0000441-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000441-1",
+      "name": "Pine Point Business Supply, LLC",
+      "annualAmount": 521914,
+      "outstanding": 45757,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000441-1-bill",
+        "sellerId": "vendor-0000441-1",
+        "customerId": "co-0000441",
+        "customerName": "Valley Bend Linen Service, Inc.",
+        "issued": "2025-12-11",
+        "due": "2026-01-10",
+        "amount": 45757,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000441-1",
+      "ordered": "2025-10-31",
+      "deliveryId": "DN-0000441-1",
+      "delivered": "2025-11-14",
+      "invoiceId": "co-0000442-inv-0004"
+    },
+    {
+      "orderId": "PO-0000441-2",
+      "ordered": "2025-08-25",
+      "deliveryId": "DN-0000441-2",
+      "delivered": "2025-08-30",
+      "invoiceId": "co-0000442-inv-0003"
+    }
+  ]
+}

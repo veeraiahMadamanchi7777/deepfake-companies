@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001811",
+  "source": "gpt-v2/dataset/companies/003/co-0001811.json",
+  "design": 3,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 251362,
+      "owedByCustomers": 525314,
+      "stock": 32756,
+      "machines": 217127,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 243698,
+      "bankLoans": 206256,
+      "otherDebts": 0,
+      "ownersValue": 576605
+    },
+    "2024": {
+      "cash": 261458,
+      "owedByCustomers": 546413,
+      "stock": 34072,
+      "machines": 225847,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 253486,
+      "bankLoans": 214540,
+      "otherDebts": 0,
+      "ownersValue": 599764
+    },
+    "2025": {
+      "cash": 260824,
+      "owedByCustomers": 545089,
+      "stock": 33989,
+      "machines": 225300,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 252872,
+      "bankLoans": 214020,
+      "otherDebts": 0,
+      "ownersValue": 598310
+    }
+  },
+  "bank": {
+    "name": "Alderbrook Test Bank",
+    "account": "TEST-0001811",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 238587,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 89701,
+        "balance": 328288
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -8279,
+        "balance": 320009
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -129231,
+        "balance": 190778
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 89700,
+        "balance": 280478
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -25162,
+        "balance": 255316
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 89700,
+        "balance": 345016
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -129230,
+        "balance": 215786
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 89700,
+        "balance": 305486
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -25162,
+        "balance": 280324
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -19500,
+        "balance": 260824
+      }
+    ],
+    "closing": 260824
+  },
+  "salesIds": [
+    "co-0001811-inv-0002",
+    "co-0001811-inv-0001",
+    "co-0001811-inv-0004",
+    "co-0001811-inv-0007",
+    "co-0001811-inv-0012"
+  ],
+  "billIds": [
+    "co-0001172-inv-0007",
+    "co-0001172-inv-0006",
+    "vendor-0001811-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001811-1",
+      "name": "West Park Business Supply, LLC",
+      "annualAmount": 2046517,
+      "outstanding": 128959,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001811-1-bill",
+        "sellerId": "vendor-0001811-1",
+        "customerId": "co-0001811",
+        "customerName": "Iron Hollow Produce Supply, Inc.",
+        "issued": "2025-12-07",
+        "due": "2026-01-06",
+        "amount": 128959,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001811-1",
+      "ordered": "2025-12-24",
+      "deliveryId": "DN-0001811-1",
+      "delivered": "2025-12-31",
+      "invoiceId": "co-0001172-inv-0007"
+    },
+    {
+      "orderId": "PO-0001811-2",
+      "ordered": "2025-10-26",
+      "deliveryId": "DN-0001811-2",
+      "delivered": "2025-11-05",
+      "invoiceId": "co-0001172-inv-0006"
+    }
+  ]
+}

@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001816",
+  "source": "gpt-v2/dataset/companies/003/co-0001816.json",
+  "design": 8,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 42640,
+      "owedByCustomers": 4547,
+      "stock": 1570,
+      "machines": 29049,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 11986,
+      "bankLoans": 6519,
+      "otherDebts": 0,
+      "ownersValue": 59301
+    },
+    "2024": {
+      "cash": 46539,
+      "owedByCustomers": 4963,
+      "stock": 1714,
+      "machines": 31706,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 13082,
+      "bankLoans": 7116,
+      "otherDebts": 0,
+      "ownersValue": 64724
+    },
+    "2025": {
+      "cash": 53906,
+      "owedByCustomers": 5749,
+      "stock": 1985,
+      "machines": 36725,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 15153,
+      "bankLoans": 8242,
+      "otherDebts": 0,
+      "ownersValue": 74970
+    }
+  },
+  "bank": {
+    "name": "Willowbend Test Bank",
+    "account": "TEST-0001816",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 53246,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 23735,
+        "balance": 76981
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -8573,
+        "balance": 68408
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -7548,
+        "balance": 60860
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 23734,
+        "balance": 84594
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -23550,
+        "balance": 61044
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 23734,
+        "balance": 84778
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -7548,
+        "balance": 77230
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 23734,
+        "balance": 100964
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -23550,
+        "balance": 77414
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -23508,
+        "balance": 53906
+      }
+    ],
+    "closing": 53906
+  },
+  "salesIds": [
+    "co-0001816-inv-0010",
+    "co-0001816-inv-0001",
+    "co-0001816-inv-0005",
+    "co-0001816-inv-0003",
+    "co-0001816-inv-0013"
+  ],
+  "billIds": [
+    "co-0001174-inv-0002",
+    "co-0001174-inv-0001",
+    "vendor-0001816-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001816-1",
+      "name": "Pine Point Business Supply, LLC",
+      "annualAmount": 113735,
+      "outstanding": 7478,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001816-1-bill",
+        "sellerId": "vendor-0001816-1",
+        "customerId": "co-0001816",
+        "customerName": "Phillips & Hill Learning Center, LLC",
+        "issued": "2025-12-21",
+        "due": "2026-01-20",
+        "amount": 7478,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001816-1",
+      "ordered": "2025-12-01",
+      "deliveryId": "DN-0001816-1",
+      "delivered": "2025-12-13",
+      "invoiceId": "co-0001174-inv-0002"
+    },
+    {
+      "orderId": "PO-0001816-2",
+      "ordered": "2025-11-08",
+      "deliveryId": "DN-0001816-2",
+      "delivered": "2025-11-17",
+      "invoiceId": "co-0001174-inv-0001"
+    }
+  ]
+}

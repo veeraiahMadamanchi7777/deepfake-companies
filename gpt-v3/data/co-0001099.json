@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001099",
+  "source": "gpt-v2/dataset/companies/002/co-0001099.json",
+  "design": 3,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 356695,
+      "owedByCustomers": 567266,
+      "stock": 0,
+      "machines": 754437,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 103066,
+      "bankLoans": 192510,
+      "otherDebts": 0,
+      "ownersValue": 1382822
+    },
+    "2024": {
+      "cash": 368827,
+      "owedByCustomers": 586560,
+      "stock": 0,
+      "machines": 780097,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 106571,
+      "bankLoans": 199057,
+      "otherDebts": 0,
+      "ownersValue": 1429856
+    },
+    "2025": {
+      "cash": 397018,
+      "owedByCustomers": 631393,
+      "stock": 0,
+      "machines": 839723,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 114717,
+      "bankLoans": 214272,
+      "otherDebts": 0,
+      "ownersValue": 1539145
+    }
+  },
+  "bank": {
+    "name": "Alderbrook Test Bank",
+    "account": "TEST-0001099",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 361986,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 101243,
+        "balance": 463229
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -15217,
+        "balance": 448012
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -86610,
+        "balance": 361402
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 101243,
+        "balance": 462645
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -61617,
+        "balance": 401028
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 101243,
+        "balance": 502271
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -86609,
+        "balance": 415662
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 101243,
+        "balance": 516905
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -61617,
+        "balance": 455288
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -58270,
+        "balance": 397018
+      }
+    ],
+    "closing": 397018
+  },
+  "salesIds": [
+    "co-0001099-inv-0001",
+    "co-0001099-inv-0011",
+    "co-0001099-inv-0003",
+    "co-0001099-inv-0009",
+    "co-0001099-inv-0013"
+  ],
+  "billIds": [
+    "co-0000468-inv-0001",
+    "co-0001734-inv-0044",
+    "vendor-0001099-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001099-1",
+      "name": "Laurel Point Business Supply, LLC",
+      "annualAmount": 1686853,
+      "outstanding": 83187,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001099-1-bill",
+        "sellerId": "vendor-0001099-1",
+        "customerId": "co-0001099",
+        "customerName": "Cypress Woods Transport, LLC",
+        "issued": "2025-12-07",
+        "due": "2026-01-06",
+        "amount": 83187,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001099-1",
+      "ordered": "2025-12-08",
+      "deliveryId": "DN-0001099-1",
+      "delivered": "2025-12-14",
+      "invoiceId": "co-0000468-inv-0001"
+    },
+    {
+      "orderId": "PO-0001099-2",
+      "ordered": "2025-10-25",
+      "deliveryId": "DN-0001099-2",
+      "delivered": "2025-11-06",
+      "invoiceId": "co-0001734-inv-0044"
+    }
+  ]
+}

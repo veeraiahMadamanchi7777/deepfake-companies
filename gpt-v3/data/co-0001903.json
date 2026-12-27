@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001903",
+  "source": "gpt-v2/dataset/companies/003/co-0001903.json",
+  "design": 7,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 587779,
+      "owedByCustomers": 294866,
+      "stock": 0,
+      "machines": 26084,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 43309,
+      "bankLoans": 56125,
+      "otherDebts": 0,
+      "ownersValue": 809295
+    },
+    "2024": {
+      "cash": 612590,
+      "owedByCustomers": 307312,
+      "stock": 0,
+      "machines": 27185,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 45137,
+      "bankLoans": 58494,
+      "otherDebts": 0,
+      "ownersValue": 843456
+    },
+    "2025": {
+      "cash": 612629,
+      "owedByCustomers": 307332,
+      "stock": 0,
+      "machines": 27187,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 45140,
+      "bankLoans": 58498,
+      "otherDebts": 0,
+      "ownersValue": 843510
+    }
+  },
+  "bank": {
+    "name": "Alderbrook Test Bank",
+    "account": "TEST-0001903",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 584252,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 67293,
+        "balance": 651545
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -7838,
+        "balance": 643707
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -15910,
+        "balance": 627797
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 67292,
+        "balance": 695089
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -70371,
+        "balance": 624718
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 67292,
+        "balance": 692010
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -15910,
+        "balance": 676100
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 67292,
+        "balance": 743392
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -70371,
+        "balance": 673021
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -60392,
+        "balance": 612629
+      }
+    ],
+    "closing": 612629
+  },
+  "salesIds": [
+    "co-0001903-inv-0011",
+    "co-0001903-inv-0004",
+    "co-0001903-inv-0005",
+    "co-0001903-inv-0062",
+    "co-0001903-inv-0043"
+  ],
+  "billIds": [
+    "co-0000635-inv-0008",
+    "co-0000632-inv-0062",
+    "vendor-0001903-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001903-1",
+      "name": "Pine Bridge Business Supply, LLC",
+      "annualAmount": 286347,
+      "outstanding": 33734,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001903-1-bill",
+        "sellerId": "vendor-0001903-1",
+        "customerId": "co-0001903",
+        "customerName": "Cypress Point Design Studio, Inc.",
+        "issued": "2025-12-10",
+        "due": "2026-01-09",
+        "amount": 33734,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001903-1",
+      "ordered": "2025-12-15",
+      "deliveryId": "DN-0001903-1",
+      "delivered": "2025-12-21",
+      "invoiceId": "co-0000635-inv-0008"
+    },
+    {
+      "orderId": "PO-0001903-2",
+      "ordered": "2025-12-17",
+      "deliveryId": "DN-0001903-2",
+      "delivered": "2025-12-25",
+      "invoiceId": "co-0000632-inv-0062"
+    }
+  ]
+}

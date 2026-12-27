@@ -1,0 +1,180 @@
+{
+  "companyId": "co-0001710",
+  "source": "gpt-v2/dataset/companies/003/co-0001710.json",
+  "design": 6,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 143593,
+      "owedByCustomers": 286667,
+      "stock": 106189,
+      "machines": 1105292,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 67180,
+      "bankLoans": 625019,
+      "otherDebts": 0,
+      "ownersValue": 949542
+    },
+    "2024": {
+      "cash": 157215,
+      "owedByCustomers": 313862,
+      "stock": 116262,
+      "machines": 1210146,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 73553,
+      "bankLoans": 684312,
+      "otherDebts": 0,
+      "ownersValue": 1039620
+    },
+    "2025": {
+      "cash": 164366,
+      "owedByCustomers": 328137,
+      "stock": 121550,
+      "machines": 1265186,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 76898,
+      "bankLoans": 715436,
+      "otherDebts": 0,
+      "ownersValue": 1086905
+    }
+  },
+  "bank": {
+    "name": "Foxhaven Test Bank",
+    "account": "TEST-0001710",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 164787,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 50018,
+        "balance": 214805
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -7935,
+        "balance": 206870
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -37726,
+        "balance": 169144
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 50017,
+        "balance": 219161
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -38067,
+        "balance": 181094
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 50017,
+        "balance": 231111
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -37726,
+        "balance": 193385
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 50017,
+        "balance": 243402
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -38067,
+        "balance": 205335
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -40969,
+        "balance": 164366
+      }
+    ],
+    "closing": 164366
+  },
+  "salesIds": [
+    "co-0001710-inv-0005",
+    "co-0001710-inv-0007",
+    "co-0001710-inv-0011",
+    "co-0001710-inv-0015",
+    "co-0001710-inv-0009"
+  ],
+  "billIds": [
+    "co-0001073-inv-0026",
+    "vendor-0001710-1-bill",
+    "vendor-0001710-2-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001710-1",
+      "name": "Highland Point Business Supply, LLC",
+      "annualAmount": 253640,
+      "outstanding": 24322,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001710-1-bill",
+        "sellerId": "vendor-0001710-1",
+        "customerId": "co-0001710",
+        "customerName": "Willow Crossing Machine Works, LLC",
+        "issued": "2025-12-22",
+        "due": "2026-01-21",
+        "amount": 24322,
+        "description": "Operating supplies"
+      }
+    },
+    {
+      "companyId": "vendor-0001710-2",
+      "name": "Stone Park Equipment Care, LLC",
+      "annualAmount": 253640,
+      "outstanding": 24321,
+      "supplies": "Equipment servicing",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001710-2-bill",
+        "sellerId": "vendor-0001710-2",
+        "customerId": "co-0001710",
+        "customerName": "Willow Crossing Machine Works, LLC",
+        "issued": "2025-12-07",
+        "due": "2026-01-06",
+        "amount": 24321,
+        "description": "Equipment servicing"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001710-1",
+      "ordered": "2025-12-12",
+      "deliveryId": "DN-0001710-1",
+      "delivered": "2025-12-26",
+      "invoiceId": "co-0001073-inv-0026"
+    },
+    {
+      "orderId": "PO-0001710-2",
+      "ordered": "2025-12-18",
+      "deliveryId": "DN-0001710-2",
+      "delivered": "2025-12-22",
+      "invoiceId": "vendor-0001710-1-bill"
+    }
+  ]
+}

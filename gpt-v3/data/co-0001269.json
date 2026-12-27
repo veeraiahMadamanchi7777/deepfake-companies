@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001269",
+  "source": "gpt-v2/dataset/companies/002/co-0001269.json",
+  "design": 5,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 83578,
+      "owedByCustomers": 57458,
+      "stock": 4222,
+      "machines": 68095,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 14968,
+      "bankLoans": 10214,
+      "otherDebts": 0,
+      "ownersValue": 188171
+    },
+    "2024": {
+      "cash": 87832,
+      "owedByCustomers": 60382,
+      "stock": 4437,
+      "machines": 71562,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 15730,
+      "bankLoans": 10734,
+      "otherDebts": 0,
+      "ownersValue": 197749
+    },
+    "2025": {
+      "cash": 97243,
+      "owedByCustomers": 66852,
+      "stock": 4912,
+      "machines": 79229,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 17415,
+      "bankLoans": 11884,
+      "otherDebts": 0,
+      "ownersValue": 218937
+    }
+  },
+  "bank": {
+    "name": "Stonefield Test Bank",
+    "account": "TEST-0001269",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 91298,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 16354,
+        "balance": 107652
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -1868,
+        "balance": 105784
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -8301,
+        "balance": 97483
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 16354,
+        "balance": 113837
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -14633,
+        "balance": 99204
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 16354,
+        "balance": 115558
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -8301,
+        "balance": 107257
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 16353,
+        "balance": 123610
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -14633,
+        "balance": 108977
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -11734,
+        "balance": 97243
+      }
+    ],
+    "closing": 97243
+  },
+  "salesIds": [
+    "co-0001269-inv-0012",
+    "co-0001269-inv-0014",
+    "co-0001269-inv-0003",
+    "co-0001269-inv-0016",
+    "co-0001269-inv-0007"
+  ],
+  "billIds": [
+    "co-0001909-inv-0005",
+    "co-0001256-inv-0007",
+    "vendor-0001269-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001269-1",
+      "name": "Valley Lane Business Supply, LLC",
+      "annualAmount": 135814,
+      "outstanding": 13023,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001269-1-bill",
+        "sellerId": "vendor-0001269-1",
+        "customerId": "co-0001269",
+        "customerName": "Cedar Grove Landscaping, LLC",
+        "issued": "2025-12-22",
+        "due": "2026-01-21",
+        "amount": 13023,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001269-1",
+      "ordered": "2025-11-25",
+      "deliveryId": "DN-0001269-1",
+      "delivered": "2025-12-09",
+      "invoiceId": "co-0001909-inv-0005"
+    },
+    {
+      "orderId": "PO-0001269-2",
+      "ordered": "2025-12-10",
+      "deliveryId": "DN-0001269-2",
+      "delivered": "2025-12-25",
+      "invoiceId": "co-0001256-inv-0007"
+    }
+  ]
+}

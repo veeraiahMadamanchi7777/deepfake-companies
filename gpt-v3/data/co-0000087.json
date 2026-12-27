@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000087",
+  "source": "gpt-v2/dataset/companies/000/co-0000087.json",
+  "design": 7,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 419334,
+      "owedByCustomers": 384162,
+      "stock": 0,
+      "machines": 7437,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 20931,
+      "bankLoans": 177027,
+      "otherDebts": 0,
+      "ownersValue": 612975
+    },
+    "2024": {
+      "cash": 449834,
+      "owedByCustomers": 412104,
+      "stock": 0,
+      "machines": 7978,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 22454,
+      "bankLoans": 189903,
+      "otherDebts": 0,
+      "ownersValue": 657559
+    },
+    "2025": {
+      "cash": 445553,
+      "owedByCustomers": 408182,
+      "stock": 0,
+      "machines": 7902,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 22240,
+      "bankLoans": 188096,
+      "otherDebts": 0,
+      "ownersValue": 651301
+    }
+  },
+  "bank": {
+    "name": "Alderbrook Test Bank",
+    "account": "TEST-0000087",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 440650,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 55766,
+        "balance": 496416
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -4240,
+        "balance": 492176
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -9090,
+        "balance": 483086
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 55766,
+        "balance": 538852
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -66421,
+        "balance": 472431
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 55766,
+        "balance": 528197
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -9090,
+        "balance": 519107
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 55765,
+        "balance": 574872
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -66421,
+        "balance": 508451
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -62898,
+        "balance": 445553
+      }
+    ],
+    "closing": 445553
+  },
+  "salesIds": [
+    "co-0000087-inv-0015",
+    "co-0000087-inv-0005",
+    "co-0000087-inv-0003",
+    "co-0000087-inv-0019",
+    "co-0000087-inv-0009"
+  ],
+  "billIds": [
+    "co-0001362-inv-0008",
+    "co-0001365-inv-0093",
+    "vendor-0000087-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000087-1",
+      "name": "West Lane Business Supply, LLC",
+      "annualAmount": 136928,
+      "outstanding": 12005,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000087-1-bill",
+        "sellerId": "vendor-0000087-1",
+        "customerId": "co-0000087",
+        "customerName": "Butler Family Protective Services, LLC",
+        "issued": "2025-12-10",
+        "due": "2026-01-09",
+        "amount": 12005,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000087-1",
+      "ordered": "2025-12-12",
+      "deliveryId": "DN-0000087-1",
+      "delivered": "2025-12-21",
+      "invoiceId": "co-0001362-inv-0008"
+    },
+    {
+      "orderId": "PO-0000087-2",
+      "ordered": "2025-12-10",
+      "deliveryId": "DN-0000087-2",
+      "delivered": "2025-12-26",
+      "invoiceId": "co-0001365-inv-0093"
+    }
+  ]
+}

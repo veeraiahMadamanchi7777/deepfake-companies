@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000765",
+  "source": "gpt-v2/dataset/companies/001/co-0000765.json",
+  "design": 5,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 494221,
+      "owedByCustomers": 620329,
+      "stock": 206296,
+      "machines": 1025488,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 181333,
+      "bankLoans": 481900,
+      "otherDebts": 0,
+      "ownersValue": 1683101
+    },
+    "2024": {
+      "cash": 523151,
+      "owedByCustomers": 656640,
+      "stock": 218372,
+      "machines": 1085516,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 191947,
+      "bankLoans": 510108,
+      "otherDebts": 0,
+      "ownersValue": 1781624
+    },
+    "2025": {
+      "cash": 548045,
+      "owedByCustomers": 687887,
+      "stock": 228763,
+      "machines": 1137171,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 201081,
+      "bankLoans": 534382,
+      "otherDebts": 0,
+      "ownersValue": 1866403
+    }
+  },
+  "bank": {
+    "name": "Stonefield Test Bank",
+    "account": "TEST-0000765",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 508986,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 164164,
+        "balance": 673150
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -20400,
+        "balance": 652750
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -133812,
+        "balance": 518938
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 164164,
+        "balance": 683102
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -110479,
+        "balance": 572623
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 164164,
+        "balance": 736787
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -133812,
+        "balance": 602975
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 164164,
+        "balance": 767139
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -110479,
+        "balance": 656660
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -108615,
+        "balance": 548045
+      }
+    ],
+    "closing": 548045
+  },
+  "salesIds": [
+    "co-0000765-inv-0005",
+    "co-0000765-inv-0004",
+    "co-0000765-inv-0006",
+    "co-0000765-inv-0002",
+    "co-0000765-inv-0015"
+  ],
+  "billIds": [
+    "co-0000116-inv-0006",
+    "co-0000114-inv-0014",
+    "vendor-0000765-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000765-1",
+      "name": "Highland Lane Business Supply, LLC",
+      "annualAmount": 2303593,
+      "outstanding": 113602,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000765-1-bill",
+        "sellerId": "vendor-0000765-1",
+        "customerId": "co-0000765",
+        "customerName": "Summit View Heating & Air, LLC",
+        "issued": "2025-12-06",
+        "due": "2026-01-05",
+        "amount": 113602,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000765-1",
+      "ordered": "2025-12-13",
+      "deliveryId": "DN-0000765-1",
+      "delivered": "2025-12-21",
+      "invoiceId": "co-0000116-inv-0006"
+    },
+    {
+      "orderId": "PO-0000765-2",
+      "ordered": "2025-12-04",
+      "deliveryId": "DN-0000765-2",
+      "delivered": "2025-12-17",
+      "invoiceId": "co-0000114-inv-0014"
+    }
+  ]
+}

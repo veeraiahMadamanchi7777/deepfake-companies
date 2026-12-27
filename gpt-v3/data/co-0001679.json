@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001679",
+  "source": "gpt-v2/dataset/companies/003/co-0001679.json",
+  "design": 7,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 80608,
+      "owedByCustomers": 217524,
+      "stock": 0,
+      "machines": 29917,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 29666,
+      "bankLoans": 21175,
+      "otherDebts": 0,
+      "ownersValue": 277208
+    },
+    "2024": {
+      "cash": 86620,
+      "owedByCustomers": 233750,
+      "stock": 0,
+      "machines": 32148,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 31878,
+      "bankLoans": 22755,
+      "otherDebts": 0,
+      "ownersValue": 297885
+    },
+    "2025": {
+      "cash": 92149,
+      "owedByCustomers": 248669,
+      "stock": 0,
+      "machines": 34200,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 33913,
+      "bankLoans": 24207,
+      "otherDebts": 0,
+      "ownersValue": 316898
+    }
+  },
+  "bank": {
+    "name": "Alderbrook Test Bank",
+    "account": "TEST-0001679",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 94009,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 49730,
+        "balance": 143739
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -6938,
+        "balance": 136801
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -13358,
+        "balance": 123443
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 49730,
+        "balance": 173173
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -60783,
+        "balance": 112390
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 49729,
+        "balance": 162119
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -13358,
+        "balance": 148761
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 49729,
+        "balance": 198490
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -60783,
+        "balance": 137707
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -45558,
+        "balance": 92149
+      }
+    ],
+    "closing": 92149
+  },
+  "salesIds": [
+    "co-0001679-inv-0005",
+    "co-0001679-inv-0003",
+    "co-0001679-inv-0004",
+    "co-0001679-inv-0002",
+    "co-0001679-inv-0006"
+  ],
+  "billIds": [
+    "co-0001692-inv-0050",
+    "co-0001669-inv-0061",
+    "vendor-0001679-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001679-1",
+      "name": "Stone Creek Business Supply, LLC",
+      "annualAmount": 247962,
+      "outstanding": 22418,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001679-1-bill",
+        "sellerId": "vendor-0001679-1",
+        "customerId": "co-0001679",
+        "customerName": "Green Valley Design Studio, LLC",
+        "issued": "2025-12-09",
+        "due": "2026-01-08",
+        "amount": 22418,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001679-1",
+      "ordered": "2025-12-08",
+      "deliveryId": "DN-0001679-1",
+      "delivered": "2025-12-18",
+      "invoiceId": "co-0001692-inv-0050"
+    },
+    {
+      "orderId": "PO-0001679-2",
+      "ordered": "2025-12-07",
+      "deliveryId": "DN-0001679-2",
+      "delivered": "2025-12-20",
+      "invoiceId": "co-0001669-inv-0061"
+    }
+  ]
+}

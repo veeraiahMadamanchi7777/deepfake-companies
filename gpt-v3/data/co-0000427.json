@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000427",
+  "source": "gpt-v2/dataset/companies/000/co-0000427.json",
+  "design": 3,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 99653,
+      "owedByCustomers": 374474,
+      "stock": 0,
+      "machines": 1384708,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 91809,
+      "bankLoans": 569572,
+      "otherDebts": 0,
+      "ownersValue": 1197454
+    },
+    "2024": {
+      "cash": 106857,
+      "owedByCustomers": 401544,
+      "stock": 0,
+      "machines": 1484803,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 98445,
+      "bankLoans": 610744,
+      "otherDebts": 0,
+      "ownersValue": 1284015
+    },
+    "2025": {
+      "cash": 82409,
+      "owedByCustomers": 309675,
+      "stock": 0,
+      "machines": 1145097,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 75922,
+      "bankLoans": 471013,
+      "otherDebts": 0,
+      "ownersValue": 990246
+    }
+  },
+  "bank": {
+    "name": "Alderbrook Test Bank",
+    "account": "TEST-0000427",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 76697,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 51358,
+        "balance": 128055
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -6483,
+        "balance": 121572
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -38424,
+        "balance": 83148
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 51358,
+        "balance": 134506
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -38500,
+        "balance": 96006
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 51357,
+        "balance": 147363
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -38424,
+        "balance": 108939
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 51357,
+        "balance": 160296
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -38500,
+        "balance": 121796
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -39387,
+        "balance": 82409
+      }
+    ],
+    "closing": 82409
+  },
+  "salesIds": [
+    "co-0000427-inv-0002",
+    "co-0000427-inv-0001",
+    "co-0000427-inv-0013",
+    "co-0000427-inv-0007",
+    "co-0000427-inv-0011"
+  ],
+  "billIds": [
+    "co-0001059-inv-0002",
+    "co-0001059-inv-0001",
+    "vendor-0000427-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000427-1",
+      "name": "Highland Bridge Business Supply, LLC",
+      "annualAmount": 754131,
+      "outstanding": 41322,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000427-1-bill",
+        "sellerId": "vendor-0000427-1",
+        "customerId": "co-0000427",
+        "customerName": "Elm Lake Transport, LLC",
+        "issued": "2025-12-08",
+        "due": "2026-01-07",
+        "amount": 41322,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000427-1",
+      "ordered": "2025-11-03",
+      "deliveryId": "DN-0000427-1",
+      "delivered": "2025-11-07",
+      "invoiceId": "co-0001059-inv-0002"
+    },
+    {
+      "orderId": "PO-0000427-2",
+      "ordered": "2025-08-28",
+      "deliveryId": "DN-0000427-2",
+      "delivered": "2025-09-02",
+      "invoiceId": "co-0001059-inv-0001"
+    }
+  ]
+}

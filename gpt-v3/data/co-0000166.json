@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000166",
+  "source": "gpt-v2/dataset/companies/000/co-0000166.json",
+  "design": 6,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 746562,
+      "owedByCustomers": 453292,
+      "stock": 31678,
+      "machines": 191232,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 108447,
+      "bankLoans": 175008,
+      "otherDebts": 0,
+      "ownersValue": 1139309
+    },
+    "2024": {
+      "cash": 783623,
+      "owedByCustomers": 475794,
+      "stock": 33251,
+      "machines": 200725,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 113830,
+      "bankLoans": 183696,
+      "otherDebts": 0,
+      "ownersValue": 1195867
+    },
+    "2025": {
+      "cash": 818697,
+      "owedByCustomers": 497090,
+      "stock": 34739,
+      "machines": 209709,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 118925,
+      "bankLoans": 191918,
+      "otherDebts": 0,
+      "ownersValue": 1249392
+    }
+  },
+  "bank": {
+    "name": "Foxhaven Test Bank",
+    "account": "TEST-0000166",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 882951,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 97867,
+        "balance": 980818
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -24960,
+        "balance": 955858
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -58702,
+        "balance": 897156
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 97867,
+        "balance": 995023
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -107904,
+        "balance": 887119
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 97867,
+        "balance": 984986
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -58702,
+        "balance": 926284
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 97866,
+        "balance": 1024150
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -107904,
+        "balance": 916246
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -97549,
+        "balance": 818697
+      }
+    ],
+    "closing": 818697
+  },
+  "salesIds": [
+    "co-0000166-inv-0008",
+    "co-0000166-inv-0014",
+    "co-0000166-inv-0005",
+    "co-0000166-inv-0010",
+    "co-0000166-inv-0016"
+  ],
+  "billIds": [
+    "co-0000832-inv-0006",
+    "co-0000832-inv-0007",
+    "vendor-0000166-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000166-1",
+      "name": "Pine Park Business Supply, LLC",
+      "annualAmount": 1000459,
+      "outstanding": 87711,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000166-1-bill",
+        "sellerId": "vendor-0000166-1",
+        "customerId": "co-0000166",
+        "customerName": "Boston Landscaping, LLC",
+        "issued": "2025-12-04",
+        "due": "2026-01-03",
+        "amount": 87711,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000166-1",
+      "ordered": "2025-11-30",
+      "deliveryId": "DN-0000166-1",
+      "delivered": "2025-12-10",
+      "invoiceId": "co-0000832-inv-0006"
+    },
+    {
+      "orderId": "PO-0000166-2",
+      "ordered": "2025-12-14",
+      "deliveryId": "DN-0000166-2",
+      "delivered": "2025-12-29",
+      "invoiceId": "co-0000832-inv-0007"
+    }
+  ]
+}

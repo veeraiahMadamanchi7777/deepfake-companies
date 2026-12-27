@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000779",
+  "source": "gpt-v2/dataset/companies/001/co-0000779.json",
+  "design": 3,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 249134,
+      "owedByCustomers": 392345,
+      "stock": 0,
+      "machines": 11772,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 23593,
+      "bankLoans": 150813,
+      "otherDebts": 0,
+      "ownersValue": 478845
+    },
+    "2024": {
+      "cash": 250853,
+      "owedByCustomers": 395051,
+      "stock": 0,
+      "machines": 11854,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 23756,
+      "bankLoans": 151854,
+      "otherDebts": 0,
+      "ownersValue": 482148
+    },
+    "2025": {
+      "cash": 276932,
+      "owedByCustomers": 436122,
+      "stock": 0,
+      "machines": 13086,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 26226,
+      "bankLoans": 167641,
+      "otherDebts": 0,
+      "ownersValue": 532273
+    }
+  },
+  "bank": {
+    "name": "Alderbrook Test Bank",
+    "account": "TEST-0000779",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 284533,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 61968,
+        "balance": 346501
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -4358,
+        "balance": 342143
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -11697,
+        "balance": 330446
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 61968,
+        "balance": 392414
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -80800,
+        "balance": 311614
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 61967,
+        "balance": 373581
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -11697,
+        "balance": 361884
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 61967,
+        "balance": 423851
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -80800,
+        "balance": 343051
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -66119,
+        "balance": 276932
+      }
+    ],
+    "closing": 276932
+  },
+  "salesIds": [
+    "co-0000779-inv-0008",
+    "co-0000779-inv-0003",
+    "co-0000779-inv-0006",
+    "co-0000779-inv-0012",
+    "co-0000779-inv-0018"
+  ],
+  "billIds": [
+    "co-0000156-inv-0002",
+    "co-0000149-inv-0005",
+    "vendor-0000779-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000779-1",
+      "name": "Valley Creek Business Supply, LLC",
+      "annualAmount": 209280,
+      "outstanding": 19495,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000779-1-bill",
+        "sellerId": "vendor-0000779-1",
+        "customerId": "co-0000779",
+        "customerName": "Harbor Springs Protective Services, LLC",
+        "issued": "2025-12-21",
+        "due": "2026-01-20",
+        "amount": 19495,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000779-1",
+      "ordered": "2025-12-05",
+      "deliveryId": "DN-0000779-1",
+      "delivered": "2025-12-13",
+      "invoiceId": "co-0000156-inv-0002"
+    },
+    {
+      "orderId": "PO-0000779-2",
+      "ordered": "2025-10-23",
+      "deliveryId": "DN-0000779-2",
+      "delivered": "2025-11-02",
+      "invoiceId": "co-0000149-inv-0005"
+    }
+  ]
+}

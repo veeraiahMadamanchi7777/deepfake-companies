@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001152",
+  "source": "gpt-v2/dataset/companies/002/co-0001152.json",
+  "design": 8,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 252998,
+      "owedByCustomers": 211866,
+      "stock": 17868,
+      "machines": 25630,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 36018,
+      "bankLoans": 101988,
+      "otherDebts": 0,
+      "ownersValue": 370356
+    },
+    "2024": {
+      "cash": 268246,
+      "owedByCustomers": 224635,
+      "stock": 18945,
+      "machines": 27175,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 38189,
+      "bankLoans": 108135,
+      "otherDebts": 0,
+      "ownersValue": 392677
+    },
+    "2025": {
+      "cash": 292676,
+      "owedByCustomers": 245093,
+      "stock": 20670,
+      "machines": 29650,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 41667,
+      "bankLoans": 117983,
+      "otherDebts": 0,
+      "ownersValue": 428439
+    }
+  },
+  "bank": {
+    "name": "Willowbend Test Bank",
+    "account": "TEST-0001152",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 293429,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 33977,
+        "balance": 327406
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -13797,
+        "balance": 313609
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -24181,
+        "balance": 289428
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 33977,
+        "balance": 323405
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -27700,
+        "balance": 295705
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 33976,
+        "balance": 329681
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -24181,
+        "balance": 305500
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 33976,
+        "balance": 339476
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -27700,
+        "balance": 311776
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -19100,
+        "balance": 292676
+      }
+    ],
+    "closing": 292676
+  },
+  "salesIds": [
+    "co-0001152-inv-0002",
+    "co-0001152-inv-0001",
+    "co-0001152-inv-0017",
+    "co-0001152-inv-0015",
+    "co-0001152-inv-0011"
+  ],
+  "billIds": [
+    "co-0000481-inv-0002",
+    "co-0000481-inv-0001",
+    "vendor-0001152-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001152-1",
+      "name": "Haven Point Business Supply, LLC",
+      "annualAmount": 426883,
+      "outstanding": 22221,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001152-1-bill",
+        "sellerId": "vendor-0001152-1",
+        "customerId": "co-0001152",
+        "customerName": "Watson Family Greenhouses, Inc.",
+        "issued": "2025-12-20",
+        "due": "2026-01-19",
+        "amount": 22221,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001152-1",
+      "ordered": "2025-12-02",
+      "deliveryId": "DN-0001152-1",
+      "delivered": "2025-12-12",
+      "invoiceId": "co-0000481-inv-0002"
+    },
+    {
+      "orderId": "PO-0001152-2",
+      "ordered": "2025-10-24",
+      "deliveryId": "DN-0001152-2",
+      "delivered": "2025-11-06",
+      "invoiceId": "co-0000481-inv-0001"
+    }
+  ]
+}

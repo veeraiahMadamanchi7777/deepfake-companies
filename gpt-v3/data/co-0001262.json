@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001262",
+  "source": "gpt-v2/dataset/companies/002/co-0001262.json",
+  "design": 6,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 73632,
+      "owedByCustomers": 7987,
+      "stock": 1767,
+      "machines": 18322,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 11559,
+      "bankLoans": 0,
+      "otherDebts": 0,
+      "ownersValue": 90149
+    },
+    "2024": {
+      "cash": 77739,
+      "owedByCustomers": 8432,
+      "stock": 1865,
+      "machines": 19344,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 12203,
+      "bankLoans": 0,
+      "otherDebts": 0,
+      "ownersValue": 95177
+    },
+    "2025": {
+      "cash": 81183,
+      "owedByCustomers": 8806,
+      "stock": 1948,
+      "machines": 20201,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 12744,
+      "bankLoans": 0,
+      "otherDebts": 0,
+      "ownersValue": 99394
+    }
+  },
+  "bank": {
+    "name": "Foxhaven Test Bank",
+    "account": "TEST-0001262",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 87284,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 24822,
+        "balance": 112106
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -10814,
+        "balance": 101292
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -7407,
+        "balance": 93885
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 24822,
+        "balance": 118707
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -28150,
+        "balance": 90557
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 24821,
+        "balance": 115378
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -7407,
+        "balance": 107971
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 24821,
+        "balance": 132792
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -28150,
+        "balance": 104642
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -23459,
+        "balance": 81183
+      }
+    ],
+    "closing": 81183
+  },
+  "salesIds": [
+    "co-0001262-inv-0015",
+    "co-0001262-inv-0017",
+    "co-0001262-inv-0013",
+    "co-0001262-inv-0003",
+    "co-0001262-inv-0009"
+  ],
+  "billIds": [
+    "co-0000617-inv-0002",
+    "co-0000617-inv-0003",
+    "vendor-0001262-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001262-1",
+      "name": "West Creek Business Supply, LLC",
+      "annualAmount": 89833,
+      "outstanding": 4430,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001262-1-bill",
+        "sellerId": "vendor-0001262-1",
+        "customerId": "co-0001262",
+        "customerName": "Chestnut Lake Learning Center, LLC",
+        "issued": "2025-12-17",
+        "due": "2026-01-16",
+        "amount": 4430,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001262-1",
+      "ordered": "2025-10-23",
+      "deliveryId": "DN-0001262-1",
+      "delivered": "2025-11-07",
+      "invoiceId": "co-0000617-inv-0002"
+    },
+    {
+      "orderId": "PO-0001262-2",
+      "ordered": "2025-12-19",
+      "deliveryId": "DN-0001262-2",
+      "delivered": "2025-12-24",
+      "invoiceId": "co-0000617-inv-0003"
+    }
+  ]
+}

@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001825",
+  "source": "gpt-v2/dataset/companies/003/co-0001825.json",
+  "design": 1,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 84329,
+      "owedByCustomers": 61266,
+      "stock": 36903,
+      "machines": 75045,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 45322,
+      "bankLoans": 14056,
+      "otherDebts": 0,
+      "ownersValue": 198165
+    },
+    "2024": {
+      "cash": 89228,
+      "owedByCustomers": 64825,
+      "stock": 39047,
+      "machines": 79404,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 47954,
+      "bankLoans": 14872,
+      "otherDebts": 0,
+      "ownersValue": 209678
+    },
+    "2025": {
+      "cash": 97074,
+      "owedByCustomers": 70525,
+      "stock": 42480,
+      "machines": 86386,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 52171,
+      "bankLoans": 16180,
+      "otherDebts": 0,
+      "ownersValue": 228114
+    }
+  },
+  "bank": {
+    "name": "Stonefield Test Bank",
+    "account": "TEST-0001825",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 88731,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 43293,
+        "balance": 132024
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -4442,
+        "balance": 127582
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -38003,
+        "balance": 89579
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 43293,
+        "balance": 132872
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -28412,
+        "balance": 104460
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 43293,
+        "balance": 147753
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -38003,
+        "balance": 109750
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 43292,
+        "balance": 153042
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -28412,
+        "balance": 124630
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -27556,
+        "balance": 97074
+      }
+    ],
+    "closing": 97074
+  },
+  "salesIds": [
+    "co-0001825-inv-0002",
+    "co-0001825-inv-0012",
+    "co-0001825-inv-0009",
+    "co-0001825-inv-0008",
+    "co-0001825-inv-0010"
+  ],
+  "billIds": [
+    "co-0000566-inv-0001",
+    "co-0001191-inv-0007",
+    "vendor-0001825-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001825-1",
+      "name": "West Point Business Supply, LLC",
+      "annualAmount": 623895,
+      "outstanding": 30767,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001825-1-bill",
+        "sellerId": "vendor-0001825-1",
+        "customerId": "co-0001825",
+        "customerName": "Chang Roofing, LLC",
+        "issued": "2025-12-23",
+        "due": "2026-01-22",
+        "amount": 30767,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001825-1",
+      "ordered": "2025-12-14",
+      "deliveryId": "DN-0001825-1",
+      "delivered": "2025-12-28",
+      "invoiceId": "co-0000566-inv-0001"
+    },
+    {
+      "orderId": "PO-0001825-2",
+      "ordered": "2025-12-06",
+      "deliveryId": "DN-0001825-2",
+      "delivered": "2025-12-14",
+      "invoiceId": "co-0001191-inv-0007"
+    }
+  ]
+}

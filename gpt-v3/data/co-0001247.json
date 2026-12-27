@@ -1,0 +1,180 @@
+{
+  "companyId": "co-0001247",
+  "source": "gpt-v2/dataset/companies/002/co-0001247.json",
+  "design": 7,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 359713,
+      "owedByCustomers": 526313,
+      "stock": 205918,
+      "machines": 1932297,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 158824,
+      "bankLoans": 301353,
+      "otherDebts": 0,
+      "ownersValue": 2564064
+    },
+    "2024": {
+      "cash": 362247,
+      "owedByCustomers": 530021,
+      "stock": 207368,
+      "machines": 1945909,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 159942,
+      "bankLoans": 303476,
+      "otherDebts": 0,
+      "ownersValue": 2582127
+    },
+    "2025": {
+      "cash": 396468,
+      "owedByCustomers": 580091,
+      "stock": 226958,
+      "machines": 2129737,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 175052,
+      "bankLoans": 332145,
+      "otherDebts": 0,
+      "ownersValue": 2826057
+    }
+  },
+  "bank": {
+    "name": "Alderbrook Test Bank",
+    "account": "TEST-0001247",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 408619,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 90495,
+        "balance": 499114
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -20992,
+        "balance": 478122
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -70442,
+        "balance": 407680
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 90495,
+        "balance": 498175
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -78725,
+        "balance": 419450
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 90495,
+        "balance": 509945
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -70442,
+        "balance": 439503
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 90495,
+        "balance": 529998
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -78725,
+        "balance": 451273
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -54805,
+        "balance": 396468
+      }
+    ],
+    "closing": 396468
+  },
+  "salesIds": [
+    "co-0001247-inv-0003",
+    "co-0001247-inv-0004",
+    "co-0001247-inv-0002",
+    "co-0001247-inv-0001",
+    "co-0001247-inv-0013"
+  ],
+  "billIds": [
+    "co-0001223-inv-0014",
+    "vendor-0001247-1-bill",
+    "vendor-0001247-2-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001247-1",
+      "name": "Valley Bridge Business Supply, LLC",
+      "annualAmount": 496109,
+      "outstanding": 61164,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001247-1-bill",
+        "sellerId": "vendor-0001247-1",
+        "customerId": "co-0001247",
+        "customerName": "Fair Field Machine Works, LLC",
+        "issued": "2025-12-22",
+        "due": "2026-01-21",
+        "amount": 61164,
+        "description": "Operating supplies"
+      }
+    },
+    {
+      "companyId": "vendor-0001247-2",
+      "name": "West Park Equipment Care, LLC",
+      "annualAmount": 496109,
+      "outstanding": 61164,
+      "supplies": "Equipment servicing",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001247-2-bill",
+        "sellerId": "vendor-0001247-2",
+        "customerId": "co-0001247",
+        "customerName": "Fair Field Machine Works, LLC",
+        "issued": "2025-12-03",
+        "due": "2026-01-02",
+        "amount": 61164,
+        "description": "Equipment servicing"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001247-1",
+      "ordered": "2025-12-17",
+      "deliveryId": "DN-0001247-1",
+      "delivered": "2025-12-31",
+      "invoiceId": "co-0001223-inv-0014"
+    },
+    {
+      "orderId": "PO-0001247-2",
+      "ordered": "2025-12-12",
+      "deliveryId": "DN-0001247-2",
+      "delivered": "2025-12-22",
+      "invoiceId": "vendor-0001247-1-bill"
+    }
+  ]
+}

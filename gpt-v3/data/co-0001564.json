@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001564",
+  "source": "gpt-v2/dataset/companies/003/co-0001564.json",
+  "design": 4,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 228434,
+      "owedByCustomers": 144673,
+      "stock": 15724,
+      "machines": 81645,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 50632,
+      "bankLoans": 82262,
+      "otherDebts": 0,
+      "ownersValue": 337582
+    },
+    "2024": {
+      "cash": 233977,
+      "owedByCustomers": 148184,
+      "stock": 16105,
+      "machines": 83626,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 51860,
+      "bankLoans": 84258,
+      "otherDebts": 0,
+      "ownersValue": 345774
+    },
+    "2025": {
+      "cash": 247267,
+      "owedByCustomers": 156601,
+      "stock": 17020,
+      "machines": 88376,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 54806,
+      "bankLoans": 89044,
+      "otherDebts": 0,
+      "ownersValue": 365414
+    }
+  },
+  "bank": {
+    "name": "Willowbend Test Bank",
+    "account": "TEST-0001564",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 268299,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 34980,
+        "balance": 303279
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -10658,
+        "balance": 292621
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -28762,
+        "balance": 263859
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 34979,
+        "balance": 298838
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -30858,
+        "balance": 267980
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 34979,
+        "balance": 302959
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -28761,
+        "balance": 274198
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 34979,
+        "balance": 309177
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -30858,
+        "balance": 278319
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -31052,
+        "balance": 247267
+      }
+    ],
+    "closing": 247267
+  },
+  "salesIds": [
+    "co-0001564-inv-0002",
+    "co-0001564-inv-0001",
+    "co-0001564-inv-0015",
+    "co-0001564-inv-0013",
+    "co-0001564-inv-0006"
+  ],
+  "billIds": [
+    "co-0001554-inv-0007",
+    "co-0000269-inv-0005",
+    "vendor-0001564-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001564-1",
+      "name": "Highland Point Business Supply, LLC",
+      "annualAmount": 428186,
+      "outstanding": 17597,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001564-1-bill",
+        "sellerId": "vendor-0001564-1",
+        "customerId": "co-0001564",
+        "customerName": "Taylor Baking Co., LLC",
+        "issued": "2025-12-13",
+        "due": "2026-01-12",
+        "amount": 17597,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001564-1",
+      "ordered": "2025-12-01",
+      "deliveryId": "DN-0001564-1",
+      "delivered": "2025-12-07",
+      "invoiceId": "co-0001554-inv-0007"
+    },
+    {
+      "orderId": "PO-0001564-2",
+      "ordered": "2025-11-21",
+      "deliveryId": "DN-0001564-2",
+      "delivered": "2025-12-01",
+      "invoiceId": "co-0000269-inv-0005"
+    }
+  ]
+}

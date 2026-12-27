@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000380",
+  "source": "gpt-v2/dataset/companies/000/co-0000380.json",
+  "design": 4,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 146398,
+      "owedByCustomers": 109715,
+      "stock": 0,
+      "machines": 8515,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 9063,
+      "bankLoans": 43219,
+      "otherDebts": 0,
+      "ownersValue": 212346
+    },
+    "2024": {
+      "cash": 147385,
+      "owedByCustomers": 110455,
+      "stock": 0,
+      "machines": 8572,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 9124,
+      "bankLoans": 43511,
+      "otherDebts": 0,
+      "ownersValue": 213777
+    },
+    "2025": {
+      "cash": 152162,
+      "owedByCustomers": 114035,
+      "stock": 0,
+      "machines": 8850,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 9420,
+      "bankLoans": 44921,
+      "otherDebts": 0,
+      "ownersValue": 220706
+    }
+  },
+  "bank": {
+    "name": "Willowbend Test Bank",
+    "account": "TEST-0000380",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 164799,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 27448,
+        "balance": 192247
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -1289,
+        "balance": 190958
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -6394,
+        "balance": 184564
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 27448,
+        "balance": 212012
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -37592,
+        "balance": 174420
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 27447,
+        "balance": 201867
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -6393,
+        "balance": 195474
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 27447,
+        "balance": 222921
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -37592,
+        "balance": 185329
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -33167,
+        "balance": 152162
+      }
+    ],
+    "closing": 152162
+  },
+  "salesIds": [
+    "co-0000380-inv-0009",
+    "co-0000380-inv-0006",
+    "co-0000380-inv-0004",
+    "co-0000380-inv-0001",
+    "co-0000380-inv-0005"
+  ],
+  "billIds": [
+    "co-0001659-inv-0007",
+    "co-0000998-inv-0006",
+    "vendor-0000380-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000380-1",
+      "name": "Laurel Point Business Supply, LLC",
+      "annualAmount": 115688,
+      "outstanding": 6339,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000380-1-bill",
+        "sellerId": "vendor-0000380-1",
+        "customerId": "co-0000380",
+        "customerName": "Iron Glen Software, Inc.",
+        "issued": "2025-12-19",
+        "due": "2026-01-18",
+        "amount": 6339,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000380-1",
+      "ordered": "2025-11-26",
+      "deliveryId": "DN-0000380-1",
+      "delivered": "2025-12-09",
+      "invoiceId": "co-0001659-inv-0007"
+    },
+    {
+      "orderId": "PO-0000380-2",
+      "ordered": "2025-12-09",
+      "deliveryId": "DN-0000380-2",
+      "delivered": "2025-12-18",
+      "invoiceId": "co-0000998-inv-0006"
+    }
+  ]
+}

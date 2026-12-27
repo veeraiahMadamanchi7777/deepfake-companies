@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001188",
+  "source": "gpt-v2/dataset/companies/002/co-0001188.json",
+  "design": 4,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 493742,
+      "owedByCustomers": 271263,
+      "stock": 68884,
+      "machines": 178793,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 75360,
+      "bankLoans": 179148,
+      "otherDebts": 0,
+      "ownersValue": 758174
+    },
+    "2024": {
+      "cash": 492229,
+      "owedByCustomers": 270432,
+      "stock": 68673,
+      "machines": 178245,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 75129,
+      "bankLoans": 178599,
+      "otherDebts": 0,
+      "ownersValue": 755851
+    },
+    "2025": {
+      "cash": 529087,
+      "owedByCustomers": 290682,
+      "stock": 73815,
+      "machines": 191592,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 80755,
+      "bankLoans": 191973,
+      "otherDebts": 0,
+      "ownersValue": 812448
+    }
+  },
+  "bank": {
+    "name": "Willowbend Test Bank",
+    "account": "TEST-0001188",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 528125,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 75307,
+        "balance": 603432
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -11072,
+        "balance": 592360
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -48809,
+        "balance": 543551
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 75306,
+        "balance": 618857
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -66408,
+        "balance": 552449
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 75306,
+        "balance": 627755
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -48809,
+        "balance": 578946
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 75306,
+        "balance": 654252
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -66408,
+        "balance": 587844
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -58757,
+        "balance": 529087
+      }
+    ],
+    "closing": 529087
+  },
+  "salesIds": [
+    "co-0001188-inv-0006",
+    "co-0001188-inv-0002",
+    "co-0001188-inv-0016",
+    "co-0001188-inv-0014",
+    "co-0001188-inv-0018"
+  ],
+  "billIds": [
+    "co-0000548-inv-0005",
+    "co-0001203-inv-0007",
+    "vendor-0001188-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001188-1",
+      "name": "Laurel Park Business Supply, LLC",
+      "annualAmount": 707517,
+      "outstanding": 32953,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001188-1-bill",
+        "sellerId": "vendor-0001188-1",
+        "customerId": "co-0001188",
+        "customerName": "Willow Run Electric, LLC",
+        "issued": "2025-12-02",
+        "due": "2026-01-01",
+        "amount": 32953,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001188-1",
+      "ordered": "2025-11-11",
+      "deliveryId": "DN-0001188-1",
+      "delivered": "2025-11-19",
+      "invoiceId": "co-0000548-inv-0005"
+    },
+    {
+      "orderId": "PO-0001188-2",
+      "ordered": "2025-12-15",
+      "deliveryId": "DN-0001188-2",
+      "delivered": "2025-12-23",
+      "invoiceId": "co-0001203-inv-0007"
+    }
+  ]
+}

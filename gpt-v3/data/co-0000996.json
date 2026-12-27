@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000996",
+  "source": "gpt-v2/dataset/companies/001/co-0000996.json",
+  "design": 4,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 792923,
+      "owedByCustomers": 258786,
+      "stock": 101798,
+      "machines": 147540,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 236030,
+      "bankLoans": 42526,
+      "otherDebts": 0,
+      "ownersValue": 1022491
+    },
+    "2024": {
+      "cash": 858396,
+      "owedByCustomers": 280155,
+      "stock": 110204,
+      "machines": 159723,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 255520,
+      "bankLoans": 46037,
+      "otherDebts": 0,
+      "ownersValue": 1106921
+    },
+    "2025": {
+      "cash": 889163,
+      "owedByCustomers": 290196,
+      "stock": 114154,
+      "machines": 165448,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 264678,
+      "bankLoans": 47687,
+      "otherDebts": 0,
+      "ownersValue": 1146596
+    }
+  },
+  "bank": {
+    "name": "Willowbend Test Bank",
+    "account": "TEST-0000996",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 894729,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 110198,
+        "balance": 1004927
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -14068,
+        "balance": 990859
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -102124,
+        "balance": 888735
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 110198,
+        "balance": 998933
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -78808,
+        "balance": 920125
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 110198,
+        "balance": 1030323
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -102123,
+        "balance": 928200
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 110197,
+        "balance": 1038397
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -78808,
+        "balance": 959589
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -70426,
+        "balance": 889163
+      }
+    ],
+    "closing": 889163
+  },
+  "salesIds": [
+    "co-0000996-inv-0007",
+    "co-0000996-inv-0003",
+    "co-0000996-inv-0012",
+    "co-0000996-inv-0001",
+    "co-0000996-inv-0010"
+  ],
+  "billIds": [
+    "co-0000379-inv-0004",
+    "co-0000368-inv-0004",
+    "vendor-0000996-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000996-1",
+      "name": "Valley Bridge Business Supply, LLC",
+      "annualAmount": 1603634,
+      "outstanding": 144986,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000996-1-bill",
+        "sellerId": "vendor-0000996-1",
+        "customerId": "co-0000996",
+        "customerName": "North River Roofing, Inc.",
+        "issued": "2025-12-19",
+        "due": "2026-01-18",
+        "amount": 144986,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000996-1",
+      "ordered": "2025-12-19",
+      "deliveryId": "DN-0000996-1",
+      "delivered": "2025-12-30",
+      "invoiceId": "co-0000379-inv-0004"
+    },
+    {
+      "orderId": "PO-0000996-2",
+      "ordered": "2025-12-08",
+      "deliveryId": "DN-0000996-2",
+      "delivered": "2025-12-16",
+      "invoiceId": "co-0000368-inv-0004"
+    }
+  ]
+}

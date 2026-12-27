@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001035",
+  "source": "gpt-v2/dataset/companies/002/co-0001035.json",
+  "design": 3,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 452942,
+      "owedByCustomers": 672866,
+      "stock": 0,
+      "machines": 21753,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 42340,
+      "bankLoans": 74325,
+      "otherDebts": 0,
+      "ownersValue": 1030896
+    },
+    "2024": {
+      "cash": 455278,
+      "owedByCustomers": 676336,
+      "stock": 0,
+      "machines": 21865,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 42558,
+      "bankLoans": 74708,
+      "otherDebts": 0,
+      "ownersValue": 1036213
+    },
+    "2025": {
+      "cash": 474243,
+      "owedByCustomers": 704510,
+      "stock": 0,
+      "machines": 22776,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 44331,
+      "bankLoans": 77820,
+      "otherDebts": 0,
+      "ownersValue": 1079378
+    }
+  },
+  "bank": {
+    "name": "Alderbrook Test Bank",
+    "account": "TEST-0001035",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 447204,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 107798,
+        "balance": 555002
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -5854,
+        "balance": 549148
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -20710,
+        "balance": 528438
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 107798,
+        "balance": 636236
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -121767,
+        "balance": 514469
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 107798,
+        "balance": 622267
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -20709,
+        "balance": 601558
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 107798,
+        "balance": 709356
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -121767,
+        "balance": 587589
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -113346,
+        "balance": 474243
+      }
+    ],
+    "closing": 474243
+  },
+  "salesIds": [
+    "co-0001035-inv-0016",
+    "co-0001035-inv-0010",
+    "co-0001035-inv-0001",
+    "co-0001035-inv-0012",
+    "co-0001035-inv-0003"
+  ],
+  "billIds": [
+    "co-0001685-inv-0004",
+    "co-0001671-inv-0004",
+    "vendor-0001035-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001035-1",
+      "name": "Valley Park Business Supply, LLC",
+      "annualAmount": 347139,
+      "outstanding": 31385,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001035-1-bill",
+        "sellerId": "vendor-0001035-1",
+        "customerId": "co-0001035",
+        "customerName": "Denver Software, LLC",
+        "issued": "2025-12-16",
+        "due": "2026-01-15",
+        "amount": 31385,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001035-1",
+      "ordered": "2025-12-03",
+      "deliveryId": "DN-0001035-1",
+      "delivered": "2025-12-17",
+      "invoiceId": "co-0001685-inv-0004"
+    },
+    {
+      "orderId": "PO-0001035-2",
+      "ordered": "2025-12-17",
+      "deliveryId": "DN-0001035-2",
+      "delivered": "2025-12-24",
+      "invoiceId": "co-0001671-inv-0004"
+    }
+  ]
+}

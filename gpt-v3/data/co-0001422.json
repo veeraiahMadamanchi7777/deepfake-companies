@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001422",
+  "source": "gpt-v2/dataset/companies/002/co-0001422.json",
+  "design": 6,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 722381,
+      "owedByCustomers": 287313,
+      "stock": 30590,
+      "machines": 158672,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 87371,
+      "bankLoans": 153115,
+      "otherDebts": 0,
+      "ownersValue": 958470
+    },
+    "2024": {
+      "cash": 777237,
+      "owedByCustomers": 309130,
+      "stock": 32913,
+      "machines": 170721,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 94005,
+      "bankLoans": 164742,
+      "otherDebts": 0,
+      "ownersValue": 1031254
+    },
+    "2025": {
+      "cash": 850349,
+      "owedByCustomers": 338209,
+      "stock": 36009,
+      "machines": 186780,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 102848,
+      "bankLoans": 180239,
+      "otherDebts": 0,
+      "ownersValue": 1128260
+    }
+  },
+  "bank": {
+    "name": "Foxhaven Test Bank",
+    "account": "TEST-0001422",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 885474,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 105565,
+        "balance": 991039
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -15575,
+        "balance": 975464
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -60848,
+        "balance": 914616
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 105565,
+        "balance": 1020181
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -110142,
+        "balance": 910039
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 105565,
+        "balance": 1015604
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -60848,
+        "balance": 954756
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 105564,
+        "balance": 1060320
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -110142,
+        "balance": 950178
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -99829,
+        "balance": 850349
+      }
+    ],
+    "closing": 850349
+  },
+  "salesIds": [
+    "co-0001422-inv-0007",
+    "co-0001422-inv-0003",
+    "co-0001422-inv-0013",
+    "co-0001422-inv-0001",
+    "co-0001422-inv-0011"
+  ],
+  "billIds": [
+    "co-0001429-inv-0004",
+    "co-0001411-inv-0002",
+    "vendor-0001422-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001422-1",
+      "name": "West Park Business Supply, LLC",
+      "annualAmount": 1112867,
+      "outstanding": 57930,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001422-1-bill",
+        "sellerId": "vendor-0001422-1",
+        "customerId": "co-0001422",
+        "customerName": "Collins Landscaping, LLC",
+        "issued": "2025-12-10",
+        "due": "2026-01-09",
+        "amount": 57930,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001422-1",
+      "ordered": "2025-12-02",
+      "deliveryId": "DN-0001422-1",
+      "delivered": "2025-12-07",
+      "invoiceId": "co-0001429-inv-0004"
+    },
+    {
+      "orderId": "PO-0001422-2",
+      "ordered": "2025-12-10",
+      "deliveryId": "DN-0001422-2",
+      "delivered": "2025-12-19",
+      "invoiceId": "co-0001411-inv-0002"
+    }
+  ]
+}

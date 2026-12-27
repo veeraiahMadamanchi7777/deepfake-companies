@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001905",
+  "source": "gpt-v2/dataset/companies/003/co-0001905.json",
+  "design": 1,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 352741,
+      "owedByCustomers": 326699,
+      "stock": 0,
+      "machines": 16457,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 11485,
+      "bankLoans": 163730,
+      "otherDebts": 0,
+      "ownersValue": 520682
+    },
+    "2024": {
+      "cash": 379125,
+      "owedByCustomers": 351134,
+      "stock": 0,
+      "machines": 17688,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 12344,
+      "bankLoans": 175976,
+      "otherDebts": 0,
+      "ownersValue": 559627
+    },
+    "2025": {
+      "cash": 414886,
+      "owedByCustomers": 384255,
+      "stock": 0,
+      "machines": 19356,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 13508,
+      "bankLoans": 192575,
+      "otherDebts": 0,
+      "ownersValue": 612414
+    }
+  },
+  "bank": {
+    "name": "Stonefield Test Bank",
+    "account": "TEST-0001905",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 416260,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 53500,
+        "balance": 469760
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -2169,
+        "balance": 467591
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -10608,
+        "balance": 456983
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 53499,
+        "balance": 510482
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -61767,
+        "balance": 448715
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 53499,
+        "balance": 502214
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -10608,
+        "balance": 491606
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 53499,
+        "balance": 545105
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -61767,
+        "balance": 483338
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -68452,
+        "balance": 414886
+      }
+    ],
+    "closing": 414886
+  },
+  "salesIds": [
+    "co-0001905-inv-0003",
+    "co-0001905-inv-0015",
+    "co-0001905-inv-0025",
+    "co-0001905-inv-0005",
+    "co-0001905-inv-0019"
+  ],
+  "billIds": [
+    "co-0001914-inv-0033",
+    "co-0001911-inv-0011",
+    "vendor-0001905-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001905-1",
+      "name": "West Park Business Supply, LLC",
+      "annualAmount": 162513,
+      "outstanding": 9795,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001905-1-bill",
+        "sellerId": "vendor-0001905-1",
+        "customerId": "co-0001905",
+        "customerName": "Houston Software, LLC",
+        "issued": "2025-12-21",
+        "due": "2026-01-20",
+        "amount": 9795,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001905-1",
+      "ordered": "2025-12-19",
+      "deliveryId": "DN-0001905-1",
+      "delivered": "2025-12-25",
+      "invoiceId": "co-0001914-inv-0033"
+    },
+    {
+      "orderId": "PO-0001905-2",
+      "ordered": "2025-12-10",
+      "deliveryId": "DN-0001905-2",
+      "delivered": "2025-12-22",
+      "invoiceId": "co-0001911-inv-0011"
+    }
+  ]
+}

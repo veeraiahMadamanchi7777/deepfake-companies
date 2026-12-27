@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000579",
+  "source": "gpt-v2/dataset/companies/001/co-0000579.json",
+  "design": 3,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 426736,
+      "owedByCustomers": 210591,
+      "stock": 0,
+      "machines": 9309,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 12515,
+      "bankLoans": 38059,
+      "otherDebts": 0,
+      "ownersValue": 596062
+    },
+    "2024": {
+      "cash": 466341,
+      "owedByCustomers": 230135,
+      "stock": 0,
+      "machines": 10172,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 13677,
+      "bankLoans": 41591,
+      "otherDebts": 0,
+      "ownersValue": 651380
+    },
+    "2025": {
+      "cash": 484659,
+      "owedByCustomers": 239175,
+      "stock": 0,
+      "machines": 10572,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 14214,
+      "bankLoans": 43225,
+      "otherDebts": 0,
+      "ownersValue": 676967
+    }
+  },
+  "bank": {
+    "name": "Alderbrook Test Bank",
+    "account": "TEST-0000579",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 482830,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 56575,
+        "balance": 539405
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -3518,
+        "balance": 535887
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -8993,
+        "balance": 526894
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 56575,
+        "balance": 583469
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -67683,
+        "balance": 515786
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 56575,
+        "balance": 572361
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -8992,
+        "balance": 563369
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 56575,
+        "balance": 619944
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -67683,
+        "balance": 552261
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -67602,
+        "balance": 484659
+      }
+    ],
+    "closing": 484659
+  },
+  "salesIds": [
+    "co-0000579-inv-0034",
+    "co-0000579-inv-0014",
+    "co-0000579-inv-0036",
+    "co-0000579-inv-0030",
+    "co-0000579-inv-0062"
+  ],
+  "billIds": [
+    "co-0000584-inv-0010",
+    "co-0001873-inv-0006",
+    "vendor-0000579-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000579-1",
+      "name": "Pine Lane Business Supply, LLC",
+      "annualAmount": 166648,
+      "outstanding": 10045,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000579-1-bill",
+        "sellerId": "vendor-0000579-1",
+        "customerId": "co-0000579",
+        "customerName": "Elm Crossing Protective Services, LLC",
+        "issued": "2025-12-04",
+        "due": "2026-01-03",
+        "amount": 10045,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000579-1",
+      "ordered": "2025-11-11",
+      "deliveryId": "DN-0000579-1",
+      "delivered": "2025-11-22",
+      "invoiceId": "co-0000584-inv-0010"
+    },
+    {
+      "orderId": "PO-0000579-2",
+      "ordered": "2025-12-03",
+      "deliveryId": "DN-0000579-2",
+      "delivered": "2025-12-19",
+      "invoiceId": "co-0001873-inv-0006"
+    }
+  ]
+}

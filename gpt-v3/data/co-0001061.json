@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001061",
+  "source": "gpt-v2/dataset/companies/002/co-0001061.json",
+  "design": 5,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 117675,
+      "owedByCustomers": 8077,
+      "stock": 37846,
+      "machines": 415397,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 44775,
+      "bankLoans": 146230,
+      "otherDebts": 0,
+      "ownersValue": 387990
+    },
+    "2024": {
+      "cash": 117283,
+      "owedByCustomers": 8051,
+      "stock": 37720,
+      "machines": 414014,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 44626,
+      "bankLoans": 145743,
+      "otherDebts": 0,
+      "ownersValue": 386699
+    },
+    "2025": {
+      "cash": 103916,
+      "owedByCustomers": 7133,
+      "stock": 33421,
+      "machines": 366829,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 39540,
+      "bankLoans": 129133,
+      "otherDebts": 0,
+      "ownersValue": 342626
+    }
+  },
+  "bank": {
+    "name": "Stonefield Test Bank",
+    "account": "TEST-0001061",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 97526,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 62611,
+        "balance": 160137
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -6120,
+        "balance": 154017
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -19549,
+        "balance": 134468
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 62611,
+        "balance": 197079
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -67046,
+        "balance": 130033
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 62610,
+        "balance": 192643
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -19549,
+        "balance": 173094
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 62610,
+        "balance": 235704
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -67046,
+        "balance": 168658
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -64742,
+        "balance": 103916
+      }
+    ],
+    "closing": 103916
+  },
+  "salesIds": [
+    "co-0001061-inv-0009",
+    "co-0001061-inv-0002",
+    "co-0001061-inv-0012",
+    "co-0001061-inv-0006",
+    "co-0001061-inv-0004"
+  ],
+  "billIds": [
+    "co-0001066-inv-0002",
+    "co-0001066-inv-0001",
+    "vendor-0001061-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001061-1",
+      "name": "Laurel Park Business Supply, LLC",
+      "annualAmount": 246221,
+      "outstanding": 15515,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001061-1-bill",
+        "sellerId": "vendor-0001061-1",
+        "customerId": "co-0001061",
+        "customerName": "Hickory Field Dental Care, LLC",
+        "issued": "2025-12-08",
+        "due": "2026-01-07",
+        "amount": 15515,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001061-1",
+      "ordered": "2025-12-21",
+      "deliveryId": "DN-0001061-1",
+      "delivered": "2025-12-26",
+      "invoiceId": "co-0001066-inv-0002"
+    },
+    {
+      "orderId": "PO-0001061-2",
+      "ordered": "2025-11-01",
+      "deliveryId": "DN-0001061-2",
+      "delivered": "2025-11-06",
+      "invoiceId": "co-0001066-inv-0001"
+    }
+  ]
+}

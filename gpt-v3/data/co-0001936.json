@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001936",
+  "source": "gpt-v2/dataset/companies/003/co-0001936.json",
+  "design": 8,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 41139,
+      "owedByCustomers": 119489,
+      "stock": 5293,
+      "machines": 4910,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 14306,
+      "bankLoans": 20985,
+      "otherDebts": 0,
+      "ownersValue": 135540
+    },
+    "2024": {
+      "cash": 41321,
+      "owedByCustomers": 120020,
+      "stock": 5316,
+      "machines": 4932,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 14370,
+      "bankLoans": 21078,
+      "otherDebts": 0,
+      "ownersValue": 136141
+    },
+    "2025": {
+      "cash": 38622,
+      "owedByCustomers": 112179,
+      "stock": 4969,
+      "machines": 4610,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 13431,
+      "bankLoans": 19701,
+      "otherDebts": 0,
+      "ownersValue": 127248
+    }
+  },
+  "bank": {
+    "name": "Willowbend Test Bank",
+    "account": "TEST-0001936",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 41046,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 25846,
+        "balance": 66892
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -1516,
+        "balance": 65376
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -5039,
+        "balance": 60337
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 25845,
+        "balance": 86182
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -33596,
+        "balance": 52586
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 25845,
+        "balance": 78431
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -5038,
+        "balance": 73393
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 25845,
+        "balance": 99238
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -33596,
+        "balance": 65642
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -27020,
+        "balance": 38622
+      }
+    ],
+    "closing": 38622
+  },
+  "salesIds": [
+    "co-0001936-inv-0027",
+    "co-0001936-inv-0009",
+    "co-0001936-inv-0025",
+    "co-0001936-inv-0011",
+    "co-0001936-inv-0020"
+  ],
+  "billIds": [
+    "co-0000003-inv-0014",
+    "co-0001937-inv-0025",
+    "vendor-0001936-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001936-1",
+      "name": "Laurel Point Business Supply, LLC",
+      "annualAmount": 81366,
+      "outstanding": 10031,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001936-1-bill",
+        "sellerId": "vendor-0001936-1",
+        "customerId": "co-0001936",
+        "customerName": "Barton Point Cleaning Services, Inc.",
+        "issued": "2025-12-08",
+        "due": "2026-01-07",
+        "amount": 10031,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001936-1",
+      "ordered": "2025-12-09",
+      "deliveryId": "DN-0001936-1",
+      "delivered": "2025-12-13",
+      "invoiceId": "co-0000003-inv-0014"
+    },
+    {
+      "orderId": "PO-0001936-2",
+      "ordered": "2025-12-14",
+      "deliveryId": "DN-0001936-2",
+      "delivered": "2025-12-23",
+      "invoiceId": "co-0001937-inv-0025"
+    }
+  ]
+}

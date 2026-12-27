@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001526",
+  "source": "gpt-v2/dataset/companies/003/co-0001526.json",
+  "design": 6,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 278734,
+      "owedByCustomers": 12606,
+      "stock": 4703,
+      "machines": 57083,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 45554,
+      "bankLoans": 0,
+      "otherDebts": 0,
+      "ownersValue": 307572
+    },
+    "2024": {
+      "cash": 292677,
+      "owedByCustomers": 13237,
+      "stock": 4938,
+      "machines": 59938,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 47833,
+      "bankLoans": 0,
+      "otherDebts": 0,
+      "ownersValue": 322957
+    },
+    "2025": {
+      "cash": 256638,
+      "owedByCustomers": 11607,
+      "stock": 4330,
+      "machines": 52558,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 41943,
+      "bankLoans": 0,
+      "otherDebts": 0,
+      "ownersValue": 283190
+    }
+  },
+  "bank": {
+    "name": "Foxhaven Test Bank",
+    "account": "TEST-0001526",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 246820,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 65925,
+        "balance": 312745
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -29450,
+        "balance": 283295
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -16463,
+        "balance": 266832
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 65925,
+        "balance": 332757
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -65354,
+        "balance": 267403
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 65925,
+        "balance": 333328
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -16462,
+        "balance": 316866
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 65925,
+        "balance": 382791
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -65354,
+        "balance": 317437
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -60799,
+        "balance": 256638
+      }
+    ],
+    "closing": 256638
+  },
+  "salesIds": [
+    "co-0001526-inv-0012",
+    "co-0001526-inv-0001",
+    "co-0001526-inv-0008",
+    "co-0001526-inv-0010",
+    "co-0001526-inv-0005"
+  ],
+  "billIds": [
+    "co-0001535-inv-0004",
+    "co-0001535-inv-0003",
+    "vendor-0001526-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001526-1",
+      "name": "West Point Business Supply, LLC",
+      "annualAmount": 267990,
+      "outstanding": 22027,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001526-1-bill",
+        "sellerId": "vendor-0001526-1",
+        "customerId": "co-0001526",
+        "customerName": "Orlando Learning Center, LLC",
+        "issued": "2025-12-18",
+        "due": "2026-01-17",
+        "amount": 22027,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001526-1",
+      "ordered": "2025-11-21",
+      "deliveryId": "DN-0001526-1",
+      "delivered": "2025-11-25",
+      "invoiceId": "co-0001535-inv-0004"
+    },
+    {
+      "orderId": "PO-0001526-2",
+      "ordered": "2025-10-18",
+      "deliveryId": "DN-0001526-2",
+      "delivered": "2025-10-28",
+      "invoiceId": "co-0001535-inv-0003"
+    }
+  ]
+}

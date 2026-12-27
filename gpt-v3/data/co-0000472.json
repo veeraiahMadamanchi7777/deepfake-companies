@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000472",
+  "source": "gpt-v2/dataset/companies/000/co-0000472.json",
+  "design": 8,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 427847,
+      "owedByCustomers": 291478,
+      "stock": 0,
+      "machines": 41527,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 25427,
+      "bankLoans": 119096,
+      "otherDebts": 0,
+      "ownersValue": 616329
+    },
+    "2024": {
+      "cash": 470195,
+      "owedByCustomers": 320328,
+      "stock": 0,
+      "machines": 45638,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 27944,
+      "bankLoans": 130884,
+      "otherDebts": 0,
+      "ownersValue": 677333
+    },
+    "2025": {
+      "cash": 513245,
+      "owedByCustomers": 349656,
+      "stock": 0,
+      "machines": 49816,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 30502,
+      "bankLoans": 142867,
+      "otherDebts": 0,
+      "ownersValue": 739348
+    }
+  },
+  "bank": {
+    "name": "Willowbend Test Bank",
+    "account": "TEST-0000472",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 519040,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 63036,
+        "balance": 582076
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -8225,
+        "balance": 573851
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -17822,
+        "balance": 556029
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 63036,
+        "balance": 619065
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -79733,
+        "balance": 539332
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 63035,
+        "balance": 602367
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -17821,
+        "balance": 584546
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 63035,
+        "balance": 647581
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -79733,
+        "balance": 567848
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -54603,
+        "balance": 513245
+      }
+    ],
+    "closing": 513245
+  },
+  "salesIds": [
+    "co-0000472-inv-0012",
+    "co-0000472-inv-0015",
+    "co-0000472-inv-0035",
+    "co-0000472-inv-0008",
+    "co-0000472-inv-0017"
+  ],
+  "billIds": [
+    "co-0001749-inv-0055",
+    "co-0001119-inv-0057",
+    "vendor-0000472-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000472-1",
+      "name": "Valley Point Business Supply, LLC",
+      "annualAmount": 289263,
+      "outstanding": 16643,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000472-1-bill",
+        "sellerId": "vendor-0000472-1",
+        "customerId": "co-0000472",
+        "customerName": "Dallas Design Studio, LLC",
+        "issued": "2025-12-20",
+        "due": "2026-01-19",
+        "amount": 16643,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000472-1",
+      "ordered": "2025-12-08",
+      "deliveryId": "DN-0000472-1",
+      "delivered": "2025-12-13",
+      "invoiceId": "co-0001749-inv-0055"
+    },
+    {
+      "orderId": "PO-0000472-2",
+      "ordered": "2025-11-09",
+      "deliveryId": "DN-0000472-2",
+      "delivered": "2025-11-21",
+      "invoiceId": "co-0001119-inv-0057"
+    }
+  ]
+}

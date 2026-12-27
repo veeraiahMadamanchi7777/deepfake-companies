@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001413",
+  "source": "gpt-v2/dataset/companies/002/co-0001413.json",
+  "design": 5,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 773296,
+      "owedByCustomers": 95311,
+      "stock": 121107,
+      "machines": 243892,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 136235,
+      "bankLoans": 64699,
+      "otherDebts": 0,
+      "ownersValue": 1032672
+    },
+    "2024": {
+      "cash": 796435,
+      "owedByCustomers": 98163,
+      "stock": 124730,
+      "machines": 251190,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 140312,
+      "bankLoans": 66634,
+      "otherDebts": 0,
+      "ownersValue": 1063572
+    },
+    "2025": {
+      "cash": 812505,
+      "owedByCustomers": 100144,
+      "stock": 127247,
+      "machines": 256258,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 143143,
+      "bankLoans": 67979,
+      "otherDebts": 0,
+      "ownersValue": 1085032
+    }
+  },
+  "bank": {
+    "name": "Stonefield Test Bank",
+    "account": "TEST-0001413",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 746372,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 137514,
+        "balance": 883886
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -15522,
+        "balance": 868364
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -62427,
+        "balance": 805937
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 137513,
+        "balance": 943450
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -115650,
+        "balance": 827800
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 137513,
+        "balance": 965313
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -62426,
+        "balance": 902887
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 137513,
+        "balance": 1040400
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -115650,
+        "balance": 924750
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -112245,
+        "balance": 812505
+      }
+    ],
+    "closing": 812505
+  },
+  "salesIds": [
+    "co-0001413-inv-0013",
+    "co-0001413-inv-0003",
+    "co-0001413-inv-0001",
+    "co-0001413-inv-0005",
+    "co-0001413-inv-0011"
+  ],
+  "billIds": [
+    "co-0000158-inv-0002",
+    "co-0000158-inv-0001",
+    "vendor-0001413-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001413-1",
+      "name": "Valley Park Business Supply, LLC",
+      "annualAmount": 1137069,
+      "outstanding": 87227,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001413-1-bill",
+        "sellerId": "vendor-0001413-1",
+        "customerId": "co-0001413",
+        "customerName": "Green Field Animal Hospital, LLC",
+        "issued": "2025-12-11",
+        "due": "2026-01-10",
+        "amount": 87227,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001413-1",
+      "ordered": "2025-12-02",
+      "deliveryId": "DN-0001413-1",
+      "delivered": "2025-12-16",
+      "invoiceId": "co-0000158-inv-0002"
+    },
+    {
+      "orderId": "PO-0001413-2",
+      "ordered": "2025-09-13",
+      "deliveryId": "DN-0001413-2",
+      "delivered": "2025-09-24",
+      "invoiceId": "co-0000158-inv-0001"
+    }
+  ]
+}

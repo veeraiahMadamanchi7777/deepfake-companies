@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000951",
+  "source": "gpt-v2/dataset/companies/001/co-0000951.json",
+  "design": 7,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 627021,
+      "owedByCustomers": 462266,
+      "stock": 147457,
+      "machines": 699525,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 225307,
+      "bankLoans": 281441,
+      "otherDebts": 0,
+      "ownersValue": 1429521
+    },
+    "2024": {
+      "cash": 683116,
+      "owedByCustomers": 503622,
+      "stock": 160649,
+      "machines": 762107,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 245463,
+      "bankLoans": 306620,
+      "otherDebts": 0,
+      "ownersValue": 1557411
+    },
+    "2025": {
+      "cash": 683074,
+      "owedByCustomers": 503591,
+      "stock": 160639,
+      "machines": 762060,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 245448,
+      "bankLoans": 306601,
+      "otherDebts": 0,
+      "ownersValue": 1557315
+    }
+  },
+  "bank": {
+    "name": "Alderbrook Test Bank",
+    "account": "TEST-0000951",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 722520,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 102858,
+        "balance": 825378
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -14520,
+        "balance": 810858
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -93964,
+        "balance": 716894
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 102858,
+        "balance": 819752
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -86279,
+        "balance": 733473
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 102857,
+        "balance": 836330
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -93963,
+        "balance": 742367
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 102857,
+        "balance": 845224
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -86279,
+        "balance": 758945
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -75871,
+        "balance": 683074
+      }
+    ],
+    "closing": 683074
+  },
+  "salesIds": [
+    "co-0000951-inv-0003",
+    "co-0000951-inv-0017",
+    "co-0000951-inv-0023",
+    "co-0000951-inv-0015",
+    "co-0000951-inv-0001"
+  ],
+  "billIds": [
+    "co-0001590-inv-0002",
+    "co-0001590-inv-0001",
+    "vendor-0000951-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000951-1",
+      "name": "Laurel Creek Business Supply, LLC",
+      "annualAmount": 1553524,
+      "outstanding": 161737,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000951-1-bill",
+        "sellerId": "vendor-0000951-1",
+        "customerId": "co-0000951",
+        "customerName": "Old Town Heating & Air, LLC",
+        "issued": "2025-12-22",
+        "due": "2026-01-21",
+        "amount": 161737,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000951-1",
+      "ordered": "2025-12-02",
+      "deliveryId": "DN-0000951-1",
+      "delivered": "2025-12-16",
+      "invoiceId": "co-0001590-inv-0002"
+    },
+    {
+      "orderId": "PO-0000951-2",
+      "ordered": "2025-11-15",
+      "deliveryId": "DN-0000951-2",
+      "delivered": "2025-11-25",
+      "invoiceId": "co-0001590-inv-0001"
+    }
+  ]
+}

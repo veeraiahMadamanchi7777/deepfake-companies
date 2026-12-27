@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000920",
+  "source": "gpt-v2/dataset/companies/001/co-0000920.json",
+  "design": 8,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 112356,
+      "owedByCustomers": 130362,
+      "stock": 42962,
+      "machines": 230696,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 62271,
+      "bankLoans": 120269,
+      "otherDebts": 0,
+      "ownersValue": 333836
+    },
+    "2024": {
+      "cash": 113647,
+      "owedByCustomers": 131860,
+      "stock": 43456,
+      "machines": 233347,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 62987,
+      "bankLoans": 121651,
+      "otherDebts": 0,
+      "ownersValue": 337672
+    },
+    "2025": {
+      "cash": 99957,
+      "owedByCustomers": 115976,
+      "stock": 38221,
+      "machines": 205237,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 55399,
+      "bankLoans": 106997,
+      "otherDebts": 0,
+      "ownersValue": 296995
+    }
+  },
+  "bank": {
+    "name": "Willowbend Test Bank",
+    "account": "TEST-0000920",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 91654,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 32364,
+        "balance": 124018
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -6333,
+        "balance": 117685
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -19376,
+        "balance": 98309
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 32364,
+        "balance": 130673
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -27942,
+        "balance": 102731
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 32364,
+        "balance": 135095
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -19376,
+        "balance": 115719
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 32363,
+        "balance": 148082
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -27942,
+        "balance": 120140
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -20183,
+        "balance": 99957
+      }
+    ],
+    "closing": 99957
+  },
+  "salesIds": [
+    "co-0000920-inv-0001",
+    "co-0000920-inv-0004",
+    "co-0000920-inv-0009",
+    "co-0000920-inv-0007",
+    "co-0000920-inv-0003"
+  ],
+  "billIds": [
+    "co-0001541-inv-0017",
+    "co-0000273-inv-0012",
+    "vendor-0000920-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000920-1",
+      "name": "Stone Lane Business Supply, LLC",
+      "annualAmount": 318048,
+      "outstanding": 37469,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000920-1-bill",
+        "sellerId": "vendor-0000920-1",
+        "customerId": "co-0000920",
+        "customerName": "Laurel Landing Printing, Inc.",
+        "issued": "2025-12-04",
+        "due": "2026-01-03",
+        "amount": 37469,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000920-1",
+      "ordered": "2025-12-12",
+      "deliveryId": "DN-0000920-1",
+      "delivered": "2025-12-18",
+      "invoiceId": "co-0001541-inv-0017"
+    },
+    {
+      "orderId": "PO-0000920-2",
+      "ordered": "2025-12-11",
+      "deliveryId": "DN-0000920-2",
+      "delivered": "2025-12-20",
+      "invoiceId": "co-0000273-inv-0012"
+    }
+  ]
+}

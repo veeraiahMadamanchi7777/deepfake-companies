@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001709",
+  "source": "gpt-v2/dataset/companies/003/co-0001709.json",
+  "design": 5,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 314847,
+      "owedByCustomers": 505890,
+      "stock": 0,
+      "machines": 1482548,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 80279,
+      "bankLoans": 526210,
+      "otherDebts": 0,
+      "ownersValue": 1696796
+    },
+    "2024": {
+      "cash": 331439,
+      "owedByCustomers": 532549,
+      "stock": 0,
+      "machines": 1560675,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 84510,
+      "bankLoans": 553940,
+      "otherDebts": 0,
+      "ownersValue": 1786213
+    },
+    "2025": {
+      "cash": 360631,
+      "owedByCustomers": 579454,
+      "stock": 0,
+      "machines": 1698134,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 91953,
+      "bankLoans": 602729,
+      "otherDebts": 0,
+      "ownersValue": 1943537
+    }
+  },
+  "bank": {
+    "name": "Stonefield Test Bank",
+    "account": "TEST-0001709",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 389664,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 63011,
+        "balance": 452675
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -8690,
+        "balance": 443985
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -65962,
+        "balance": 378023
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 63011,
+        "balance": 441034
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -49375,
+        "balance": 391659
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 63010,
+        "balance": 454669
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -65961,
+        "balance": 388708
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 63010,
+        "balance": 451718
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -49375,
+        "balance": 402343
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -41712,
+        "balance": 360631
+      }
+    ],
+    "closing": 360631
+  },
+  "salesIds": [
+    "co-0001709-inv-0025",
+    "co-0001709-inv-0015",
+    "co-0001709-inv-0021",
+    "co-0001709-inv-0013",
+    "co-0001709-inv-0023"
+  ],
+  "billIds": [
+    "co-0001059-inv-0004",
+    "co-0001059-inv-0003",
+    "vendor-0001709-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001709-1",
+      "name": "West Park Business Supply, LLC",
+      "annualAmount": 1333416,
+      "outstanding": 62104,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001709-1-bill",
+        "sellerId": "vendor-0001709-1",
+        "customerId": "co-0001709",
+        "customerName": "Elm Brook Transport, LLC",
+        "issued": "2025-12-09",
+        "due": "2026-01-08",
+        "amount": 62104,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001709-1",
+      "ordered": "2025-11-19",
+      "deliveryId": "DN-0001709-1",
+      "delivered": "2025-12-02",
+      "invoiceId": "co-0001059-inv-0004"
+    },
+    {
+      "orderId": "PO-0001709-2",
+      "ordered": "2025-10-26",
+      "deliveryId": "DN-0001709-2",
+      "delivered": "2025-11-11",
+      "invoiceId": "co-0001059-inv-0003"
+    }
+  ]
+}

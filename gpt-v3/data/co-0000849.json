@@ -1,0 +1,180 @@
+{
+  "companyId": "co-0000849",
+  "source": "gpt-v2/dataset/companies/001/co-0000849.json",
+  "design": 1,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 318121,
+      "owedByCustomers": 54288,
+      "stock": 58908,
+      "machines": 159975,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 41984,
+      "bankLoans": 48993,
+      "otherDebts": 0,
+      "ownersValue": 500315
+    },
+    "2024": {
+      "cash": 336707,
+      "owedByCustomers": 57460,
+      "stock": 62350,
+      "machines": 169321,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 44437,
+      "bankLoans": 51856,
+      "otherDebts": 0,
+      "ownersValue": 529545
+    },
+    "2025": {
+      "cash": 370254,
+      "owedByCustomers": 63185,
+      "stock": 68562,
+      "machines": 186191,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 48864,
+      "bankLoans": 57022,
+      "otherDebts": 0,
+      "ownersValue": 582306
+    }
+  },
+  "bank": {
+    "name": "Stonefield Test Bank",
+    "account": "TEST-0000849",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 399166,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 60927,
+        "balance": 460093
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -11140,
+        "balance": 448953
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -33636,
+        "balance": 415317
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 60927,
+        "balance": 476244
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -70004,
+        "balance": 406240
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 60926,
+        "balance": 467166
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -33636,
+        "balance": 433530
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 60926,
+        "balance": 494456
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -70004,
+        "balance": 424452
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -54198,
+        "balance": 370254
+      }
+    ],
+    "closing": 370254
+  },
+  "salesIds": [
+    "co-0000849-inv-0005",
+    "co-0000849-inv-0001",
+    "co-0000849-inv-0009",
+    "co-0000849-inv-0003",
+    "co-0000849-inv-0011"
+  ],
+  "billIds": [
+    "co-0000853-inv-0069",
+    "vendor-0000849-1-bill",
+    "vendor-0000849-2-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000849-1",
+      "name": "Haven Creek Business Supply, LLC",
+      "annualAmount": 228413,
+      "outstanding": 11890,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000849-1-bill",
+        "sellerId": "vendor-0000849-1",
+        "customerId": "co-0000849",
+        "customerName": "Valley Oaks Animal Hospital, Inc.",
+        "issued": "2025-12-21",
+        "due": "2026-01-20",
+        "amount": 11890,
+        "description": "Operating supplies"
+      }
+    },
+    {
+      "companyId": "vendor-0000849-2",
+      "name": "Laurel Lane Equipment Care, LLC",
+      "annualAmount": 228412,
+      "outstanding": 11890,
+      "supplies": "Equipment servicing",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000849-2-bill",
+        "sellerId": "vendor-0000849-2",
+        "customerId": "co-0000849",
+        "customerName": "Valley Oaks Animal Hospital, Inc.",
+        "issued": "2025-12-08",
+        "due": "2026-01-07",
+        "amount": 11890,
+        "description": "Equipment servicing"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000849-1",
+      "ordered": "2025-11-21",
+      "deliveryId": "DN-0000849-1",
+      "delivered": "2025-12-07",
+      "invoiceId": "co-0000853-inv-0069"
+    },
+    {
+      "orderId": "PO-0000849-2",
+      "ordered": "2025-12-12",
+      "deliveryId": "DN-0000849-2",
+      "delivered": "2025-12-21",
+      "invoiceId": "vendor-0000849-1-bill"
+    }
+  ]
+}

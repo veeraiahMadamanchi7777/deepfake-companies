@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000037",
+  "source": "gpt-v2/dataset/companies/000/co-0000037.json",
+  "design": 5,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 419207,
+      "owedByCustomers": 273743,
+      "stock": 97735,
+      "machines": 469937,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 179498,
+      "bankLoans": 276213,
+      "otherDebts": 0,
+      "ownersValue": 804911
+    },
+    "2024": {
+      "cash": 449469,
+      "owedByCustomers": 293505,
+      "stock": 104790,
+      "machines": 503861,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 192455,
+      "bankLoans": 296153,
+      "otherDebts": 0,
+      "ownersValue": 863017
+    },
+    "2025": {
+      "cash": 472736,
+      "owedByCustomers": 308698,
+      "stock": 110215,
+      "machines": 529944,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 202418,
+      "bankLoans": 311483,
+      "otherDebts": 0,
+      "ownersValue": 907692
+    }
+  },
+  "bank": {
+    "name": "Stonefield Test Bank",
+    "account": "TEST-0000037",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 500683,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 111777,
+        "balance": 612460
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -19048,
+        "balance": 593412
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -83810,
+        "balance": 509602
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 111777,
+        "balance": 621379
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -94696,
+        "balance": 526683
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 111777,
+        "balance": 638460
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -83809,
+        "balance": 554651
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 111776,
+        "balance": 666427
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -94696,
+        "balance": 571731
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -98995,
+        "balance": 472736
+      }
+    ],
+    "closing": 472736
+  },
+  "salesIds": [
+    "co-0000037-inv-0006",
+    "co-0000037-inv-0004",
+    "co-0000037-inv-0016",
+    "co-0000037-inv-0014",
+    "co-0000037-inv-0009"
+  ],
+  "billIds": [
+    "co-0000695-inv-0004",
+    "co-0000684-inv-0003",
+    "vendor-0000037-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000037-1",
+      "name": "Laurel Park Business Supply, LLC",
+      "annualAmount": 1401958,
+      "outstanding": 153639,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000037-1-bill",
+        "sellerId": "vendor-0000037-1",
+        "customerId": "co-0000037",
+        "customerName": "Cox Plumbing, LLC",
+        "issued": "2025-12-02",
+        "due": "2026-01-01",
+        "amount": 153639,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000037-1",
+      "ordered": "2025-12-20",
+      "deliveryId": "DN-0000037-1",
+      "delivered": "2025-12-31",
+      "invoiceId": "co-0000695-inv-0004"
+    },
+    {
+      "orderId": "PO-0000037-2",
+      "ordered": "2025-12-19",
+      "deliveryId": "DN-0000037-2",
+      "delivered": "2025-12-25",
+      "invoiceId": "co-0000684-inv-0003"
+    }
+  ]
+}

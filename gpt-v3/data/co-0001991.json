@@ -1,0 +1,180 @@
+{
+  "companyId": "co-0001991",
+  "source": "gpt-v2/dataset/companies/003/co-0001991.json",
+  "design": 7,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 279564,
+      "owedByCustomers": 105258,
+      "stock": 52428,
+      "machines": 170267,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 77393,
+      "bankLoans": 57536,
+      "otherDebts": 0,
+      "ownersValue": 472588
+    },
+    "2024": {
+      "cash": 295313,
+      "owedByCustomers": 111188,
+      "stock": 55381,
+      "machines": 179859,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 81753,
+      "bankLoans": 60777,
+      "otherDebts": 0,
+      "ownersValue": 499211
+    },
+    "2025": {
+      "cash": 297019,
+      "owedByCustomers": 111830,
+      "stock": 55701,
+      "machines": 180898,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 82225,
+      "bankLoans": 61128,
+      "otherDebts": 0,
+      "ownersValue": 502095
+    }
+  },
+  "bank": {
+    "name": "Alderbrook Test Bank",
+    "account": "TEST-0001991",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 318640,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 62185,
+        "balance": 380825
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -13440,
+        "balance": 367385
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -42356,
+        "balance": 325029
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 62185,
+        "balance": 387214
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -64096,
+        "balance": 323118
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 62185,
+        "balance": 385303
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -42356,
+        "balance": 342947
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 62185,
+        "balance": 405132
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -64096,
+        "balance": 341036
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -44017,
+        "balance": 297019
+      }
+    ],
+    "closing": 297019
+  },
+  "salesIds": [
+    "co-0001991-inv-0002",
+    "co-0001991-inv-0009",
+    "co-0001991-inv-0007",
+    "co-0001991-inv-0008",
+    "co-0001991-inv-0003"
+  ],
+  "billIds": [
+    "co-0000092-inv-0023",
+    "vendor-0001991-1-bill",
+    "vendor-0001991-2-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001991-1",
+      "name": "Stone Lane Business Supply, LLC",
+      "annualAmount": 371669,
+      "outstanding": 26475,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001991-1-bill",
+        "sellerId": "vendor-0001991-1",
+        "customerId": "co-0001991",
+        "customerName": "Park Landing Plumbing, LLC",
+        "issued": "2025-12-22",
+        "due": "2026-01-21",
+        "amount": 26475,
+        "description": "Operating supplies"
+      }
+    },
+    {
+      "companyId": "vendor-0001991-2",
+      "name": "Valley Park Equipment Care, LLC",
+      "annualAmount": 371669,
+      "outstanding": 26475,
+      "supplies": "Equipment servicing",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001991-2-bill",
+        "sellerId": "vendor-0001991-2",
+        "customerId": "co-0001991",
+        "customerName": "Park Landing Plumbing, LLC",
+        "issued": "2025-12-18",
+        "due": "2026-01-17",
+        "amount": 26475,
+        "description": "Equipment servicing"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001991-1",
+      "ordered": "2025-11-26",
+      "deliveryId": "DN-0001991-1",
+      "delivered": "2025-12-05",
+      "invoiceId": "co-0000092-inv-0023"
+    },
+    {
+      "orderId": "PO-0001991-2",
+      "ordered": "2025-12-11",
+      "deliveryId": "DN-0001991-2",
+      "delivered": "2025-12-22",
+      "invoiceId": "vendor-0001991-1-bill"
+    }
+  ]
+}

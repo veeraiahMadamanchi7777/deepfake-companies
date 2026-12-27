@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001973",
+  "source": "gpt-v2/dataset/companies/003/co-0001973.json",
+  "design": 5,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 374987,
+      "owedByCustomers": 643178,
+      "stock": 0,
+      "machines": 47051,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 112833,
+      "bankLoans": 97888,
+      "otherDebts": 0,
+      "ownersValue": 854495
+    },
+    "2024": {
+      "cash": 390695,
+      "owedByCustomers": 670120,
+      "stock": 0,
+      "machines": 49022,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 117560,
+      "bankLoans": 101988,
+      "otherDebts": 0,
+      "ownersValue": 890289
+    },
+    "2025": {
+      "cash": 348402,
+      "owedByCustomers": 597579,
+      "stock": 0,
+      "machines": 43715,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 104834,
+      "bankLoans": 90948,
+      "otherDebts": 0,
+      "ownersValue": 793914
+    }
+  },
+  "bank": {
+    "name": "Stonefield Test Bank",
+    "account": "TEST-0001973",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 377675,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 106790,
+        "balance": 484465
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -11178,
+        "balance": 473287
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -48681,
+        "balance": 424606
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 106789,
+        "balance": 531395
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -118783,
+        "balance": 412612
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 106789,
+        "balance": 519401
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -48680,
+        "balance": 470721
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 106789,
+        "balance": 577510
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -118783,
+        "balance": 458727
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -110325,
+        "balance": 348402
+      }
+    ],
+    "closing": 348402
+  },
+  "salesIds": [
+    "co-0001973-inv-0083",
+    "co-0001973-inv-0037",
+    "co-0001973-inv-0060",
+    "co-0001973-inv-0022",
+    "co-0001973-inv-0048"
+  ],
+  "billIds": [
+    "co-0000054-inv-0067",
+    "co-0000057-inv-0003",
+    "vendor-0001973-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001973-1",
+      "name": "Laurel Bridge Business Supply, LLC",
+      "annualAmount": 1004962,
+      "outstanding": 79846,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001973-1-bill",
+        "sellerId": "vendor-0001973-1",
+        "customerId": "co-0001973",
+        "customerName": "Iron Falls IT Services, Inc.",
+        "issued": "2025-12-02",
+        "due": "2026-01-01",
+        "amount": 79846,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001973-1",
+      "ordered": "2025-12-15",
+      "deliveryId": "DN-0001973-1",
+      "delivered": "2025-12-24",
+      "invoiceId": "co-0000054-inv-0067"
+    },
+    {
+      "orderId": "PO-0001973-2",
+      "ordered": "2025-11-19",
+      "deliveryId": "DN-0001973-2",
+      "delivered": "2025-12-05",
+      "invoiceId": "co-0000057-inv-0003"
+    }
+  ]
+}

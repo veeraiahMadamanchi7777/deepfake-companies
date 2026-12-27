@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000396",
+  "source": "gpt-v2/dataset/companies/000/co-0000396.json",
+  "design": 4,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 47396,
+      "owedByCustomers": 122940,
+      "stock": 30640,
+      "machines": 129555,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 33925,
+      "bankLoans": 89660,
+      "otherDebts": 0,
+      "ownersValue": 206946
+    },
+    "2024": {
+      "cash": 49691,
+      "owedByCustomers": 128894,
+      "stock": 32124,
+      "machines": 135830,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 35568,
+      "bankLoans": 94003,
+      "otherDebts": 0,
+      "ownersValue": 216968
+    },
+    "2025": {
+      "cash": 51277,
+      "owedByCustomers": 133008,
+      "stock": 33149,
+      "machines": 140165,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 36703,
+      "bankLoans": 97003,
+      "otherDebts": 0,
+      "ownersValue": 223893
+    }
+  },
+  "bank": {
+    "name": "Willowbend Test Bank",
+    "account": "TEST-0000396",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 48457,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 31896,
+        "balance": 80353
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -4688,
+        "balance": 75665
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -21920,
+        "balance": 53745
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 31895,
+        "balance": 85640
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -27738,
+        "balance": 57902
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 31895,
+        "balance": 89797
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -21919,
+        "balance": 67878
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 31895,
+        "balance": 99773
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -27738,
+        "balance": 72035
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -20758,
+        "balance": 51277
+      }
+    ],
+    "closing": 51277
+  },
+  "salesIds": [
+    "co-0000396-inv-0002",
+    "co-0000396-inv-0009",
+    "co-0000396-inv-0007",
+    "co-0000396-inv-0005",
+    "co-0000396-inv-0003"
+  ],
+  "billIds": [
+    "co-0000387-inv-0013",
+    "co-0001696-inv-0010",
+    "vendor-0000396-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000396-1",
+      "name": "Valley Point Business Supply, LLC",
+      "annualAmount": 350786,
+      "outstanding": 18260,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000396-1-bill",
+        "sellerId": "vendor-0000396-1",
+        "customerId": "co-0000396",
+        "customerName": "Brook Springs Electric, Inc.",
+        "issued": "2025-12-16",
+        "due": "2026-01-15",
+        "amount": 18260,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000396-1",
+      "ordered": "2025-10-03",
+      "deliveryId": "DN-0000396-1",
+      "delivered": "2025-10-19",
+      "invoiceId": "co-0000387-inv-0013"
+    },
+    {
+      "orderId": "PO-0000396-2",
+      "ordered": "2025-12-16",
+      "deliveryId": "DN-0000396-2",
+      "delivered": "2025-12-29",
+      "invoiceId": "co-0001696-inv-0010"
+    }
+  ]
+}

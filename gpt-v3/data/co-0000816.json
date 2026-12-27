@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000816",
+  "source": "gpt-v2/dataset/companies/001/co-0000816.json",
+  "design": 8,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 139786,
+      "owedByCustomers": 139045,
+      "stock": 0,
+      "machines": 16399,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 19372,
+      "bankLoans": 44641,
+      "otherDebts": 0,
+      "ownersValue": 231217
+    },
+    "2024": {
+      "cash": 152149,
+      "owedByCustomers": 151342,
+      "stock": 0,
+      "machines": 17849,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 21085,
+      "bankLoans": 48589,
+      "otherDebts": 0,
+      "ownersValue": 251666
+    },
+    "2025": {
+      "cash": 152155,
+      "owedByCustomers": 151348,
+      "stock": 0,
+      "machines": 17850,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 21086,
+      "bankLoans": 48591,
+      "otherDebts": 0,
+      "ownersValue": 251676
+    }
+  },
+  "bank": {
+    "name": "Willowbend Test Bank",
+    "account": "TEST-0000816",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 160945,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 30961,
+        "balance": 191906
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -5130,
+        "balance": 186776
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -9324,
+        "balance": 177452
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 30961,
+        "balance": 208413
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -39933,
+        "balance": 168480
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 30960,
+        "balance": 199440
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -9324,
+        "balance": 190116
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 30960,
+        "balance": 221076
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -39933,
+        "balance": 181143
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -28988,
+        "balance": 152155
+      }
+    ],
+    "closing": 152155
+  },
+  "salesIds": [
+    "co-0000816-inv-0010",
+    "co-0000816-inv-0028",
+    "co-0000816-inv-0006",
+    "co-0000816-inv-0021",
+    "co-0000816-inv-0002"
+  ],
+  "billIds": [
+    "co-0000187-inv-0013",
+    "co-0001470-inv-0012",
+    "vendor-0000816-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000816-1",
+      "name": "Highland Bridge Business Supply, LLC",
+      "annualAmount": 158012,
+      "outstanding": 15152,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000816-1-bill",
+        "sellerId": "vendor-0000816-1",
+        "customerId": "co-0000816",
+        "customerName": "Hawthorn Oaks Design Studio, LLC",
+        "issued": "2025-12-10",
+        "due": "2026-01-09",
+        "amount": 15152,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000816-1",
+      "ordered": "2025-12-02",
+      "deliveryId": "DN-0000816-1",
+      "delivered": "2025-12-16",
+      "invoiceId": "co-0000187-inv-0013"
+    },
+    {
+      "orderId": "PO-0000816-2",
+      "ordered": "2025-11-20",
+      "deliveryId": "DN-0000816-2",
+      "delivered": "2025-11-27",
+      "invoiceId": "co-0001470-inv-0012"
+    }
+  ]
+}

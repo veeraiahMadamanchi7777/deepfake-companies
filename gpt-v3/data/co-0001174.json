@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001174",
+  "source": "gpt-v2/dataset/companies/002/co-0001174.json",
+  "design": 6,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 525189,
+      "owedByCustomers": 50376,
+      "stock": 353795,
+      "machines": 129969,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 515679,
+      "bankLoans": 20049,
+      "otherDebts": 0,
+      "ownersValue": 523601
+    },
+    "2024": {
+      "cash": 564913,
+      "owedByCustomers": 54187,
+      "stock": 380555,
+      "machines": 139800,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 554683,
+      "bankLoans": 21565,
+      "otherDebts": 0,
+      "ownersValue": 563207
+    },
+    "2025": {
+      "cash": 568449,
+      "owedByCustomers": 54526,
+      "stock": 382937,
+      "machines": 140675,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 558155,
+      "bankLoans": 21700,
+      "otherDebts": 0,
+      "ownersValue": 566732
+    }
+  },
+  "bank": {
+    "name": "Foxhaven Test Bank",
+    "account": "TEST-0001174",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 548906,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 234938,
+        "balance": 783844
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -22059,
+        "balance": 761785
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -323547,
+        "balance": 438238
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 234938,
+        "balance": 673176
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -84846,
+        "balance": 588330
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 234938,
+        "balance": 823268
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -323546,
+        "balance": 499722
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 234938,
+        "balance": 734660
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -84846,
+        "balance": 649814
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -81365,
+        "balance": 568449
+      }
+    ],
+    "closing": 568449
+  },
+  "salesIds": [
+    "co-0001174-inv-0002",
+    "co-0001174-inv-0004",
+    "co-0001174-inv-0001",
+    "co-0001174-inv-0003",
+    "co-0001174-inv-0005"
+  ],
+  "billIds": [
+    "co-0001161-inv-0001",
+    "co-0001156-inv-0002",
+    "vendor-0001174-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001174-1",
+      "name": "Valley Creek Business Supply, LLC",
+      "annualAmount": 6212473,
+      "outstanding": 408491,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001174-1-bill",
+        "sellerId": "vendor-0001174-1",
+        "customerId": "co-0001174",
+        "customerName": "Elm Terrace Market, LLC",
+        "issued": "2025-12-23",
+        "due": "2026-01-22",
+        "amount": 408491,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001174-1",
+      "ordered": "2025-11-24",
+      "deliveryId": "DN-0001174-1",
+      "delivered": "2025-12-05",
+      "invoiceId": "co-0001161-inv-0001"
+    },
+    {
+      "orderId": "PO-0001174-2",
+      "ordered": "2025-12-24",
+      "deliveryId": "DN-0001174-2",
+      "delivered": "2025-12-31",
+      "invoiceId": "co-0001156-inv-0002"
+    }
+  ]
+}

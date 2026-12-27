@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000305",
+  "source": "gpt-v2/dataset/companies/000/co-0000305.json",
+  "design": 1,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 578327,
+      "owedByCustomers": 254558,
+      "stock": 27147,
+      "machines": 119560,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 169052,
+      "bankLoans": 16103,
+      "otherDebts": 0,
+      "ownersValue": 794437
+    },
+    "2024": {
+      "cash": 610772,
+      "owedByCustomers": 268840,
+      "stock": 28670,
+      "machines": 126268,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 178536,
+      "bankLoans": 17006,
+      "otherDebts": 0,
+      "ownersValue": 839008
+    },
+    "2025": {
+      "cash": 664099,
+      "owedByCustomers": 292312,
+      "stock": 31173,
+      "machines": 137292,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 194124,
+      "bankLoans": 18491,
+      "otherDebts": 0,
+      "ownersValue": 912261
+    }
+  },
+  "bank": {
+    "name": "Stonefield Test Bank",
+    "account": "TEST-0000305",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 677074,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 74755,
+        "balance": 751829
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -9025,
+        "balance": 742804
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -118523,
+        "balance": 624281
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 74755,
+        "balance": 699036
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -22142,
+        "balance": 676894
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 74755,
+        "balance": 751649
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -118523,
+        "balance": 633126
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 74755,
+        "balance": 707881
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -22142,
+        "balance": 685739
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -21640,
+        "balance": 664099
+      }
+    ],
+    "closing": 664099
+  },
+  "salesIds": [
+    "co-0000305-inv-0002",
+    "co-0000305-inv-0001",
+    "co-0000305-inv-0008",
+    "co-0000305-inv-0005",
+    "co-0000305-inv-0003"
+  ],
+  "billIds": [
+    "co-0001569-inv-0002",
+    "co-0001569-inv-0001",
+    "vendor-0000305-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000305-1",
+      "name": "Stone Creek Business Supply, LLC",
+      "annualAmount": 2236632,
+      "outstanding": 134811,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000305-1-bill",
+        "sellerId": "vendor-0000305-1",
+        "customerId": "co-0000305",
+        "customerName": "Harbor Dale Produce Supply, Inc.",
+        "issued": "2025-12-16",
+        "due": "2026-01-15",
+        "amount": 134811,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000305-1",
+      "ordered": "2025-12-19",
+      "deliveryId": "DN-0000305-1",
+      "delivered": "2025-12-29",
+      "invoiceId": "co-0001569-inv-0002"
+    },
+    {
+      "orderId": "PO-0000305-2",
+      "ordered": "2025-10-18",
+      "deliveryId": "DN-0000305-2",
+      "delivered": "2025-10-24",
+      "invoiceId": "co-0001569-inv-0001"
+    }
+  ]
+}

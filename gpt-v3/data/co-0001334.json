@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001334",
+  "source": "gpt-v2/dataset/companies/002/co-0001334.json",
+  "design": 6,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 155013,
+      "owedByCustomers": 345225,
+      "stock": 103383,
+      "machines": 381148,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 104816,
+      "bankLoans": 291728,
+      "otherDebts": 0,
+      "ownersValue": 588225
+    },
+    "2024": {
+      "cash": 170139,
+      "owedByCustomers": 378912,
+      "stock": 113471,
+      "machines": 418340,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 115044,
+      "bankLoans": 320195,
+      "otherDebts": 0,
+      "ownersValue": 645623
+    },
+    "2025": {
+      "cash": 161830,
+      "owedByCustomers": 360406,
+      "stock": 107929,
+      "machines": 397909,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 109425,
+      "bankLoans": 304557,
+      "otherDebts": 0,
+      "ownersValue": 614092
+    }
+  },
+  "bank": {
+    "name": "Foxhaven Test Bank",
+    "account": "TEST-0001334",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 161556,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 82272,
+        "balance": 243828
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -14229,
+        "balance": 229599
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -54714,
+        "balance": 174885
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 82272,
+        "balance": 257157
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -70588,
+        "balance": 186569
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 82271,
+        "balance": 268840
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -54714,
+        "balance": 214126
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 82271,
+        "balance": 296397
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -70588,
+        "balance": 225809
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -63979,
+        "balance": 161830
+      }
+    ],
+    "closing": 161830
+  },
+  "salesIds": [
+    "co-0001334-inv-0002",
+    "co-0001334-inv-0008",
+    "co-0001334-inv-0004",
+    "co-0001334-inv-0006",
+    "co-0001334-inv-0003"
+  ],
+  "billIds": [
+    "co-0001337-inv-0007",
+    "co-0001337-inv-0006",
+    "vendor-0001334-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001334-1",
+      "name": "West Lane Business Supply, LLC",
+      "annualAmount": 705121,
+      "outstanding": 56023,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001334-1-bill",
+        "sellerId": "vendor-0001334-1",
+        "customerId": "co-0001334",
+        "customerName": "Carter Printing, Inc.",
+        "issued": "2025-12-10",
+        "due": "2026-01-09",
+        "amount": 56023,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001334-1",
+      "ordered": "2025-12-07",
+      "deliveryId": "DN-0001334-1",
+      "delivered": "2025-12-23",
+      "invoiceId": "co-0001337-inv-0007"
+    },
+    {
+      "orderId": "PO-0001334-2",
+      "ordered": "2025-11-17",
+      "deliveryId": "DN-0001334-2",
+      "delivered": "2025-11-29",
+      "invoiceId": "co-0001337-inv-0006"
+    }
+  ]
+}

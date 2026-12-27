@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001005",
+  "source": "gpt-v2/dataset/companies/002/co-0001005.json",
+  "design": 5,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 570979,
+      "owedByCustomers": 457323,
+      "stock": 0,
+      "machines": 27832,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 25209,
+      "bankLoans": 204517,
+      "otherDebts": 0,
+      "ownersValue": 826408
+    },
+    "2024": {
+      "cash": 585287,
+      "owedByCustomers": 468782,
+      "stock": 0,
+      "machines": 28529,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 25841,
+      "bankLoans": 209642,
+      "otherDebts": 0,
+      "ownersValue": 847115
+    },
+    "2025": {
+      "cash": 640289,
+      "owedByCustomers": 512836,
+      "stock": 0,
+      "machines": 31210,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 28269,
+      "bankLoans": 229343,
+      "otherDebts": 0,
+      "ownersValue": 926723
+    }
+  },
+  "bank": {
+    "name": "Stonefield Test Bank",
+    "account": "TEST-0001005",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 582984,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 108054,
+        "balance": 691038
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -4505,
+        "balance": 686533
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -21007,
+        "balance": 665526
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 108053,
+        "balance": 773579
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -116879,
+        "balance": 656700
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 108053,
+        "balance": 764753
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -21007,
+        "balance": 743746
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 108053,
+        "balance": 851799
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -116879,
+        "balance": 734920
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -94631,
+        "balance": 640289
+      }
+    ],
+    "closing": 640289
+  },
+  "salesIds": [
+    "co-0001005-inv-0003",
+    "co-0001005-inv-0002",
+    "co-0001005-inv-0006",
+    "co-0001005-inv-0004",
+    "co-0001005-inv-0001"
+  ],
+  "billIds": [
+    "co-0000358-inv-0002",
+    "co-0000358-inv-0001",
+    "vendor-0001005-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001005-1",
+      "name": "Laurel Bridge Business Supply, LLC",
+      "annualAmount": 398079,
+      "outstanding": 19631,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001005-1-bill",
+        "sellerId": "vendor-0001005-1",
+        "customerId": "co-0001005",
+        "customerName": "Walnut Oaks Software, LLC",
+        "issued": "2025-12-20",
+        "due": "2026-01-19",
+        "amount": 19631,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001005-1",
+      "ordered": "2025-12-11",
+      "deliveryId": "DN-0001005-1",
+      "delivered": "2025-12-26",
+      "invoiceId": "co-0000358-inv-0002"
+    },
+    {
+      "orderId": "PO-0001005-2",
+      "ordered": "2025-10-26",
+      "deliveryId": "DN-0001005-2",
+      "delivered": "2025-11-01",
+      "invoiceId": "co-0000358-inv-0001"
+    }
+  ]
+}

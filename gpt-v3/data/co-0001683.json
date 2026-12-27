@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001683",
+  "source": "gpt-v2/dataset/companies/003/co-0001683.json",
+  "design": 3,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 444109,
+      "owedByCustomers": 214730,
+      "stock": 88414,
+      "machines": 93737,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 62941,
+      "bankLoans": 93990,
+      "otherDebts": 0,
+      "ownersValue": 684059
+    },
+    "2024": {
+      "cash": 485135,
+      "owedByCustomers": 234566,
+      "stock": 96581,
+      "machines": 102397,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 68755,
+      "bankLoans": 102672,
+      "otherDebts": 0,
+      "ownersValue": 747252
+    },
+    "2025": {
+      "cash": 481929,
+      "owedByCustomers": 233016,
+      "stock": 95943,
+      "machines": 101720,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 68301,
+      "bankLoans": 101994,
+      "otherDebts": 0,
+      "ownersValue": 742313
+    }
+  },
+  "bank": {
+    "name": "Alderbrook Test Bank",
+    "account": "TEST-0001683",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 497272,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 46562,
+        "balance": 543834
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -12684,
+        "balance": 531150
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -37414,
+        "balance": 493736
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 46562,
+        "balance": 540298
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -41325,
+        "balance": 498973
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 46562,
+        "balance": 545535
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -37413,
+        "balance": 508122
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 46562,
+        "balance": 554684
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -41325,
+        "balance": 513359
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -31430,
+        "balance": 481929
+      }
+    ],
+    "closing": 481929
+  },
+  "salesIds": [
+    "co-0001683-inv-0012",
+    "co-0001683-inv-0020",
+    "co-0001683-inv-0018",
+    "co-0001683-inv-0006",
+    "co-0001683-inv-0014"
+  ],
+  "billIds": [
+    "co-0000392-inv-0019",
+    "co-0000389-inv-0034",
+    "vendor-0001683-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001683-1",
+      "name": "West Park Business Supply, LLC",
+      "annualAmount": 517463,
+      "outstanding": 46784,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001683-1-bill",
+        "sellerId": "vendor-0001683-1",
+        "customerId": "co-0001683",
+        "customerName": "Canyon Falls Cabinetry, LLC",
+        "issued": "2025-12-03",
+        "due": "2026-01-02",
+        "amount": 46784,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001683-1",
+      "ordered": "2025-11-28",
+      "deliveryId": "DN-0001683-1",
+      "delivered": "2025-12-14",
+      "invoiceId": "co-0000392-inv-0019"
+    },
+    {
+      "orderId": "PO-0001683-2",
+      "ordered": "2025-12-04",
+      "deliveryId": "DN-0001683-2",
+      "delivered": "2025-12-20",
+      "invoiceId": "co-0000389-inv-0034"
+    }
+  ]
+}

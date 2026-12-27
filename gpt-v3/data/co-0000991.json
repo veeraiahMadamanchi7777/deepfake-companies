@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000991",
+  "source": "gpt-v2/dataset/companies/001/co-0000991.json",
+  "design": 7,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 273538,
+      "owedByCustomers": 89058,
+      "stock": 87825,
+      "machines": 68961,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 107511,
+      "bankLoans": 26566,
+      "otherDebts": 0,
+      "ownersValue": 385305
+    },
+    "2024": {
+      "cash": 298827,
+      "owedByCustomers": 97291,
+      "stock": 95945,
+      "machines": 75337,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 117451,
+      "bankLoans": 29022,
+      "otherDebts": 0,
+      "ownersValue": 420927
+    },
+    "2025": {
+      "cash": 319110,
+      "owedByCustomers": 103895,
+      "stock": 102457,
+      "machines": 80450,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 125423,
+      "bankLoans": 30992,
+      "otherDebts": 0,
+      "ownersValue": 449497
+    }
+  },
+  "bank": {
+    "name": "Alderbrook Test Bank",
+    "account": "TEST-0000991",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 305017,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 72042,
+        "balance": 377059
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -18553,
+        "balance": 358506
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -57711,
+        "balance": 300795
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 72042,
+        "balance": 372837
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -48383,
+        "balance": 324454
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 72042,
+        "balance": 396496
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -57711,
+        "balance": 338785
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 72042,
+        "balance": 410827
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -48383,
+        "balance": 362444
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -43334,
+        "balance": 319110
+      }
+    ],
+    "closing": 319110
+  },
+  "salesIds": [
+    "co-0000991-inv-0002",
+    "co-0000991-inv-0001",
+    "co-0000991-inv-0005",
+    "co-0000991-inv-0004",
+    "co-0000991-inv-0003"
+  ],
+  "billIds": [
+    "co-0001620-inv-0002",
+    "co-0001628-inv-0041",
+    "vendor-0000991-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000991-1",
+      "name": "Pine Bridge Business Supply, LLC",
+      "annualAmount": 1219304,
+      "outstanding": 106898,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000991-1-bill",
+        "sellerId": "vendor-0000991-1",
+        "customerId": "co-0000991",
+        "customerName": "Canyon River Auto Care, Inc.",
+        "issued": "2025-12-02",
+        "due": "2026-01-01",
+        "amount": 106898,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000991-1",
+      "ordered": "2025-11-23",
+      "deliveryId": "DN-0000991-1",
+      "delivered": "2025-12-05",
+      "invoiceId": "co-0001620-inv-0002"
+    },
+    {
+      "orderId": "PO-0000991-2",
+      "ordered": "2025-11-10",
+      "deliveryId": "DN-0000991-2",
+      "delivered": "2025-11-25",
+      "invoiceId": "co-0001628-inv-0041"
+    }
+  ]
+}

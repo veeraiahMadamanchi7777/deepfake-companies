@@ -1,0 +1,180 @@
+{
+  "companyId": "co-0001810",
+  "source": "gpt-v2/dataset/companies/003/co-0001810.json",
+  "design": 2,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 422705,
+      "owedByCustomers": 529916,
+      "stock": 195062,
+      "machines": 903291,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 305954,
+      "bankLoans": 219228,
+      "otherDebts": 0,
+      "ownersValue": 1525792
+    },
+    "2024": {
+      "cash": 425765,
+      "owedByCustomers": 533752,
+      "stock": 196474,
+      "machines": 909830,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 308169,
+      "bankLoans": 220815,
+      "otherDebts": 0,
+      "ownersValue": 1536837
+    },
+    "2025": {
+      "cash": 454063,
+      "owedByCustomers": 569228,
+      "stock": 209533,
+      "machines": 970302,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 328651,
+      "bankLoans": 235491,
+      "otherDebts": 0,
+      "ownersValue": 1638984
+    }
+  },
+  "bank": {
+    "name": "Foxhaven Test Bank",
+    "account": "TEST-0001810",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 466442,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 144853,
+        "balance": 611295
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -14973,
+        "balance": 596322
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -122564,
+        "balance": 473758
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 144852,
+        "balance": 618610
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -116475,
+        "balance": 502135
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 144852,
+        "balance": 646987
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -122563,
+        "balance": 524424
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 144852,
+        "balance": 669276
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -116475,
+        "balance": 552801
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -98738,
+        "balance": 454063
+      }
+    ],
+    "closing": 454063
+  },
+  "salesIds": [
+    "co-0001810-inv-0006",
+    "co-0001810-inv-0009",
+    "co-0001810-inv-0007",
+    "co-0001810-inv-0012",
+    "co-0001810-inv-0010"
+  ],
+  "billIds": [
+    "co-0000543-inv-0006",
+    "vendor-0001810-1-bill",
+    "vendor-0001810-2-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001810-1",
+      "name": "Valley Point Business Supply, LLC",
+      "annualAmount": 1220413,
+      "outstanding": 150462,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001810-1-bill",
+        "sellerId": "vendor-0001810-1",
+        "customerId": "co-0001810",
+        "customerName": "Laurel Trail Heating & Air, LLC",
+        "issued": "2025-12-10",
+        "due": "2026-01-09",
+        "amount": 150462,
+        "description": "Operating supplies"
+      }
+    },
+    {
+      "companyId": "vendor-0001810-2",
+      "name": "Haven Point Equipment Care, LLC",
+      "annualAmount": 1220412,
+      "outstanding": 150462,
+      "supplies": "Equipment servicing",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001810-2-bill",
+        "sellerId": "vendor-0001810-2",
+        "customerId": "co-0001810",
+        "customerName": "Laurel Trail Heating & Air, LLC",
+        "issued": "2025-12-10",
+        "due": "2026-01-09",
+        "amount": 150462,
+        "description": "Equipment servicing"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001810-1",
+      "ordered": "2025-12-15",
+      "deliveryId": "DN-0001810-1",
+      "delivered": "2025-12-30",
+      "invoiceId": "co-0000543-inv-0006"
+    },
+    {
+      "orderId": "PO-0001810-2",
+      "ordered": "2025-11-30",
+      "deliveryId": "DN-0001810-2",
+      "delivered": "2025-12-10",
+      "invoiceId": "vendor-0001810-1-bill"
+    }
+  ]
+}

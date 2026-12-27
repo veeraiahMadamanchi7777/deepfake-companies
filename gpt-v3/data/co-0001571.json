@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001571",
+  "source": "gpt-v2/dataset/companies/003/co-0001571.json",
+  "design": 3,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 104741,
+      "owedByCustomers": 12999,
+      "stock": 38335,
+      "machines": 365249,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 53663,
+      "bankLoans": 137350,
+      "otherDebts": 0,
+      "ownersValue": 330311
+    },
+    "2024": {
+      "cash": 108423,
+      "owedByCustomers": 13456,
+      "stock": 39682,
+      "machines": 378090,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 55550,
+      "bankLoans": 142179,
+      "otherDebts": 0,
+      "ownersValue": 341922
+    },
+    "2025": {
+      "cash": 111529,
+      "owedByCustomers": 13841,
+      "stock": 40819,
+      "machines": 388920,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 57141,
+      "bankLoans": 146251,
+      "otherDebts": 0,
+      "ownersValue": 351717
+    }
+  },
+  "bank": {
+    "name": "Alderbrook Test Bank",
+    "account": "TEST-0001571",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 109369,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 64764,
+        "balance": 174133
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -9057,
+        "balance": 165076
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -23877,
+        "balance": 141199
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 64764,
+        "balance": 205963
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -68496,
+        "balance": 137467
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 64763,
+        "balance": 202230
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -23876,
+        "balance": 178354
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 64763,
+        "balance": 243117
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -68496,
+        "balance": 174621
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -63092,
+        "balance": 111529
+      }
+    ],
+    "closing": 111529
+  },
+  "salesIds": [
+    "co-0001571-inv-0005",
+    "co-0001571-inv-0011",
+    "co-0001571-inv-0019",
+    "co-0001571-inv-0021",
+    "co-0001571-inv-0023"
+  ],
+  "billIds": [
+    "co-0001596-inv-0002",
+    "co-0001574-inv-0002",
+    "vendor-0001571-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001571-1",
+      "name": "Stone Bridge Business Supply, LLC",
+      "annualAmount": 307318,
+      "outstanding": 30311,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001571-1-bill",
+        "sellerId": "vendor-0001571-1",
+        "customerId": "co-0001571",
+        "customerName": "King Dental Care, Inc.",
+        "issued": "2025-12-16",
+        "due": "2026-01-15",
+        "amount": 30311,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001571-1",
+      "ordered": "2025-10-23",
+      "deliveryId": "DN-0001571-1",
+      "delivered": "2025-11-05",
+      "invoiceId": "co-0001596-inv-0002"
+    },
+    {
+      "orderId": "PO-0001571-2",
+      "ordered": "2025-12-11",
+      "deliveryId": "DN-0001571-2",
+      "delivered": "2025-12-20",
+      "invoiceId": "co-0001574-inv-0002"
+    }
+  ]
+}

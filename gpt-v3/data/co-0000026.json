@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000026",
+  "source": "gpt-v2/dataset/companies/000/co-0000026.json",
+  "design": 2,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 318973,
+      "owedByCustomers": 99592,
+      "stock": 403404,
+      "machines": 46631,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 652087,
+      "bankLoans": 0,
+      "otherDebts": 0,
+      "ownersValue": 216513
+    },
+    "2024": {
+      "cash": 346749,
+      "owedByCustomers": 108265,
+      "stock": 438532,
+      "machines": 50692,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 708870,
+      "bankLoans": 0,
+      "otherDebts": 0,
+      "ownersValue": 235368
+    },
+    "2025": {
+      "cash": 347441,
+      "owedByCustomers": 108481,
+      "stock": 439408,
+      "machines": 50793,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 710286,
+      "bankLoans": 0,
+      "otherDebts": 0,
+      "ownersValue": 235837
+    }
+  },
+  "bank": {
+    "name": "Foxhaven Test Bank",
+    "account": "TEST-0000026",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 354553,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 255462,
+        "balance": 610015
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -26235,
+        "balance": 583780
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -371259,
+        "balance": 212521
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 255462,
+        "balance": 467983
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -87979,
+        "balance": 380004
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 255462,
+        "balance": 635466
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -371258,
+        "balance": 264208
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 255461,
+        "balance": 519669
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -87979,
+        "balance": 431690
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -84249,
+        "balance": 347441
+      }
+    ],
+    "closing": 347441
+  },
+  "salesIds": [
+    "co-0000026-inv-0003",
+    "co-0000026-inv-0005",
+    "co-0000026-inv-0007",
+    "co-0000026-inv-0001",
+    "co-0000026-inv-0002"
+  ],
+  "billIds": [
+    "co-0001293-inv-0001",
+    "co-0001945-inv-0001",
+    "vendor-0000026-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000026-1",
+      "name": "Highland Creek Business Supply, LLC",
+      "annualAmount": 5867545,
+      "outstanding": 353660,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000026-1-bill",
+        "sellerId": "vendor-0000026-1",
+        "customerId": "co-0000026",
+        "customerName": "Harbor Hollow Market, LLC",
+        "issued": "2025-12-13",
+        "due": "2026-01-12",
+        "amount": 353660,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000026-1",
+      "ordered": "2025-11-29",
+      "deliveryId": "DN-0000026-1",
+      "delivered": "2025-12-10",
+      "invoiceId": "co-0001293-inv-0001"
+    },
+    {
+      "orderId": "PO-0000026-2",
+      "ordered": "2025-12-15",
+      "deliveryId": "DN-0000026-2",
+      "delivered": "2025-12-19",
+      "invoiceId": "co-0001945-inv-0001"
+    }
+  ]
+}

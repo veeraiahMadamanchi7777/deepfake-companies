@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001195",
+  "source": "gpt-v2/dataset/companies/002/co-0001195.json",
+  "design": 3,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 277804,
+      "owedByCustomers": 195374,
+      "stock": 0,
+      "machines": 282430,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 37401,
+      "bankLoans": 120606,
+      "otherDebts": 0,
+      "ownersValue": 597601
+    },
+    "2024": {
+      "cash": 297722,
+      "owedByCustomers": 209382,
+      "stock": 0,
+      "machines": 302679,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 40083,
+      "bankLoans": 129253,
+      "otherDebts": 0,
+      "ownersValue": 640447
+    },
+    "2025": {
+      "cash": 317561,
+      "owedByCustomers": 223334,
+      "stock": 0,
+      "machines": 322849,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 42754,
+      "bankLoans": 137866,
+      "otherDebts": 0,
+      "ownersValue": 683124
+    }
+  },
+  "bank": {
+    "name": "Alderbrook Test Bank",
+    "account": "TEST-0001195",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 297441,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 41497,
+        "balance": 338938
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -9013,
+        "balance": 329925
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -19293,
+        "balance": 310632
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 41497,
+        "balance": 352129
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -34521,
+        "balance": 317608
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 41497,
+        "balance": 359105
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -19293,
+        "balance": 339812
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 41496,
+        "balance": 381308
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -34521,
+        "balance": 346787
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -29226,
+        "balance": 317561
+      }
+    ],
+    "closing": 317561
+  },
+  "salesIds": [
+    "co-0001195-inv-0005",
+    "co-0001195-inv-0007",
+    "co-0001195-inv-0002",
+    "co-0001195-inv-0003",
+    "co-0001195-inv-0006"
+  ],
+  "billIds": [
+    "co-0001850-inv-0003",
+    "co-0000567-inv-0012",
+    "vendor-0001195-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001195-1",
+      "name": "Haven Creek Business Supply, LLC",
+      "annualAmount": 348412,
+      "outstanding": 24818,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001195-1-bill",
+        "sellerId": "vendor-0001195-1",
+        "customerId": "co-0001195",
+        "customerName": "North Landing Courier Service, Inc.",
+        "issued": "2025-12-19",
+        "due": "2026-01-18",
+        "amount": 24818,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001195-1",
+      "ordered": "2025-11-19",
+      "deliveryId": "DN-0001195-1",
+      "delivered": "2025-11-29",
+      "invoiceId": "co-0001850-inv-0003"
+    },
+    {
+      "orderId": "PO-0001195-2",
+      "ordered": "2025-12-09",
+      "deliveryId": "DN-0001195-2",
+      "delivered": "2025-12-25",
+      "invoiceId": "co-0000567-inv-0012"
+    }
+  ]
+}

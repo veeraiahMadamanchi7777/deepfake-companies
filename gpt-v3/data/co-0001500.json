@@ -1,0 +1,180 @@
+{
+  "companyId": "co-0001500",
+  "source": "gpt-v2/dataset/companies/002/co-0001500.json",
+  "design": 4,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 557733,
+      "owedByCustomers": 347108,
+      "stock": 38858,
+      "machines": 338982,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 57628,
+      "bankLoans": 264202,
+      "otherDebts": 0,
+      "ownersValue": 960851
+    },
+    "2024": {
+      "cash": 556323,
+      "owedByCustomers": 346231,
+      "stock": 38760,
+      "machines": 338125,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 57482,
+      "bankLoans": 263534,
+      "otherDebts": 0,
+      "ownersValue": 958423
+    },
+    "2025": {
+      "cash": 602154,
+      "owedByCustomers": 374754,
+      "stock": 41953,
+      "machines": 365981,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 62218,
+      "bankLoans": 285245,
+      "otherDebts": 0,
+      "ownersValue": 1037379
+    }
+  },
+  "bank": {
+    "name": "Willowbend Test Bank",
+    "account": "TEST-0001500",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 593577,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 78395,
+        "balance": 671972
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -36000,
+        "balance": 635972
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -33581,
+        "balance": 602391
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 78395,
+        "balance": 680786
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -75779,
+        "balance": 605007
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 78395,
+        "balance": 683402
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -33581,
+        "balance": 649821
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 78394,
+        "balance": 728215
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -75779,
+        "balance": 652436
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -50282,
+        "balance": 602154
+      }
+    ],
+    "closing": 602154
+  },
+  "salesIds": [
+    "co-0001500-inv-0016",
+    "co-0001500-inv-0002",
+    "co-0001500-inv-0008",
+    "co-0001500-inv-0001",
+    "co-0001500-inv-0004"
+  ],
+  "billIds": [
+    "co-0001489-inv-0008",
+    "vendor-0001500-1-bill",
+    "vendor-0001500-2-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001500-1",
+      "name": "Pine Lane Business Supply, LLC",
+      "annualAmount": 289723,
+      "outstanding": 23019,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001500-1-bill",
+        "sellerId": "vendor-0001500-1",
+        "customerId": "co-0001500",
+        "customerName": "Hickory Falls Linen Service, LLC",
+        "issued": "2025-12-15",
+        "due": "2026-01-14",
+        "amount": 23019,
+        "description": "Operating supplies"
+      }
+    },
+    {
+      "companyId": "vendor-0001500-2",
+      "name": "West Point Equipment Care, LLC",
+      "annualAmount": 289722,
+      "outstanding": 23019,
+      "supplies": "Equipment servicing",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001500-2-bill",
+        "sellerId": "vendor-0001500-2",
+        "customerId": "co-0001500",
+        "customerName": "Hickory Falls Linen Service, LLC",
+        "issued": "2025-12-11",
+        "due": "2026-01-10",
+        "amount": 23019,
+        "description": "Equipment servicing"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001500-1",
+      "ordered": "2025-11-23",
+      "deliveryId": "DN-0001500-1",
+      "delivered": "2025-12-05",
+      "invoiceId": "co-0001489-inv-0008"
+    },
+    {
+      "orderId": "PO-0001500-2",
+      "ordered": "2025-12-06",
+      "deliveryId": "DN-0001500-2",
+      "delivered": "2025-12-15",
+      "invoiceId": "vendor-0001500-1-bill"
+    }
+  ]
+}

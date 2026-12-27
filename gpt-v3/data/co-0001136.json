@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001136",
+  "source": "gpt-v2/dataset/companies/002/co-0001136.json",
+  "design": 8,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 153524,
+      "owedByCustomers": 6948,
+      "stock": 0,
+      "machines": 17410,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 7207,
+      "bankLoans": 9624,
+      "otherDebts": 0,
+      "ownersValue": 161051
+    },
+    "2024": {
+      "cash": 166875,
+      "owedByCustomers": 7553,
+      "stock": 0,
+      "machines": 18925,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 7834,
+      "bankLoans": 10461,
+      "otherDebts": 0,
+      "ownersValue": 175058
+    },
+    "2025": {
+      "cash": 169004,
+      "owedByCustomers": 7649,
+      "stock": 0,
+      "machines": 19166,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 7934,
+      "bankLoans": 10594,
+      "otherDebts": 0,
+      "ownersValue": 177291
+    }
+  },
+  "bank": {
+    "name": "Willowbend Test Bank",
+    "account": "TEST-0001136",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 182943,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 19327,
+        "balance": 202270
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -3583,
+        "balance": 198687
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -3349,
+        "balance": 195338
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 19327,
+        "balance": 214665
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -27700,
+        "balance": 186965
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 19327,
+        "balance": 206292
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -3348,
+        "balance": 202944
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 19326,
+        "balance": 222270
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -27700,
+        "balance": 194570
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -25566,
+        "balance": 169004
+      }
+    ],
+    "closing": 169004
+  },
+  "salesIds": [
+    "co-0001136-inv-0013",
+    "co-0001136-inv-0003",
+    "co-0001136-inv-0011",
+    "co-0001136-inv-0001",
+    "co-0001136-inv-0009"
+  ],
+  "billIds": [
+    "co-0001124-inv-0012",
+    "co-0001134-inv-0020",
+    "vendor-0001136-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001136-1",
+      "name": "Haven Bridge Business Supply, LLC",
+      "annualAmount": 38712,
+      "outstanding": 3818,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001136-1-bill",
+        "sellerId": "vendor-0001136-1",
+        "customerId": "co-0001136",
+        "customerName": "Walnut Landing Physical Therapy, LLC",
+        "issued": "2025-12-10",
+        "due": "2026-01-09",
+        "amount": 3818,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001136-1",
+      "ordered": "2025-12-16",
+      "deliveryId": "DN-0001136-1",
+      "delivered": "2025-12-31",
+      "invoiceId": "co-0001124-inv-0012"
+    },
+    {
+      "orderId": "PO-0001136-2",
+      "ordered": "2025-12-24",
+      "deliveryId": "DN-0001136-2",
+      "delivered": "2025-12-28",
+      "invoiceId": "co-0001134-inv-0020"
+    }
+  ]
+}

@@ -1,0 +1,180 @@
+{
+  "companyId": "co-0000319",
+  "source": "gpt-v2/dataset/companies/000/co-0000319.json",
+  "design": 7,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 258640,
+      "owedByCustomers": 615114,
+      "stock": 0,
+      "machines": 29205,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 25067,
+      "bankLoans": 183471,
+      "otherDebts": 0,
+      "ownersValue": 694421
+    },
+    "2024": {
+      "cash": 266448,
+      "owedByCustomers": 633684,
+      "stock": 0,
+      "machines": 30086,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 25824,
+      "bankLoans": 189010,
+      "otherDebts": 0,
+      "ownersValue": 715384
+    },
+    "2025": {
+      "cash": 288319,
+      "owedByCustomers": 685700,
+      "stock": 0,
+      "machines": 32556,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 27944,
+      "bankLoans": 204525,
+      "otherDebts": 0,
+      "ownersValue": 774106
+    }
+  },
+  "bank": {
+    "name": "Alderbrook Test Bank",
+    "account": "TEST-0000319",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 309912,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 86172,
+        "balance": 396084
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -6288,
+        "balance": 389796
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -17999,
+        "balance": 371797
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 86172,
+        "balance": 457969
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -115300,
+        "balance": 342669
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 86172,
+        "balance": 428841
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -17998,
+        "balance": 410843
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 86171,
+        "balance": 497014
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -115300,
+        "balance": 381714
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -93395,
+        "balance": 288319
+      }
+    ],
+    "closing": 288319
+  },
+  "salesIds": [
+    "co-0000319-inv-0005",
+    "co-0000319-inv-0001",
+    "co-0000319-inv-0015",
+    "co-0000319-inv-0011",
+    "co-0000319-inv-0003"
+  ],
+  "billIds": [
+    "co-0000308-inv-0025",
+    "vendor-0000319-1-bill",
+    "vendor-0000319-2-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000319-1",
+      "name": "Pine Lane Business Supply, LLC",
+      "annualAmount": 151265,
+      "outstanding": 9118,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000319-1-bill",
+        "sellerId": "vendor-0000319-1",
+        "customerId": "co-0000319",
+        "customerName": "Mill Terrace Software, LLC",
+        "issued": "2025-12-07",
+        "due": "2026-01-06",
+        "amount": 9118,
+        "description": "Operating supplies"
+      }
+    },
+    {
+      "companyId": "vendor-0000319-2",
+      "name": "Laurel Point Equipment Care, LLC",
+      "annualAmount": 151264,
+      "outstanding": 9117,
+      "supplies": "Equipment servicing",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000319-2-bill",
+        "sellerId": "vendor-0000319-2",
+        "customerId": "co-0000319",
+        "customerName": "Mill Terrace Software, LLC",
+        "issued": "2025-12-13",
+        "due": "2026-01-12",
+        "amount": 9117,
+        "description": "Equipment servicing"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000319-1",
+      "ordered": "2025-11-27",
+      "deliveryId": "DN-0000319-1",
+      "delivered": "2025-12-07",
+      "invoiceId": "co-0000308-inv-0025"
+    },
+    {
+      "orderId": "PO-0000319-2",
+      "ordered": "2025-11-29",
+      "deliveryId": "DN-0000319-2",
+      "delivered": "2025-12-07",
+      "invoiceId": "vendor-0000319-1-bill"
+    }
+  ]
+}

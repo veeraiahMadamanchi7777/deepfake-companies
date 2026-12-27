@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000584",
+  "source": "gpt-v2/dataset/companies/001/co-0000584.json",
+  "design": 8,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 93769,
+      "owedByCustomers": 194144,
+      "stock": 10507,
+      "machines": 12170,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 13897,
+      "bankLoans": 58836,
+      "otherDebts": 0,
+      "ownersValue": 237857
+    },
+    "2024": {
+      "cash": 101092,
+      "owedByCustomers": 209304,
+      "stock": 11327,
+      "machines": 13120,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 14982,
+      "bankLoans": 63430,
+      "otherDebts": 0,
+      "ownersValue": 256431
+    },
+    "2025": {
+      "cash": 101474,
+      "owedByCustomers": 210096,
+      "stock": 11370,
+      "machines": 13170,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 15039,
+      "bankLoans": 63670,
+      "otherDebts": 0,
+      "ownersValue": 257401
+    }
+  },
+  "bank": {
+    "name": "Willowbend Test Bank",
+    "account": "TEST-0000584",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 110217,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 48013,
+        "balance": 158230
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -3920,
+        "balance": 154310
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -11528,
+        "balance": 142782
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 48013,
+        "balance": 190795
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -61479,
+        "balance": 129316
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 48013,
+        "balance": 177329
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -11528,
+        "balance": 165801
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 48012,
+        "balance": 213813
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -61479,
+        "balance": 152334
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -50860,
+        "balance": 101474
+      }
+    ],
+    "closing": 101474
+  },
+  "salesIds": [
+    "co-0000584-inv-0010",
+    "co-0000584-inv-0057",
+    "co-0000584-inv-0034",
+    "co-0000584-inv-0016",
+    "co-0000584-inv-0018"
+  ],
+  "billIds": [
+    "co-0000577-inv-0009",
+    "co-0000595-inv-0020",
+    "vendor-0000584-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000584-1",
+      "name": "Valley Lane Business Supply, LLC",
+      "annualAmount": 224792,
+      "outstanding": 10470,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000584-1-bill",
+        "sellerId": "vendor-0000584-1",
+        "customerId": "co-0000584",
+        "customerName": "Red Valley Cleaning Services, LLC",
+        "issued": "2025-12-10",
+        "due": "2026-01-09",
+        "amount": 10470,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000584-1",
+      "ordered": "2025-12-11",
+      "deliveryId": "DN-0000584-1",
+      "delivered": "2025-12-24",
+      "invoiceId": "co-0000577-inv-0009"
+    },
+    {
+      "orderId": "PO-0000584-2",
+      "ordered": "2025-10-29",
+      "deliveryId": "DN-0000584-2",
+      "delivered": "2025-11-05",
+      "invoiceId": "co-0000595-inv-0020"
+    }
+  ]
+}

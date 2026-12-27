@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000255",
+  "source": "gpt-v2/dataset/companies/000/co-0000255.json",
+  "design": 7,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 16773,
+      "owedByCustomers": 58636,
+      "stock": 3428,
+      "machines": 8506,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 10654,
+      "bankLoans": 23074,
+      "otherDebts": 0,
+      "ownersValue": 53615
+    },
+    "2024": {
+      "cash": 16832,
+      "owedByCustomers": 58842,
+      "stock": 3440,
+      "machines": 8536,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 10691,
+      "bankLoans": 23155,
+      "otherDebts": 0,
+      "ownersValue": 53804
+    },
+    "2025": {
+      "cash": 14986,
+      "owedByCustomers": 52390,
+      "stock": 3063,
+      "machines": 7600,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 9519,
+      "bankLoans": 20616,
+      "otherDebts": 0,
+      "ownersValue": 47904
+    }
+  },
+  "bank": {
+    "name": "Alderbrook Test Bank",
+    "account": "TEST-0000255",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 15486,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 11496,
+        "balance": 26982
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -1567,
+        "balance": 25415
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -5176,
+        "balance": 20239
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 11496,
+        "balance": 31735
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -12171,
+        "balance": 19564
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 11496,
+        "balance": 31060
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -5175,
+        "balance": 25885
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 11496,
+        "balance": 37381
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -12171,
+        "balance": 25210
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -10224,
+        "balance": 14986
+      }
+    ],
+    "closing": 14986
+  },
+  "salesIds": [
+    "co-0000255-inv-0005",
+    "co-0000255-inv-0001",
+    "co-0000255-inv-0003",
+    "co-0000255-inv-0007",
+    "co-0000255-inv-0011"
+  ],
+  "billIds": [
+    "co-0000893-inv-0006",
+    "co-0001514-inv-0005",
+    "vendor-0000255-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000255-1",
+      "name": "West Point Business Supply, LLC",
+      "annualAmount": 81527,
+      "outstanding": 5807,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000255-1-bill",
+        "sellerId": "vendor-0000255-1",
+        "customerId": "co-0000255",
+        "customerName": "Wind Lake Landscaping, LLC",
+        "issued": "2025-12-05",
+        "due": "2026-01-04",
+        "amount": 5807,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000255-1",
+      "ordered": "2025-12-04",
+      "deliveryId": "DN-0000255-1",
+      "delivered": "2025-12-10",
+      "invoiceId": "co-0000893-inv-0006"
+    },
+    {
+      "orderId": "PO-0000255-2",
+      "ordered": "2025-12-04",
+      "deliveryId": "DN-0000255-2",
+      "delivered": "2025-12-11",
+      "invoiceId": "co-0001514-inv-0005"
+    }
+  ]
+}

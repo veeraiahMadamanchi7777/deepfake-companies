@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000771",
+  "source": "gpt-v2/dataset/companies/001/co-0000771.json",
+  "design": 3,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 296503,
+      "owedByCustomers": 49642,
+      "stock": 0,
+      "machines": 52557,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 29764,
+      "bankLoans": 28998,
+      "otherDebts": 0,
+      "ownersValue": 339940
+    },
+    "2024": {
+      "cash": 305339,
+      "owedByCustomers": 51121,
+      "stock": 0,
+      "machines": 54123,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 30651,
+      "bankLoans": 29862,
+      "otherDebts": 0,
+      "ownersValue": 350070
+    },
+    "2025": {
+      "cash": 323551,
+      "owedByCustomers": 54170,
+      "stock": 0,
+      "machines": 57351,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 32479,
+      "bankLoans": 31643,
+      "otherDebts": 0,
+      "ownersValue": 370950
+    }
+  },
+  "bank": {
+    "name": "Alderbrook Test Bank",
+    "account": "TEST-0000771",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 342783,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 87983,
+        "balance": 430766
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -13388,
+        "balance": 417378
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -15107,
+        "balance": 402271
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 87982,
+        "balance": 490253
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -113604,
+        "balance": 376649
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 87982,
+        "balance": 464631
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -15106,
+        "balance": 449525
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 87982,
+        "balance": 537507
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -113604,
+        "balance": 423903
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -100352,
+        "balance": 323551
+      }
+    ],
+    "closing": 323551
+  },
+  "salesIds": [
+    "co-0000771-inv-0006",
+    "co-0000771-inv-0015",
+    "co-0000771-inv-0020",
+    "co-0000771-inv-0004",
+    "co-0000771-inv-0013"
+  ],
+  "billIds": [
+    "co-0001437-inv-0020",
+    "co-0001425-inv-0012",
+    "vendor-0000771-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000771-1",
+      "name": "Stone Creek Business Supply, LLC",
+      "annualAmount": 195900,
+      "outstanding": 15565,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000771-1-bill",
+        "sellerId": "vendor-0000771-1",
+        "customerId": "co-0000771",
+        "customerName": "West Meadow Physical Therapy, LLC",
+        "issued": "2025-12-15",
+        "due": "2026-01-14",
+        "amount": 15565,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000771-1",
+      "ordered": "2025-11-09",
+      "deliveryId": "DN-0000771-1",
+      "delivered": "2025-11-17",
+      "invoiceId": "co-0001437-inv-0020"
+    },
+    {
+      "orderId": "PO-0000771-2",
+      "ordered": "2025-12-08",
+      "deliveryId": "DN-0000771-2",
+      "delivered": "2025-12-16",
+      "invoiceId": "co-0001425-inv-0012"
+    }
+  ]
+}

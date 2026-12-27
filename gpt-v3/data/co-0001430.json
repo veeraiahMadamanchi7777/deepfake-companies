@@ -1,0 +1,180 @@
+{
+  "companyId": "co-0001430",
+  "source": "gpt-v2/dataset/companies/002/co-0001430.json",
+  "design": 6,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 103727,
+      "owedByCustomers": 294933,
+      "stock": 154835,
+      "machines": 176997,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 132894,
+      "bankLoans": 180607,
+      "otherDebts": 0,
+      "ownersValue": 416991
+    },
+    "2024": {
+      "cash": 105427,
+      "owedByCustomers": 299767,
+      "stock": 157374,
+      "machines": 179899,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 135073,
+      "bankLoans": 183568,
+      "otherDebts": 0,
+      "ownersValue": 423826
+    },
+    "2025": {
+      "cash": 85165,
+      "owedByCustomers": 242155,
+      "stock": 127128,
+      "machines": 145324,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 109113,
+      "bankLoans": 148288,
+      "otherDebts": 0,
+      "ownersValue": 342371
+    }
+  },
+  "bank": {
+    "name": "Foxhaven Test Bank",
+    "account": "TEST-0001430",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 91579,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 58413,
+        "balance": 149992
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -14457,
+        "balance": 135535
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -46034,
+        "balance": 89501
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 58413,
+        "balance": 147914
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -44938,
+        "balance": 102976
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 58413,
+        "balance": 161389
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -46033,
+        "balance": 115356
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 58412,
+        "balance": 173768
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -44938,
+        "balance": 128830
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -43665,
+        "balance": 85165
+      }
+    ],
+    "closing": 85165
+  },
+  "salesIds": [
+    "co-0001430-inv-0012",
+    "co-0001430-inv-0020",
+    "co-0001430-inv-0004",
+    "co-0001430-inv-0006",
+    "co-0001430-inv-0017"
+  ],
+  "billIds": [
+    "co-0001435-inv-0012",
+    "vendor-0001430-1-bill",
+    "vendor-0001430-2-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001430-1",
+      "name": "Highland Point Business Supply, LLC",
+      "annualAmount": 417191,
+      "outstanding": 34290,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001430-1-bill",
+        "sellerId": "vendor-0001430-1",
+        "customerId": "co-0001430",
+        "customerName": "Thompson & Robinson Steel Fabrication, Inc.",
+        "issued": "2025-12-17",
+        "due": "2026-01-16",
+        "amount": 34290,
+        "description": "Operating supplies"
+      }
+    },
+    {
+      "companyId": "vendor-0001430-2",
+      "name": "West Point Equipment Care, LLC",
+      "annualAmount": 417190,
+      "outstanding": 34289,
+      "supplies": "Equipment servicing",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001430-2-bill",
+        "sellerId": "vendor-0001430-2",
+        "customerId": "co-0001430",
+        "customerName": "Thompson & Robinson Steel Fabrication, Inc.",
+        "issued": "2025-12-23",
+        "due": "2026-01-22",
+        "amount": 34289,
+        "description": "Equipment servicing"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001430-1",
+      "ordered": "2025-12-05",
+      "deliveryId": "DN-0001430-1",
+      "delivered": "2025-12-17",
+      "invoiceId": "co-0001435-inv-0012"
+    },
+    {
+      "orderId": "PO-0001430-2",
+      "ordered": "2025-12-07",
+      "deliveryId": "DN-0001430-2",
+      "delivered": "2025-12-17",
+      "invoiceId": "vendor-0001430-1-bill"
+    }
+  ]
+}

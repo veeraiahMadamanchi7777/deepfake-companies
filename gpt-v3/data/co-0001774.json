@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001774",
+  "source": "gpt-v2/dataset/companies/003/co-0001774.json",
+  "design": 6,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 283680,
+      "owedByCustomers": 404577,
+      "stock": 0,
+      "machines": 38809,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 40887,
+      "bankLoans": 175042,
+      "otherDebts": 0,
+      "ownersValue": 511137
+    },
+    "2024": {
+      "cash": 285833,
+      "owedByCustomers": 407648,
+      "stock": 0,
+      "machines": 39104,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 41198,
+      "bankLoans": 176371,
+      "otherDebts": 0,
+      "ownersValue": 515016
+    },
+    "2025": {
+      "cash": 303069,
+      "owedByCustomers": 432229,
+      "stock": 0,
+      "machines": 41462,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 43682,
+      "bankLoans": 187006,
+      "otherDebts": 0,
+      "ownersValue": 546072
+    }
+  },
+  "bank": {
+    "name": "Foxhaven Test Bank",
+    "account": "TEST-0001774",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 291726,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 91890,
+        "balance": 383616
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -10521,
+        "balance": 373095
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -24167,
+        "balance": 348928
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 91889,
+        "balance": 440817
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -110467,
+        "balance": 330350
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 91889,
+        "balance": 422239
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -24166,
+        "balance": 398073
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 91889,
+        "balance": 489962
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -110467,
+        "balance": 379495
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -76426,
+        "balance": 303069
+      }
+    ],
+    "closing": 303069
+  },
+  "salesIds": [
+    "co-0001774-inv-0006",
+    "co-0001774-inv-0003",
+    "co-0001774-inv-0014",
+    "co-0001774-inv-0009",
+    "co-0001774-inv-0016"
+  ],
+  "billIds": [
+    "co-0000499-inv-0048",
+    "co-0001766-inv-0002",
+    "vendor-0001774-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001774-1",
+      "name": "Valley Park Business Supply, LLC",
+      "annualAmount": 438379,
+      "outstanding": 30026,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001774-1-bill",
+        "sellerId": "vendor-0001774-1",
+        "customerId": "co-0001774",
+        "customerName": "Fair Point Design Studio, Inc.",
+        "issued": "2025-12-06",
+        "due": "2026-01-05",
+        "amount": 30026,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001774-1",
+      "ordered": "2025-12-19",
+      "deliveryId": "DN-0001774-1",
+      "delivered": "2025-12-26",
+      "invoiceId": "co-0000499-inv-0048"
+    },
+    {
+      "orderId": "PO-0001774-2",
+      "ordered": "2025-12-01",
+      "deliveryId": "DN-0001774-2",
+      "delivered": "2025-12-13",
+      "invoiceId": "co-0001766-inv-0002"
+    }
+  ]
+}

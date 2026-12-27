@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000622",
+  "source": "gpt-v2/dataset/companies/001/co-0000622.json",
+  "design": 6,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 120217,
+      "owedByCustomers": 375359,
+      "stock": 36071,
+      "machines": 256570,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 60081,
+      "bankLoans": 91297,
+      "otherDebts": 0,
+      "ownersValue": 636839
+    },
+    "2024": {
+      "cash": 121491,
+      "owedByCustomers": 379336,
+      "stock": 36453,
+      "machines": 259288,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 60717,
+      "bankLoans": 92265,
+      "otherDebts": 0,
+      "ownersValue": 643586
+    },
+    "2025": {
+      "cash": 126462,
+      "owedByCustomers": 394858,
+      "stock": 37945,
+      "machines": 269898,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 63202,
+      "bankLoans": 96040,
+      "otherDebts": 0,
+      "ownersValue": 669921
+    }
+  },
+  "bank": {
+    "name": "Foxhaven Test Bank",
+    "account": "TEST-0000622",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 134193,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 60127,
+        "balance": 194320
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -22752,
+        "balance": 171568
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -30373,
+        "balance": 141195
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 60127,
+        "balance": 201322
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -55854,
+        "balance": 145468
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 60127,
+        "balance": 205595
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -30373,
+        "balance": 175222
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 60127,
+        "balance": 235349
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -55854,
+        "balance": 179495
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -53033,
+        "balance": 126462
+      }
+    ],
+    "closing": 126462
+  },
+  "salesIds": [
+    "co-0000622-inv-0001",
+    "co-0000622-inv-0010",
+    "co-0000622-inv-0015",
+    "co-0000622-inv-0002",
+    "co-0000622-inv-0006"
+  ],
+  "billIds": [
+    "co-0001920-inv-0012",
+    "co-0001920-inv-0011",
+    "vendor-0000622-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000622-1",
+      "name": "Highland Creek Business Supply, LLC",
+      "annualAmount": 546426,
+      "outstanding": 43415,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000622-1-bill",
+        "sellerId": "vendor-0000622-1",
+        "customerId": "co-0000622",
+        "customerName": "Brook Creek Linen Service, LLC",
+        "issued": "2025-12-16",
+        "due": "2026-01-15",
+        "amount": 43415,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000622-1",
+      "ordered": "2025-12-17",
+      "deliveryId": "DN-0000622-1",
+      "delivered": "2025-12-29",
+      "invoiceId": "co-0001920-inv-0012"
+    },
+    {
+      "orderId": "PO-0000622-2",
+      "ordered": "2025-11-28",
+      "deliveryId": "DN-0000622-2",
+      "delivered": "2025-12-02",
+      "invoiceId": "co-0001920-inv-0011"
+    }
+  ]
+}

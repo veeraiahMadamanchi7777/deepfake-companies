@@ -1,0 +1,180 @@
+{
+  "companyId": "co-0000324",
+  "source": "gpt-v2/dataset/companies/000/co-0000324.json",
+  "design": 4,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 127207,
+      "owedByCustomers": 191273,
+      "stock": 71444,
+      "machines": 245534,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 120793,
+      "bankLoans": 63674,
+      "otherDebts": 0,
+      "ownersValue": 450991
+    },
+    "2024": {
+      "cash": 128369,
+      "owedByCustomers": 193020,
+      "stock": 72097,
+      "machines": 247777,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 121897,
+      "bankLoans": 64256,
+      "otherDebts": 0,
+      "ownersValue": 455110
+    },
+    "2025": {
+      "cash": 140302,
+      "owedByCustomers": 210963,
+      "stock": 78799,
+      "machines": 270810,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 133228,
+      "bankLoans": 70229,
+      "otherDebts": 0,
+      "ownersValue": 497417
+    }
+  },
+  "bank": {
+    "name": "Willowbend Test Bank",
+    "account": "TEST-0000324",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 149886,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 53914,
+        "balance": 203800
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -9067,
+        "balance": 194733
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -46093,
+        "balance": 148640
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 53913,
+        "balance": 202553
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -43108,
+        "balance": 159445
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 53913,
+        "balance": 213358
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -46092,
+        "balance": 167266
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 53913,
+        "balance": 221179
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -43108,
+        "balance": 178071
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -37769,
+        "balance": 140302
+      }
+    ],
+    "closing": 140302
+  },
+  "salesIds": [
+    "co-0000324-inv-0017",
+    "co-0000324-inv-0009",
+    "co-0000324-inv-0007",
+    "co-0000324-inv-0001",
+    "co-0000324-inv-0015"
+  ],
+  "billIds": [
+    "co-0001617-inv-0010",
+    "vendor-0000324-1-bill",
+    "vendor-0000324-2-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000324-1",
+      "name": "West Park Business Supply, LLC",
+      "annualAmount": 384547,
+      "outstanding": 47410,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000324-1-bill",
+        "sellerId": "vendor-0000324-1",
+        "customerId": "co-0000324",
+        "customerName": "Baker Family Heating & Air, LLC",
+        "issued": "2025-12-05",
+        "due": "2026-01-04",
+        "amount": 47410,
+        "description": "Operating supplies"
+      }
+    },
+    {
+      "companyId": "vendor-0000324-2",
+      "name": "Highland Park Equipment Care, LLC",
+      "annualAmount": 384547,
+      "outstanding": 47410,
+      "supplies": "Equipment servicing",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000324-2-bill",
+        "sellerId": "vendor-0000324-2",
+        "customerId": "co-0000324",
+        "customerName": "Baker Family Heating & Air, LLC",
+        "issued": "2025-12-19",
+        "due": "2026-01-18",
+        "amount": 47410,
+        "description": "Equipment servicing"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000324-1",
+      "ordered": "2025-12-19",
+      "deliveryId": "DN-0000324-1",
+      "delivered": "2025-12-29",
+      "invoiceId": "co-0001617-inv-0010"
+    },
+    {
+      "orderId": "PO-0000324-2",
+      "ordered": "2025-11-26",
+      "deliveryId": "DN-0000324-2",
+      "delivered": "2025-12-05",
+      "invoiceId": "vendor-0000324-1-bill"
+    }
+  ]
+}

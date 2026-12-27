@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001374",
+  "source": "gpt-v2/dataset/companies/002/co-0001374.json",
+  "design": 6,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 281092,
+      "owedByCustomers": 31955,
+      "stock": 6434,
+      "machines": 67990,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 50203,
+      "bankLoans": 0,
+      "otherDebts": 0,
+      "ownersValue": 337268
+    },
+    "2024": {
+      "cash": 300613,
+      "owedByCustomers": 34174,
+      "stock": 6881,
+      "machines": 72712,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 53689,
+      "bankLoans": 0,
+      "otherDebts": 0,
+      "ownersValue": 360691
+    },
+    "2025": {
+      "cash": 301324,
+      "owedByCustomers": 34255,
+      "stock": 6897,
+      "machines": 72884,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 53816,
+      "bankLoans": 0,
+      "otherDebts": 0,
+      "ownersValue": 361544
+    }
+  },
+  "bank": {
+    "name": "Foxhaven Test Bank",
+    "account": "TEST-0001374",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 287185,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 91677,
+        "balance": 378862
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -48560,
+        "balance": 330302
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -26223,
+        "balance": 304079
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 91677,
+        "balance": 395756
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -86017,
+        "balance": 309739
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 91677,
+        "balance": 401416
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -26222,
+        "balance": 375194
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 91676,
+        "balance": 466870
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -86017,
+        "balance": 380853
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -79529,
+        "balance": 301324
+      }
+    ],
+    "closing": 301324
+  },
+  "salesIds": [
+    "co-0001374-inv-0003",
+    "co-0001374-inv-0011",
+    "co-0001374-inv-0007",
+    "co-0001374-inv-0013",
+    "co-0001374-inv-0005"
+  ],
+  "billIds": [
+    "co-0001989-inv-0006",
+    "co-0001362-inv-0007",
+    "vendor-0001374-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001374-1",
+      "name": "Stone Point Business Supply, LLC",
+      "annualAmount": 298860,
+      "outstanding": 17195,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001374-1-bill",
+        "sellerId": "vendor-0001374-1",
+        "customerId": "co-0001374",
+        "customerName": "Silver Falls Learning Center, LLC",
+        "issued": "2025-12-12",
+        "due": "2026-01-11",
+        "amount": 17195,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001374-1",
+      "ordered": "2025-12-18",
+      "deliveryId": "DN-0001374-1",
+      "delivered": "2025-12-27",
+      "invoiceId": "co-0001989-inv-0006"
+    },
+    {
+      "orderId": "PO-0001374-2",
+      "ordered": "2025-12-18",
+      "deliveryId": "DN-0001374-2",
+      "delivered": "2025-12-22",
+      "invoiceId": "co-0001362-inv-0007"
+    }
+  ]
+}

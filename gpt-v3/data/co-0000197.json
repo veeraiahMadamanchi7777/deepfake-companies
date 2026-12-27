@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000197",
+  "source": "gpt-v2/dataset/companies/000/co-0000197.json",
+  "design": 5,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 82425,
+      "owedByCustomers": 89782,
+      "stock": 0,
+      "machines": 4328,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 11368,
+      "bankLoans": 35368,
+      "otherDebts": 0,
+      "ownersValue": 129799
+    },
+    "2024": {
+      "cash": 86380,
+      "owedByCustomers": 94090,
+      "stock": 0,
+      "machines": 4536,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 11914,
+      "bankLoans": 37065,
+      "otherDebts": 0,
+      "ownersValue": 136027
+    },
+    "2025": {
+      "cash": 88592,
+      "owedByCustomers": 96499,
+      "stock": 0,
+      "machines": 4652,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 12219,
+      "bankLoans": 38014,
+      "otherDebts": 0,
+      "ownersValue": 139510
+    }
+  },
+  "bank": {
+    "name": "Stonefield Test Bank",
+    "account": "TEST-0000197",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 83745,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 21339,
+        "balance": 105084
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -1980,
+        "balance": 103104
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -10075,
+        "balance": 93029
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 21339,
+        "balance": 114368
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -19542,
+        "balance": 94826
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 21339,
+        "balance": 116165
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -10075,
+        "balance": 106090
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 21338,
+        "balance": 127428
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -19542,
+        "balance": 107886
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -19294,
+        "balance": 88592
+      }
+    ],
+    "closing": 88592
+  },
+  "salesIds": [
+    "co-0000197-inv-0015",
+    "co-0000197-inv-0008",
+    "co-0000197-inv-0010",
+    "co-0000197-inv-0001",
+    "co-0000197-inv-0004"
+  ],
+  "billIds": [
+    "co-0001483-inv-0002",
+    "co-0001483-inv-0001",
+    "vendor-0000197-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000197-1",
+      "name": "Pine Point Business Supply, LLC",
+      "annualAmount": 182467,
+      "outstanding": 7999,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000197-1-bill",
+        "sellerId": "vendor-0000197-1",
+        "customerId": "co-0000197",
+        "customerName": "Westside IT Services, LLC",
+        "issued": "2025-12-09",
+        "due": "2026-01-08",
+        "amount": 7999,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000197-1",
+      "ordered": "2025-12-19",
+      "deliveryId": "DN-0000197-1",
+      "delivered": "2025-12-31",
+      "invoiceId": "co-0001483-inv-0002"
+    },
+    {
+      "orderId": "PO-0000197-2",
+      "ordered": "2025-10-16",
+      "deliveryId": "DN-0000197-2",
+      "delivered": "2025-10-23",
+      "invoiceId": "co-0001483-inv-0001"
+    }
+  ]
+}

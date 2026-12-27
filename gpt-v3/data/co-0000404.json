@@ -1,0 +1,180 @@
+{
+  "companyId": "co-0000404",
+  "source": "gpt-v2/dataset/companies/000/co-0000404.json",
+  "design": 4,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 806887,
+      "owedByCustomers": 66504,
+      "stock": 85714,
+      "machines": 213815,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 98709,
+      "bankLoans": 66666,
+      "otherDebts": 0,
+      "ownersValue": 1007545
+    },
+    "2024": {
+      "cash": 804280,
+      "owedByCustomers": 66289,
+      "stock": 85437,
+      "machines": 213124,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 98390,
+      "bankLoans": 66450,
+      "otherDebts": 0,
+      "ownersValue": 1004290
+    },
+    "2025": {
+      "cash": 853817,
+      "owedByCustomers": 70372,
+      "stock": 90699,
+      "machines": 226251,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 104450,
+      "bankLoans": 70543,
+      "otherDebts": 0,
+      "ownersValue": 1066146
+    }
+  },
+  "bank": {
+    "name": "Willowbend Test Bank",
+    "account": "TEST-0000404",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 912723,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 73736,
+        "balance": 986459
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -14771,
+        "balance": 971688
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -44496,
+        "balance": 927192
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 73736,
+        "balance": 1000928
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -92971,
+        "balance": 907957
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 73736,
+        "balance": 981693
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -44496,
+        "balance": 937197
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 73736,
+        "balance": 1010933
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -92971,
+        "balance": 917962
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -64145,
+        "balance": 853817
+      }
+    ],
+    "closing": 853817
+  },
+  "salesIds": [
+    "co-0000404-inv-0002",
+    "co-0000404-inv-0012",
+    "co-0000404-inv-0004",
+    "co-0000404-inv-0010",
+    "co-0000404-inv-0014"
+  ],
+  "billIds": [
+    "co-0000414-inv-0016",
+    "vendor-0000404-1-bill",
+    "vendor-0000404-2-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000404-1",
+      "name": "Stone Lane Business Supply, LLC",
+      "annualAmount": 355095,
+      "outstanding": 32105,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000404-1-bill",
+        "sellerId": "vendor-0000404-1",
+        "customerId": "co-0000404",
+        "customerName": "Central Animal Hospital, Inc.",
+        "issued": "2025-12-17",
+        "due": "2026-01-16",
+        "amount": 32105,
+        "description": "Operating supplies"
+      }
+    },
+    {
+      "companyId": "vendor-0000404-2",
+      "name": "Highland Point Equipment Care, LLC",
+      "annualAmount": 355094,
+      "outstanding": 32104,
+      "supplies": "Equipment servicing",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000404-2-bill",
+        "sellerId": "vendor-0000404-2",
+        "customerId": "co-0000404",
+        "customerName": "Central Animal Hospital, Inc.",
+        "issued": "2025-12-20",
+        "due": "2026-01-19",
+        "amount": 32104,
+        "description": "Equipment servicing"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000404-1",
+      "ordered": "2025-12-17",
+      "deliveryId": "DN-0000404-1",
+      "delivered": "2025-12-31",
+      "invoiceId": "co-0000414-inv-0016"
+    },
+    {
+      "orderId": "PO-0000404-2",
+      "ordered": "2025-12-01",
+      "deliveryId": "DN-0000404-2",
+      "delivered": "2025-12-17",
+      "invoiceId": "vendor-0000404-1-bill"
+    }
+  ]
+}

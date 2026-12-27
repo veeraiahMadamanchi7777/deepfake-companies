@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001660",
+  "source": "gpt-v2/dataset/companies/003/co-0001660.json",
+  "design": 4,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 240800,
+      "owedByCustomers": 332123,
+      "stock": 24481,
+      "machines": 171892,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 138264,
+      "bankLoans": 132172,
+      "otherDebts": 0,
+      "ownersValue": 498860
+    },
+    "2024": {
+      "cash": 257729,
+      "owedByCustomers": 355471,
+      "stock": 26202,
+      "machines": 183976,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 147984,
+      "bankLoans": 141463,
+      "otherDebts": 0,
+      "ownersValue": 533931
+    },
+    "2025": {
+      "cash": 243266,
+      "owedByCustomers": 335524,
+      "stock": 24732,
+      "machines": 173652,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 139680,
+      "bankLoans": 133525,
+      "otherDebts": 0,
+      "ownersValue": 503969
+    }
+  },
+  "bank": {
+    "name": "Willowbend Test Bank",
+    "account": "TEST-0001660",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 238058,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 66319,
+        "balance": 304377
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -6911,
+        "balance": 297466
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -94033,
+        "balance": 203433
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 66319,
+        "balance": 269752
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -22725,
+        "balance": 247027
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 66319,
+        "balance": 313346
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -94033,
+        "balance": 219313
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 66319,
+        "balance": 285632
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -22725,
+        "balance": 262907
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -19641,
+        "balance": 243266
+      }
+    ],
+    "closing": 243266
+  },
+  "salesIds": [
+    "co-0001660-inv-0001",
+    "co-0001660-inv-0010",
+    "co-0001660-inv-0020",
+    "co-0001660-inv-0016",
+    "co-0001660-inv-0014"
+  ],
+  "billIds": [
+    "co-0001650-inv-0014",
+    "co-0001011-inv-0002",
+    "vendor-0001660-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001660-1",
+      "name": "Laurel Bridge Business Supply, LLC",
+      "annualAmount": 1660385,
+      "outstanding": 95529,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001660-1-bill",
+        "sellerId": "vendor-0001660-1",
+        "customerId": "co-0001660",
+        "customerName": "Milwaukee Produce Supply, Inc.",
+        "issued": "2025-12-04",
+        "due": "2026-01-03",
+        "amount": 95529,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001660-1",
+      "ordered": "2025-11-28",
+      "deliveryId": "DN-0001660-1",
+      "delivered": "2025-12-06",
+      "invoiceId": "co-0001650-inv-0014"
+    },
+    {
+      "orderId": "PO-0001660-2",
+      "ordered": "2025-11-23",
+      "deliveryId": "DN-0001660-2",
+      "delivered": "2025-12-08",
+      "invoiceId": "co-0001011-inv-0002"
+    }
+  ]
+}

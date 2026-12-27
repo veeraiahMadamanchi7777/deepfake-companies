@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001254",
+  "source": "gpt-v2/dataset/companies/002/co-0001254.json",
+  "design": 6,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 446169,
+      "owedByCustomers": 334378,
+      "stock": 156170,
+      "machines": 741559,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 95488,
+      "bankLoans": 117467,
+      "otherDebts": 0,
+      "ownersValue": 1465321
+    },
+    "2024": {
+      "cash": 479640,
+      "owedByCustomers": 359463,
+      "stock": 167886,
+      "machines": 797190,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 102651,
+      "bankLoans": 126279,
+      "otherDebts": 0,
+      "ownersValue": 1575249
+    },
+    "2025": {
+      "cash": 495969,
+      "owedByCustomers": 371700,
+      "stock": 173601,
+      "machines": 824329,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 106146,
+      "bankLoans": 130578,
+      "otherDebts": 0,
+      "ownersValue": 1628875
+    }
+  },
+  "bank": {
+    "name": "Foxhaven Test Bank",
+    "account": "TEST-0001254",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 467318,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 83213,
+        "balance": 550531
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -17103,
+        "balance": 533428
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -53881,
+        "balance": 479547
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 83212,
+        "balance": 562759
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -65733,
+        "balance": 497026
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 83212,
+        "balance": 580238
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -53881,
+        "balance": 526357
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 83212,
+        "balance": 609569
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -65733,
+        "balance": 543836
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -47867,
+        "balance": 495969
+      }
+    ],
+    "closing": 495969
+  },
+  "salesIds": [
+    "co-0001254-inv-0003",
+    "co-0001254-inv-0001",
+    "co-0001254-inv-0007",
+    "co-0001254-inv-0005",
+    "co-0001254-inv-0002"
+  ],
+  "billIds": [
+    "co-0001277-inv-0002",
+    "co-0001277-inv-0001",
+    "vendor-0001254-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001254-1",
+      "name": "Laurel Park Business Supply, LLC",
+      "annualAmount": 829967,
+      "outstanding": 63669,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001254-1-bill",
+        "sellerId": "vendor-0001254-1",
+        "customerId": "co-0001254",
+        "customerName": "West Meadow Machine Works, LLC",
+        "issued": "2025-12-12",
+        "due": "2026-01-11",
+        "amount": 63669,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001254-1",
+      "ordered": "2025-11-29",
+      "deliveryId": "DN-0001254-1",
+      "delivered": "2025-12-07",
+      "invoiceId": "co-0001277-inv-0002"
+    },
+    {
+      "orderId": "PO-0001254-2",
+      "ordered": "2025-11-10",
+      "deliveryId": "DN-0001254-2",
+      "delivered": "2025-11-18",
+      "invoiceId": "co-0001277-inv-0001"
+    }
+  ]
+}

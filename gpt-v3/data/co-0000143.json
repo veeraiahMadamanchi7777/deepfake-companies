@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000143",
+  "source": "gpt-v2/dataset/companies/000/co-0000143.json",
+  "design": 7,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 288518,
+      "owedByCustomers": 478112,
+      "stock": 164380,
+      "machines": 229233,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 130696,
+      "bankLoans": 74272,
+      "otherDebts": 0,
+      "ownersValue": 955275
+    },
+    "2024": {
+      "cash": 307676,
+      "owedByCustomers": 509859,
+      "stock": 175295,
+      "machines": 244455,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 139374,
+      "bankLoans": 79204,
+      "otherDebts": 0,
+      "ownersValue": 1018707
+    },
+    "2025": {
+      "cash": 268990,
+      "owedByCustomers": 445752,
+      "stock": 153254,
+      "machines": 213718,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 121850,
+      "bankLoans": 69245,
+      "otherDebts": 0,
+      "ownersValue": 890619
+    }
+  },
+  "bank": {
+    "name": "Alderbrook Test Bank",
+    "account": "TEST-0000143",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 249595,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 101978,
+        "balance": 351573
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -28798,
+        "balance": 322775
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -64743,
+        "balance": 258032
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 101978,
+        "balance": 360010
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -82154,
+        "balance": 277856
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 101978,
+        "balance": 379834
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -64742,
+        "balance": 315092
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 101978,
+        "balance": 417070
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -82154,
+        "balance": 334916
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -65926,
+        "balance": 268990
+      }
+    ],
+    "closing": 268990
+  },
+  "salesIds": [
+    "co-0000143-inv-0003",
+    "co-0000143-inv-0002",
+    "co-0000143-inv-0001",
+    "co-0000143-inv-0018",
+    "co-0000143-inv-0012"
+  ],
+  "billIds": [
+    "co-0000159-inv-0003",
+    "co-0000159-inv-0002",
+    "vendor-0000143-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000143-1",
+      "name": "Laurel Lane Business Supply, LLC",
+      "annualAmount": 1185021,
+      "outstanding": 74673,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000143-1-bill",
+        "sellerId": "vendor-0000143-1",
+        "customerId": "co-0000143",
+        "customerName": "Red Brook Fleet Repair, LLC",
+        "issued": "2025-12-13",
+        "due": "2026-01-12",
+        "amount": 74673,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000143-1",
+      "ordered": "2025-11-23",
+      "deliveryId": "DN-0000143-1",
+      "delivered": "2025-12-08",
+      "invoiceId": "co-0000159-inv-0003"
+    },
+    {
+      "orderId": "PO-0000143-2",
+      "ordered": "2025-11-02",
+      "deliveryId": "DN-0000143-2",
+      "delivered": "2025-11-09",
+      "invoiceId": "co-0000159-inv-0002"
+    }
+  ]
+}

@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000586",
+  "source": "gpt-v2/dataset/companies/001/co-0000586.json",
+  "design": 2,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 427702,
+      "owedByCustomers": 211989,
+      "stock": 0,
+      "machines": 212409,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 39309,
+      "bankLoans": 122240,
+      "otherDebts": 0,
+      "ownersValue": 690551
+    },
+    "2024": {
+      "cash": 458490,
+      "owedByCustomers": 227249,
+      "stock": 0,
+      "machines": 227699,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 42139,
+      "bankLoans": 131040,
+      "otherDebts": 0,
+      "ownersValue": 740259
+    },
+    "2025": {
+      "cash": 479351,
+      "owedByCustomers": 237589,
+      "stock": 0,
+      "machines": 238059,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 44056,
+      "bankLoans": 137002,
+      "otherDebts": 0,
+      "ownersValue": 773941
+    }
+  },
+  "bank": {
+    "name": "Foxhaven Test Bank",
+    "account": "TEST-0000586",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 458038,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 56107,
+        "balance": 514145
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -11288,
+        "balance": 502857
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -27565,
+        "balance": 475292
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 56107,
+        "balance": 531399
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -46896,
+        "balance": 484503
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 56107,
+        "balance": 540610
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -27565,
+        "balance": 513045
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 56107,
+        "balance": 569152
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -46896,
+        "balance": 522256
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -42905,
+        "balance": 479351
+      }
+    ],
+    "closing": 479351
+  },
+  "salesIds": [
+    "co-0000586-inv-0009",
+    "co-0000586-inv-0002",
+    "co-0000586-inv-0008",
+    "co-0000586-inv-0012",
+    "co-0000586-inv-0001"
+  ],
+  "billIds": [
+    "co-0001875-inv-0012",
+    "co-0000579-inv-0062",
+    "vendor-0000586-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000586-1",
+      "name": "Pine Creek Business Supply, LLC",
+      "annualAmount": 538819,
+      "outstanding": 38382,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000586-1-bill",
+        "sellerId": "vendor-0000586-1",
+        "customerId": "co-0000586",
+        "customerName": "Scott Family Courier Service, LLC",
+        "issued": "2025-12-03",
+        "due": "2026-01-02",
+        "amount": 38382,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000586-1",
+      "ordered": "2025-12-14",
+      "deliveryId": "DN-0000586-1",
+      "delivered": "2025-12-18",
+      "invoiceId": "co-0001875-inv-0012"
+    },
+    {
+      "orderId": "PO-0000586-2",
+      "ordered": "2025-12-05",
+      "deliveryId": "DN-0000586-2",
+      "delivered": "2025-12-11",
+      "invoiceId": "co-0000579-inv-0062"
+    }
+  ]
+}

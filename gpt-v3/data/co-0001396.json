@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001396",
+  "source": "gpt-v2/dataset/companies/002/co-0001396.json",
+  "design": 4,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 271760,
+      "owedByCustomers": 292896,
+      "stock": 0,
+      "machines": 22259,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 27091,
+      "bankLoans": 124982,
+      "otherDebts": 0,
+      "ownersValue": 434842
+    },
+    "2024": {
+      "cash": 288662,
+      "owedByCustomers": 311112,
+      "stock": 0,
+      "machines": 23644,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 28776,
+      "bankLoans": 132755,
+      "otherDebts": 0,
+      "ownersValue": 461887
+    },
+    "2025": {
+      "cash": 326857,
+      "owedByCustomers": 352278,
+      "stock": 0,
+      "machines": 26772,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 32583,
+      "bankLoans": 150321,
+      "otherDebts": 0,
+      "ownersValue": 523003
+    }
+  },
+  "bank": {
+    "name": "Willowbend Test Bank",
+    "account": "TEST-0001396",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 306336,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 105512,
+        "balance": 411848
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -10483,
+        "balance": 401365
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -14277,
+        "balance": 387088
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 105512,
+        "balance": 492600
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -118704,
+        "balance": 373896
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 105511,
+        "balance": 479407
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -14277,
+        "balance": 465130
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 105511,
+        "balance": 570641
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -118704,
+        "balance": 451937
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -125080,
+        "balance": 326857
+      }
+    ],
+    "closing": 326857
+  },
+  "salesIds": [
+    "co-0001396-inv-0062",
+    "co-0001396-inv-0096",
+    "co-0001396-inv-0054",
+    "co-0001396-inv-0072",
+    "co-0001396-inv-0044"
+  ],
+  "billIds": [
+    "co-0000750-inv-0008",
+    "co-0000119-inv-0013",
+    "vendor-0001396-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001396-1",
+      "name": "Valley Point Business Supply, LLC",
+      "annualAmount": 188038,
+      "outstanding": 20607,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001396-1-bill",
+        "sellerId": "vendor-0001396-1",
+        "customerId": "co-0001396",
+        "customerName": "Oak Bridge Accounting, LLC",
+        "issued": "2025-12-13",
+        "due": "2026-01-12",
+        "amount": 20607,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001396-1",
+      "ordered": "2025-12-09",
+      "deliveryId": "DN-0001396-1",
+      "delivered": "2025-12-13",
+      "invoiceId": "co-0000750-inv-0008"
+    },
+    {
+      "orderId": "PO-0001396-2",
+      "ordered": "2025-11-10",
+      "deliveryId": "DN-0001396-2",
+      "delivered": "2025-11-26",
+      "invoiceId": "co-0000119-inv-0013"
+    }
+  ]
+}

@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001235",
+  "source": "gpt-v2/dataset/companies/002/co-0001235.json",
+  "design": 3,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 123809,
+      "owedByCustomers": 8559,
+      "stock": 20324,
+      "machines": 55464,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 24190,
+      "bankLoans": 615,
+      "otherDebts": 0,
+      "ownersValue": 183351
+    },
+    "2024": {
+      "cash": 134448,
+      "owedByCustomers": 9295,
+      "stock": 22071,
+      "machines": 60230,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 26269,
+      "bankLoans": 668,
+      "otherDebts": 0,
+      "ownersValue": 199107
+    },
+    "2025": {
+      "cash": 144405,
+      "owedByCustomers": 9983,
+      "stock": 23705,
+      "machines": 64690,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 28214,
+      "bankLoans": 717,
+      "otherDebts": 0,
+      "ownersValue": 213852
+    }
+  },
+  "bank": {
+    "name": "Alderbrook Test Bank",
+    "account": "TEST-0001235",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 154554,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 20826,
+        "balance": 175380
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -3185,
+        "balance": 172195
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -11630,
+        "balance": 160565
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 20826,
+        "balance": 181391
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -23646,
+        "balance": 157745
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 20826,
+        "balance": 178571
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -11629,
+        "balance": 166942
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 20826,
+        "balance": 187768
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -23646,
+        "balance": 164122
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -19717,
+        "balance": 144405
+      }
+    ],
+    "closing": 144405
+  },
+  "salesIds": [
+    "co-0001235-inv-0008",
+    "co-0001235-inv-0004",
+    "co-0001235-inv-0013",
+    "co-0001235-inv-0002",
+    "co-0001235-inv-0006"
+  ],
+  "billIds": [
+    "co-0000577-inv-0002",
+    "co-0000585-inv-0023",
+    "vendor-0001235-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001235-1",
+      "name": "Highland Creek Business Supply, LLC",
+      "annualAmount": 155096,
+      "outstanding": 14447,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001235-1-bill",
+        "sellerId": "vendor-0001235-1",
+        "customerId": "co-0001235",
+        "customerName": "Brooks Family Animal Hospital, LLC",
+        "issued": "2025-12-20",
+        "due": "2026-01-19",
+        "amount": 14447,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001235-1",
+      "ordered": "2025-12-01",
+      "deliveryId": "DN-0001235-1",
+      "delivered": "2025-12-14",
+      "invoiceId": "co-0000577-inv-0002"
+    },
+    {
+      "orderId": "PO-0001235-2",
+      "ordered": "2025-12-08",
+      "deliveryId": "DN-0001235-2",
+      "delivered": "2025-12-24",
+      "invoiceId": "co-0000585-inv-0023"
+    }
+  ]
+}

@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001520",
+  "source": "gpt-v2/dataset/companies/003/co-0001520.json",
+  "design": 8,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 283163,
+      "owedByCustomers": 31286,
+      "stock": 19574,
+      "machines": 98506,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 69521,
+      "bankLoans": 0,
+      "otherDebts": 0,
+      "ownersValue": 363008
+    },
+    "2024": {
+      "cash": 294265,
+      "owedByCustomers": 32513,
+      "stock": 20342,
+      "machines": 102369,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 72247,
+      "bankLoans": 0,
+      "otherDebts": 0,
+      "ownersValue": 377242
+    },
+    "2025": {
+      "cash": 303111,
+      "owedByCustomers": 33490,
+      "stock": 20953,
+      "machines": 105446,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 74419,
+      "bankLoans": 0,
+      "otherDebts": 0,
+      "ownersValue": 388581
+    }
+  },
+  "bank": {
+    "name": "Willowbend Test Bank",
+    "account": "TEST-0001520",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 322735,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 75198,
+        "balance": 397933
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -13133,
+        "balance": 384800
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -53111,
+        "balance": 331689
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 75198,
+        "balance": 406887
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -73550,
+        "balance": 333337
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 75198,
+        "balance": 408535
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -53111,
+        "balance": 355424
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 75198,
+        "balance": 430622
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -73550,
+        "balance": 357072
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -53961,
+        "balance": 303111
+      }
+    ],
+    "closing": 303111
+  },
+  "salesIds": [
+    "co-0001520-inv-0001",
+    "co-0001520-inv-0009",
+    "co-0001520-inv-0003",
+    "co-0001520-inv-0011",
+    "co-0001520-inv-0007"
+  ],
+  "billIds": [
+    "co-0000876-inv-0009",
+    "co-0000229-inv-0006",
+    "vendor-0001520-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001520-1",
+      "name": "Highland Creek Business Supply, LLC",
+      "annualAmount": 571138,
+      "outstanding": 34425,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001520-1-bill",
+        "sellerId": "vendor-0001520-1",
+        "customerId": "co-0001520",
+        "customerName": "Lincoln Mills Kitchen, LLC",
+        "issued": "2025-12-02",
+        "due": "2026-01-01",
+        "amount": 34425,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001520-1",
+      "ordered": "2025-11-26",
+      "deliveryId": "DN-0001520-1",
+      "delivered": "2025-12-10",
+      "invoiceId": "co-0000876-inv-0009"
+    },
+    {
+      "orderId": "PO-0001520-2",
+      "ordered": "2025-12-14",
+      "deliveryId": "DN-0001520-2",
+      "delivered": "2025-12-23",
+      "invoiceId": "co-0000229-inv-0006"
+    }
+  ]
+}

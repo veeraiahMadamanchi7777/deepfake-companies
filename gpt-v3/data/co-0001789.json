@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001789",
+  "source": "gpt-v2/dataset/companies/003/co-0001789.json",
+  "design": 5,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 194478,
+      "owedByCustomers": 120857,
+      "stock": 8730,
+      "machines": 704101,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 53870,
+      "bankLoans": 385712,
+      "otherDebts": 0,
+      "ownersValue": 588584
+    },
+    "2024": {
+      "cash": 195244,
+      "owedByCustomers": 121333,
+      "stock": 8765,
+      "machines": 706873,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 54082,
+      "bankLoans": 387231,
+      "otherDebts": 0,
+      "ownersValue": 590902
+    },
+    "2025": {
+      "cash": 201489,
+      "owedByCustomers": 125214,
+      "stock": 9045,
+      "machines": 729484,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 55812,
+      "bankLoans": 399617,
+      "otherDebts": 0,
+      "ownersValue": 609803
+    }
+  },
+  "bank": {
+    "name": "Stonefield Test Bank",
+    "account": "TEST-0001789",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 185961,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 58267,
+        "balance": 244228
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -64957,
+        "balance": 179271
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -19652,
+        "balance": 159619
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 58266,
+        "balance": 217885
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -36854,
+        "balance": 181031
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 58266,
+        "balance": 239297
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -19651,
+        "balance": 219646
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 58266,
+        "balance": 277912
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -36854,
+        "balance": 241058
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -39569,
+        "balance": 201489
+      }
+    ],
+    "closing": 201489
+  },
+  "salesIds": [
+    "co-0001789-inv-0003",
+    "co-0001789-inv-0005",
+    "co-0001789-inv-0010",
+    "co-0001789-inv-0007",
+    "co-0001789-inv-0001"
+  ],
+  "billIds": [
+    "co-0001125-inv-0012",
+    "co-0001124-inv-0018",
+    "vendor-0001789-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001789-1",
+      "name": "Pine Creek Business Supply, LLC",
+      "annualAmount": 142081,
+      "outstanding": 13235,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001789-1-bill",
+        "sellerId": "vendor-0001789-1",
+        "customerId": "co-0001789",
+        "customerName": "Grand Oaks Inn, Inc.",
+        "issued": "2025-12-04",
+        "due": "2026-01-03",
+        "amount": 13235,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001789-1",
+      "ordered": "2025-11-13",
+      "deliveryId": "DN-0001789-1",
+      "delivered": "2025-11-22",
+      "invoiceId": "co-0001125-inv-0012"
+    },
+    {
+      "orderId": "PO-0001789-2",
+      "ordered": "2025-11-10",
+      "deliveryId": "DN-0001789-2",
+      "delivered": "2025-11-20",
+      "invoiceId": "co-0001124-inv-0018"
+    }
+  ]
+}

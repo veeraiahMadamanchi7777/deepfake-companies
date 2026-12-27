@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001695",
+  "source": "gpt-v2/dataset/companies/003/co-0001695.json",
+  "design": 7,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 463114,
+      "owedByCustomers": 899091,
+      "stock": 292273,
+      "machines": 413077,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 349900,
+      "bankLoans": 357382,
+      "otherDebts": 0,
+      "ownersValue": 1360273
+    },
+    "2024": {
+      "cash": 495548,
+      "owedByCustomers": 962059,
+      "stock": 312742,
+      "machines": 442006,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 374405,
+      "bankLoans": 382412,
+      "otherDebts": 0,
+      "ownersValue": 1455538
+    },
+    "2025": {
+      "cash": 496208,
+      "owedByCustomers": 963340,
+      "stock": 313159,
+      "machines": 442595,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 374904,
+      "bankLoans": 382921,
+      "otherDebts": 0,
+      "ownersValue": 1457477
+    }
+  },
+  "bank": {
+    "name": "Alderbrook Test Bank",
+    "account": "TEST-0001695",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 538063,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 146843,
+        "balance": 684906
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -44275,
+        "balance": 640631
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -132296,
+        "balance": 508335
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 146843,
+        "balance": 655178
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -114754,
+        "balance": 540424
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 146843,
+        "balance": 687267
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -132295,
+        "balance": 554972
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 146842,
+        "balance": 701814
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -114754,
+        "balance": 587060
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -90852,
+        "balance": 496208
+      }
+    ],
+    "closing": 496208
+  },
+  "salesIds": [
+    "co-0001695-inv-0003",
+    "co-0001695-inv-0002",
+    "co-0001695-inv-0001",
+    "co-0001695-inv-0020",
+    "co-0001695-inv-0013"
+  ],
+  "billIds": [
+    "co-0000405-inv-0008",
+    "co-0000405-inv-0007",
+    "vendor-0001695-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001695-1",
+      "name": "Valley Bridge Business Supply, LLC",
+      "annualAmount": 2417556,
+      "outstanding": 291431,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001695-1-bill",
+        "sellerId": "vendor-0001695-1",
+        "customerId": "co-0001695",
+        "customerName": "Sanchez & Wright Fleet Repair, Inc.",
+        "issued": "2025-12-16",
+        "due": "2026-01-15",
+        "amount": 291431,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001695-1",
+      "ordered": "2025-12-09",
+      "deliveryId": "DN-0001695-1",
+      "delivered": "2025-12-18",
+      "invoiceId": "co-0000405-inv-0008"
+    },
+    {
+      "orderId": "PO-0001695-2",
+      "ordered": "2025-11-02",
+      "deliveryId": "DN-0001695-2",
+      "delivered": "2025-11-10",
+      "invoiceId": "co-0000405-inv-0007"
+    }
+  ]
+}

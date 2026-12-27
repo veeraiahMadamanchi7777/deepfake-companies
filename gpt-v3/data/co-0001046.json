@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001046",
+  "source": "gpt-v2/dataset/companies/002/co-0001046.json",
+  "design": 6,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 401372,
+      "owedByCustomers": 356226,
+      "stock": 0,
+      "machines": 11654,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 72318,
+      "bankLoans": 95669,
+      "otherDebts": 0,
+      "ownersValue": 601265
+    },
+    "2024": {
+      "cash": 417788,
+      "owedByCustomers": 370795,
+      "stock": 0,
+      "machines": 12131,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 75276,
+      "bankLoans": 99582,
+      "otherDebts": 0,
+      "ownersValue": 625856
+    },
+    "2025": {
+      "cash": 445005,
+      "owedByCustomers": 394951,
+      "stock": 0,
+      "machines": 12921,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 80180,
+      "bankLoans": 106069,
+      "otherDebts": 0,
+      "ownersValue": 666628
+    }
+  },
+  "bank": {
+    "name": "Foxhaven Test Bank",
+    "account": "TEST-0001046",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 429100,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 67734,
+        "balance": 496834
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -6083,
+        "balance": 490751
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -30498,
+        "balance": 460253
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 67733,
+        "balance": 527986
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -69467,
+        "balance": 458519
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 67733,
+        "balance": 526252
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -30498,
+        "balance": 495754
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 67733,
+        "balance": 563487
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -69467,
+        "balance": 494020
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -49015,
+        "balance": 445005
+      }
+    ],
+    "closing": 445005
+  },
+  "salesIds": [
+    "co-0001046-inv-0002",
+    "co-0001046-inv-0001",
+    "co-0001046-inv-0009",
+    "co-0001046-inv-0015",
+    "co-0001046-inv-0017"
+  ],
+  "billIds": [
+    "co-0001048-inv-0060",
+    "co-0001688-inv-0004",
+    "vendor-0001046-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001046-1",
+      "name": "West Park Business Supply, LLC",
+      "annualAmount": 622145,
+      "outstanding": 73294,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001046-1-bill",
+        "sellerId": "vendor-0001046-1",
+        "customerId": "co-0001046",
+        "customerName": "Highland Run IT Services, LLC",
+        "issued": "2025-12-21",
+        "due": "2026-01-20",
+        "amount": 73294,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001046-1",
+      "ordered": "2025-11-24",
+      "deliveryId": "DN-0001046-1",
+      "delivered": "2025-12-06",
+      "invoiceId": "co-0001048-inv-0060"
+    },
+    {
+      "orderId": "PO-0001046-2",
+      "ordered": "2025-12-22",
+      "deliveryId": "DN-0001046-2",
+      "delivered": "2025-12-30",
+      "invoiceId": "co-0001688-inv-0004"
+    }
+  ]
+}

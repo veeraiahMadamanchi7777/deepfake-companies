@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001227",
+  "source": "gpt-v2/dataset/companies/002/co-0001227.json",
+  "design": 3,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 127115,
+      "owedByCustomers": 166905,
+      "stock": 0,
+      "machines": 14408,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 22828,
+      "bankLoans": 21886,
+      "otherDebts": 0,
+      "ownersValue": 263714
+    },
+    "2024": {
+      "cash": 137850,
+      "owedByCustomers": 181001,
+      "stock": 0,
+      "machines": 15625,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 24756,
+      "bankLoans": 23734,
+      "otherDebts": 0,
+      "ownersValue": 285986
+    },
+    "2025": {
+      "cash": 121487,
+      "owedByCustomers": 159516,
+      "stock": 0,
+      "machines": 13770,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 21817,
+      "bankLoans": 20917,
+      "otherDebts": 0,
+      "ownersValue": 252039
+    }
+  },
+  "bank": {
+    "name": "Alderbrook Test Bank",
+    "account": "TEST-0001227",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 128493,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 33026,
+        "balance": 161519
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -4025,
+        "balance": 157494
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -9172,
+        "balance": 148322
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 33025,
+        "balance": 181347
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -42546,
+        "balance": 138801
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 33025,
+        "balance": 171826
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -9172,
+        "balance": 162654
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 33025,
+        "balance": 195679
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -42546,
+        "balance": 153133
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -31646,
+        "balance": 121487
+      }
+    ],
+    "closing": 121487
+  },
+  "salesIds": [
+    "co-0001227-inv-0006",
+    "co-0001227-inv-0002",
+    "co-0001227-inv-0015",
+    "co-0001227-inv-0004",
+    "co-0001227-inv-0008"
+  ],
+  "billIds": [
+    "co-0001233-inv-0002",
+    "co-0001233-inv-0001",
+    "vendor-0001227-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001227-1",
+      "name": "Valley Lane Business Supply, LLC",
+      "annualAmount": 167003,
+      "outstanding": 17844,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001227-1-bill",
+        "sellerId": "vendor-0001227-1",
+        "customerId": "co-0001227",
+        "customerName": "Walnut Lake Architects, Inc.",
+        "issued": "2025-12-03",
+        "due": "2026-01-02",
+        "amount": 17844,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001227-1",
+      "ordered": "2025-11-16",
+      "deliveryId": "DN-0001227-1",
+      "delivered": "2025-12-01",
+      "invoiceId": "co-0001233-inv-0002"
+    },
+    {
+      "orderId": "PO-0001227-2",
+      "ordered": "2025-11-10",
+      "deliveryId": "DN-0001227-2",
+      "delivered": "2025-11-24",
+      "invoiceId": "co-0001233-inv-0001"
+    }
+  ]
+}

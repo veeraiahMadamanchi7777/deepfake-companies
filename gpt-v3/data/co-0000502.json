@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000502",
+  "source": "gpt-v2/dataset/companies/001/co-0000502.json",
+  "design": 6,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 124863,
+      "owedByCustomers": 78380,
+      "stock": 46426,
+      "machines": 34679,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 48856,
+      "bankLoans": 29103,
+      "otherDebts": 0,
+      "ownersValue": 206389
+    },
+    "2024": {
+      "cash": 126407,
+      "owedByCustomers": 79349,
+      "stock": 47000,
+      "machines": 35108,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 49460,
+      "bankLoans": 29463,
+      "otherDebts": 0,
+      "ownersValue": 208941
+    },
+    "2025": {
+      "cash": 108974,
+      "owedByCustomers": 68406,
+      "stock": 40518,
+      "machines": 30266,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 42639,
+      "bankLoans": 25400,
+      "otherDebts": 0,
+      "ownersValue": 180125
+    }
+  },
+  "bank": {
+    "name": "Foxhaven Test Bank",
+    "account": "TEST-0000502",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 113669,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 32151,
+        "balance": 145820
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -7838,
+        "balance": 137982
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -22823,
+        "balance": 115159
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 32151,
+        "balance": 147310
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -26362,
+        "balance": 120948
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 32150,
+        "balance": 153098
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -22822,
+        "balance": 130276
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 32150,
+        "balance": 162426
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -26362,
+        "balance": 136064
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -27090,
+        "balance": 108974
+      }
+    ],
+    "closing": 108974
+  },
+  "salesIds": [
+    "co-0000502-inv-0004",
+    "co-0000502-inv-0002",
+    "co-0000502-inv-0003",
+    "co-0000502-inv-0001",
+    "co-0000502-inv-0025"
+  ],
+  "billIds": [
+    "co-0001134-inv-0036",
+    "co-0001147-inv-0064",
+    "vendor-0000502-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000502-1",
+      "name": "Pine Creek Business Supply, LLC",
+      "annualAmount": 434049,
+      "outstanding": 21405,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000502-1-bill",
+        "sellerId": "vendor-0000502-1",
+        "customerId": "co-0000502",
+        "customerName": "Wilson Family Auto Care, Inc.",
+        "issued": "2025-12-08",
+        "due": "2026-01-07",
+        "amount": 21405,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000502-1",
+      "ordered": "2025-11-04",
+      "deliveryId": "DN-0000502-1",
+      "delivered": "2025-11-19",
+      "invoiceId": "co-0001134-inv-0036"
+    },
+    {
+      "orderId": "PO-0000502-2",
+      "ordered": "2025-12-15",
+      "deliveryId": "DN-0000502-2",
+      "delivered": "2025-12-30",
+      "invoiceId": "co-0001147-inv-0064"
+    }
+  ]
+}

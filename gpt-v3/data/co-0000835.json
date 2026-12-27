@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000835",
+  "source": "gpt-v2/dataset/companies/001/co-0000835.json",
+  "design": 3,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 294185,
+      "owedByCustomers": 7709,
+      "stock": 2326,
+      "machines": 32065,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 19712,
+      "bankLoans": 0,
+      "otherDebts": 0,
+      "ownersValue": 316573
+    },
+    "2024": {
+      "cash": 302585,
+      "owedByCustomers": 7929,
+      "stock": 2392,
+      "machines": 32980,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 20275,
+      "bankLoans": 0,
+      "otherDebts": 0,
+      "ownersValue": 325611
+    },
+    "2025": {
+      "cash": 331050,
+      "owedByCustomers": 8675,
+      "stock": 2617,
+      "machines": 36083,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 22182,
+      "bankLoans": 0,
+      "otherDebts": 0,
+      "ownersValue": 356243
+    }
+  },
+  "bank": {
+    "name": "Alderbrook Test Bank",
+    "account": "TEST-0000835",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 351796,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 28436,
+        "balance": 380232
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -13520,
+        "balance": 366712
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -9952,
+        "balance": 356760
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 28435,
+        "balance": 385195
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -33792,
+        "balance": 351403
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 28435,
+        "balance": 379838
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -9952,
+        "balance": 369886
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 28435,
+        "balance": 398321
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -33792,
+        "balance": 364529
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -33479,
+        "balance": 331050
+      }
+    ],
+    "closing": 331050
+  },
+  "salesIds": [
+    "co-0000835-inv-0012",
+    "co-0000835-inv-0005",
+    "co-0000835-inv-0008",
+    "co-0000835-inv-0001",
+    "co-0000835-inv-0003"
+  ],
+  "billIds": [
+    "co-0001504-inv-0006",
+    "co-0000851-inv-0003",
+    "vendor-0000835-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000835-1",
+      "name": "Highland Point Business Supply, LLC",
+      "annualAmount": 176024,
+      "outstanding": 14950,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000835-1-bill",
+        "sellerId": "vendor-0000835-1",
+        "customerId": "co-0000835",
+        "customerName": "Elm Run Learning Center, LLC",
+        "issued": "2025-12-11",
+        "due": "2026-01-10",
+        "amount": 14950,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000835-1",
+      "ordered": "2025-12-04",
+      "deliveryId": "DN-0000835-1",
+      "delivered": "2025-12-09",
+      "invoiceId": "co-0001504-inv-0006"
+    },
+    {
+      "orderId": "PO-0000835-2",
+      "ordered": "2025-12-22",
+      "deliveryId": "DN-0000835-2",
+      "delivered": "2025-12-29",
+      "invoiceId": "co-0000851-inv-0003"
+    }
+  ]
+}

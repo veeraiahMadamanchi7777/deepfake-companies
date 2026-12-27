@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000361",
+  "source": "gpt-v2/dataset/companies/000/co-0000361.json",
+  "design": 1,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 319663,
+      "owedByCustomers": 372555,
+      "stock": 39011,
+      "machines": 182439,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 251786,
+      "bankLoans": 102200,
+      "otherDebts": 0,
+      "ownersValue": 559682
+    },
+    "2024": {
+      "cash": 324017,
+      "owedByCustomers": 377630,
+      "stock": 39542,
+      "machines": 184924,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 255216,
+      "bankLoans": 103592,
+      "otherDebts": 0,
+      "ownersValue": 567305
+    },
+    "2025": {
+      "cash": 356170,
+      "owedByCustomers": 415103,
+      "stock": 43466,
+      "machines": 203274,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 280541,
+      "bankLoans": 113872,
+      "otherDebts": 0,
+      "ownersValue": 623600
+    }
+  },
+  "bank": {
+    "name": "Stonefield Test Bank",
+    "account": "TEST-0000361",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 382488,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 100159,
+        "balance": 482647
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -11524,
+        "balance": 471123
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -165261,
+        "balance": 305862
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 100158,
+        "balance": 406020
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -31625,
+        "balance": 374395
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 100158,
+        "balance": 474553
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -165260,
+        "balance": 309293
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 100158,
+        "balance": 409451
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -31625,
+        "balance": 377826
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -21656,
+        "balance": 356170
+      }
+    ],
+    "closing": 356170
+  },
+  "salesIds": [
+    "co-0000361-inv-0001",
+    "co-0000361-inv-0004",
+    "co-0000361-inv-0010",
+    "co-0000361-inv-0012",
+    "co-0000361-inv-0007"
+  ],
+  "billIds": [
+    "co-0000368-inv-0005",
+    "co-0001011-inv-0005",
+    "vendor-0000361-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000361-1",
+      "name": "Highland Park Business Supply, LLC",
+      "annualAmount": 3075219,
+      "outstanding": 219057,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000361-1-bill",
+        "sellerId": "vendor-0000361-1",
+        "customerId": "co-0000361",
+        "customerName": "Walker Produce Supply, Inc.",
+        "issued": "2025-12-15",
+        "due": "2026-01-14",
+        "amount": 219057,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000361-1",
+      "ordered": "2025-12-21",
+      "deliveryId": "DN-0000361-1",
+      "delivered": "2025-12-27",
+      "invoiceId": "co-0000368-inv-0005"
+    },
+    {
+      "orderId": "PO-0000361-2",
+      "ordered": "2025-12-06",
+      "deliveryId": "DN-0000361-2",
+      "delivered": "2025-12-17",
+      "invoiceId": "co-0001011-inv-0005"
+    }
+  ]
+}

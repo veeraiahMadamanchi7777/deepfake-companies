@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000603",
+  "source": "gpt-v2/dataset/companies/001/co-0000603.json",
+  "design": 3,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 273814,
+      "owedByCustomers": 348367,
+      "stock": 151263,
+      "machines": 109240,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 105322,
+      "bankLoans": 37372,
+      "otherDebts": 0,
+      "ownersValue": 739990
+    },
+    "2024": {
+      "cash": 301552,
+      "owedByCustomers": 383658,
+      "stock": 166586,
+      "machines": 120307,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 115991,
+      "bankLoans": 41158,
+      "otherDebts": 0,
+      "ownersValue": 814954
+    },
+    "2025": {
+      "cash": 317252,
+      "owedByCustomers": 403632,
+      "stock": 175259,
+      "machines": 126570,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 122030,
+      "bankLoans": 43301,
+      "otherDebts": 0,
+      "ownersValue": 857382
+    }
+  },
+  "bank": {
+    "name": "Alderbrook Test Bank",
+    "account": "TEST-0000603",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 338446,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 63347,
+        "balance": 401793
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -16719,
+        "balance": 385074
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -63462,
+        "balance": 321612
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 63347,
+        "balance": 384959
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -48883,
+        "balance": 336076
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 63346,
+        "balance": 399422
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -63462,
+        "balance": 335960
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 63346,
+        "balance": 399306
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -48883,
+        "balance": 350423
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -33171,
+        "balance": 317252
+      }
+    ],
+    "closing": 317252
+  },
+  "salesIds": [
+    "co-0000603-inv-0001",
+    "co-0000603-inv-0012",
+    "co-0000603-inv-0009",
+    "co-0000603-inv-0010",
+    "co-0000603-inv-0005"
+  ],
+  "billIds": [
+    "co-0001863-inv-0005",
+    "co-0001863-inv-0004",
+    "vendor-0000603-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000603-1",
+      "name": "Pine Creek Business Supply, LLC",
+      "annualAmount": 1004748,
+      "outstanding": 55055,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000603-1-bill",
+        "sellerId": "vendor-0000603-1",
+        "customerId": "co-0000603",
+        "customerName": "Birch Terrace Steel Fabrication, LLC",
+        "issued": "2025-12-14",
+        "due": "2026-01-13",
+        "amount": 55055,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000603-1",
+      "ordered": "2025-12-10",
+      "deliveryId": "DN-0000603-1",
+      "delivered": "2025-12-18",
+      "invoiceId": "co-0001863-inv-0005"
+    },
+    {
+      "orderId": "PO-0000603-2",
+      "ordered": "2025-11-04",
+      "deliveryId": "DN-0000603-2",
+      "delivered": "2025-11-13",
+      "invoiceId": "co-0001863-inv-0004"
+    }
+  ]
+}

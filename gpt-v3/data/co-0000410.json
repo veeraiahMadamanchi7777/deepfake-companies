@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000410",
+  "source": "gpt-v2/dataset/companies/000/co-0000410.json",
+  "design": 2,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 226152,
+      "owedByCustomers": 199047,
+      "stock": 0,
+      "machines": 15032,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 18602,
+      "bankLoans": 15533,
+      "otherDebts": 0,
+      "ownersValue": 406096
+    },
+    "2024": {
+      "cash": 226604,
+      "owedByCustomers": 199445,
+      "stock": 0,
+      "machines": 15062,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 18639,
+      "bankLoans": 15564,
+      "otherDebts": 0,
+      "ownersValue": 406908
+    },
+    "2025": {
+      "cash": 265918,
+      "owedByCustomers": 234047,
+      "stock": 0,
+      "machines": 17675,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 21873,
+      "bankLoans": 18264,
+      "otherDebts": 0,
+      "ownersValue": 477503
+    }
+  },
+  "bank": {
+    "name": "Foxhaven Test Bank",
+    "account": "TEST-0000410",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 286267,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 43992,
+        "balance": 330259
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -6333,
+        "balance": 323926
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -14935,
+        "balance": 308991
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 43992,
+        "balance": 352983
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -54950,
+        "balance": 298033
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 43991,
+        "balance": 342024
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -14934,
+        "balance": 327090
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 43991,
+        "balance": 371081
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -54950,
+        "balance": 316131
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -50213,
+        "balance": 265918
+      }
+    ],
+    "closing": 265918
+  },
+  "salesIds": [
+    "co-0000410-inv-0016",
+    "co-0000410-inv-0012",
+    "co-0000410-inv-0003",
+    "co-0000410-inv-0005",
+    "co-0000410-inv-0011"
+  ],
+  "billIds": [
+    "co-0000400-inv-0034",
+    "co-0000400-inv-0033",
+    "vendor-0000410-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000410-1",
+      "name": "Pine Point Business Supply, LLC",
+      "annualAmount": 241197,
+      "outstanding": 10573,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000410-1-bill",
+        "sellerId": "vendor-0000410-1",
+        "customerId": "co-0000410",
+        "customerName": "North Oaks Design Studio, LLC",
+        "issued": "2025-12-10",
+        "due": "2026-01-09",
+        "amount": 10573,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000410-1",
+      "ordered": "2025-12-06",
+      "deliveryId": "DN-0000410-1",
+      "delivered": "2025-12-18",
+      "invoiceId": "co-0000400-inv-0034"
+    },
+    {
+      "orderId": "PO-0000410-2",
+      "ordered": "2025-11-12",
+      "deliveryId": "DN-0000410-2",
+      "delivered": "2025-11-20",
+      "invoiceId": "co-0000400-inv-0033"
+    }
+  ]
+}

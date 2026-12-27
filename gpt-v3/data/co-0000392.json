@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000392",
+  "source": "gpt-v2/dataset/companies/000/co-0000392.json",
+  "design": 8,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 2681061,
+      "owedByCustomers": 1481540,
+      "stock": 797995,
+      "machines": 448062,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 357184,
+      "bankLoans": 662092,
+      "otherDebts": 0,
+      "ownersValue": 4389382
+    },
+    "2024": {
+      "cash": 2952253,
+      "owedByCustomers": 1631399,
+      "stock": 878713,
+      "machines": 493384,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 393313,
+      "bankLoans": 729063,
+      "otherDebts": 0,
+      "ownersValue": 4833373
+    },
+    "2025": {
+      "cash": 3463825,
+      "owedByCustomers": 1914091,
+      "stock": 1030978,
+      "machines": 578879,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 461467,
+      "bankLoans": 855396,
+      "otherDebts": 0,
+      "ownersValue": 5670910
+    }
+  },
+  "bank": {
+    "name": "Willowbend Test Bank",
+    "account": "TEST-0000392",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 3525336,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 377190,
+        "balance": 3902526
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -100558,
+        "balance": 3801968
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -373321,
+        "balance": 3428647
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 377190,
+        "balance": 3805837
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -251800,
+        "balance": 3554037
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 377190,
+        "balance": 3931227
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -373320,
+        "balance": 3557907
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 377189,
+        "balance": 3935096
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -251800,
+        "balance": 3683296
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -219471,
+        "balance": 3463825
+      }
+    ],
+    "closing": 3463825
+  },
+  "salesIds": [
+    "co-0000392-inv-0019",
+    "co-0000392-inv-0013",
+    "co-0000392-inv-0008",
+    "co-0000392-inv-0016",
+    "co-0000392-inv-0005"
+  ],
+  "billIds": [
+    "co-0001672-inv-0002",
+    "co-0001672-inv-0001",
+    "vendor-0000392-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000392-1",
+      "name": "Stone Bridge Business Supply, LLC",
+      "annualAmount": 6755684,
+      "outstanding": 277631,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000392-1-bill",
+        "sellerId": "vendor-0000392-1",
+        "customerId": "co-0000392",
+        "customerName": "Chestnut View Steel Fabrication, Inc.",
+        "issued": "2025-12-18",
+        "due": "2026-01-17",
+        "amount": 277631,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000392-1",
+      "ordered": "2025-12-24",
+      "deliveryId": "DN-0000392-1",
+      "delivered": "2025-12-28",
+      "invoiceId": "co-0001672-inv-0002"
+    },
+    {
+      "orderId": "PO-0000392-2",
+      "ordered": "2025-11-01",
+      "deliveryId": "DN-0000392-2",
+      "delivered": "2025-11-14",
+      "invoiceId": "co-0001672-inv-0001"
+    }
+  ]
+}

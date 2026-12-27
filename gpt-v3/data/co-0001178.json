@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001178",
+  "source": "gpt-v2/dataset/companies/002/co-0001178.json",
+  "design": 2,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 111306,
+      "owedByCustomers": 268898,
+      "stock": 0,
+      "machines": 570967,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 50722,
+      "bankLoans": 309582,
+      "otherDebts": 0,
+      "ownersValue": 590867
+    },
+    "2024": {
+      "cash": 119491,
+      "owedByCustomers": 288670,
+      "stock": 0,
+      "machines": 612950,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 54451,
+      "bankLoans": 332345,
+      "otherDebts": 0,
+      "ownersValue": 634315
+    },
+    "2025": {
+      "cash": 130844,
+      "owedByCustomers": 316098,
+      "stock": 0,
+      "machines": 671189,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 59625,
+      "bankLoans": 363923,
+      "otherDebts": 0,
+      "ownersValue": 694583
+    }
+  },
+  "bank": {
+    "name": "Foxhaven Test Bank",
+    "account": "TEST-0001178",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 123083,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 78100,
+        "balance": 201183
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -16573,
+        "balance": 184610
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -39378,
+        "balance": 145232
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 78099,
+        "balance": 223331
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -78596,
+        "balance": 144735
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 78099,
+        "balance": 222834
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -39378,
+        "balance": 183456
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 78099,
+        "balance": 261555
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -78596,
+        "balance": 182959
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -52115,
+        "balance": 130844
+      }
+    ],
+    "closing": 130844
+  },
+  "salesIds": [
+    "co-0001178-inv-0006",
+    "co-0001178-inv-0004",
+    "co-0001178-inv-0001",
+    "co-0001178-inv-0010",
+    "co-0001178-inv-0008"
+  ],
+  "billIds": [
+    "co-0001800-inv-0010",
+    "co-0001169-inv-0038",
+    "vendor-0001178-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001178-1",
+      "name": "West Lane Business Supply, LLC",
+      "annualAmount": 903343,
+      "outstanding": 54448,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001178-1-bill",
+        "sellerId": "vendor-0001178-1",
+        "customerId": "co-0001178",
+        "customerName": "Wind Falls Courier Service, Inc.",
+        "issued": "2025-12-14",
+        "due": "2026-01-13",
+        "amount": 54448,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001178-1",
+      "ordered": "2025-12-02",
+      "deliveryId": "DN-0001178-1",
+      "delivered": "2025-12-17",
+      "invoiceId": "co-0001800-inv-0010"
+    },
+    {
+      "orderId": "PO-0001178-2",
+      "ordered": "2025-11-07",
+      "deliveryId": "DN-0001178-2",
+      "delivered": "2025-11-21",
+      "invoiceId": "co-0001169-inv-0038"
+    }
+  ]
+}

@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001155",
+  "source": "gpt-v2/dataset/companies/002/co-0001155.json",
+  "design": 3,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 207873,
+      "owedByCustomers": 53963,
+      "stock": 41087,
+      "machines": 40615,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 36461,
+      "bankLoans": 42444,
+      "otherDebts": 0,
+      "ownersValue": 264633
+    },
+    "2024": {
+      "cash": 212051,
+      "owedByCustomers": 55047,
+      "stock": 41913,
+      "machines": 41432,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 37194,
+      "bankLoans": 43298,
+      "otherDebts": 0,
+      "ownersValue": 269951
+    },
+    "2025": {
+      "cash": 239485,
+      "owedByCustomers": 62169,
+      "stock": 47335,
+      "machines": 46792,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 42006,
+      "bankLoans": 48899,
+      "otherDebts": 0,
+      "ownersValue": 304876
+    }
+  },
+  "bank": {
+    "name": "Alderbrook Test Bank",
+    "account": "TEST-0001155",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 218206,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 35420,
+        "balance": 253626
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -5522,
+        "balance": 248104
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -26663,
+        "balance": 221441
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 35420,
+        "balance": 256861
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -21608,
+        "balance": 235253
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 35420,
+        "balance": 270673
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -26662,
+        "balance": 244011
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 35419,
+        "balance": 279430
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -21608,
+        "balance": 257822
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -18337,
+        "balance": 239485
+      }
+    ],
+    "closing": 239485
+  },
+  "salesIds": [
+    "co-0001155-inv-0002",
+    "co-0001155-inv-0008",
+    "co-0001155-inv-0004",
+    "co-0001155-inv-0007",
+    "co-0001155-inv-0006"
+  ],
+  "billIds": [
+    "co-0001796-inv-0012",
+    "co-0001153-inv-0038",
+    "vendor-0001155-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001155-1",
+      "name": "Stone Park Business Supply, LLC",
+      "annualAmount": 491861,
+      "outstanding": 35037,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001155-1-bill",
+        "sellerId": "vendor-0001155-1",
+        "customerId": "co-0001155",
+        "customerName": "Birch Trail Auto Care, LLC",
+        "issued": "2025-12-03",
+        "due": "2026-01-02",
+        "amount": 35037,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001155-1",
+      "ordered": "2025-12-22",
+      "deliveryId": "DN-0001155-1",
+      "delivered": "2025-12-26",
+      "invoiceId": "co-0001796-inv-0012"
+    },
+    {
+      "orderId": "PO-0001155-2",
+      "ordered": "2025-12-02",
+      "deliveryId": "DN-0001155-2",
+      "delivered": "2025-12-08",
+      "invoiceId": "co-0001153-inv-0038"
+    }
+  ]
+}

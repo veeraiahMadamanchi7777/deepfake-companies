@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000746",
+  "source": "gpt-v2/dataset/companies/001/co-0000746.json",
+  "design": 2,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 348280,
+      "owedByCustomers": 54419,
+      "stock": 399634,
+      "machines": 143892,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 983842,
+      "bankLoans": 27584,
+      "otherDebts": 0,
+      "ownersValue": -65201
+    },
+    "2024": {
+      "cash": 348875,
+      "owedByCustomers": 54512,
+      "stock": 400318,
+      "machines": 144138,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 985524,
+      "bankLoans": 27631,
+      "otherDebts": 0,
+      "ownersValue": -65312
+    },
+    "2025": {
+      "cash": 380576,
+      "owedByCustomers": 59465,
+      "stock": 436693,
+      "machines": 157235,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 1075075,
+      "bankLoans": 30142,
+      "otherDebts": 0,
+      "ownersValue": -71248
+    }
+  },
+  "bank": {
+    "name": "Foxhaven Test Bank",
+    "account": "TEST-0000746",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 364323,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 262123,
+        "balance": 626446
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -29654,
+        "balance": 596792
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -368965,
+        "balance": 227827
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 262123,
+        "balance": 489950
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -86067,
+        "balance": 403883
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 262122,
+        "balance": 666005
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -368965,
+        "balance": 297040
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 262122,
+        "balance": 559162
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -86067,
+        "balance": 473095
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -92519,
+        "balance": 380576
+      }
+    ],
+    "closing": 380576
+  },
+  "salesIds": [
+    "co-0000746-inv-0004",
+    "co-0000746-inv-0003",
+    "co-0000746-inv-0002",
+    "co-0000746-inv-0001",
+    "co-0000746-inv-0012"
+  ],
+  "billIds": [
+    "co-0000112-inv-0003",
+    "co-0001399-inv-0008",
+    "vendor-0000746-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000746-1",
+      "name": "West Point Business Supply, LLC",
+      "annualAmount": 7346663,
+      "outstanding": 905753,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000746-1-bill",
+        "sellerId": "vendor-0000746-1",
+        "customerId": "co-0000746",
+        "customerName": "Hawthorn Station Market, LLC",
+        "issued": "2025-12-17",
+        "due": "2026-01-16",
+        "amount": 905753,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000746-1",
+      "ordered": "2025-11-24",
+      "deliveryId": "DN-0000746-1",
+      "delivered": "2025-12-09",
+      "invoiceId": "co-0000112-inv-0003"
+    },
+    {
+      "orderId": "PO-0000746-2",
+      "ordered": "2025-12-17",
+      "deliveryId": "DN-0000746-2",
+      "delivered": "2025-12-24",
+      "invoiceId": "co-0001399-inv-0008"
+    }
+  ]
+}

@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001938",
+  "source": "gpt-v2/dataset/companies/003/co-0001938.json",
+  "design": 2,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 109046,
+      "owedByCustomers": 330619,
+      "stock": 99866,
+      "machines": 819613,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 56585,
+      "bankLoans": 290915,
+      "otherDebts": 0,
+      "ownersValue": 1011644
+    },
+    "2024": {
+      "cash": 118829,
+      "owedByCustomers": 360279,
+      "stock": 108825,
+      "machines": 893142,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 61661,
+      "bankLoans": 317014,
+      "otherDebts": 0,
+      "ownersValue": 1102400
+    },
+    "2025": {
+      "cash": 130665,
+      "owedByCustomers": 396165,
+      "stock": 119665,
+      "machines": 982104,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 67803,
+      "bankLoans": 348590,
+      "otherDebts": 0,
+      "ownersValue": 1212206
+    }
+  },
+  "bank": {
+    "name": "Foxhaven Test Bank",
+    "account": "TEST-0001938",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 134493,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 54129,
+        "balance": 188622
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -9444,
+        "balance": 179178
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -37141,
+        "balance": 142037
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 54129,
+        "balance": 196166
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -48412,
+        "balance": 147754
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 54129,
+        "balance": 201883
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -37141,
+        "balance": 164742
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 54129,
+        "balance": 218871
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -48412,
+        "balance": 170459
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -39794,
+        "balance": 130665
+      }
+    ],
+    "closing": 130665
+  },
+  "salesIds": [
+    "co-0001938-inv-0007",
+    "co-0001938-inv-0011",
+    "co-0001938-inv-0013",
+    "co-0001938-inv-0005",
+    "co-0001938-inv-0009"
+  ],
+  "billIds": [
+    "co-0001925-inv-0002",
+    "co-0001925-inv-0001",
+    "vendor-0001938-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001938-1",
+      "name": "Haven Lane Business Supply, LLC",
+      "annualAmount": 538698,
+      "outstanding": 28042,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001938-1-bill",
+        "sellerId": "vendor-0001938-1",
+        "customerId": "co-0001938",
+        "customerName": "Hall Machine Works, LLC",
+        "issued": "2025-12-18",
+        "due": "2026-01-17",
+        "amount": 28042,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001938-1",
+      "ordered": "2025-12-07",
+      "deliveryId": "DN-0001938-1",
+      "delivered": "2025-12-15",
+      "invoiceId": "co-0001925-inv-0002"
+    },
+    {
+      "orderId": "PO-0001938-2",
+      "ordered": "2025-11-19",
+      "deliveryId": "DN-0001938-2",
+      "delivered": "2025-11-29",
+      "invoiceId": "co-0001925-inv-0001"
+    }
+  ]
+}

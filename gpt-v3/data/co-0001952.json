@@ -1,0 +1,180 @@
+{
+  "companyId": "co-0001952",
+  "source": "gpt-v2/dataset/companies/003/co-0001952.json",
+  "design": 8,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 354963,
+      "owedByCustomers": 210480,
+      "stock": 0,
+      "machines": 23161,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 35916,
+      "bankLoans": 63175,
+      "otherDebts": 0,
+      "ownersValue": 489513
+    },
+    "2024": {
+      "cash": 363046,
+      "owedByCustomers": 215273,
+      "stock": 0,
+      "machines": 23689,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 36734,
+      "bankLoans": 64614,
+      "otherDebts": 0,
+      "ownersValue": 500660
+    },
+    "2025": {
+      "cash": 388675,
+      "owedByCustomers": 230470,
+      "stock": 0,
+      "machines": 25361,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 39327,
+      "bankLoans": 69175,
+      "otherDebts": 0,
+      "ownersValue": 536004
+    }
+  },
+  "bank": {
+    "name": "Willowbend Test Bank",
+    "account": "TEST-0001952",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 376173,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 57800,
+        "balance": 433973
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -4519,
+        "balance": 429454
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -15910,
+        "balance": 413544
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 57800,
+        "balance": 471344
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -60438,
+        "balance": 410906
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 57800,
+        "balance": 468706
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -15909,
+        "balance": 452797
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 57799,
+        "balance": 510596
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -60438,
+        "balance": 450158
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -61483,
+        "balance": 388675
+      }
+    ],
+    "closing": 388675
+  },
+  "salesIds": [
+    "co-0001952-inv-0008",
+    "co-0001952-inv-0006",
+    "co-0001952-inv-0011",
+    "co-0001952-inv-0018",
+    "co-0001952-inv-0003"
+  ],
+  "billIds": [
+    "co-0000653-inv-0011",
+    "vendor-0001952-1-bill",
+    "vendor-0001952-2-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001952-1",
+      "name": "Highland Bridge Business Supply, LLC",
+      "annualAmount": 132260,
+      "outstanding": 13407,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001952-1-bill",
+        "sellerId": "vendor-0001952-1",
+        "customerId": "co-0001952",
+        "customerName": "Kansas City Architects, LLC",
+        "issued": "2025-12-20",
+        "due": "2026-01-19",
+        "amount": 13407,
+        "description": "Operating supplies"
+      }
+    },
+    {
+      "companyId": "vendor-0001952-2",
+      "name": "Highland Bridge Equipment Care, LLC",
+      "annualAmount": 132260,
+      "outstanding": 13407,
+      "supplies": "Equipment servicing",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001952-2-bill",
+        "sellerId": "vendor-0001952-2",
+        "customerId": "co-0001952",
+        "customerName": "Kansas City Architects, LLC",
+        "issued": "2025-12-21",
+        "due": "2026-01-20",
+        "amount": 13407,
+        "description": "Equipment servicing"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001952-1",
+      "ordered": "2025-12-21",
+      "deliveryId": "DN-0001952-1",
+      "delivered": "2025-12-29",
+      "invoiceId": "co-0000653-inv-0011"
+    },
+    {
+      "orderId": "PO-0001952-2",
+      "ordered": "2025-12-13",
+      "deliveryId": "DN-0001952-2",
+      "delivered": "2025-12-20",
+      "invoiceId": "vendor-0001952-1-bill"
+    }
+  ]
+}

@@ -1,0 +1,180 @@
+{
+  "companyId": "co-0000511",
+  "source": "gpt-v2/dataset/companies/001/co-0000511.json",
+  "design": 7,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 286365,
+      "owedByCustomers": 696812,
+      "stock": 307849,
+      "machines": 150829,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 300523,
+      "bankLoans": 178710,
+      "otherDebts": 0,
+      "ownersValue": 962622
+    },
+    "2024": {
+      "cash": 290925,
+      "owedByCustomers": 707907,
+      "stock": 312750,
+      "machines": 153231,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 305308,
+      "bankLoans": 181556,
+      "otherDebts": 0,
+      "ownersValue": 977949
+    },
+    "2025": {
+      "cash": 309947,
+      "owedByCustomers": 754194,
+      "stock": 333200,
+      "machines": 163250,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 325271,
+      "bankLoans": 193427,
+      "otherDebts": 0,
+      "ownersValue": 1041893
+    }
+  },
+  "bank": {
+    "name": "Alderbrook Test Bank",
+    "account": "TEST-0000511",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 312647,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 134735,
+        "balance": 447382
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -32633,
+        "balance": 414749
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -120653,
+        "balance": 294096
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 134735,
+        "balance": 428831
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -93092,
+        "balance": 335739
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 134735,
+        "balance": 470474
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -120653,
+        "balance": 349821
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 134734,
+        "balance": 484555
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -93092,
+        "balance": 391463
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -81516,
+        "balance": 309947
+      }
+    ],
+    "closing": 309947
+  },
+  "salesIds": [
+    "co-0000511-inv-0003",
+    "co-0000511-inv-0011",
+    "co-0000511-inv-0025",
+    "co-0000511-inv-0001",
+    "co-0000511-inv-0015"
+  ],
+  "billIds": [
+    "co-0001147-inv-0012",
+    "vendor-0000511-1-bill",
+    "vendor-0000511-2-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000511-1",
+      "name": "Pine Point Business Supply, LLC",
+      "annualAmount": 1059929,
+      "outstanding": 110349,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000511-1-bill",
+        "sellerId": "vendor-0000511-1",
+        "customerId": "co-0000511",
+        "customerName": "Valley Trail Steel Fabrication, LLC",
+        "issued": "2025-12-02",
+        "due": "2026-01-01",
+        "amount": 110349,
+        "description": "Operating supplies"
+      }
+    },
+    {
+      "companyId": "vendor-0000511-2",
+      "name": "Stone Creek Equipment Care, LLC",
+      "annualAmount": 1059929,
+      "outstanding": 110349,
+      "supplies": "Equipment servicing",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000511-2-bill",
+        "sellerId": "vendor-0000511-2",
+        "customerId": "co-0000511",
+        "customerName": "Valley Trail Steel Fabrication, LLC",
+        "issued": "2025-12-13",
+        "due": "2026-01-12",
+        "amount": 110349,
+        "description": "Equipment servicing"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000511-1",
+      "ordered": "2025-12-19",
+      "deliveryId": "DN-0000511-1",
+      "delivered": "2025-12-31",
+      "invoiceId": "co-0001147-inv-0012"
+    },
+    {
+      "orderId": "PO-0000511-2",
+      "ordered": "2025-11-18",
+      "deliveryId": "DN-0000511-2",
+      "delivered": "2025-12-02",
+      "invoiceId": "vendor-0000511-1-bill"
+    }
+  ]
+}

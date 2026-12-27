@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000868",
+  "source": "gpt-v2/dataset/companies/001/co-0000868.json",
+  "design": 4,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 764880,
+      "owedByCustomers": 370076,
+      "stock": 0,
+      "machines": 835322,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 96711,
+      "bankLoans": 181942,
+      "otherDebts": 0,
+      "ownersValue": 1691625
+    },
+    "2024": {
+      "cash": 836304,
+      "owedByCustomers": 404633,
+      "stock": 0,
+      "machines": 913323,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 105742,
+      "bankLoans": 198932,
+      "otherDebts": 0,
+      "ownersValue": 1849586
+    },
+    "2025": {
+      "cash": 846818,
+      "owedByCustomers": 409720,
+      "stock": 0,
+      "machines": 924806,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 107071,
+      "bankLoans": 201433,
+      "otherDebts": 0,
+      "ownersValue": 1872840
+    }
+  },
+  "bank": {
+    "name": "Willowbend Test Bank",
+    "account": "TEST-0000868",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 867658,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 88056,
+        "balance": 955714
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -21300,
+        "balance": 934414
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -49719,
+        "balance": 884695
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 88056,
+        "balance": 972751
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -83079,
+        "balance": 889672
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 88056,
+        "balance": 977728
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -49718,
+        "balance": 928010
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 88055,
+        "balance": 1016065
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -83079,
+        "balance": 932986
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -86168,
+        "balance": 846818
+      }
+    ],
+    "closing": 846818
+  },
+  "salesIds": [
+    "co-0000868-inv-0002",
+    "co-0000868-inv-0009",
+    "co-0000868-inv-0023",
+    "co-0000868-inv-0003",
+    "co-0000868-inv-0024"
+  ],
+  "billIds": [
+    "co-0000253-inv-0002",
+    "co-0000253-inv-0001",
+    "vendor-0000868-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000868-1",
+      "name": "Haven Bridge Business Supply, LLC",
+      "annualAmount": 983848,
+      "outstanding": 75473,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000868-1-bill",
+        "sellerId": "vendor-0000868-1",
+        "customerId": "co-0000868",
+        "customerName": "Copper Grove Courier Service, LLC",
+        "issued": "2025-12-13",
+        "due": "2026-01-12",
+        "amount": 75473,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000868-1",
+      "ordered": "2025-11-21",
+      "deliveryId": "DN-0000868-1",
+      "delivered": "2025-11-29",
+      "invoiceId": "co-0000253-inv-0002"
+    },
+    {
+      "orderId": "PO-0000868-2",
+      "ordered": "2025-09-20",
+      "deliveryId": "DN-0000868-2",
+      "delivered": "2025-10-02",
+      "invoiceId": "co-0000253-inv-0001"
+    }
+  ]
+}

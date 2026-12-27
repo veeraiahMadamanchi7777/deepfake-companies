@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000140",
+  "source": "gpt-v2/dataset/companies/000/co-0000140.json",
+  "design": 4,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 190584,
+      "owedByCustomers": 144653,
+      "stock": 42496,
+      "machines": 89324,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 38940,
+      "bankLoans": 72199,
+      "otherDebts": 0,
+      "ownersValue": 355918
+    },
+    "2024": {
+      "cash": 195478,
+      "owedByCustomers": 148367,
+      "stock": 43587,
+      "machines": 91618,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 39940,
+      "bankLoans": 74053,
+      "otherDebts": 0,
+      "ownersValue": 365057
+    },
+    "2025": {
+      "cash": 214561,
+      "owedByCustomers": 162851,
+      "stock": 47842,
+      "machines": 100562,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 43839,
+      "bankLoans": 81282,
+      "otherDebts": 0,
+      "ownersValue": 400695
+    }
+  },
+  "bank": {
+    "name": "Willowbend Test Bank",
+    "account": "TEST-0000140",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 196292,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 51225,
+        "balance": 247517
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -6265,
+        "balance": 241252
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -31635,
+        "balance": 209617
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 51224,
+        "balance": 260841
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -42958,
+        "balance": 217883
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 51224,
+        "balance": 269107
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -31634,
+        "balance": 237473
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 51224,
+        "balance": 288697
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -42958,
+        "balance": 245739
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -31178,
+        "balance": 214561
+      }
+    ],
+    "closing": 214561
+  },
+  "salesIds": [
+    "co-0000140-inv-0001",
+    "co-0000140-inv-0007",
+    "co-0000140-inv-0011",
+    "co-0000140-inv-0013",
+    "co-0000140-inv-0005"
+  ],
+  "billIds": [
+    "co-0000790-inv-0007",
+    "co-0000790-inv-0008",
+    "vendor-0000140-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000140-1",
+      "name": "Stone Lane Business Supply, LLC",
+      "annualAmount": 535981,
+      "outstanding": 24963,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000140-1-bill",
+        "sellerId": "vendor-0000140-1",
+        "customerId": "co-0000140",
+        "customerName": "Clear Falls Electric, Inc.",
+        "issued": "2025-12-19",
+        "due": "2026-01-18",
+        "amount": 24963,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000140-1",
+      "ordered": "2025-11-08",
+      "deliveryId": "DN-0000140-1",
+      "delivered": "2025-11-23",
+      "invoiceId": "co-0000790-inv-0007"
+    },
+    {
+      "orderId": "PO-0000140-2",
+      "ordered": "2025-12-16",
+      "deliveryId": "DN-0000140-2",
+      "delivered": "2025-12-31",
+      "invoiceId": "co-0000790-inv-0008"
+    }
+  ]
+}

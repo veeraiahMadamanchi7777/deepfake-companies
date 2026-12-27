@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001104",
+  "source": "gpt-v2/dataset/companies/002/co-0001104.json",
+  "design": 8,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 113650,
+      "owedByCustomers": 510719,
+      "stock": 170427,
+      "machines": 168170,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 149640,
+      "bankLoans": 298854,
+      "otherDebts": 0,
+      "ownersValue": 514472
+    },
+    "2024": {
+      "cash": 116216,
+      "owedByCustomers": 522251,
+      "stock": 174275,
+      "machines": 171967,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 153019,
+      "bankLoans": 305602,
+      "otherDebts": 0,
+      "ownersValue": 526088
+    },
+    "2025": {
+      "cash": 115860,
+      "owedByCustomers": 520650,
+      "stock": 173741,
+      "machines": 171440,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 152550,
+      "bankLoans": 304665,
+      "otherDebts": 0,
+      "ownersValue": 524476
+    }
+  },
+  "bank": {
+    "name": "Willowbend Test Bank",
+    "account": "TEST-0001104",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 108378,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 73446,
+        "balance": 181824
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -16690,
+        "balance": 165134
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -62912,
+        "balance": 102222
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 73445,
+        "balance": 175667
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -50642,
+        "balance": 125025
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 73445,
+        "balance": 198470
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -62912,
+        "balance": 135558
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 73445,
+        "balance": 209003
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -50642,
+        "balance": 158361
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -42501,
+        "balance": 115860
+      }
+    ],
+    "closing": 115860
+  },
+  "salesIds": [
+    "co-0001104-inv-0013",
+    "co-0001104-inv-0021",
+    "co-0001104-inv-0023",
+    "co-0001104-inv-0009",
+    "co-0001104-inv-0003"
+  ],
+  "billIds": [
+    "co-0001739-inv-0002",
+    "co-0001739-inv-0001",
+    "vendor-0001104-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001104-1",
+      "name": "Valley Bridge Business Supply, LLC",
+      "annualAmount": 908736,
+      "outstanding": 92118,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001104-1-bill",
+        "sellerId": "vendor-0001104-1",
+        "customerId": "co-0001104",
+        "customerName": "Elm Falls Steel Fabrication, LLC",
+        "issued": "2025-12-07",
+        "due": "2026-01-06",
+        "amount": 92118,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001104-1",
+      "ordered": "2025-11-30",
+      "deliveryId": "DN-0001104-1",
+      "delivered": "2025-12-11",
+      "invoiceId": "co-0001739-inv-0002"
+    },
+    {
+      "orderId": "PO-0001104-2",
+      "ordered": "2025-11-22",
+      "deliveryId": "DN-0001104-2",
+      "delivered": "2025-11-27",
+      "invoiceId": "co-0001739-inv-0001"
+    }
+  ]
+}

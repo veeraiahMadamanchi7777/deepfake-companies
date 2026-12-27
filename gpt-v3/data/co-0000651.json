@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000651",
+  "source": "gpt-v2/dataset/companies/001/co-0000651.json",
+  "design": 3,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 137252,
+      "owedByCustomers": 17702,
+      "stock": 12879,
+      "machines": 81967,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 72642,
+      "bankLoans": 26116,
+      "otherDebts": 0,
+      "ownersValue": 151042
+    },
+    "2024": {
+      "cash": 146376,
+      "owedByCustomers": 18878,
+      "stock": 13735,
+      "machines": 87416,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 77471,
+      "bankLoans": 27852,
+      "otherDebts": 0,
+      "ownersValue": 161082
+    },
+    "2025": {
+      "cash": 133835,
+      "owedByCustomers": 17261,
+      "stock": 12558,
+      "machines": 79926,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 70833,
+      "bankLoans": 25466,
+      "otherDebts": 0,
+      "ownersValue": 147281
+    }
+  },
+  "bank": {
+    "name": "Alderbrook Test Bank",
+    "account": "TEST-0000651",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 135885,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 53296,
+        "balance": 189181
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -8840,
+        "balance": 180341
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -31831,
+        "balance": 148510
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 53296,
+        "balance": 201806
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -49121,
+        "balance": 152685
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 53296,
+        "balance": 205981
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -31831,
+        "balance": 174150
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 53295,
+        "balance": 227445
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -49121,
+        "balance": 178324
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -44489,
+        "balance": 133835
+      }
+    ],
+    "closing": 133835
+  },
+  "salesIds": [
+    "co-0000651-inv-0014",
+    "co-0000651-inv-0016",
+    "co-0000651-inv-0010",
+    "co-0000651-inv-0012",
+    "co-0000651-inv-0019"
+  ],
+  "billIds": [
+    "co-0001306-inv-0008",
+    "co-0001306-inv-0007",
+    "vendor-0000651-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000651-1",
+      "name": "Laurel Point Business Supply, LLC",
+      "annualAmount": 301715,
+      "outstanding": 19012,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000651-1-bill",
+        "sellerId": "vendor-0000651-1",
+        "customerId": "co-0000651",
+        "customerName": "Southside Kitchen, LLC",
+        "issued": "2025-12-12",
+        "due": "2026-01-11",
+        "amount": 19012,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000651-1",
+      "ordered": "2025-12-05",
+      "deliveryId": "DN-0000651-1",
+      "delivered": "2025-12-12",
+      "invoiceId": "co-0001306-inv-0008"
+    },
+    {
+      "orderId": "PO-0000651-2",
+      "ordered": "2025-10-09",
+      "deliveryId": "DN-0000651-2",
+      "delivered": "2025-10-19",
+      "invoiceId": "co-0001306-inv-0007"
+    }
+  ]
+}

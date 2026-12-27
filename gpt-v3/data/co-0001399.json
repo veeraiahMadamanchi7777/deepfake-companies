@@ -1,0 +1,180 @@
+{
+  "companyId": "co-0001399",
+  "source": "gpt-v2/dataset/companies/002/co-0001399.json",
+  "design": 7,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 734855,
+      "owedByCustomers": 1230662,
+      "stock": 75192,
+      "machines": 546049,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 637186,
+      "bankLoans": 401083,
+      "otherDebts": 0,
+      "ownersValue": 1548489
+    },
+    "2024": {
+      "cash": 792880,
+      "owedByCustomers": 1327837,
+      "stock": 81129,
+      "machines": 589166,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 687499,
+      "bankLoans": 432753,
+      "otherDebts": 0,
+      "ownersValue": 1670760
+    },
+    "2025": {
+      "cash": 791753,
+      "owedByCustomers": 1325950,
+      "stock": 81014,
+      "machines": 588329,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 686522,
+      "bankLoans": 432138,
+      "otherDebts": 0,
+      "ownersValue": 1668386
+    }
+  },
+  "bank": {
+    "name": "Alderbrook Test Bank",
+    "account": "TEST-0001399",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 789865,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 203136,
+        "balance": 993001
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -26675,
+        "balance": 966326
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -308022,
+        "balance": 658304
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 203136,
+        "balance": 861440
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -54000,
+        "balance": 807440
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 203135,
+        "balance": 1010575
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -308022,
+        "balance": 702553
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 203135,
+        "balance": 905688
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -54000,
+        "balance": 851688
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -59935,
+        "balance": 791753
+      }
+    ],
+    "closing": 791753
+  },
+  "salesIds": [
+    "co-0001399-inv-0011",
+    "co-0001399-inv-0007",
+    "co-0001399-inv-0003",
+    "co-0001399-inv-0008",
+    "co-0001399-inv-0005"
+  ],
+  "billIds": [
+    "co-0000742-inv-0001",
+    "vendor-0001399-1-bill",
+    "vendor-0001399-2-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001399-1",
+      "name": "Haven Bridge Business Supply, LLC",
+      "annualAmount": 2672944,
+      "outstanding": 256310,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001399-1-bill",
+        "sellerId": "vendor-0001399-1",
+        "customerId": "co-0001399",
+        "customerName": "Atlanta Produce Supply, Inc.",
+        "issued": "2025-12-09",
+        "due": "2026-01-08",
+        "amount": 256310,
+        "description": "Operating supplies"
+      }
+    },
+    {
+      "companyId": "vendor-0001399-2",
+      "name": "Highland Point Equipment Care, LLC",
+      "annualAmount": 2672944,
+      "outstanding": 256309,
+      "supplies": "Equipment servicing",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001399-2-bill",
+        "sellerId": "vendor-0001399-2",
+        "customerId": "co-0001399",
+        "customerName": "Atlanta Produce Supply, Inc.",
+        "issued": "2025-12-08",
+        "due": "2026-01-07",
+        "amount": 256309,
+        "description": "Equipment servicing"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001399-1",
+      "ordered": "2025-12-05",
+      "deliveryId": "DN-0001399-1",
+      "delivered": "2025-12-11",
+      "invoiceId": "co-0000742-inv-0001"
+    },
+    {
+      "orderId": "PO-0001399-2",
+      "ordered": "2025-12-01",
+      "deliveryId": "DN-0001399-2",
+      "delivered": "2025-12-09",
+      "invoiceId": "vendor-0001399-1-bill"
+    }
+  ]
+}

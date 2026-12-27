@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001114",
+  "source": "gpt-v2/dataset/companies/002/co-0001114.json",
+  "design": 2,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 295137,
+      "owedByCustomers": 13133,
+      "stock": 64718,
+      "machines": 8711,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 116775,
+      "bankLoans": 0,
+      "otherDebts": 0,
+      "ownersValue": 264924
+    },
+    "2024": {
+      "cash": 318242,
+      "owedByCustomers": 14161,
+      "stock": 69785,
+      "machines": 9393,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 125917,
+      "bankLoans": 0,
+      "otherDebts": 0,
+      "ownersValue": 285664
+    },
+    "2025": {
+      "cash": 362302,
+      "owedByCustomers": 16122,
+      "stock": 79446,
+      "machines": 10693,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 143350,
+      "bankLoans": 0,
+      "otherDebts": 0,
+      "ownersValue": 325213
+    }
+  },
+  "bank": {
+    "name": "Foxhaven Test Bank",
+    "account": "TEST-0001114",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 383188,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 41038,
+        "balance": 424226
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -5477,
+        "balance": 418749
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -67124,
+        "balance": 351625
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 41038,
+        "balance": 392663
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -16729,
+        "balance": 375934
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 41038,
+        "balance": 416972
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -67124,
+        "balance": 349848
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 41037,
+        "balance": 390885
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -16729,
+        "balance": 374156
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -11854,
+        "balance": 362302
+      }
+    ],
+    "closing": 362302
+  },
+  "salesIds": [
+    "co-0001114-inv-0002",
+    "co-0001114-inv-0001",
+    "co-0001114-inv-0013",
+    "co-0001114-inv-0023",
+    "co-0001114-inv-0018"
+  ],
+  "billIds": [
+    "co-0001733-inv-0004",
+    "co-0001090-inv-0003",
+    "vendor-0001114-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001114-1",
+      "name": "Laurel Point Business Supply, LLC",
+      "annualAmount": 1065241,
+      "outstanding": 90473,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001114-1-bill",
+        "sellerId": "vendor-0001114-1",
+        "customerId": "co-0001114",
+        "customerName": "Downtown Market, LLC",
+        "issued": "2025-12-08",
+        "due": "2026-01-07",
+        "amount": 90473,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001114-1",
+      "ordered": "2025-11-17",
+      "deliveryId": "DN-0001114-1",
+      "delivered": "2025-11-26",
+      "invoiceId": "co-0001733-inv-0004"
+    },
+    {
+      "orderId": "PO-0001114-2",
+      "ordered": "2025-12-24",
+      "deliveryId": "DN-0001114-2",
+      "delivered": "2025-12-31",
+      "invoiceId": "co-0001090-inv-0003"
+    }
+  ]
+}

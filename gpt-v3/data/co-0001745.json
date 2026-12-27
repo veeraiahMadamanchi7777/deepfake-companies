@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001745",
+  "source": "gpt-v2/dataset/companies/003/co-0001745.json",
+  "design": 1,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 292909,
+      "owedByCustomers": 468278,
+      "stock": 45684,
+      "machines": 333146,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 54750,
+      "bankLoans": 131668,
+      "otherDebts": 0,
+      "ownersValue": 953599
+    },
+    "2024": {
+      "cash": 323521,
+      "owedByCustomers": 517218,
+      "stock": 50458,
+      "machines": 367963,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 60472,
+      "bankLoans": 145429,
+      "otherDebts": 0,
+      "ownersValue": 1053259
+    },
+    "2025": {
+      "cash": 296077,
+      "owedByCustomers": 473343,
+      "stock": 46178,
+      "machines": 336749,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 55342,
+      "bankLoans": 133092,
+      "otherDebts": 0,
+      "ownersValue": 963913
+    }
+  },
+  "bank": {
+    "name": "Stonefield Test Bank",
+    "account": "TEST-0001745",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 319139,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 79449,
+        "balance": 398588
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -35858,
+        "balance": 362730
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -36963,
+        "balance": 325767
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 79449,
+        "balance": 405216
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -81675,
+        "balance": 323541
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 79449,
+        "balance": 402990
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -36963,
+        "balance": 366027
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 79449,
+        "balance": 445476
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -81675,
+        "balance": 363801
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -67724,
+        "balance": 296077
+      }
+    ],
+    "closing": 296077
+  },
+  "salesIds": [
+    "co-0001745-inv-0021",
+    "co-0001745-inv-0003",
+    "co-0001745-inv-0023",
+    "co-0001745-inv-0007",
+    "co-0001745-inv-0015"
+  ],
+  "billIds": [
+    "co-0001729-inv-0005",
+    "co-0001729-inv-0004",
+    "vendor-0001745-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001745-1",
+      "name": "Laurel Bridge Business Supply, LLC",
+      "annualAmount": 730530,
+      "outstanding": 42030,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001745-1-bill",
+        "sellerId": "vendor-0001745-1",
+        "customerId": "co-0001745",
+        "customerName": "Birch Point Linen Service, LLC",
+        "issued": "2025-12-02",
+        "due": "2026-01-01",
+        "amount": 42030,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001745-1",
+      "ordered": "2025-12-07",
+      "deliveryId": "DN-0001745-1",
+      "delivered": "2025-12-17",
+      "invoiceId": "co-0001729-inv-0005"
+    },
+    {
+      "orderId": "PO-0001745-2",
+      "ordered": "2025-10-11",
+      "deliveryId": "DN-0001745-2",
+      "delivered": "2025-10-18",
+      "invoiceId": "co-0001729-inv-0004"
+    }
+  ]
+}

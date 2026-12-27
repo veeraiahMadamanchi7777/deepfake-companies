@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000413",
+  "source": "gpt-v2/dataset/companies/000/co-0000413.json",
+  "design": 5,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 109198,
+      "owedByCustomers": 8391,
+      "stock": 2494,
+      "machines": 26667,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 25154,
+      "bankLoans": 7901,
+      "otherDebts": 0,
+      "ownersValue": 113695
+    },
+    "2024": {
+      "cash": 111272,
+      "owedByCustomers": 8550,
+      "stock": 2542,
+      "machines": 27173,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 25632,
+      "bankLoans": 8051,
+      "otherDebts": 0,
+      "ownersValue": 115854
+    },
+    "2025": {
+      "cash": 116018,
+      "owedByCustomers": 8915,
+      "stock": 2650,
+      "machines": 28332,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 26725,
+      "bankLoans": 8394,
+      "otherDebts": 0,
+      "ownersValue": 120796
+    }
+  },
+  "bank": {
+    "name": "Stonefield Test Bank",
+    "account": "TEST-0000413",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 106983,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 39402,
+        "balance": 146385
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -15083,
+        "balance": 131302
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -10076,
+        "balance": 121226
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 39402,
+        "balance": 160628
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -36562,
+        "balance": 124066
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 39402,
+        "balance": 163468
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -10075,
+        "balance": 153393
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 39401,
+        "balance": 192794
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -36562,
+        "balance": 156232
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -40214,
+        "balance": 116018
+      }
+    ],
+    "closing": 116018
+  },
+  "salesIds": [
+    "co-0000413-inv-0001",
+    "co-0000413-inv-0005",
+    "co-0000413-inv-0015",
+    "co-0000413-inv-0010",
+    "co-0000413-inv-0008"
+  ],
+  "billIds": [
+    "co-0001673-inv-0006",
+    "co-0000399-inv-0050",
+    "vendor-0000413-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000413-1",
+      "name": "Laurel Park Business Supply, LLC",
+      "annualAmount": 133941,
+      "outstanding": 15045,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000413-1-bill",
+        "sellerId": "vendor-0000413-1",
+        "customerId": "co-0000413",
+        "customerName": "Evans & Ford Learning Center, LLC",
+        "issued": "2025-12-19",
+        "due": "2026-01-18",
+        "amount": 15045,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000413-1",
+      "ordered": "2025-12-04",
+      "deliveryId": "DN-0000413-1",
+      "delivered": "2025-12-17",
+      "invoiceId": "co-0001673-inv-0006"
+    },
+    {
+      "orderId": "PO-0000413-2",
+      "ordered": "2025-12-14",
+      "deliveryId": "DN-0000413-2",
+      "delivered": "2025-12-21",
+      "invoiceId": "co-0000399-inv-0050"
+    }
+  ]
+}

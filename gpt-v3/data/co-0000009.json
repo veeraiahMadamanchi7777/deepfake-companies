@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000009",
+  "source": "gpt-v2/dataset/companies/000/co-0000009.json",
+  "design": 1,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 1097125,
+      "owedByCustomers": 584962,
+      "stock": 233450,
+      "machines": 1032453,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 317050,
+      "bankLoans": 508665,
+      "otherDebts": 0,
+      "ownersValue": 2122275
+    },
+    "2024": {
+      "cash": 1182987,
+      "owedByCustomers": 630742,
+      "stock": 251720,
+      "machines": 1113254,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 341863,
+      "bankLoans": 548474,
+      "otherDebts": 0,
+      "ownersValue": 2288366
+    },
+    "2025": {
+      "cash": 1254399,
+      "owedByCustomers": 668817,
+      "stock": 266915,
+      "machines": 1180456,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 362500,
+      "bankLoans": 581583,
+      "otherDebts": 0,
+      "ownersValue": 2426504
+    }
+  },
+  "bank": {
+    "name": "Stonefield Test Bank",
+    "account": "TEST-0000009",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 1150679,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 202919,
+        "balance": 1353598
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -21788,
+        "balance": 1331810
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -156129,
+        "balance": 1175681
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 202918,
+        "balance": 1378599
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -131583,
+        "balance": 1247016
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 202918,
+        "balance": 1449934
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -156128,
+        "balance": 1293806
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 202918,
+        "balance": 1496724
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -131583,
+        "balance": 1365141
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -110742,
+        "balance": 1254399
+      }
+    ],
+    "closing": 1254399
+  },
+  "salesIds": [
+    "co-0000009-inv-0007",
+    "co-0000009-inv-0015",
+    "co-0000009-inv-0018",
+    "co-0000009-inv-0002",
+    "co-0000009-inv-0014"
+  ],
+  "billIds": [
+    "co-0001299-inv-0004",
+    "co-0001282-inv-0007",
+    "vendor-0000009-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000009-1",
+      "name": "Valley Bridge Business Supply, LLC",
+      "annualAmount": 3061728,
+      "outstanding": 276814,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000009-1-bill",
+        "sellerId": "vendor-0000009-1",
+        "customerId": "co-0000009",
+        "customerName": "East Side Heating & Air, Inc.",
+        "issued": "2025-12-12",
+        "due": "2026-01-11",
+        "amount": 276814,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000009-1",
+      "ordered": "2025-11-09",
+      "deliveryId": "DN-0000009-1",
+      "delivered": "2025-11-21",
+      "invoiceId": "co-0001299-inv-0004"
+    },
+    {
+      "orderId": "PO-0000009-2",
+      "ordered": "2025-11-26",
+      "deliveryId": "DN-0000009-2",
+      "delivered": "2025-12-03",
+      "invoiceId": "co-0001282-inv-0007"
+    }
+  ]
+}

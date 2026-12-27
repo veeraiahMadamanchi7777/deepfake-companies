@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000572",
+  "source": "gpt-v2/dataset/companies/001/co-0000572.json",
+  "design": 4,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 262949,
+      "owedByCustomers": 38618,
+      "stock": 0,
+      "machines": 81594,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 20978,
+      "bankLoans": 33956,
+      "otherDebts": 0,
+      "ownersValue": 328227
+    },
+    "2024": {
+      "cash": 276998,
+      "owedByCustomers": 40682,
+      "stock": 0,
+      "machines": 85954,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 22098,
+      "bankLoans": 35770,
+      "otherDebts": 0,
+      "ownersValue": 345766
+    },
+    "2025": {
+      "cash": 260121,
+      "owedByCustomers": 38203,
+      "stock": 0,
+      "machines": 80717,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 20752,
+      "bankLoans": 33591,
+      "otherDebts": 0,
+      "ownersValue": 324698
+    }
+  },
+  "bank": {
+    "name": "Willowbend Test Bank",
+    "account": "TEST-0000572",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 272572,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 102022,
+        "balance": 374594
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -18763,
+        "balance": 355831
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -14564,
+        "balance": 341267
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 102022,
+        "balance": 443289
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -136300,
+        "balance": 306989
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 102022,
+        "balance": 409011
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -14563,
+        "balance": 394448
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 102022,
+        "balance": 496470
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -136300,
+        "balance": 360170
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -100049,
+        "balance": 260121
+      }
+    ],
+    "closing": 260121
+  },
+  "salesIds": [
+    "co-0000572-inv-0014",
+    "co-0000572-inv-0007",
+    "co-0000572-inv-0004",
+    "co-0000572-inv-0012",
+    "co-0000572-inv-0006"
+  ],
+  "billIds": [
+    "co-0000553-inv-0010",
+    "co-0000571-inv-0049",
+    "vendor-0000572-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000572-1",
+      "name": "Valley Park Business Supply, LLC",
+      "annualAmount": 220838,
+      "outstanding": 13916,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000572-1-bill",
+        "sellerId": "vendor-0000572-1",
+        "customerId": "co-0000572",
+        "customerName": "Northside Physical Therapy, Inc.",
+        "issued": "2025-12-04",
+        "due": "2026-01-03",
+        "amount": 13916,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000572-1",
+      "ordered": "2025-12-13",
+      "deliveryId": "DN-0000572-1",
+      "delivered": "2025-12-18",
+      "invoiceId": "co-0000553-inv-0010"
+    },
+    {
+      "orderId": "PO-0000572-2",
+      "ordered": "2025-12-07",
+      "deliveryId": "DN-0000572-2",
+      "delivered": "2025-12-15",
+      "invoiceId": "co-0000571-inv-0049"
+    }
+  ]
+}

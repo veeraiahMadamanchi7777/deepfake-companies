@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000124",
+  "source": "gpt-v2/dataset/companies/000/co-0000124.json",
+  "design": 4,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 132509,
+      "owedByCustomers": 48604,
+      "stock": 19913,
+      "machines": 154651,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 136753,
+      "bankLoans": 4538,
+      "otherDebts": 0,
+      "ownersValue": 214386
+    },
+    "2024": {
+      "cash": 138173,
+      "owedByCustomers": 50681,
+      "stock": 20765,
+      "machines": 161262,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 142599,
+      "bankLoans": 4732,
+      "otherDebts": 0,
+      "ownersValue": 223550
+    },
+    "2025": {
+      "cash": 137995,
+      "owedByCustomers": 50616,
+      "stock": 20738,
+      "machines": 161054,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 142415,
+      "bankLoans": 4726,
+      "otherDebts": 0,
+      "ownersValue": 223262
+    }
+  },
+  "bank": {
+    "name": "Willowbend Test Bank",
+    "account": "TEST-0000124",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 136912,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 81370,
+        "balance": 218282
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -17283,
+        "balance": 200999
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -52564,
+        "balance": 148435
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 81369,
+        "balance": 229804
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -70617,
+        "balance": 159187
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 81369,
+        "balance": 240556
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -52564,
+        "balance": 187992
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 81369,
+        "balance": 269361
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -70617,
+        "balance": 198744
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -60749,
+        "balance": 137995
+      }
+    ],
+    "closing": 137995
+  },
+  "salesIds": [
+    "co-0000124-inv-0007",
+    "co-0000124-inv-0015",
+    "co-0000124-inv-0023",
+    "co-0000124-inv-0019",
+    "co-0000124-inv-0009"
+  ],
+  "billIds": [
+    "co-0000110-inv-0001",
+    "co-0000110-inv-0002",
+    "vendor-0000124-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000124-1",
+      "name": "Valley Lane Business Supply, LLC",
+      "annualAmount": 529446,
+      "outstanding": 65274,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000124-1-bill",
+        "sellerId": "vendor-0000124-1",
+        "customerId": "co-0000124",
+        "customerName": "Atlanta Kitchen, LLC",
+        "issued": "2025-12-07",
+        "due": "2026-01-06",
+        "amount": 65274,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000124-1",
+      "ordered": "2025-11-18",
+      "deliveryId": "DN-0000124-1",
+      "delivered": "2025-11-29",
+      "invoiceId": "co-0000110-inv-0001"
+    },
+    {
+      "orderId": "PO-0000124-2",
+      "ordered": "2025-12-12",
+      "deliveryId": "DN-0000124-2",
+      "delivered": "2025-12-28",
+      "invoiceId": "co-0000110-inv-0002"
+    }
+  ]
+}

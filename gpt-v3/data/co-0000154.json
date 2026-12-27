@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000154",
+  "source": "gpt-v2/dataset/companies/000/co-0000154.json",
+  "design": 2,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 349556,
+      "owedByCustomers": 11506,
+      "stock": 45349,
+      "machines": 184403,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 52159,
+      "bankLoans": 2088,
+      "otherDebts": 0,
+      "ownersValue": 536567
+    },
+    "2024": {
+      "cash": 361063,
+      "owedByCustomers": 11884,
+      "stock": 46842,
+      "machines": 190474,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 53876,
+      "bankLoans": 2157,
+      "otherDebts": 0,
+      "ownersValue": 554230
+    },
+    "2025": {
+      "cash": 364269,
+      "owedByCustomers": 11990,
+      "stock": 47258,
+      "machines": 192165,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 54354,
+      "bankLoans": 2176,
+      "otherDebts": 0,
+      "ownersValue": 559152
+    }
+  },
+  "bank": {
+    "name": "Foxhaven Test Bank",
+    "account": "TEST-0000154",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 343456,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 71356,
+        "balance": 414812
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -7245,
+        "balance": 407567
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -27643,
+        "balance": 379924
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 71355,
+        "balance": 451279
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -72067,
+        "balance": 379212
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 71355,
+        "balance": 450567
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -27643,
+        "balance": 422924
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 71355,
+        "balance": 494279
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -72067,
+        "balance": 422212
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -57943,
+        "balance": 364269
+      }
+    ],
+    "closing": 364269
+  },
+  "salesIds": [
+    "co-0000154-inv-0009",
+    "co-0000154-inv-0004",
+    "co-0000154-inv-0014",
+    "co-0000154-inv-0002",
+    "co-0000154-inv-0012"
+  ],
+  "billIds": [
+    "co-0001415-inv-0036",
+    "co-0001437-inv-0023",
+    "vendor-0000154-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000154-1",
+      "name": "Highland Creek Business Supply, LLC",
+      "annualAmount": 367450,
+      "outstanding": 34228,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000154-1-bill",
+        "sellerId": "vendor-0000154-1",
+        "customerId": "co-0000154",
+        "customerName": "Ross Dental Care, LLC",
+        "issued": "2025-12-03",
+        "due": "2026-01-02",
+        "amount": 34228,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000154-1",
+      "ordered": "2025-12-15",
+      "deliveryId": "DN-0000154-1",
+      "delivered": "2025-12-31",
+      "invoiceId": "co-0001415-inv-0036"
+    },
+    {
+      "orderId": "PO-0000154-2",
+      "ordered": "2025-11-06",
+      "deliveryId": "DN-0000154-2",
+      "delivered": "2025-11-21",
+      "invoiceId": "co-0001437-inv-0023"
+    }
+  ]
+}

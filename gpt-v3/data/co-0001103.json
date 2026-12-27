@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001103",
+  "source": "gpt-v2/dataset/companies/002/co-0001103.json",
+  "design": 7,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 550389,
+      "owedByCustomers": 334437,
+      "stock": 79925,
+      "machines": 253496,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 102442,
+      "bankLoans": 103110,
+      "otherDebts": 0,
+      "ownersValue": 1012695
+    },
+    "2024": {
+      "cash": 591644,
+      "owedByCustomers": 359505,
+      "stock": 85916,
+      "machines": 272498,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 110120,
+      "bankLoans": 110839,
+      "otherDebts": 0,
+      "ownersValue": 1088604
+    },
+    "2025": {
+      "cash": 644574,
+      "owedByCustomers": 391667,
+      "stock": 93602,
+      "machines": 296876,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 119972,
+      "bankLoans": 120755,
+      "otherDebts": 0,
+      "ownersValue": 1185992
+    }
+  },
+  "bank": {
+    "name": "Alderbrook Test Bank",
+    "account": "TEST-0001103",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 665139,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 58574,
+        "balance": 723713
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -10886,
+        "balance": 712827
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -47451,
+        "balance": 665376
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 58574,
+        "balance": 723950
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -48329,
+        "balance": 675621
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 58573,
+        "balance": 734194
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -47451,
+        "balance": 686743
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 58573,
+        "balance": 745316
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -48329,
+        "balance": 696987
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -52413,
+        "balance": 644574
+      }
+    ],
+    "closing": 644574
+  },
+  "salesIds": [
+    "co-0001103-inv-0017",
+    "co-0001103-inv-0003",
+    "co-0001103-inv-0005",
+    "co-0001103-inv-0009",
+    "co-0001103-inv-0001"
+  ],
+  "billIds": [
+    "co-0001108-inv-0015",
+    "co-0001108-inv-0014",
+    "vendor-0001103-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001103-1",
+      "name": "Highland Point Business Supply, LLC",
+      "annualAmount": 703652,
+      "outstanding": 73257,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001103-1-bill",
+        "sellerId": "vendor-0001103-1",
+        "customerId": "co-0001103",
+        "customerName": "Summit Bridge Printing, LLC",
+        "issued": "2025-12-07",
+        "due": "2026-01-06",
+        "amount": 73257,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001103-1",
+      "ordered": "2025-12-12",
+      "deliveryId": "DN-0001103-1",
+      "delivered": "2025-12-21",
+      "invoiceId": "co-0001108-inv-0015"
+    },
+    {
+      "orderId": "PO-0001103-2",
+      "ordered": "2025-11-14",
+      "deliveryId": "DN-0001103-2",
+      "delivered": "2025-11-25",
+      "invoiceId": "co-0001108-inv-0014"
+    }
+  ]
+}

@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001115",
+  "source": "gpt-v2/dataset/companies/002/co-0001115.json",
+  "design": 3,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 210322,
+      "owedByCustomers": 204807,
+      "stock": 0,
+      "machines": 16693,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 21166,
+      "bankLoans": 80427,
+      "otherDebts": 0,
+      "ownersValue": 330229
+    },
+    "2024": {
+      "cash": 216451,
+      "owedByCustomers": 210776,
+      "stock": 0,
+      "machines": 17180,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 21783,
+      "bankLoans": 82771,
+      "otherDebts": 0,
+      "ownersValue": 339853
+    },
+    "2025": {
+      "cash": 245809,
+      "owedByCustomers": 239364,
+      "stock": 0,
+      "machines": 19510,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 24737,
+      "bankLoans": 93997,
+      "otherDebts": 0,
+      "ownersValue": 385949
+    }
+  },
+  "bank": {
+    "name": "Alderbrook Test Bank",
+    "account": "TEST-0001115",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 246575,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 34654,
+        "balance": 281229
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -3640,
+        "balance": 277589
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -11017,
+        "balance": 266572
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 34654,
+        "balance": 301226
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -41946,
+        "balance": 259280
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 34654,
+        "balance": 293934
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -11016,
+        "balance": 282918
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 34654,
+        "balance": 317572
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -41946,
+        "balance": 275626
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -29817,
+        "balance": 245809
+      }
+    ],
+    "closing": 245809
+  },
+  "salesIds": [
+    "co-0001115-inv-0002",
+    "co-0001115-inv-0009",
+    "co-0001115-inv-0015",
+    "co-0001115-inv-0003",
+    "co-0001115-inv-0005"
+  ],
+  "billIds": [
+    "co-0001100-inv-0064",
+    "co-0001749-inv-0064",
+    "vendor-0001115-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001115-1",
+      "name": "Laurel Lane Business Supply, LLC",
+      "annualAmount": 207938,
+      "outstanding": 19370,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001115-1-bill",
+        "sellerId": "vendor-0001115-1",
+        "customerId": "co-0001115",
+        "customerName": "Wright Architects, LLC",
+        "issued": "2025-12-12",
+        "due": "2026-01-11",
+        "amount": 19370,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001115-1",
+      "ordered": "2025-12-17",
+      "deliveryId": "DN-0001115-1",
+      "delivered": "2025-12-27",
+      "invoiceId": "co-0001100-inv-0064"
+    },
+    {
+      "orderId": "PO-0001115-2",
+      "ordered": "2025-12-24",
+      "deliveryId": "DN-0001115-2",
+      "delivered": "2025-12-28",
+      "invoiceId": "co-0001749-inv-0064"
+    }
+  ]
+}

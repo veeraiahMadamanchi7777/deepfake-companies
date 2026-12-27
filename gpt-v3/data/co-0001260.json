@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001260",
+  "source": "gpt-v2/dataset/companies/002/co-0001260.json",
+  "design": 4,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 114858,
+      "owedByCustomers": 57049,
+      "stock": 0,
+      "machines": 3781,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 3670,
+      "bankLoans": 6637,
+      "otherDebts": 0,
+      "ownersValue": 165381
+    },
+    "2024": {
+      "cash": 118211,
+      "owedByCustomers": 58714,
+      "stock": 0,
+      "machines": 3891,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 3777,
+      "bankLoans": 6830,
+      "otherDebts": 0,
+      "ownersValue": 170209
+    },
+    "2025": {
+      "cash": 120143,
+      "owedByCustomers": 59674,
+      "stock": 0,
+      "machines": 3955,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 3839,
+      "bankLoans": 6942,
+      "otherDebts": 0,
+      "ownersValue": 172991
+    }
+  },
+  "bank": {
+    "name": "Willowbend Test Bank",
+    "account": "TEST-0001260",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 119871,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 18027,
+        "balance": 137898
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -1662,
+        "balance": 136236
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -2300,
+        "balance": 133936
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 18027,
+        "balance": 151963
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -21988,
+        "balance": 129975
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 18026,
+        "balance": 148001
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -2300,
+        "balance": 145701
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 18026,
+        "balance": 163727
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -21988,
+        "balance": 141739
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -21596,
+        "balance": 120143
+      }
+    ],
+    "closing": 120143
+  },
+  "salesIds": [
+    "co-0001260-inv-0006",
+    "co-0001260-inv-0014",
+    "co-0001260-inv-0011",
+    "co-0001260-inv-0001",
+    "co-0001260-inv-0016"
+  ],
+  "billIds": [
+    "co-0000616-inv-0047",
+    "co-0001903-inv-0062",
+    "vendor-0001260-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001260-1",
+      "name": "Valley Creek Business Supply, LLC",
+      "annualAmount": 37646,
+      "outstanding": 2578,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001260-1-bill",
+        "sellerId": "vendor-0001260-1",
+        "customerId": "co-0001260",
+        "customerName": "Westside Accounting, LLC",
+        "issued": "2025-12-12",
+        "due": "2026-01-11",
+        "amount": 2578,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001260-1",
+      "ordered": "2025-12-18",
+      "deliveryId": "DN-0001260-1",
+      "delivered": "2025-12-22",
+      "invoiceId": "co-0000616-inv-0047"
+    },
+    {
+      "orderId": "PO-0001260-2",
+      "ordered": "2025-11-03",
+      "deliveryId": "DN-0001260-2",
+      "delivered": "2025-11-11",
+      "invoiceId": "co-0001903-inv-0062"
+    }
+  ]
+}

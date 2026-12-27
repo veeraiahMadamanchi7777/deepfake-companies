@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001667",
+  "source": "gpt-v2/dataset/companies/003/co-0001667.json",
+  "design": 3,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 731806,
+      "owedByCustomers": 248727,
+      "stock": 17052,
+      "machines": 472418,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 77987,
+      "bankLoans": 74890,
+      "otherDebts": 0,
+      "ownersValue": 1317126
+    },
+    "2024": {
+      "cash": 744807,
+      "owedByCustomers": 253146,
+      "stock": 17355,
+      "machines": 480810,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 79372,
+      "bankLoans": 76221,
+      "otherDebts": 0,
+      "ownersValue": 1340525
+    },
+    "2025": {
+      "cash": 772747,
+      "owedByCustomers": 262642,
+      "stock": 18006,
+      "machines": 498847,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 82350,
+      "bankLoans": 79080,
+      "otherDebts": 0,
+      "ownersValue": 1390812
+    }
+  },
+  "bank": {
+    "name": "Alderbrook Test Bank",
+    "account": "TEST-0001667",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 776264,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 106415,
+        "balance": 882679
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -147984,
+        "balance": 734695
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -39120,
+        "balance": 695575
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 106415,
+        "balance": 801990
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -73867,
+        "balance": 728123
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 106415,
+        "balance": 834538
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -39120,
+        "balance": 795418
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 106415,
+        "balance": 901833
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -73867,
+        "balance": 827966
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -55219,
+        "balance": 772747
+      }
+    ],
+    "closing": 772747
+  },
+  "salesIds": [
+    "co-0001667-inv-0011",
+    "co-0001667-inv-0001",
+    "co-0001667-inv-0015",
+    "co-0001667-inv-0017",
+    "co-0001667-inv-0019"
+  ],
+  "billIds": [
+    "co-0001037-inv-0011",
+    "co-0001037-inv-0010",
+    "vendor-0001667-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001667-1",
+      "name": "Stone Lane Business Supply, LLC",
+      "annualAmount": 119939,
+      "outstanding": 13144,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001667-1-bill",
+        "sellerId": "vendor-0001667-1",
+        "customerId": "co-0001667",
+        "customerName": "Cedar Ridge Inn, LLC",
+        "issued": "2025-12-14",
+        "due": "2026-01-13",
+        "amount": 13144,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001667-1",
+      "ordered": "2025-11-24",
+      "deliveryId": "DN-0001667-1",
+      "delivered": "2025-12-01",
+      "invoiceId": "co-0001037-inv-0011"
+    },
+    {
+      "orderId": "PO-0001667-2",
+      "ordered": "2025-10-22",
+      "deliveryId": "DN-0001667-2",
+      "delivered": "2025-10-31",
+      "invoiceId": "co-0001037-inv-0010"
+    }
+  ]
+}

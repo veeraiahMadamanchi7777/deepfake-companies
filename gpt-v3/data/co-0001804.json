@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001804",
+  "source": "gpt-v2/dataset/companies/003/co-0001804.json",
+  "design": 4,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 224733,
+      "owedByCustomers": 181893,
+      "stock": 60844,
+      "machines": 386849,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 51743,
+      "bankLoans": 99141,
+      "otherDebts": 0,
+      "ownersValue": 703435
+    },
+    "2024": {
+      "cash": 234500,
+      "owedByCustomers": 189797,
+      "stock": 63489,
+      "machines": 403661,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 53992,
+      "bankLoans": 103449,
+      "otherDebts": 0,
+      "ownersValue": 734006
+    },
+    "2025": {
+      "cash": 208646,
+      "owedByCustomers": 168872,
+      "stock": 56489,
+      "machines": 359157,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 48039,
+      "bankLoans": 92044,
+      "otherDebts": 0,
+      "ownersValue": 653081
+    }
+  },
+  "bank": {
+    "name": "Willowbend Test Bank",
+    "account": "TEST-0001804",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 225585,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 22563,
+        "balance": 248148
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -4598,
+        "balance": 243550
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -17533,
+        "balance": 226017
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 22562,
+        "balance": 248579
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -23004,
+        "balance": 225575
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 22562,
+        "balance": 248137
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -17533,
+        "balance": 230604
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 22562,
+        "balance": 253166
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -23004,
+        "balance": 230162
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -21516,
+        "balance": 208646
+      }
+    ],
+    "closing": 208646
+  },
+  "salesIds": [
+    "co-0001804-inv-0001",
+    "co-0001804-inv-0018",
+    "co-0001804-inv-0014",
+    "co-0001804-inv-0010",
+    "co-0001804-inv-0006"
+  ],
+  "billIds": [
+    "co-0001172-inv-0005",
+    "co-0001806-inv-0017",
+    "vendor-0001804-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001804-1",
+      "name": "Valley Creek Business Supply, LLC",
+      "annualAmount": 276031,
+      "outstanding": 27225,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001804-1-bill",
+        "sellerId": "vendor-0001804-1",
+        "customerId": "co-0001804",
+        "customerName": "Copper Terrace Machine Works, Inc.",
+        "issued": "2025-12-17",
+        "due": "2026-01-16",
+        "amount": 27225,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001804-1",
+      "ordered": "2025-11-28",
+      "deliveryId": "DN-0001804-1",
+      "delivered": "2025-12-04",
+      "invoiceId": "co-0001172-inv-0005"
+    },
+    {
+      "orderId": "PO-0001804-2",
+      "ordered": "2025-12-06",
+      "deliveryId": "DN-0001804-2",
+      "delivered": "2025-12-12",
+      "invoiceId": "co-0001806-inv-0017"
+    }
+  ]
+}

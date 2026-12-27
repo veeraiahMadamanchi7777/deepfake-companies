@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000789",
+  "source": "gpt-v2/dataset/companies/001/co-0000789.json",
+  "design": 5,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 571209,
+      "owedByCustomers": 253823,
+      "stock": 0,
+      "machines": 18391,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 23058,
+      "bankLoans": 76396,
+      "otherDebts": 0,
+      "ownersValue": 743969
+    },
+    "2024": {
+      "cash": 577768,
+      "owedByCustomers": 256738,
+      "stock": 0,
+      "machines": 18602,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 23323,
+      "bankLoans": 77273,
+      "otherDebts": 0,
+      "ownersValue": 752512
+    },
+    "2025": {
+      "cash": 579699,
+      "owedByCustomers": 257596,
+      "stock": 0,
+      "machines": 18664,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 23401,
+      "bankLoans": 77531,
+      "otherDebts": 0,
+      "ownersValue": 755027
+    }
+  },
+  "bank": {
+    "name": "Stonefield Test Bank",
+    "account": "TEST-0000789",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 592666,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 63473,
+        "balance": 656139
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -7840,
+        "balance": 648299
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -9946,
+        "balance": 638353
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 63472,
+        "balance": 701825
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -87696,
+        "balance": 614129
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 63472,
+        "balance": 677601
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -9946,
+        "balance": 667655
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 63472,
+        "balance": 731127
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -87696,
+        "balance": 643431
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -63732,
+        "balance": 579699
+      }
+    ],
+    "closing": 579699
+  },
+  "salesIds": [
+    "co-0000789-inv-0024",
+    "co-0000789-inv-0056",
+    "co-0000789-inv-0054",
+    "co-0000789-inv-0090",
+    "co-0000789-inv-0037"
+  ],
+  "billIds": [
+    "co-0000794-inv-0015",
+    "co-0000794-inv-0014",
+    "vendor-0000789-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000789-1",
+      "name": "West Creek Business Supply, LLC",
+      "annualAmount": 107706,
+      "outstanding": 8853,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000789-1-bill",
+        "sellerId": "vendor-0000789-1",
+        "customerId": "co-0000789",
+        "customerName": "Lake Square Accounting, Inc.",
+        "issued": "2025-12-03",
+        "due": "2026-01-02",
+        "amount": 8853,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000789-1",
+      "ordered": "2025-12-10",
+      "deliveryId": "DN-0000789-1",
+      "delivered": "2025-12-16",
+      "invoiceId": "co-0000794-inv-0015"
+    },
+    {
+      "orderId": "PO-0000789-2",
+      "ordered": "2025-11-20",
+      "deliveryId": "DN-0000789-2",
+      "delivered": "2025-11-28",
+      "invoiceId": "co-0000794-inv-0014"
+    }
+  ]
+}

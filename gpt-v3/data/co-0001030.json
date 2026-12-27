@@ -1,0 +1,180 @@
+{
+  "companyId": "co-0001030",
+  "source": "gpt-v2/dataset/companies/002/co-0001030.json",
+  "design": 6,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 260217,
+      "owedByCustomers": 411967,
+      "stock": 169564,
+      "machines": 114706,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 183610,
+      "bankLoans": 114044,
+      "otherDebts": 0,
+      "ownersValue": 658800
+    },
+    "2024": {
+      "cash": 264492,
+      "owedByCustomers": 418736,
+      "stock": 172350,
+      "machines": 116590,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 186626,
+      "bankLoans": 115918,
+      "otherDebts": 0,
+      "ownersValue": 669624
+    },
+    "2025": {
+      "cash": 304663,
+      "owedByCustomers": 482333,
+      "stock": 198526,
+      "machines": 134298,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 214971,
+      "bankLoans": 133523,
+      "otherDebts": 0,
+      "ownersValue": 771326
+    }
+  },
+  "bank": {
+    "name": "Foxhaven Test Bank",
+    "account": "TEST-0001030",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 316463,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 87565,
+        "balance": 404028
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -20281,
+        "balance": 383747
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -77417,
+        "balance": 306330
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 87565,
+        "balance": 393895
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -64425,
+        "balance": 329470
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 87564,
+        "balance": 417034
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -77416,
+        "balance": 339618
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 87564,
+        "balance": 427182
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -64425,
+        "balance": 362757
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -58094,
+        "balance": 304663
+      }
+    ],
+    "closing": 304663
+  },
+  "salesIds": [
+    "co-0001030-inv-0003",
+    "co-0001030-inv-0009",
+    "co-0001030-inv-0023",
+    "co-0001030-inv-0021",
+    "co-0001030-inv-0013"
+  ],
+  "billIds": [
+    "co-0000389-inv-0036",
+    "vendor-0001030-1-bill",
+    "vendor-0001030-2-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001030-1",
+      "name": "Stone Creek Business Supply, LLC",
+      "annualAmount": 554420,
+      "outstanding": 59240,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001030-1-bill",
+        "sellerId": "vendor-0001030-1",
+        "customerId": "co-0001030",
+        "customerName": "Mitchell & Nguyen Cabinetry, Inc.",
+        "issued": "2025-12-14",
+        "due": "2026-01-13",
+        "amount": 59240,
+        "description": "Operating supplies"
+      }
+    },
+    {
+      "companyId": "vendor-0001030-2",
+      "name": "Highland Park Equipment Care, LLC",
+      "annualAmount": 554419,
+      "outstanding": 59239,
+      "supplies": "Equipment servicing",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001030-2-bill",
+        "sellerId": "vendor-0001030-2",
+        "customerId": "co-0001030",
+        "customerName": "Mitchell & Nguyen Cabinetry, Inc.",
+        "issued": "2025-12-14",
+        "due": "2026-01-13",
+        "amount": 59239,
+        "description": "Equipment servicing"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001030-1",
+      "ordered": "2025-11-27",
+      "deliveryId": "DN-0001030-1",
+      "delivered": "2025-12-06",
+      "invoiceId": "co-0000389-inv-0036"
+    },
+    {
+      "orderId": "PO-0001030-2",
+      "ordered": "2025-11-30",
+      "deliveryId": "DN-0001030-2",
+      "delivered": "2025-12-14",
+      "invoiceId": "vendor-0001030-1-bill"
+    }
+  ]
+}

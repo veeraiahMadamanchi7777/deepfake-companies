@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000539",
+  "source": "gpt-v2/dataset/companies/001/co-0000539.json",
+  "design": 3,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 18469,
+      "owedByCustomers": 4384,
+      "stock": 1057,
+      "machines": 6821,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 10942,
+      "bankLoans": 0,
+      "otherDebts": 0,
+      "ownersValue": 19789
+    },
+    "2024": {
+      "cash": 19815,
+      "owedByCustomers": 4703,
+      "stock": 1134,
+      "machines": 7318,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 11739,
+      "bankLoans": 0,
+      "otherDebts": 0,
+      "ownersValue": 21231
+    },
+    "2025": {
+      "cash": 17666,
+      "owedByCustomers": 4193,
+      "stock": 1011,
+      "machines": 6524,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 10466,
+      "bankLoans": 0,
+      "otherDebts": 0,
+      "ownersValue": 18928
+    }
+  },
+  "bank": {
+    "name": "Alderbrook Test Bank",
+    "account": "TEST-0000539",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 16662,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 14845,
+        "balance": 31507
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -3987,
+        "balance": 27520
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -3845,
+        "balance": 23675
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 14845,
+        "balance": 38520
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -16542,
+        "balance": 21978
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 14845,
+        "balance": 36823
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -3844,
+        "balance": 32979
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 14845,
+        "balance": 47824
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -16542,
+        "balance": 31282
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -13616,
+        "balance": 17666
+      }
+    ],
+    "closing": 17666
+  },
+  "salesIds": [
+    "co-0000539-inv-0008",
+    "co-0000539-inv-0003",
+    "co-0000539-inv-0024",
+    "co-0000539-inv-0016",
+    "co-0000539-inv-0014"
+  ],
+  "billIds": [
+    "co-0001174-inv-0004",
+    "co-0001174-inv-0003",
+    "vendor-0000539-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000539-1",
+      "name": "Stone Creek Business Supply, LLC",
+      "annualAmount": 58599,
+      "outstanding": 6101,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000539-1-bill",
+        "sellerId": "vendor-0000539-1",
+        "customerId": "co-0000539",
+        "customerName": "Aspen Creek Learning Center, LLC",
+        "issued": "2025-12-05",
+        "due": "2026-01-04",
+        "amount": 6101,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000539-1",
+      "ordered": "2025-12-15",
+      "deliveryId": "DN-0000539-1",
+      "delivered": "2025-12-20",
+      "invoiceId": "co-0001174-inv-0004"
+    },
+    {
+      "orderId": "PO-0000539-2",
+      "ordered": "2025-10-21",
+      "deliveryId": "DN-0000539-2",
+      "delivered": "2025-11-05",
+      "invoiceId": "co-0001174-inv-0003"
+    }
+  ]
+}

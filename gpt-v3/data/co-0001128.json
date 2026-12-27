@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001128",
+  "source": "gpt-v2/dataset/companies/002/co-0001128.json",
+  "design": 8,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 1207366,
+      "owedByCustomers": 512962,
+      "stock": 163135,
+      "machines": 564674,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 175131,
+      "bankLoans": 356645,
+      "otherDebts": 0,
+      "ownersValue": 1916361
+    },
+    "2024": {
+      "cash": 1291409,
+      "owedByCustomers": 548669,
+      "stock": 174490,
+      "machines": 603980,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 187322,
+      "bankLoans": 381470,
+      "otherDebts": 0,
+      "ownersValue": 2049756
+    },
+    "2025": {
+      "cash": 1379894,
+      "owedByCustomers": 586263,
+      "stock": 186446,
+      "machines": 645364,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 200157,
+      "bankLoans": 407608,
+      "otherDebts": 0,
+      "ownersValue": 2190202
+    }
+  },
+  "bank": {
+    "name": "Willowbend Test Bank",
+    "account": "TEST-0001128",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 1323779,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 207670,
+        "balance": 1531449
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -27771,
+        "balance": 1503678
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -123284,
+        "balance": 1380394
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 207670,
+        "balance": 1588064
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -166392,
+        "balance": 1421672
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 207670,
+        "balance": 1629342
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -123284,
+        "balance": 1506058
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 207669,
+        "balance": 1713727
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -166392,
+        "balance": 1547335
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -167441,
+        "balance": 1379894
+      }
+    ],
+    "closing": 1379894
+  },
+  "salesIds": [
+    "co-0001128-inv-0002",
+    "co-0001128-inv-0005",
+    "co-0001128-inv-0019",
+    "co-0001128-inv-0010",
+    "co-0001128-inv-0022"
+  ],
+  "billIds": [
+    "co-0001778-inv-0006",
+    "co-0000490-inv-0007",
+    "vendor-0001128-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001128-1",
+      "name": "Pine Park Business Supply, LLC",
+      "annualAmount": 2051279,
+      "outstanding": 89919,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001128-1-bill",
+        "sellerId": "vendor-0001128-1",
+        "customerId": "co-0001128",
+        "customerName": "Sacramento Electric, Inc.",
+        "issued": "2025-12-21",
+        "due": "2026-01-20",
+        "amount": 89919,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001128-1",
+      "ordered": "2025-11-30",
+      "deliveryId": "DN-0001128-1",
+      "delivered": "2025-12-15",
+      "invoiceId": "co-0001778-inv-0006"
+    },
+    {
+      "orderId": "PO-0001128-2",
+      "ordered": "2025-12-04",
+      "deliveryId": "DN-0001128-2",
+      "delivered": "2025-12-19",
+      "invoiceId": "co-0000490-inv-0007"
+    }
+  ]
+}

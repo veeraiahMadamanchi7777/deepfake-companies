@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001395",
+  "source": "gpt-v2/dataset/companies/002/co-0001395.json",
+  "design": 3,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 261571,
+      "owedByCustomers": 242525,
+      "stock": 0,
+      "machines": 14184,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 50188,
+      "bankLoans": 97313,
+      "otherDebts": 0,
+      "ownersValue": 370779
+    },
+    "2024": {
+      "cash": 282981,
+      "owedByCustomers": 262376,
+      "stock": 0,
+      "machines": 15345,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 54296,
+      "bankLoans": 105278,
+      "otherDebts": 0,
+      "ownersValue": 401128
+    },
+    "2025": {
+      "cash": 307980,
+      "owedByCustomers": 285554,
+      "stock": 0,
+      "machines": 16701,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 59093,
+      "bankLoans": 114578,
+      "otherDebts": 0,
+      "ownersValue": 436564
+    }
+  },
+  "bank": {
+    "name": "Alderbrook Test Bank",
+    "account": "TEST-0001395",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 333954,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 41676,
+        "balance": 375630
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -3950,
+        "balance": 371680
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -24543,
+        "balance": 347137
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 41676,
+        "balance": 388813
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -46000,
+        "balance": 342813
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 41676,
+        "balance": 384489
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -24543,
+        "balance": 359946
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 41676,
+        "balance": 401622
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -46000,
+        "balance": 355622
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -47642,
+        "balance": 307980
+      }
+    ],
+    "closing": 307980
+  },
+  "salesIds": [
+    "co-0001395-inv-0018",
+    "co-0001395-inv-0006",
+    "co-0001395-inv-0012",
+    "co-0001395-inv-0001",
+    "co-0001395-inv-0008"
+  ],
+  "billIds": [
+    "co-0000767-inv-0001",
+    "co-0000767-inv-0002",
+    "vendor-0001395-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001395-1",
+      "name": "Laurel Lane Business Supply, LLC",
+      "annualAmount": 470886,
+      "outstanding": 49024,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001395-1-bill",
+        "sellerId": "vendor-0001395-1",
+        "customerId": "co-0001395",
+        "customerName": "Birch Square IT Services, Inc.",
+        "issued": "2025-12-02",
+        "due": "2026-01-01",
+        "amount": 49024,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001395-1",
+      "ordered": "2025-11-20",
+      "deliveryId": "DN-0001395-1",
+      "delivered": "2025-11-30",
+      "invoiceId": "co-0000767-inv-0001"
+    },
+    {
+      "orderId": "PO-0001395-2",
+      "ordered": "2025-12-01",
+      "deliveryId": "DN-0001395-2",
+      "delivered": "2025-12-11",
+      "invoiceId": "co-0000767-inv-0002"
+    }
+  ]
+}

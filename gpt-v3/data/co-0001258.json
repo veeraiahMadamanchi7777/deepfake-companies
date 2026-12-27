@@ -1,0 +1,180 @@
+{
+  "companyId": "co-0001258",
+  "source": "gpt-v2/dataset/companies/002/co-0001258.json",
+  "design": 2,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 143198,
+      "owedByCustomers": 186724,
+      "stock": 14995,
+      "machines": 65887,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 51726,
+      "bankLoans": 58443,
+      "otherDebts": 0,
+      "ownersValue": 300635
+    },
+    "2024": {
+      "cash": 150486,
+      "owedByCustomers": 196226,
+      "stock": 15758,
+      "machines": 69240,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 54359,
+      "bankLoans": 61417,
+      "otherDebts": 0,
+      "ownersValue": 315934
+    },
+    "2025": {
+      "cash": 165417,
+      "owedByCustomers": 215696,
+      "stock": 17322,
+      "machines": 76110,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 59752,
+      "bankLoans": 67511,
+      "otherDebts": 0,
+      "ownersValue": 347282
+    }
+  },
+  "bank": {
+    "name": "Foxhaven Test Bank",
+    "account": "TEST-0001258",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 155347,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 41821,
+        "balance": 197168
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -10118,
+        "balance": 187050
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -29271,
+        "balance": 157779
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 41821,
+        "balance": 199600
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -30917,
+        "balance": 168683
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 41820,
+        "balance": 210503
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -29271,
+        "balance": 181232
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 41820,
+        "balance": 223052
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -30917,
+        "balance": 192135
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -26718,
+        "balance": 165417
+      }
+    ],
+    "closing": 165417
+  },
+  "salesIds": [
+    "co-0001258-inv-0002",
+    "co-0001258-inv-0001",
+    "co-0001258-inv-0003",
+    "co-0001258-inv-0014",
+    "co-0001258-inv-0007"
+  ],
+  "billIds": [
+    "co-0001249-inv-0002",
+    "vendor-0001258-1-bill",
+    "vendor-0001258-2-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001258-1",
+      "name": "Valley Lane Business Supply, LLC",
+      "annualAmount": 224231,
+      "outstanding": 17201,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001258-1-bill",
+        "sellerId": "vendor-0001258-1",
+        "customerId": "co-0001258",
+        "customerName": "Rivera & Campbell Baking Co., LLC",
+        "issued": "2025-12-02",
+        "due": "2026-01-01",
+        "amount": 17201,
+        "description": "Operating supplies"
+      }
+    },
+    {
+      "companyId": "vendor-0001258-2",
+      "name": "Highland Creek Equipment Care, LLC",
+      "annualAmount": 224230,
+      "outstanding": 17201,
+      "supplies": "Equipment servicing",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001258-2-bill",
+        "sellerId": "vendor-0001258-2",
+        "customerId": "co-0001258",
+        "customerName": "Rivera & Campbell Baking Co., LLC",
+        "issued": "2025-12-08",
+        "due": "2026-01-07",
+        "amount": 17201,
+        "description": "Equipment servicing"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001258-1",
+      "ordered": "2025-12-01",
+      "deliveryId": "DN-0001258-1",
+      "delivered": "2025-12-16",
+      "invoiceId": "co-0001249-inv-0002"
+    },
+    {
+      "orderId": "PO-0001258-2",
+      "ordered": "2025-11-28",
+      "deliveryId": "DN-0001258-2",
+      "delivered": "2025-12-02",
+      "invoiceId": "vendor-0001258-1-bill"
+    }
+  ]
+}

@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001181",
+  "source": "gpt-v2/dataset/companies/002/co-0001181.json",
+  "design": 5,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 48533,
+      "owedByCustomers": 254509,
+      "stock": 0,
+      "machines": 18135,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 19937,
+      "bankLoans": 124322,
+      "otherDebts": 0,
+      "ownersValue": 176918
+    },
+    "2024": {
+      "cash": 51162,
+      "owedByCustomers": 268296,
+      "stock": 0,
+      "machines": 19118,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 21017,
+      "bankLoans": 131056,
+      "otherDebts": 0,
+      "ownersValue": 186503
+    },
+    "2025": {
+      "cash": 55369,
+      "owedByCustomers": 290360,
+      "stock": 0,
+      "machines": 20690,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 22745,
+      "bankLoans": 141834,
+      "otherDebts": 0,
+      "ownersValue": 201840
+    }
+  },
+  "bank": {
+    "name": "Stonefield Test Bank",
+    "account": "TEST-0001181",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 53339,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 44772,
+        "balance": 98111
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -2360,
+        "balance": 95751
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -8097,
+        "balance": 87654
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 44772,
+        "balance": 132426
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -57608,
+        "balance": 74818
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 44771,
+        "balance": 119589
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -8097,
+        "balance": 111492
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 44771,
+        "balance": 156263
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -57608,
+        "balance": 98655
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -43286,
+        "balance": 55369
+      }
+    ],
+    "closing": 55369
+  },
+  "salesIds": [
+    "co-0001181-inv-0011",
+    "co-0001181-inv-0003",
+    "co-0001181-inv-0001",
+    "co-0001181-inv-0007",
+    "co-0001181-inv-0005"
+  ],
+  "billIds": [
+    "co-0001797-inv-0019",
+    "co-0001159-inv-0012",
+    "vendor-0001181-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001181-1",
+      "name": "Stone Point Business Supply, LLC",
+      "annualAmount": 140261,
+      "outstanding": 15755,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001181-1-bill",
+        "sellerId": "vendor-0001181-1",
+        "customerId": "co-0001181",
+        "customerName": "Green Station Software, LLC",
+        "issued": "2025-12-03",
+        "due": "2026-01-02",
+        "amount": 15755,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001181-1",
+      "ordered": "2025-11-14",
+      "deliveryId": "DN-0001181-1",
+      "delivered": "2025-11-20",
+      "invoiceId": "co-0001797-inv-0019"
+    },
+    {
+      "orderId": "PO-0001181-2",
+      "ordered": "2025-10-26",
+      "deliveryId": "DN-0001181-2",
+      "delivered": "2025-11-01",
+      "invoiceId": "co-0001159-inv-0012"
+    }
+  ]
+}

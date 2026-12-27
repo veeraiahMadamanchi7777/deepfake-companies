@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000903",
+  "source": "gpt-v2/dataset/companies/001/co-0000903.json",
+  "design": 7,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 190047,
+      "owedByCustomers": 163771,
+      "stock": 0,
+      "machines": 5870,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 12279,
+      "bankLoans": 71971,
+      "otherDebts": 0,
+      "ownersValue": 275438
+    },
+    "2024": {
+      "cash": 207523,
+      "owedByCustomers": 178831,
+      "stock": 0,
+      "machines": 6410,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 13408,
+      "bankLoans": 78590,
+      "otherDebts": 0,
+      "ownersValue": 300766
+    },
+    "2025": {
+      "cash": 215467,
+      "owedByCustomers": 185677,
+      "stock": 0,
+      "machines": 6655,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 13921,
+      "bankLoans": 81598,
+      "otherDebts": 0,
+      "ownersValue": 312280
+    }
+  },
+  "bank": {
+    "name": "Alderbrook Test Bank",
+    "account": "TEST-0000903",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 231497,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 35038,
+        "balance": 266535
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -2852,
+        "balance": 263683
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -5287,
+        "balance": 258396
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 35038,
+        "balance": 293434
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -48521,
+        "balance": 244913
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 35038,
+        "balance": 279951
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -5287,
+        "balance": 274664
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 35038,
+        "balance": 309702
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -48521,
+        "balance": 261181
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -45714,
+        "balance": 215467
+      }
+    ],
+    "closing": 215467
+  },
+  "salesIds": [
+    "co-0000903-inv-0004",
+    "co-0000903-inv-0006",
+    "co-0000903-inv-0008",
+    "co-0000903-inv-0010",
+    "co-0000903-inv-0012"
+  ],
+  "billIds": [
+    "co-0000915-inv-0007",
+    "co-0000282-inv-0064",
+    "vendor-0000903-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000903-1",
+      "name": "Highland Bridge Business Supply, LLC",
+      "annualAmount": 84908,
+      "outstanding": 7677,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000903-1-bill",
+        "sellerId": "vendor-0000903-1",
+        "customerId": "co-0000903",
+        "customerName": "Wind River Protective Services, LLC",
+        "issued": "2025-12-21",
+        "due": "2026-01-20",
+        "amount": 7677,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000903-1",
+      "ordered": "2025-10-22",
+      "deliveryId": "DN-0000903-1",
+      "delivered": "2025-11-02",
+      "invoiceId": "co-0000915-inv-0007"
+    },
+    {
+      "orderId": "PO-0000903-2",
+      "ordered": "2025-11-20",
+      "deliveryId": "DN-0000903-2",
+      "delivered": "2025-11-30",
+      "invoiceId": "co-0000282-inv-0064"
+    }
+  ]
+}

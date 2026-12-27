@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001961",
+  "source": "gpt-v2/dataset/companies/003/co-0001961.json",
+  "design": 1,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 37522,
+      "owedByCustomers": 60051,
+      "stock": 0,
+      "machines": 7006,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 4250,
+      "bankLoans": 10044,
+      "otherDebts": 0,
+      "ownersValue": 90285
+    },
+    "2024": {
+      "cash": 38266,
+      "owedByCustomers": 61241,
+      "stock": 0,
+      "machines": 7145,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 4334,
+      "bankLoans": 10243,
+      "otherDebts": 0,
+      "ownersValue": 92075
+    },
+    "2025": {
+      "cash": 36659,
+      "owedByCustomers": 58669,
+      "stock": 0,
+      "machines": 6845,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 4152,
+      "bankLoans": 9813,
+      "otherDebts": 0,
+      "ownersValue": 88208
+    }
+  },
+  "bank": {
+    "name": "Stonefield Test Bank",
+    "account": "TEST-0001961",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 39552,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 23562,
+        "balance": 63114
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -2486,
+        "balance": 60628
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -2546,
+        "balance": 58082
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 23561,
+        "balance": 81643
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -33454,
+        "balance": 48189
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 23561,
+        "balance": 71750
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -2546,
+        "balance": 69204
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 23561,
+        "balance": 92765
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -33454,
+        "balance": 59311
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -22652,
+        "balance": 36659
+      }
+    ],
+    "closing": 36659
+  },
+  "salesIds": [
+    "co-0001961-inv-0001",
+    "co-0001961-inv-0008",
+    "co-0001961-inv-0010",
+    "co-0001961-inv-0012",
+    "co-0001961-inv-0004"
+  ],
+  "billIds": [
+    "co-0000704-inv-0007",
+    "co-0001982-inv-0013",
+    "vendor-0001961-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001961-1",
+      "name": "Stone Park Business Supply, LLC",
+      "annualAmount": 40773,
+      "outstanding": 2458,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001961-1-bill",
+        "sellerId": "vendor-0001961-1",
+        "customerId": "co-0001961",
+        "customerName": "Hickory Springs Accounting, Inc.",
+        "issued": "2025-12-11",
+        "due": "2026-01-10",
+        "amount": 2458,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001961-1",
+      "ordered": "2025-10-21",
+      "deliveryId": "DN-0001961-1",
+      "delivered": "2025-11-04",
+      "invoiceId": "co-0000704-inv-0007"
+    },
+    {
+      "orderId": "PO-0001961-2",
+      "ordered": "2025-12-06",
+      "deliveryId": "DN-0001961-2",
+      "delivered": "2025-12-16",
+      "invoiceId": "co-0001982-inv-0013"
+    }
+  ]
+}

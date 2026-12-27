@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000676",
+  "source": "gpt-v2/dataset/companies/001/co-0000676.json",
+  "design": 4,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 514223,
+      "owedByCustomers": 218271,
+      "stock": 130466,
+      "machines": 736201,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 191861,
+      "bankLoans": 69281,
+      "otherDebts": 0,
+      "ownersValue": 1338019
+    },
+    "2024": {
+      "cash": 519377,
+      "owedByCustomers": 220458,
+      "stock": 131774,
+      "machines": 743579,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 193783,
+      "bankLoans": 69975,
+      "otherDebts": 0,
+      "ownersValue": 1351430
+    },
+    "2025": {
+      "cash": 549517,
+      "owedByCustomers": 233252,
+      "stock": 139421,
+      "machines": 786730,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 205029,
+      "bankLoans": 74036,
+      "otherDebts": 0,
+      "ownersValue": 1429855
+    }
+  },
+  "bank": {
+    "name": "Willowbend Test Bank",
+    "account": "TEST-0000676",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 585856,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 90935,
+        "balance": 676791
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -15833,
+        "balance": 660958
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -81553,
+        "balance": 579405
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 90935,
+        "balance": 670340
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -83788,
+        "balance": 586552
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 90935,
+        "balance": 677487
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -81552,
+        "balance": 595935
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 90934,
+        "balance": 686869
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -83788,
+        "balance": 603081
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -53564,
+        "balance": 549517
+      }
+    ],
+    "closing": 549517
+  },
+  "salesIds": [
+    "co-0000676-inv-0003",
+    "co-0000676-inv-0007",
+    "co-0000676-inv-0002",
+    "co-0000676-inv-0019",
+    "co-0000676-inv-0004"
+  ],
+  "billIds": [
+    "co-0001313-inv-0007",
+    "co-0000038-inv-0007",
+    "vendor-0000676-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000676-1",
+      "name": "Highland Lane Business Supply, LLC",
+      "annualAmount": 1272219,
+      "outstanding": 128965,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000676-1-bill",
+        "sellerId": "vendor-0000676-1",
+        "customerId": "co-0000676",
+        "customerName": "Fox Mills Heating & Air, LLC",
+        "issued": "2025-12-10",
+        "due": "2026-01-09",
+        "amount": 128965,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000676-1",
+      "ordered": "2025-12-05",
+      "deliveryId": "DN-0000676-1",
+      "delivered": "2025-12-09",
+      "invoiceId": "co-0001313-inv-0007"
+    },
+    {
+      "orderId": "PO-0000676-2",
+      "ordered": "2025-11-17",
+      "deliveryId": "DN-0000676-2",
+      "delivered": "2025-12-02",
+      "invoiceId": "co-0000038-inv-0007"
+    }
+  ]
+}

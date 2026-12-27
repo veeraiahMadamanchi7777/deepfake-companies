@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000859",
+  "source": "gpt-v2/dataset/companies/001/co-0000859.json",
+  "design": 3,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 88700,
+      "owedByCustomers": 227308,
+      "stock": 55120,
+      "machines": 207481,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 81165,
+      "bankLoans": 102901,
+      "otherDebts": 0,
+      "ownersValue": 394543
+    },
+    "2024": {
+      "cash": 95328,
+      "owedByCustomers": 244292,
+      "stock": 59238,
+      "machines": 222983,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 87229,
+      "bankLoans": 110590,
+      "otherDebts": 0,
+      "ownersValue": 424022
+    },
+    "2025": {
+      "cash": 90444,
+      "owedByCustomers": 231776,
+      "stock": 56203,
+      "machines": 211559,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 82760,
+      "bankLoans": 104924,
+      "otherDebts": 0,
+      "ownersValue": 402298
+    }
+  },
+  "bank": {
+    "name": "Alderbrook Test Bank",
+    "account": "TEST-0000859",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 95776,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 69717,
+        "balance": 165493
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -8240,
+        "balance": 157253
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -42738,
+        "balance": 114515
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 69717,
+        "balance": 184232
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -69658,
+        "balance": 114574
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 69717,
+        "balance": 184291
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -42738,
+        "balance": 141553
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 69716,
+        "balance": 211269
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -69658,
+        "balance": 141611
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -51167,
+        "balance": 90444
+      }
+    ],
+    "closing": 90444
+  },
+  "salesIds": [
+    "co-0000859-inv-0005",
+    "co-0000859-inv-0009",
+    "co-0000859-inv-0011",
+    "co-0000859-inv-0013",
+    "co-0000859-inv-0003"
+  ],
+  "billIds": [
+    "co-0000839-inv-0005",
+    "co-0000841-inv-0002",
+    "vendor-0000859-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000859-1",
+      "name": "West Park Business Supply, LLC",
+      "annualAmount": 777826,
+      "outstanding": 59669,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000859-1-bill",
+        "sellerId": "vendor-0000859-1",
+        "customerId": "co-0000859",
+        "customerName": "Mill Field Plumbing, LLC",
+        "issued": "2025-12-21",
+        "due": "2026-01-20",
+        "amount": 59669,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000859-1",
+      "ordered": "2025-12-06",
+      "deliveryId": "DN-0000859-1",
+      "delivered": "2025-12-16",
+      "invoiceId": "co-0000839-inv-0005"
+    },
+    {
+      "orderId": "PO-0000859-2",
+      "ordered": "2025-12-22",
+      "deliveryId": "DN-0000859-2",
+      "delivered": "2025-12-29",
+      "invoiceId": "co-0000841-inv-0002"
+    }
+  ]
+}

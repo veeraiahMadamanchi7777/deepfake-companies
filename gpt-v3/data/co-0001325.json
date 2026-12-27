@@ -1,0 +1,180 @@
+{
+  "companyId": "co-0001325",
+  "source": "gpt-v2/dataset/companies/002/co-0001325.json",
+  "design": 5,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 677440,
+      "owedByCustomers": 555532,
+      "stock": 147705,
+      "machines": 198479,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 102013,
+      "bankLoans": 103868,
+      "otherDebts": 0,
+      "ownersValue": 1373275
+    },
+    "2024": {
+      "cash": 737108,
+      "owedByCustomers": 604462,
+      "stock": 160715,
+      "machines": 215961,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 110998,
+      "bankLoans": 113017,
+      "otherDebts": 0,
+      "ownersValue": 1494231
+    },
+    "2025": {
+      "cash": 803826,
+      "owedByCustomers": 659174,
+      "stock": 175262,
+      "machines": 235508,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 121045,
+      "bankLoans": 123246,
+      "otherDebts": 0,
+      "ownersValue": 1629479
+    }
+  },
+  "bank": {
+    "name": "Stonefield Test Bank",
+    "account": "TEST-0001325",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 752001,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 103240,
+        "balance": 855241
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -21710,
+        "balance": 833531
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -74040,
+        "balance": 759491
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 103239,
+        "balance": 862730
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -62025,
+        "balance": 800705
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 103239,
+        "balance": 903944
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -74040,
+        "balance": 829904
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 103239,
+        "balance": 933143
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -62025,
+        "balance": 871118
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -67292,
+        "balance": 803826
+      }
+    ],
+    "closing": 803826
+  },
+  "salesIds": [
+    "co-0001325-inv-0003",
+    "co-0001325-inv-0002",
+    "co-0001325-inv-0001",
+    "co-0001325-inv-0018",
+    "co-0001325-inv-0016"
+  ],
+  "billIds": [
+    "co-0000050-inv-0006",
+    "vendor-0001325-1-bill",
+    "vendor-0001325-2-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001325-1",
+      "name": "Stone Bridge Business Supply, LLC",
+      "annualAmount": 697427,
+      "outstanding": 42037,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001325-1-bill",
+        "sellerId": "vendor-0001325-1",
+        "customerId": "co-0001325",
+        "customerName": "Barton Park Fleet Repair, LLC",
+        "issued": "2025-12-14",
+        "due": "2026-01-13",
+        "amount": 42037,
+        "description": "Operating supplies"
+      }
+    },
+    {
+      "companyId": "vendor-0001325-2",
+      "name": "Stone Creek Equipment Care, LLC",
+      "annualAmount": 697427,
+      "outstanding": 42036,
+      "supplies": "Equipment servicing",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001325-2-bill",
+        "sellerId": "vendor-0001325-2",
+        "customerId": "co-0001325",
+        "customerName": "Barton Park Fleet Repair, LLC",
+        "issued": "2025-12-02",
+        "due": "2026-01-01",
+        "amount": 42036,
+        "description": "Equipment servicing"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001325-1",
+      "ordered": "2025-11-28",
+      "deliveryId": "DN-0001325-1",
+      "delivered": "2025-12-11",
+      "invoiceId": "co-0000050-inv-0006"
+    },
+    {
+      "orderId": "PO-0001325-2",
+      "ordered": "2025-12-01",
+      "deliveryId": "DN-0001325-2",
+      "delivered": "2025-12-14",
+      "invoiceId": "vendor-0001325-1-bill"
+    }
+  ]
+}

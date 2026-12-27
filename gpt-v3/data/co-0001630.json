@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001630",
+  "source": "gpt-v2/dataset/companies/003/co-0001630.json",
+  "design": 6,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 328627,
+      "owedByCustomers": 256983,
+      "stock": 0,
+      "machines": 691908,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 59679,
+      "bankLoans": 203590,
+      "otherDebts": 0,
+      "ownersValue": 1014249
+    },
+    "2024": {
+      "cash": 327082,
+      "owedByCustomers": 255775,
+      "stock": 0,
+      "machines": 688654,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 59398,
+      "bankLoans": 202632,
+      "otherDebts": 0,
+      "ownersValue": 1009481
+    },
+    "2025": {
+      "cash": 343814,
+      "owedByCustomers": 268859,
+      "stock": 0,
+      "machines": 723883,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 62437,
+      "bankLoans": 212998,
+      "otherDebts": 0,
+      "ownersValue": 1061121
+    }
+  },
+  "bank": {
+    "name": "Foxhaven Test Bank",
+    "account": "TEST-0001630",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 363089,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 43252,
+        "balance": 406341
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -11220,
+        "balance": 395121
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -41931,
+        "balance": 353190
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 43251,
+        "balance": 396441
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -33604,
+        "balance": 362837
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 43251,
+        "balance": 406088
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -41930,
+        "balance": 364158
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 43251,
+        "balance": 407409
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -33604,
+        "balance": 373805
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -29991,
+        "balance": 343814
+      }
+    ],
+    "closing": 343814
+  },
+  "salesIds": [
+    "co-0001630-inv-0001",
+    "co-0001630-inv-0010",
+    "co-0001630-inv-0014",
+    "co-0001630-inv-0004",
+    "co-0001630-inv-0012"
+  ],
+  "billIds": [
+    "co-0000974-inv-0002",
+    "co-0000974-inv-0001",
+    "vendor-0001630-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001630-1",
+      "name": "Laurel Point Business Supply, LLC",
+      "annualAmount": 895955,
+      "outstanding": 51548,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001630-1-bill",
+        "sellerId": "vendor-0001630-1",
+        "customerId": "co-0001630",
+        "customerName": "Lincoln Dale Transport, Inc.",
+        "issued": "2025-12-05",
+        "due": "2026-01-04",
+        "amount": 51548,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001630-1",
+      "ordered": "2025-11-23",
+      "deliveryId": "DN-0001630-1",
+      "delivered": "2025-12-03",
+      "invoiceId": "co-0000974-inv-0002"
+    },
+    {
+      "orderId": "PO-0001630-2",
+      "ordered": "2025-10-28",
+      "deliveryId": "DN-0001630-2",
+      "delivered": "2025-11-02",
+      "invoiceId": "co-0000974-inv-0001"
+    }
+  ]
+}

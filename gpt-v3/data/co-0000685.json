@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000685",
+  "source": "gpt-v2/dataset/companies/001/co-0000685.json",
+  "design": 5,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 159401,
+      "owedByCustomers": 8269,
+      "stock": 33980,
+      "machines": 169846,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 32362,
+      "bankLoans": 4650,
+      "otherDebts": 0,
+      "ownersValue": 334484
+    },
+    "2024": {
+      "cash": 161822,
+      "owedByCustomers": 8394,
+      "stock": 34496,
+      "machines": 172426,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 32854,
+      "bankLoans": 4721,
+      "otherDebts": 0,
+      "ownersValue": 339563
+    },
+    "2025": {
+      "cash": 157302,
+      "owedByCustomers": 8160,
+      "stock": 33533,
+      "machines": 167610,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 31936,
+      "bankLoans": 4589,
+      "otherDebts": 0,
+      "ownersValue": 330080
+    }
+  },
+  "bank": {
+    "name": "Stonefield Test Bank",
+    "account": "TEST-0000685",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 149291,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 60027,
+        "balance": 209318
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -6508,
+        "balance": 202810
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -19615,
+        "balance": 183195
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 60027,
+        "balance": 243222
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -66617,
+        "balance": 176605
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 60026,
+        "balance": 236631
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -19614,
+        "balance": 217017
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 60026,
+        "balance": 277043
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -66617,
+        "balance": 210426
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -53124,
+        "balance": 157302
+      }
+    ],
+    "closing": 157302
+  },
+  "salesIds": [
+    "co-0000685-inv-0009",
+    "co-0000685-inv-0007",
+    "co-0000685-inv-0001",
+    "co-0000685-inv-0005",
+    "co-0000685-inv-0003"
+  ],
+  "billIds": [
+    "co-0000700-inv-0067",
+    "co-0000696-inv-0108",
+    "vendor-0000685-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000685-1",
+      "name": "Haven Lane Business Supply, LLC",
+      "annualAmount": 344089,
+      "outstanding": 16969,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000685-1-bill",
+        "sellerId": "vendor-0000685-1",
+        "customerId": "co-0000685",
+        "customerName": "Uptown Dental Care, LLC",
+        "issued": "2025-12-12",
+        "due": "2026-01-11",
+        "amount": 16969,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000685-1",
+      "ordered": "2025-12-13",
+      "deliveryId": "DN-0000685-1",
+      "delivered": "2025-12-25",
+      "invoiceId": "co-0000700-inv-0067"
+    },
+    {
+      "orderId": "PO-0000685-2",
+      "ordered": "2025-12-15",
+      "deliveryId": "DN-0000685-2",
+      "delivered": "2025-12-29",
+      "invoiceId": "co-0000696-inv-0108"
+    }
+  ]
+}

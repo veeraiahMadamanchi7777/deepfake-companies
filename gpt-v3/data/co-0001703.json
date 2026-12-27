@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001703",
+  "source": "gpt-v2/dataset/companies/003/co-0001703.json",
+  "design": 7,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 323917,
+      "owedByCustomers": 178813,
+      "stock": 16987,
+      "machines": 78635,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 41122,
+      "bankLoans": 32546,
+      "otherDebts": 0,
+      "ownersValue": 524684
+    },
+    "2024": {
+      "cash": 342866,
+      "owedByCustomers": 189274,
+      "stock": 17981,
+      "machines": 83236,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 43527,
+      "bankLoans": 34450,
+      "otherDebts": 0,
+      "ownersValue": 555380
+    },
+    "2025": {
+      "cash": 349080,
+      "owedByCustomers": 192704,
+      "stock": 18307,
+      "machines": 84744,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 44316,
+      "bankLoans": 35074,
+      "otherDebts": 0,
+      "ownersValue": 565445
+    }
+  },
+  "bank": {
+    "name": "Alderbrook Test Bank",
+    "account": "TEST-0001703",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 329292,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 39908,
+        "balance": 369200
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -9039,
+        "balance": 360161
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -21418,
+        "balance": 338743
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 39907,
+        "balance": 378650
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -28175,
+        "balance": 350475
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 39907,
+        "balance": 390382
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -21417,
+        "balance": 368965
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 39907,
+        "balance": 408872
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -28175,
+        "balance": 380697
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -31617,
+        "balance": 349080
+      }
+    ],
+    "closing": 349080
+  },
+  "salesIds": [
+    "co-0001703-inv-0021",
+    "co-0001703-inv-0001",
+    "co-0001703-inv-0015",
+    "co-0001703-inv-0006",
+    "co-0001703-inv-0019"
+  ],
+  "billIds": [
+    "co-0001066-inv-0004",
+    "co-0001066-inv-0003",
+    "vendor-0001703-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001703-1",
+      "name": "Pine Park Business Supply, LLC",
+      "annualAmount": 359099,
+      "outstanding": 30499,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001703-1-bill",
+        "sellerId": "vendor-0001703-1",
+        "customerId": "co-0001703",
+        "customerName": "Thompson Greenhouses, LLC",
+        "issued": "2025-12-15",
+        "due": "2026-01-14",
+        "amount": 30499,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001703-1",
+      "ordered": "2025-11-17",
+      "deliveryId": "DN-0001703-1",
+      "delivered": "2025-11-22",
+      "invoiceId": "co-0001066-inv-0004"
+    },
+    {
+      "orderId": "PO-0001703-2",
+      "ordered": "2025-08-18",
+      "deliveryId": "DN-0001703-2",
+      "delivered": "2025-09-01",
+      "invoiceId": "co-0001066-inv-0003"
+    }
+  ]
+}

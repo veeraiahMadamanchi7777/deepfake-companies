@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0002000",
+  "source": "gpt-v2/dataset/companies/003/co-0002000.json",
+  "design": 8,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 465317,
+      "owedByCustomers": 373354,
+      "stock": 118743,
+      "machines": 354616,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 137282,
+      "bankLoans": 188217,
+      "otherDebts": 0,
+      "ownersValue": 986531
+    },
+    "2024": {
+      "cash": 512004,
+      "owedByCustomers": 410814,
+      "stock": 130657,
+      "machines": 390196,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 151056,
+      "bankLoans": 207102,
+      "otherDebts": 0,
+      "ownersValue": 1085513
+    },
+    "2025": {
+      "cash": 553283,
+      "owedByCustomers": 443935,
+      "stock": 141191,
+      "machines": 421655,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 163235,
+      "bankLoans": 223799,
+      "otherDebts": 0,
+      "ownersValue": 1173030
+    }
+  },
+  "bank": {
+    "name": "Willowbend Test Bank",
+    "account": "TEST-0002000",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 512964,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 105082,
+        "balance": 618046
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -15947,
+        "balance": 602099
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -82588,
+        "balance": 519511
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 105082,
+        "balance": 624593
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -73883,
+        "balance": 550710
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 105081,
+        "balance": 655791
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -82587,
+        "balance": 573204
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 105081,
+        "balance": 678285
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -73883,
+        "balance": 604402
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -51119,
+        "balance": 553283
+      }
+    ],
+    "closing": 553283
+  },
+  "salesIds": [
+    "co-0002000-inv-0006",
+    "co-0002000-inv-0002",
+    "co-0002000-inv-0004",
+    "co-0002000-inv-0001",
+    "co-0002000-inv-0003"
+  ],
+  "billIds": [
+    "co-0001993-inv-0002",
+    "co-0000073-inv-0027",
+    "vendor-0002000-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0002000-1",
+      "name": "Stone Park Business Supply, LLC",
+      "annualAmount": 1364759,
+      "outstanding": 93477,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0002000-1-bill",
+        "sellerId": "vendor-0002000-1",
+        "customerId": "co-0002000",
+        "customerName": "Aspen Crossing Heating & Air, LLC",
+        "issued": "2025-12-06",
+        "due": "2026-01-05",
+        "amount": 93477,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0002000-1",
+      "ordered": "2025-12-18",
+      "deliveryId": "DN-0002000-1",
+      "delivered": "2025-12-27",
+      "invoiceId": "co-0001993-inv-0002"
+    },
+    {
+      "orderId": "PO-0002000-2",
+      "ordered": "2025-12-14",
+      "deliveryId": "DN-0002000-2",
+      "delivered": "2025-12-23",
+      "invoiceId": "co-0000073-inv-0027"
+    }
+  ]
+}

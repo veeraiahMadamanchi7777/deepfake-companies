@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000471",
+  "source": "gpt-v2/dataset/companies/000/co-0000471.json",
+  "design": 7,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 52806,
+      "owedByCustomers": 94946,
+      "stock": 0,
+      "machines": 230291,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 15509,
+      "bankLoans": 139238,
+      "otherDebts": 0,
+      "ownersValue": 223296
+    },
+    "2024": {
+      "cash": 54927,
+      "owedByCustomers": 98759,
+      "stock": 0,
+      "machines": 239540,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 16131,
+      "bankLoans": 144830,
+      "otherDebts": 0,
+      "ownersValue": 232265
+    },
+    "2025": {
+      "cash": 48422,
+      "owedByCustomers": 87063,
+      "stock": 0,
+      "machines": 211172,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 14221,
+      "bankLoans": 127678,
+      "otherDebts": 0,
+      "ownersValue": 204758
+    }
+  },
+  "bank": {
+    "name": "Alderbrook Test Bank",
+    "account": "TEST-0000471",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 47833,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 25209,
+        "balance": 73042
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -5652,
+        "balance": 67390
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -11116,
+        "balance": 56274
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 25209,
+        "balance": 81483
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -24762,
+        "balance": 56721
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 25209,
+        "balance": 81930
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -11116,
+        "balance": 70814
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 25209,
+        "balance": 96023
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -24762,
+        "balance": 71261
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -22839,
+        "balance": 48422
+      }
+    ],
+    "closing": 48422
+  },
+  "salesIds": [
+    "co-0000471-inv-0006",
+    "co-0000471-inv-0004",
+    "co-0000471-inv-0007",
+    "co-0000471-inv-0003",
+    "co-0000471-inv-0002"
+  ],
+  "billIds": [
+    "co-0001116-inv-0013",
+    "co-0000458-inv-0021",
+    "vendor-0000471-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000471-1",
+      "name": "West Lane Business Supply, LLC",
+      "annualAmount": 194278,
+      "outstanding": 9049,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000471-1-bill",
+        "sellerId": "vendor-0000471-1",
+        "customerId": "co-0000471",
+        "customerName": "Summit Heights Courier Service, LLC",
+        "issued": "2025-12-21",
+        "due": "2026-01-20",
+        "amount": 9049,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000471-1",
+      "ordered": "2025-12-07",
+      "deliveryId": "DN-0000471-1",
+      "delivered": "2025-12-22",
+      "invoiceId": "co-0001116-inv-0013"
+    },
+    {
+      "orderId": "PO-0000471-2",
+      "ordered": "2025-08-18",
+      "deliveryId": "DN-0000471-2",
+      "delivered": "2025-09-02",
+      "invoiceId": "co-0000458-inv-0021"
+    }
+  ]
+}

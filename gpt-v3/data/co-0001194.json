@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001194",
+  "source": "gpt-v2/dataset/companies/002/co-0001194.json",
+  "design": 2,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 470957,
+      "owedByCustomers": 495786,
+      "stock": 114588,
+      "machines": 369113,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 101504,
+      "bankLoans": 170220,
+      "otherDebts": 0,
+      "ownersValue": 1178720
+    },
+    "2024": {
+      "cash": 512323,
+      "owedByCustomers": 539332,
+      "stock": 124653,
+      "machines": 401533,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 110419,
+      "bankLoans": 185171,
+      "otherDebts": 0,
+      "ownersValue": 1282251
+    },
+    "2025": {
+      "cash": 550764,
+      "owedByCustomers": 579800,
+      "stock": 134006,
+      "machines": 431661,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 118704,
+      "bankLoans": 199065,
+      "otherDebts": 0,
+      "ownersValue": 1378462
+    }
+  },
+  "bank": {
+    "name": "Foxhaven Test Bank",
+    "account": "TEST-0001194",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 508827,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 98229,
+        "balance": 607056
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -19758,
+        "balance": 587298
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -67934,
+        "balance": 519364
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 98229,
+        "balance": 617593
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -69196,
+        "balance": 548397
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 98229,
+        "balance": 646626
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -67934,
+        "balance": 578692
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 98229,
+        "balance": 676921
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -69196,
+        "balance": 607725
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -56961,
+        "balance": 550764
+      }
+    ],
+    "closing": 550764
+  },
+  "salesIds": [
+    "co-0001194-inv-0021",
+    "co-0001194-inv-0031",
+    "co-0001194-inv-0044",
+    "co-0001194-inv-0078",
+    "co-0001194-inv-0060"
+  ],
+  "billIds": [
+    "co-0001838-inv-0002",
+    "co-0001838-inv-0001",
+    "vendor-0001194-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001194-1",
+      "name": "Pine Creek Business Supply, LLC",
+      "annualAmount": 1212737,
+      "outstanding": 89709,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001194-1-bill",
+        "sellerId": "vendor-0001194-1",
+        "customerId": "co-0001194",
+        "customerName": "Chicago Printing, LLC",
+        "issued": "2025-12-06",
+        "due": "2026-01-05",
+        "amount": 89709,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001194-1",
+      "ordered": "2025-12-16",
+      "deliveryId": "DN-0001194-1",
+      "delivered": "2025-12-21",
+      "invoiceId": "co-0001838-inv-0002"
+    },
+    {
+      "orderId": "PO-0001194-2",
+      "ordered": "2025-11-20",
+      "deliveryId": "DN-0001194-2",
+      "delivered": "2025-11-28",
+      "invoiceId": "co-0001838-inv-0001"
+    }
+  ]
+}

@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000902",
+  "source": "gpt-v2/dataset/companies/001/co-0000902.json",
+  "design": 6,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 104570,
+      "owedByCustomers": 108756,
+      "stock": 57753,
+      "machines": 54926,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 50144,
+      "bankLoans": 66818,
+      "otherDebts": 0,
+      "ownersValue": 209043
+    },
+    "2024": {
+      "cash": 110930,
+      "owedByCustomers": 115371,
+      "stock": 61266,
+      "machines": 58266,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 53194,
+      "bankLoans": 70882,
+      "otherDebts": 0,
+      "ownersValue": 221757
+    },
+    "2025": {
+      "cash": 130396,
+      "owedByCustomers": 135616,
+      "stock": 72017,
+      "machines": 68491,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 62528,
+      "bankLoans": 83320,
+      "otherDebts": 0,
+      "ownersValue": 260672
+    }
+  },
+  "bank": {
+    "name": "Foxhaven Test Bank",
+    "account": "TEST-0000902",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 134413,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 26323,
+        "balance": 160736
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -5785,
+        "balance": 154951
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -26078,
+        "balance": 128873
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 26323,
+        "balance": 155196
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -18367,
+        "balance": 136829
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 26322,
+        "balance": 163151
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -26077,
+        "balance": 137074
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 26322,
+        "balance": 163396
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -18367,
+        "balance": 145029
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -14633,
+        "balance": 130396
+      }
+    ],
+    "closing": 130396
+  },
+  "salesIds": [
+    "co-0000902-inv-0007",
+    "co-0000902-inv-0005",
+    "co-0000902-inv-0006",
+    "co-0000902-inv-0004",
+    "co-0000902-inv-0003"
+  ],
+  "billIds": [
+    "co-0000903-inv-0004",
+    "co-0000906-inv-0008",
+    "vendor-0000902-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000902-1",
+      "name": "Highland Bridge Business Supply, LLC",
+      "annualAmount": 373791,
+      "outstanding": 40963,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000902-1-bill",
+        "sellerId": "vendor-0000902-1",
+        "customerId": "co-0000902",
+        "customerName": "Martinez & Cooper Steel Fabrication, LLC",
+        "issued": "2025-12-22",
+        "due": "2026-01-21",
+        "amount": 40963,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000902-1",
+      "ordered": "2025-12-14",
+      "deliveryId": "DN-0000902-1",
+      "delivered": "2025-12-29",
+      "invoiceId": "co-0000903-inv-0004"
+    },
+    {
+      "orderId": "PO-0000902-2",
+      "ordered": "2025-12-11",
+      "deliveryId": "DN-0000902-2",
+      "delivered": "2025-12-25",
+      "invoiceId": "co-0000906-inv-0008"
+    }
+  ]
+}

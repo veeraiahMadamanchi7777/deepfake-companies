@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001955",
+  "source": "gpt-v2/dataset/companies/003/co-0001955.json",
+  "design": 3,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 37810,
+      "owedByCustomers": 78262,
+      "stock": 5771,
+      "machines": 69503,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 19116,
+      "bankLoans": 32627,
+      "otherDebts": 0,
+      "ownersValue": 139603
+    },
+    "2024": {
+      "cash": 40198,
+      "owedByCustomers": 83204,
+      "stock": 6135,
+      "machines": 73892,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 20323,
+      "bankLoans": 34688,
+      "otherDebts": 0,
+      "ownersValue": 148418
+    },
+    "2025": {
+      "cash": 35199,
+      "owedByCustomers": 72857,
+      "stock": 5372,
+      "machines": 64703,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 17796,
+      "bankLoans": 30374,
+      "otherDebts": 0,
+      "ownersValue": 129961
+    }
+  },
+  "bank": {
+    "name": "Alderbrook Test Bank",
+    "account": "TEST-0001955",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 35712,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 18808,
+        "balance": 54520
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -2581,
+        "balance": 51939
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -9077,
+        "balance": 42862
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 18808,
+        "balance": 61670
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -18579,
+        "balance": 43091
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 18808,
+        "balance": 61899
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -9077,
+        "balance": 52822
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 18807,
+        "balance": 71629
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -18579,
+        "balance": 53050
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -17851,
+        "balance": 35199
+      }
+    ],
+    "closing": 35199
+  },
+  "salesIds": [
+    "co-0001955-inv-0001",
+    "co-0001955-inv-0013",
+    "co-0001955-inv-0003",
+    "co-0001955-inv-0009",
+    "co-0001955-inv-0011"
+  ],
+  "billIds": [
+    "co-0000692-inv-0002",
+    "co-0000064-inv-0004",
+    "vendor-0001955-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001955-1",
+      "name": "Haven Park Business Supply, LLC",
+      "annualAmount": 159355,
+      "outstanding": 11351,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001955-1-bill",
+        "sellerId": "vendor-0001955-1",
+        "customerId": "co-0001955",
+        "customerName": "Charlotte Landscaping, LLC",
+        "issued": "2025-12-18",
+        "due": "2026-01-17",
+        "amount": 11351,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001955-1",
+      "ordered": "2025-11-21",
+      "deliveryId": "DN-0001955-1",
+      "delivered": "2025-12-03",
+      "invoiceId": "co-0000692-inv-0002"
+    },
+    {
+      "orderId": "PO-0001955-2",
+      "ordered": "2025-12-10",
+      "deliveryId": "DN-0001955-2",
+      "delivered": "2025-12-19",
+      "invoiceId": "co-0000064-inv-0004"
+    }
+  ]
+}

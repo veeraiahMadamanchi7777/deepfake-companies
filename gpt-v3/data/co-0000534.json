@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000534",
+  "source": "gpt-v2/dataset/companies/001/co-0000534.json",
+  "design": 6,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 455310,
+      "owedByCustomers": 598957,
+      "stock": 209185,
+      "machines": 1210523,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 196178,
+      "bankLoans": 641829,
+      "otherDebts": 0,
+      "ownersValue": 1635968
+    },
+    "2024": {
+      "cash": 461559,
+      "owedByCustomers": 607178,
+      "stock": 212056,
+      "machines": 1227138,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 198871,
+      "bankLoans": 650638,
+      "otherDebts": 0,
+      "ownersValue": 1658422
+    },
+    "2025": {
+      "cash": 457846,
+      "owedByCustomers": 602293,
+      "stock": 210350,
+      "machines": 1217266,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 197271,
+      "bankLoans": 645404,
+      "otherDebts": 0,
+      "ownersValue": 1645080
+    }
+  },
+  "bank": {
+    "name": "Foxhaven Test Bank",
+    "account": "TEST-0000534",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 473849,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 142579,
+        "balance": 616428
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -15067,
+        "balance": 601361
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -123042,
+        "balance": 478319
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 142579,
+        "balance": 620898
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -113375,
+        "balance": 507523
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 142578,
+        "balance": 650101
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -123041,
+        "balance": 527060
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 142578,
+        "balance": 669638
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -113375,
+        "balance": 556263
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -98417,
+        "balance": 457846
+      }
+    ],
+    "closing": 457846
+  },
+  "salesIds": [
+    "co-0000534-inv-0022",
+    "co-0000534-inv-0026",
+    "co-0000534-inv-0014",
+    "co-0000534-inv-0018",
+    "co-0000534-inv-0020"
+  ],
+  "billIds": [
+    "co-0001806-inv-0008",
+    "co-0001155-inv-0006",
+    "vendor-0000534-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000534-1",
+      "name": "West Creek Business Supply, LLC",
+      "annualAmount": 2155919,
+      "outstanding": 100413,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000534-1-bill",
+        "sellerId": "vendor-0000534-1",
+        "customerId": "co-0000534",
+        "customerName": "King Heating & Air, LLC",
+        "issued": "2025-12-14",
+        "due": "2026-01-13",
+        "amount": 100413,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000534-1",
+      "ordered": "2025-12-20",
+      "deliveryId": "DN-0000534-1",
+      "delivered": "2025-12-27",
+      "invoiceId": "co-0001806-inv-0008"
+    },
+    {
+      "orderId": "PO-0000534-2",
+      "ordered": "2025-11-20",
+      "deliveryId": "DN-0000534-2",
+      "delivered": "2025-12-02",
+      "invoiceId": "co-0001155-inv-0006"
+    }
+  ]
+}

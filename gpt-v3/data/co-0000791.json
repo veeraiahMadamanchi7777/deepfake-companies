@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000791",
+  "source": "gpt-v2/dataset/companies/001/co-0000791.json",
+  "design": 7,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 65906,
+      "owedByCustomers": 87240,
+      "stock": 6342,
+      "machines": 105094,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 25918,
+      "bankLoans": 61126,
+      "otherDebts": 0,
+      "ownersValue": 177538
+    },
+    "2024": {
+      "cash": 71709,
+      "owedByCustomers": 94922,
+      "stock": 6900,
+      "machines": 114348,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 28201,
+      "bankLoans": 66508,
+      "otherDebts": 0,
+      "ownersValue": 193170
+    },
+    "2025": {
+      "cash": 56283,
+      "owedByCustomers": 74502,
+      "stock": 5416,
+      "machines": 89749,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 22134,
+      "bankLoans": 52201,
+      "otherDebts": 0,
+      "ownersValue": 151615
+    }
+  },
+  "bank": {
+    "name": "Alderbrook Test Bank",
+    "account": "TEST-0000791",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 52606,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 25931,
+        "balance": 78537
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -3360,
+        "balance": 75177
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -9152,
+        "balance": 66025
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 25931,
+        "balance": 91956
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -27417,
+        "balance": 64539
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 25931,
+        "balance": 90470
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -9151,
+        "balance": 81319
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 25930,
+        "balance": 107249
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -27417,
+        "balance": 79832
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -23549,
+        "balance": 56283
+      }
+    ],
+    "closing": 56283
+  },
+  "salesIds": [
+    "co-0000791-inv-0010",
+    "co-0000791-inv-0003",
+    "co-0000791-inv-0001",
+    "co-0000791-inv-0005",
+    "co-0000791-inv-0013"
+  ],
+  "billIds": [
+    "co-0001411-inv-0007",
+    "co-0000130-inv-0004",
+    "vendor-0000791-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000791-1",
+      "name": "Pine Creek Business Supply, LLC",
+      "annualAmount": 153653,
+      "outstanding": 15155,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000791-1-bill",
+        "sellerId": "vendor-0000791-1",
+        "customerId": "co-0000791",
+        "customerName": "Grand Trail Landscaping, LLC",
+        "issued": "2025-12-12",
+        "due": "2026-01-11",
+        "amount": 15155,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000791-1",
+      "ordered": "2025-12-04",
+      "deliveryId": "DN-0000791-1",
+      "delivered": "2025-12-09",
+      "invoiceId": "co-0001411-inv-0007"
+    },
+    {
+      "orderId": "PO-0000791-2",
+      "ordered": "2025-12-02",
+      "deliveryId": "DN-0000791-2",
+      "delivered": "2025-12-13",
+      "invoiceId": "co-0000130-inv-0004"
+    }
+  ]
+}

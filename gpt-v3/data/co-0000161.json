@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000161",
+  "source": "gpt-v2/dataset/companies/000/co-0000161.json",
+  "design": 1,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 580591,
+      "owedByCustomers": 133844,
+      "stock": 123989,
+      "machines": 88930,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 136847,
+      "bankLoans": 48370,
+      "otherDebts": 0,
+      "ownersValue": 742137
+    },
+    "2024": {
+      "cash": 606352,
+      "owedByCustomers": 139782,
+      "stock": 129491,
+      "machines": 92875,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 142919,
+      "bankLoans": 50516,
+      "otherDebts": 0,
+      "ownersValue": 775065
+    },
+    "2025": {
+      "cash": 607322,
+      "owedByCustomers": 140006,
+      "stock": 129698,
+      "machines": 93024,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 143148,
+      "bankLoans": 50597,
+      "otherDebts": 0,
+      "ownersValue": 776305
+    }
+  },
+  "bank": {
+    "name": "Stonefield Test Bank",
+    "account": "TEST-0000161",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 589426,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 95781,
+        "balance": 685207
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -32670,
+        "balance": 652537
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -73055,
+        "balance": 579482
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 95780,
+        "balance": 675262
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -70821,
+        "balance": 604441
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 95780,
+        "balance": 700221
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -73055,
+        "balance": 627166
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 95780,
+        "balance": 722946
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -70821,
+        "balance": 652125
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -44803,
+        "balance": 607322
+      }
+    ],
+    "closing": 607322
+  },
+  "salesIds": [
+    "co-0000161-inv-0010",
+    "co-0000161-inv-0004",
+    "co-0000161-inv-0002",
+    "co-0000161-inv-0003",
+    "co-0000161-inv-0006"
+  ],
+  "billIds": [
+    "co-0000815-inv-0023",
+    "co-0000818-inv-0014",
+    "vendor-0000161-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000161-1",
+      "name": "Valley Point Business Supply, LLC",
+      "annualAmount": 1422527,
+      "outstanding": 105228,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000161-1-bill",
+        "sellerId": "vendor-0000161-1",
+        "customerId": "co-0000161",
+        "customerName": "Pine Oaks Auto Care, LLC",
+        "issued": "2025-12-15",
+        "due": "2026-01-14",
+        "amount": 105228,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000161-1",
+      "ordered": "2025-11-20",
+      "deliveryId": "DN-0000161-1",
+      "delivered": "2025-11-28",
+      "invoiceId": "co-0000815-inv-0023"
+    },
+    {
+      "orderId": "PO-0000161-2",
+      "ordered": "2025-10-11",
+      "deliveryId": "DN-0000161-2",
+      "delivered": "2025-10-23",
+      "invoiceId": "co-0000818-inv-0014"
+    }
+  ]
+}

@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000074",
+  "source": "gpt-v2/dataset/companies/000/co-0000074.json",
+  "design": 2,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 129867,
+      "owedByCustomers": 134428,
+      "stock": 6137,
+      "machines": 6157,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 12833,
+      "bankLoans": 20230,
+      "otherDebts": 0,
+      "ownersValue": 243526
+    },
+    "2024": {
+      "cash": 131041,
+      "owedByCustomers": 135643,
+      "stock": 6193,
+      "machines": 6212,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 12949,
+      "bankLoans": 20413,
+      "otherDebts": 0,
+      "ownersValue": 245727
+    },
+    "2025": {
+      "cash": 138647,
+      "owedByCustomers": 143516,
+      "stock": 6552,
+      "machines": 6573,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 13701,
+      "bankLoans": 21598,
+      "otherDebts": 0,
+      "ownersValue": 259989
+    }
+  },
+  "bank": {
+    "name": "Foxhaven Test Bank",
+    "account": "TEST-0000074",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 149026,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 25756,
+        "balance": 174782
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -2693,
+        "balance": 172089
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -6643,
+        "balance": 165446
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 25756,
+        "balance": 191202
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -34029,
+        "balance": 157173
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 25755,
+        "balance": 182928
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -6643,
+        "balance": 176285
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 25755,
+        "balance": 202040
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -34029,
+        "balance": 168011
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -29364,
+        "balance": 138647
+      }
+    ],
+    "closing": 138647
+  },
+  "salesIds": [
+    "co-0000074-inv-0020",
+    "co-0000074-inv-0017",
+    "co-0000074-inv-0002",
+    "co-0000074-inv-0003",
+    "co-0000074-inv-0022"
+  ],
+  "billIds": [
+    "co-0000711-inv-0007",
+    "co-0000711-inv-0006",
+    "vendor-0000074-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000074-1",
+      "name": "Stone Lane Business Supply, LLC",
+      "annualAmount": 107816,
+      "outstanding": 7975,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000074-1-bill",
+        "sellerId": "vendor-0000074-1",
+        "customerId": "co-0000074",
+        "customerName": "Cedar Mills Cleaning Services, Inc.",
+        "issued": "2025-12-07",
+        "due": "2026-01-06",
+        "amount": 7975,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000074-1",
+      "ordered": "2025-12-11",
+      "deliveryId": "DN-0000074-1",
+      "delivered": "2025-12-16",
+      "invoiceId": "co-0000711-inv-0007"
+    },
+    {
+      "orderId": "PO-0000074-2",
+      "ordered": "2025-11-14",
+      "deliveryId": "DN-0000074-2",
+      "delivered": "2025-11-20",
+      "invoiceId": "co-0000711-inv-0006"
+    }
+  ]
+}

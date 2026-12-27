@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000083",
+  "source": "gpt-v2/dataset/companies/000/co-0000083.json",
+  "design": 3,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 420292,
+      "owedByCustomers": 683609,
+      "stock": 52055,
+      "machines": 214685,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 261624,
+      "bankLoans": 150457,
+      "otherDebts": 0,
+      "ownersValue": 958560
+    },
+    "2024": {
+      "cash": 440045,
+      "owedByCustomers": 715739,
+      "stock": 54501,
+      "machines": 224775,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 273921,
+      "bankLoans": 157528,
+      "otherDebts": 0,
+      "ownersValue": 1003611
+    },
+    "2025": {
+      "cash": 458686,
+      "owedByCustomers": 746058,
+      "stock": 56810,
+      "machines": 234297,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 285524,
+      "bankLoans": 164201,
+      "otherDebts": 0,
+      "ownersValue": 1046126
+    }
+  },
+  "bank": {
+    "name": "Alderbrook Test Bank",
+    "account": "TEST-0000083",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 457341,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 144457,
+        "balance": 601798
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -26019,
+        "balance": 575779
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -215997,
+        "balance": 359782
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 144457,
+        "balance": 504239
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -43829,
+        "balance": 460410
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 144457,
+        "balance": 604867
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -215997,
+        "balance": 388870
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 144456,
+        "balance": 533326
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -43829,
+        "balance": 489497
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -30811,
+        "balance": 458686
+      }
+    ],
+    "closing": 458686
+  },
+  "salesIds": [
+    "co-0000083-inv-0001",
+    "co-0000083-inv-0007",
+    "co-0000083-inv-0005",
+    "co-0000083-inv-0011",
+    "co-0000083-inv-0009"
+  ],
+  "billIds": [
+    "co-0000085-inv-0006",
+    "co-0000085-inv-0005",
+    "vendor-0000083-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000083-1",
+      "name": "Valley Point Business Supply, LLC",
+      "annualAmount": 3572888,
+      "outstanding": 176197,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000083-1-bill",
+        "sellerId": "vendor-0000083-1",
+        "customerId": "co-0000083",
+        "customerName": "Barton Hill Produce Supply, Inc.",
+        "issued": "2025-12-05",
+        "due": "2026-01-04",
+        "amount": 176197,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000083-1",
+      "ordered": "2025-11-23",
+      "deliveryId": "DN-0000083-1",
+      "delivered": "2025-12-09",
+      "invoiceId": "co-0000085-inv-0006"
+    },
+    {
+      "orderId": "PO-0000083-2",
+      "ordered": "2025-11-12",
+      "deliveryId": "DN-0000083-2",
+      "delivered": "2025-11-25",
+      "invoiceId": "co-0000085-inv-0005"
+    }
+  ]
+}

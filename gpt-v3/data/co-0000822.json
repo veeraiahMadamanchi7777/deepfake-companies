@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000822",
+  "source": "gpt-v2/dataset/companies/001/co-0000822.json",
+  "design": 6,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 431831,
+      "owedByCustomers": 435797,
+      "stock": 137720,
+      "machines": 1203206,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 92772,
+      "bankLoans": 201377,
+      "otherDebts": 0,
+      "ownersValue": 1914405
+    },
+    "2024": {
+      "cash": 446613,
+      "owedByCustomers": 450714,
+      "stock": 142434,
+      "machines": 1244394,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 95948,
+      "bankLoans": 208270,
+      "otherDebts": 0,
+      "ownersValue": 1979937
+    },
+    "2025": {
+      "cash": 442577,
+      "owedByCustomers": 446641,
+      "stock": 141147,
+      "machines": 1233147,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 95081,
+      "bankLoans": 206388,
+      "otherDebts": 0,
+      "ownersValue": 1962043
+    }
+  },
+  "bank": {
+    "name": "Foxhaven Test Bank",
+    "account": "TEST-0000822",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 445918,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 59686,
+        "balance": 505604
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -19668,
+        "balance": 485936
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -43809,
+        "balance": 442127
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 59685,
+        "balance": 501812
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -47496,
+        "balance": 454316
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 59685,
+        "balance": 514001
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -43808,
+        "balance": 470193
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 59685,
+        "balance": 529878
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -47496,
+        "balance": 482382
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -39805,
+        "balance": 442577
+      }
+    ],
+    "closing": 442577
+  },
+  "salesIds": [
+    "co-0000822-inv-0005",
+    "co-0000822-inv-0013",
+    "co-0000822-inv-0001",
+    "co-0000822-inv-0011",
+    "co-0000822-inv-0009"
+  ],
+  "billIds": [
+    "co-0001467-inv-0009",
+    "co-0001461-inv-0006",
+    "vendor-0000822-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000822-1",
+      "name": "Pine Bridge Business Supply, LLC",
+      "annualAmount": 636284,
+      "outstanding": 40095,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000822-1-bill",
+        "sellerId": "vendor-0000822-1",
+        "customerId": "co-0000822",
+        "customerName": "Garcia Machine Works, LLC",
+        "issued": "2025-12-21",
+        "due": "2026-01-20",
+        "amount": 40095,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000822-1",
+      "ordered": "2025-11-07",
+      "deliveryId": "DN-0000822-1",
+      "delivered": "2025-11-20",
+      "invoiceId": "co-0001467-inv-0009"
+    },
+    {
+      "orderId": "PO-0000822-2",
+      "ordered": "2025-11-09",
+      "deliveryId": "DN-0000822-2",
+      "delivered": "2025-11-22",
+      "invoiceId": "co-0001461-inv-0006"
+    }
+  ]
+}

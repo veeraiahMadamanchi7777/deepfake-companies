@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001359",
+  "source": "gpt-v2/dataset/companies/002/co-0001359.json",
+  "design": 7,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 1483421,
+      "owedByCustomers": 921956,
+      "stock": 373278,
+      "machines": 265308,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 243554,
+      "bankLoans": 466012,
+      "otherDebts": 0,
+      "ownersValue": 2334397
+    },
+    "2024": {
+      "cash": 1535848,
+      "owedByCustomers": 954539,
+      "stock": 386471,
+      "machines": 274684,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 252162,
+      "bankLoans": 482481,
+      "otherDebts": 0,
+      "ownersValue": 2416899
+    },
+    "2025": {
+      "cash": 1614762,
+      "owedByCustomers": 1003585,
+      "stock": 406328,
+      "machines": 288798,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 265118,
+      "bankLoans": 507272,
+      "otherDebts": 0,
+      "ownersValue": 2541083
+    }
+  },
+  "bank": {
+    "name": "Alderbrook Test Bank",
+    "account": "TEST-0001359",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 1757952,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 124815,
+        "balance": 1882767
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -42313,
+        "balance": 1840454
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -147133,
+        "balance": 1693321
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 124815,
+        "balance": 1818136
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -97667,
+        "balance": 1720469
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 124815,
+        "balance": 1845284
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -147132,
+        "balance": 1698152
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 124814,
+        "balance": 1822966
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -97667,
+        "balance": 1725299
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -110537,
+        "balance": 1614762
+      }
+    ],
+    "closing": 1614762
+  },
+  "salesIds": [
+    "co-0001359-inv-0011",
+    "co-0001359-inv-0018",
+    "co-0001359-inv-0020",
+    "co-0001359-inv-0002",
+    "co-0001359-inv-0008"
+  ],
+  "billIds": [
+    "co-0000724-inv-0001",
+    "co-0000721-inv-0005",
+    "vendor-0001359-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001359-1",
+      "name": "West Lane Business Supply, LLC",
+      "annualAmount": 2545776,
+      "outstanding": 132520,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001359-1-bill",
+        "sellerId": "vendor-0001359-1",
+        "customerId": "co-0001359",
+        "customerName": "Kim Steel Fabrication, LLC",
+        "issued": "2025-12-14",
+        "due": "2026-01-13",
+        "amount": 132520,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001359-1",
+      "ordered": "2025-12-05",
+      "deliveryId": "DN-0001359-1",
+      "delivered": "2025-12-18",
+      "invoiceId": "co-0000724-inv-0001"
+    },
+    {
+      "orderId": "PO-0001359-2",
+      "ordered": "2025-11-19",
+      "deliveryId": "DN-0001359-2",
+      "delivered": "2025-12-01",
+      "invoiceId": "co-0000721-inv-0005"
+    }
+  ]
+}

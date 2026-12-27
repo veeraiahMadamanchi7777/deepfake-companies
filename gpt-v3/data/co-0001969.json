@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001969",
+  "source": "gpt-v2/dataset/companies/003/co-0001969.json",
+  "design": 1,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 117505,
+      "owedByCustomers": 298206,
+      "stock": 22147,
+      "machines": 131153,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 185329,
+      "bankLoans": 72837,
+      "otherDebts": 0,
+      "ownersValue": 310845
+    },
+    "2024": {
+      "cash": 125204,
+      "owedByCustomers": 317745,
+      "stock": 23598,
+      "machines": 139747,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 197472,
+      "bankLoans": 77610,
+      "otherDebts": 0,
+      "ownersValue": 331212
+    },
+    "2025": {
+      "cash": 109380,
+      "owedByCustomers": 277587,
+      "stock": 20616,
+      "machines": 122085,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 172515,
+      "bankLoans": 67801,
+      "otherDebts": 0,
+      "ownersValue": 289352
+    }
+  },
+  "bank": {
+    "name": "Stonefield Test Bank",
+    "account": "TEST-0001969",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 113953,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 53406,
+        "balance": 167359
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -6906,
+        "balance": 160453
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -78385,
+        "balance": 82068
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 53406,
+        "balance": 135474
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -18517,
+        "balance": 116957
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 53406,
+        "balance": 170363
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -78384,
+        "balance": 91979
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 53405,
+        "balance": 145384
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -18517,
+        "balance": 126867
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -17487,
+        "balance": 109380
+      }
+    ],
+    "closing": 109380
+  },
+  "salesIds": [
+    "co-0001969-inv-0002",
+    "co-0001969-inv-0001",
+    "co-0001969-inv-0006",
+    "co-0001969-inv-0008",
+    "co-0001969-inv-0017"
+  ],
+  "billIds": [
+    "co-0001340-inv-0001",
+    "co-0001966-inv-0032",
+    "vendor-0001969-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001969-1",
+      "name": "Haven Park Business Supply, LLC",
+      "annualAmount": 1225736,
+      "outstanding": 141044,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001969-1-bill",
+        "sellerId": "vendor-0001969-1",
+        "customerId": "co-0001969",
+        "customerName": "Nelson & Chang Produce Supply, LLC",
+        "issued": "2025-12-16",
+        "due": "2026-01-15",
+        "amount": 141044,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001969-1",
+      "ordered": "2025-12-16",
+      "deliveryId": "DN-0001969-1",
+      "delivered": "2025-12-29",
+      "invoiceId": "co-0001340-inv-0001"
+    },
+    {
+      "orderId": "PO-0001969-2",
+      "ordered": "2025-11-30",
+      "deliveryId": "DN-0001969-2",
+      "delivered": "2025-12-16",
+      "invoiceId": "co-0001966-inv-0032"
+    }
+  ]
+}

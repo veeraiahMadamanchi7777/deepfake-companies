@@ -1,0 +1,180 @@
+{
+  "companyId": "co-0000557",
+  "source": "gpt-v2/dataset/companies/001/co-0000557.json",
+  "design": 5,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 674337,
+      "owedByCustomers": 464032,
+      "stock": 161722,
+      "machines": 527888,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 147794,
+      "bankLoans": 391060,
+      "otherDebts": 0,
+      "ownersValue": 1289125
+    },
+    "2024": {
+      "cash": 671490,
+      "owedByCustomers": 462072,
+      "stock": 161039,
+      "machines": 525659,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 147170,
+      "bankLoans": 389409,
+      "otherDebts": 0,
+      "ownersValue": 1283681
+    },
+    "2025": {
+      "cash": 711422,
+      "owedByCustomers": 489551,
+      "stock": 170616,
+      "machines": 556919,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 155922,
+      "bankLoans": 412566,
+      "otherDebts": 0,
+      "ownersValue": 1360020
+    }
+  },
+  "bank": {
+    "name": "Stonefield Test Bank",
+    "account": "TEST-0000557",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 742141,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 106567,
+        "balance": 848708
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -17897,
+        "balance": 830811
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -99800,
+        "balance": 731011
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 106567,
+        "balance": 837578
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -86908,
+        "balance": 750670
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 106566,
+        "balance": 857236
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -99799,
+        "balance": 757437
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 106566,
+        "balance": 864003
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -86908,
+        "balance": 777095
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -65673,
+        "balance": 711422
+      }
+    ],
+    "closing": 711422
+  },
+  "salesIds": [
+    "co-0000557-inv-0007",
+    "co-0000557-inv-0019",
+    "co-0000557-inv-0015",
+    "co-0000557-inv-0001",
+    "co-0000557-inv-0011"
+  ],
+  "billIds": [
+    "co-0000571-inv-0082",
+    "vendor-0000557-1-bill",
+    "vendor-0000557-2-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000557-1",
+      "name": "West Lane Business Supply, LLC",
+      "annualAmount": 731120,
+      "outstanding": 30046,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000557-1-bill",
+        "sellerId": "vendor-0000557-1",
+        "customerId": "co-0000557",
+        "customerName": "Silver Crossing Heating & Air, LLC",
+        "issued": "2025-12-05",
+        "due": "2026-01-04",
+        "amount": 30046,
+        "description": "Operating supplies"
+      }
+    },
+    {
+      "companyId": "vendor-0000557-2",
+      "name": "Laurel Point Equipment Care, LLC",
+      "annualAmount": 731119,
+      "outstanding": 30046,
+      "supplies": "Equipment servicing",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000557-2-bill",
+        "sellerId": "vendor-0000557-2",
+        "customerId": "co-0000557",
+        "customerName": "Silver Crossing Heating & Air, LLC",
+        "issued": "2025-12-22",
+        "due": "2026-01-21",
+        "amount": 30046,
+        "description": "Equipment servicing"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000557-1",
+      "ordered": "2025-11-26",
+      "deliveryId": "DN-0000557-1",
+      "delivered": "2025-12-02",
+      "invoiceId": "co-0000571-inv-0082"
+    },
+    {
+      "orderId": "PO-0000557-2",
+      "ordered": "2025-11-21",
+      "deliveryId": "DN-0000557-2",
+      "delivered": "2025-12-05",
+      "invoiceId": "vendor-0000557-1-bill"
+    }
+  ]
+}

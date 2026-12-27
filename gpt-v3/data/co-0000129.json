@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000129",
+  "source": "gpt-v2/dataset/companies/000/co-0000129.json",
+  "design": 1,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 338200,
+      "owedByCustomers": 133848,
+      "stock": 123376,
+      "machines": 120996,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 101847,
+      "bankLoans": 83855,
+      "otherDebts": 0,
+      "ownersValue": 530718
+    },
+    "2024": {
+      "cash": 341251,
+      "owedByCustomers": 135055,
+      "stock": 124488,
+      "machines": 122087,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 102766,
+      "bankLoans": 84611,
+      "otherDebts": 0,
+      "ownersValue": 535504
+    },
+    "2025": {
+      "cash": 370740,
+      "owedByCustomers": 146726,
+      "stock": 135246,
+      "machines": 132637,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 111646,
+      "bankLoans": 91923,
+      "otherDebts": 0,
+      "ownersValue": 581780
+    }
+  },
+  "bank": {
+    "name": "Stonefield Test Bank",
+    "account": "TEST-0000129",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 354273,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 68734,
+        "balance": 423007
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -13215,
+        "balance": 409792
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -52740,
+        "balance": 357052
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 68733,
+        "balance": 425785
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -49421,
+        "balance": 376364
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 68733,
+        "balance": 445097
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -52740,
+        "balance": 392357
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 68733,
+        "balance": 461090
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -49421,
+        "balance": 411669
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -40929,
+        "balance": 370740
+      }
+    ],
+    "closing": 370740
+  },
+  "salesIds": [
+    "co-0000129-inv-0001",
+    "co-0000129-inv-0002",
+    "co-0000129-inv-0004",
+    "co-0000129-inv-0013",
+    "co-0000129-inv-0006"
+  ],
+  "billIds": [
+    "co-0001417-inv-0002",
+    "co-0001417-inv-0001",
+    "vendor-0000129-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000129-1",
+      "name": "Laurel Creek Business Supply, LLC",
+      "annualAmount": 941413,
+      "outstanding": 77376,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000129-1-bill",
+        "sellerId": "vendor-0000129-1",
+        "customerId": "co-0000129",
+        "customerName": "Davis Family Cabinetry, LLC",
+        "issued": "2025-12-15",
+        "due": "2026-01-14",
+        "amount": 77376,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000129-1",
+      "ordered": "2025-12-15",
+      "deliveryId": "DN-0000129-1",
+      "delivered": "2025-12-30",
+      "invoiceId": "co-0001417-inv-0002"
+    },
+    {
+      "orderId": "PO-0000129-2",
+      "ordered": "2025-09-06",
+      "deliveryId": "DN-0000129-2",
+      "delivered": "2025-09-17",
+      "invoiceId": "co-0001417-inv-0001"
+    }
+  ]
+}

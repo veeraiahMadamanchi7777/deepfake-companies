@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000476",
+  "source": "gpt-v2/dataset/companies/000/co-0000476.json",
+  "design": 4,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 288883,
+      "owedByCustomers": 8070,
+      "stock": 30182,
+      "machines": 109106,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 42331,
+      "bankLoans": 0,
+      "otherDebts": 0,
+      "ownersValue": 393910
+    },
+    "2024": {
+      "cash": 293706,
+      "owedByCustomers": 8205,
+      "stock": 30686,
+      "machines": 110927,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 43037,
+      "bankLoans": 0,
+      "otherDebts": 0,
+      "ownersValue": 400487
+    },
+    "2025": {
+      "cash": 322660,
+      "owedByCustomers": 9014,
+      "stock": 33711,
+      "machines": 121863,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 47280,
+      "bankLoans": 0,
+      "otherDebts": 0,
+      "ownersValue": 439968
+    }
+  },
+  "bank": {
+    "name": "Willowbend Test Bank",
+    "account": "TEST-0000476",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 313125,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 53639,
+        "balance": 366764
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -7175,
+        "balance": 359589
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -19719,
+        "balance": 339870
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 53639,
+        "balance": 393509
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -54000,
+        "balance": 339509
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 53638,
+        "balance": 393147
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -19719,
+        "balance": 373428
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 53638,
+        "balance": 427066
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -54000,
+        "balance": 373066
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -50406,
+        "balance": 322660
+      }
+    ],
+    "closing": 322660
+  },
+  "salesIds": [
+    "co-0000476-inv-0006",
+    "co-0000476-inv-0012",
+    "co-0000476-inv-0001",
+    "co-0000476-inv-0004",
+    "co-0000476-inv-0008"
+  ],
+  "billIds": [
+    "co-0001751-inv-0011",
+    "co-0001751-inv-0012",
+    "vendor-0000476-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000476-1",
+      "name": "Laurel Bridge Business Supply, LLC",
+      "annualAmount": 313071,
+      "outstanding": 29163,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000476-1-bill",
+        "sellerId": "vendor-0000476-1",
+        "customerId": "co-0000476",
+        "customerName": "Chestnut Woods Dental Care, Inc.",
+        "issued": "2025-12-11",
+        "due": "2026-01-10",
+        "amount": 29163,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000476-1",
+      "ordered": "2025-09-22",
+      "deliveryId": "DN-0000476-1",
+      "delivered": "2025-09-26",
+      "invoiceId": "co-0001751-inv-0011"
+    },
+    {
+      "orderId": "PO-0000476-2",
+      "ordered": "2025-12-09",
+      "deliveryId": "DN-0000476-2",
+      "delivered": "2025-12-18",
+      "invoiceId": "co-0001751-inv-0012"
+    }
+  ]
+}

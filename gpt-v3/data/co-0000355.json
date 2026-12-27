@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000355",
+  "source": "gpt-v2/dataset/companies/000/co-0000355.json",
+  "design": 3,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 187322,
+      "owedByCustomers": 136234,
+      "stock": 20852,
+      "machines": 74019,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 58216,
+      "bankLoans": 59677,
+      "otherDebts": 0,
+      "ownersValue": 300534
+    },
+    "2024": {
+      "cash": 206183,
+      "owedByCustomers": 149952,
+      "stock": 22952,
+      "machines": 81472,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 64078,
+      "bankLoans": 65686,
+      "otherDebts": 0,
+      "ownersValue": 330795
+    },
+    "2025": {
+      "cash": 208745,
+      "owedByCustomers": 151815,
+      "stock": 23237,
+      "machines": 82484,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 64874,
+      "bankLoans": 66502,
+      "otherDebts": 0,
+      "ownersValue": 334905
+    }
+  },
+  "bank": {
+    "name": "Alderbrook Test Bank",
+    "account": "TEST-0000355",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 201778,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 45201,
+        "balance": 246979
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -15162,
+        "balance": 231817
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -27185,
+        "balance": 204632
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 45201,
+        "balance": 249833
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -35529,
+        "balance": 214304
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 45201,
+        "balance": 259505
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -27184,
+        "balance": 232321
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 45201,
+        "balance": 277522
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -35529,
+        "balance": 241993
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -33248,
+        "balance": 208745
+      }
+    ],
+    "closing": 208745
+  },
+  "salesIds": [
+    "co-0000355-inv-0006",
+    "co-0000355-inv-0003",
+    "co-0000355-inv-0001",
+    "co-0000355-inv-0008",
+    "co-0000355-inv-0002"
+  ],
+  "billIds": [
+    "co-0001014-inv-0002",
+    "co-0001650-inv-0002",
+    "vendor-0000355-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000355-1",
+      "name": "West Lane Business Supply, LLC",
+      "annualAmount": 467646,
+      "outstanding": 43562,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000355-1-bill",
+        "sellerId": "vendor-0000355-1",
+        "customerId": "co-0000355",
+        "customerName": "Diaz Family Greenhouses, LLC",
+        "issued": "2025-12-14",
+        "due": "2026-01-13",
+        "amount": 43562,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000355-1",
+      "ordered": "2025-11-12",
+      "deliveryId": "DN-0000355-1",
+      "delivered": "2025-11-21",
+      "invoiceId": "co-0001014-inv-0002"
+    },
+    {
+      "orderId": "PO-0000355-2",
+      "ordered": "2025-11-25",
+      "deliveryId": "DN-0000355-2",
+      "delivered": "2025-12-03",
+      "invoiceId": "co-0001650-inv-0002"
+    }
+  ]
+}

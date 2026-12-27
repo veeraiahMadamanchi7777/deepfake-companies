@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000315",
+  "source": "gpt-v2/dataset/companies/000/co-0000315.json",
+  "design": 3,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 96587,
+      "owedByCustomers": 202873,
+      "stock": 0,
+      "machines": 15804,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 14228,
+      "bankLoans": 23778,
+      "otherDebts": 0,
+      "ownersValue": 277258
+    },
+    "2024": {
+      "cash": 101510,
+      "owedByCustomers": 213214,
+      "stock": 0,
+      "machines": 16609,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 14953,
+      "bankLoans": 24990,
+      "otherDebts": 0,
+      "ownersValue": 291390
+    },
+    "2025": {
+      "cash": 78504,
+      "owedByCustomers": 164891,
+      "stock": 0,
+      "machines": 12845,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 11564,
+      "bankLoans": 19326,
+      "otherDebts": 0,
+      "ownersValue": 225350
+    }
+  },
+  "bank": {
+    "name": "Alderbrook Test Bank",
+    "account": "TEST-0000315",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 78358,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 50422,
+        "balance": 128780
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -6068,
+        "balance": 122712
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -4696,
+        "balance": 118016
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 50422,
+        "balance": 168438
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -63833,
+        "balance": 104605
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 50422,
+        "balance": 155027
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -4695,
+        "balance": 150332
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 50421,
+        "balance": 200753
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -63833,
+        "balance": 136920
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -58416,
+        "balance": 78504
+      }
+    ],
+    "closing": 78504
+  },
+  "salesIds": [
+    "co-0000315-inv-0008",
+    "co-0000315-inv-0066",
+    "co-0000315-inv-0047",
+    "co-0000315-inv-0042",
+    "co-0000315-inv-0021"
+  ],
+  "billIds": [
+    "co-0000312-inv-0026",
+    "co-0000938-inv-0095",
+    "vendor-0000315-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000315-1",
+      "name": "Laurel Bridge Business Supply, LLC",
+      "annualAmount": 71287,
+      "outstanding": 5664,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000315-1-bill",
+        "sellerId": "vendor-0000315-1",
+        "customerId": "co-0000315",
+        "customerName": "Martinez Family Accounting, LLC",
+        "issued": "2025-12-04",
+        "due": "2026-01-03",
+        "amount": 5664,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000315-1",
+      "ordered": "2025-09-28",
+      "deliveryId": "DN-0000315-1",
+      "delivered": "2025-10-14",
+      "invoiceId": "co-0000312-inv-0026"
+    },
+    {
+      "orderId": "PO-0000315-2",
+      "ordered": "2025-12-09",
+      "deliveryId": "DN-0000315-2",
+      "delivered": "2025-12-17",
+      "invoiceId": "co-0000938-inv-0095"
+    }
+  ]
+}

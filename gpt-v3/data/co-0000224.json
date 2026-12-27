@@ -1,0 +1,180 @@
+{
+  "companyId": "co-0000224",
+  "source": "gpt-v2/dataset/companies/000/co-0000224.json",
+  "design": 8,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 359268,
+      "owedByCustomers": 395292,
+      "stock": 151045,
+      "machines": 614212,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 114408,
+      "bankLoans": 250631,
+      "otherDebts": 0,
+      "ownersValue": 1154778
+    },
+    "2024": {
+      "cash": 390854,
+      "owedByCustomers": 430045,
+      "stock": 164324,
+      "machines": 668211,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 124466,
+      "bankLoans": 272665,
+      "otherDebts": 0,
+      "ownersValue": 1256303
+    },
+    "2025": {
+      "cash": 423059,
+      "owedByCustomers": 465479,
+      "stock": 177864,
+      "machines": 723270,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 134722,
+      "bankLoans": 295132,
+      "otherDebts": 0,
+      "ownersValue": 1359818
+    }
+  },
+  "bank": {
+    "name": "Willowbend Test Bank",
+    "account": "TEST-0000224",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 410611,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 130857,
+        "balance": 541468
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -25894,
+        "balance": 515574
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -90167,
+        "balance": 425407
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 130857,
+        "balance": 556264
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -114975,
+        "balance": 441289
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 130856,
+        "balance": 572145
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -90167,
+        "balance": 481978
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 130856,
+        "balance": 612834
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -114975,
+        "balance": 497859
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -74800,
+        "balance": 423059
+      }
+    ],
+    "closing": 423059
+  },
+  "salesIds": [
+    "co-0000224-inv-0035",
+    "co-0000224-inv-0019",
+    "co-0000224-inv-0070",
+    "co-0000224-inv-0042",
+    "co-0000224-inv-0037"
+  ],
+  "billIds": [
+    "co-0000841-inv-0007",
+    "vendor-0000224-1-bill",
+    "vendor-0000224-2-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000224-1",
+      "name": "West Creek Business Supply, LLC",
+      "annualAmount": 652636,
+      "outstanding": 35761,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000224-1-bill",
+        "sellerId": "vendor-0000224-1",
+        "customerId": "co-0000224",
+        "customerName": "Summit Crossing Printing, LLC",
+        "issued": "2025-12-19",
+        "due": "2026-01-18",
+        "amount": 35761,
+        "description": "Operating supplies"
+      }
+    },
+    {
+      "companyId": "vendor-0000224-2",
+      "name": "Valley Point Equipment Care, LLC",
+      "annualAmount": 652636,
+      "outstanding": 35761,
+      "supplies": "Equipment servicing",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000224-2-bill",
+        "sellerId": "vendor-0000224-2",
+        "customerId": "co-0000224",
+        "customerName": "Summit Crossing Printing, LLC",
+        "issued": "2025-12-07",
+        "due": "2026-01-06",
+        "amount": 35761,
+        "description": "Equipment servicing"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000224-1",
+      "ordered": "2025-12-12",
+      "deliveryId": "DN-0000224-1",
+      "delivered": "2025-12-24",
+      "invoiceId": "co-0000841-inv-0007"
+    },
+    {
+      "orderId": "PO-0000224-2",
+      "ordered": "2025-12-04",
+      "deliveryId": "DN-0000224-2",
+      "delivered": "2025-12-19",
+      "invoiceId": "vendor-0000224-1-bill"
+    }
+  ]
+}

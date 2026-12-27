@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001834",
+  "source": "gpt-v2/dataset/companies/003/co-0001834.json",
+  "design": 2,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 281680,
+      "owedByCustomers": 251613,
+      "stock": 0,
+      "machines": 30351,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 66264,
+      "bankLoans": 40586,
+      "otherDebts": 0,
+      "ownersValue": 456794
+    },
+    "2024": {
+      "cash": 293386,
+      "owedByCustomers": 262069,
+      "stock": 0,
+      "machines": 31612,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 69018,
+      "bankLoans": 42273,
+      "otherDebts": 0,
+      "ownersValue": 475776
+    },
+    "2025": {
+      "cash": 229607,
+      "owedByCustomers": 205098,
+      "stock": 0,
+      "machines": 24740,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 54014,
+      "bankLoans": 33083,
+      "otherDebts": 0,
+      "ownersValue": 372348
+    }
+  },
+  "bank": {
+    "name": "Foxhaven Test Bank",
+    "account": "TEST-0001834",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 231659,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 54976,
+        "balance": 286635
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -6760,
+        "balance": 279875
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -21170,
+        "balance": 258705
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 54975,
+        "balance": 313680
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -61888,
+        "balance": 251792
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 54975,
+        "balance": 306767
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -21170,
+        "balance": 285597
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 54975,
+        "balance": 340572
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -61888,
+        "balance": 278684
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -49077,
+        "balance": 229607
+      }
+    ],
+    "closing": 229607
+  },
+  "salesIds": [
+    "co-0001834-inv-0014",
+    "co-0001834-inv-0012",
+    "co-0001834-inv-0010",
+    "co-0001834-inv-0016",
+    "co-0001834-inv-0001"
+  ],
+  "billIds": [
+    "co-0001855-inv-0005",
+    "co-0001855-inv-0004",
+    "vendor-0001834-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001834-1",
+      "name": "Valley Bridge Business Supply, LLC",
+      "annualAmount": 380820,
+      "outstanding": 36517,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001834-1-bill",
+        "sellerId": "vendor-0001834-1",
+        "customerId": "co-0001834",
+        "customerName": "Torres Family IT Services, Inc.",
+        "issued": "2025-12-02",
+        "due": "2026-01-01",
+        "amount": 36517,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001834-1",
+      "ordered": "2025-11-28",
+      "deliveryId": "DN-0001834-1",
+      "delivered": "2025-12-12",
+      "invoiceId": "co-0001855-inv-0005"
+    },
+    {
+      "orderId": "PO-0001834-2",
+      "ordered": "2025-09-10",
+      "deliveryId": "DN-0001834-2",
+      "delivered": "2025-09-26",
+      "invoiceId": "co-0001855-inv-0004"
+    }
+  ]
+}

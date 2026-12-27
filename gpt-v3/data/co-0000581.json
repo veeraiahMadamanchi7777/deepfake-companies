@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000581",
+  "source": "gpt-v2/dataset/companies/001/co-0000581.json",
+  "design": 5,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 946506,
+      "owedByCustomers": 345114,
+      "stock": 136564,
+      "machines": 502055,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 327569,
+      "bankLoans": 244822,
+      "otherDebts": 0,
+      "ownersValue": 1357848
+    },
+    "2024": {
+      "cash": 1041095,
+      "owedByCustomers": 379602,
+      "stock": 150211,
+      "machines": 552228,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 360304,
+      "bankLoans": 269288,
+      "otherDebts": 0,
+      "ownersValue": 1493544
+    },
+    "2025": {
+      "cash": 912760,
+      "owedByCustomers": 332809,
+      "stock": 131695,
+      "machines": 484155,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 315890,
+      "bankLoans": 236093,
+      "otherDebts": 0,
+      "ownersValue": 1309436
+    }
+  },
+  "bank": {
+    "name": "Stonefield Test Bank",
+    "account": "TEST-0000581",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 967910,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 121387,
+        "balance": 1089297
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -23660,
+        "balance": 1065637
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -117816,
+        "balance": 947821
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 121387,
+        "balance": 1069208
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -96421,
+        "balance": 972787
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 121386,
+        "balance": 1094173
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -117816,
+        "balance": 976357
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 121386,
+        "balance": 1097743
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -96421,
+        "balance": 1001322
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -88562,
+        "balance": 912760
+      }
+    ],
+    "closing": 912760
+  },
+  "salesIds": [
+    "co-0000581-inv-0001",
+    "co-0000581-inv-0003",
+    "co-0000581-inv-0010",
+    "co-0000581-inv-0015",
+    "co-0000581-inv-0013"
+  ],
+  "billIds": [
+    "co-0001223-inv-0007",
+    "co-0001237-inv-0018",
+    "vendor-0000581-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000581-1",
+      "name": "Highland Lane Business Supply, LLC",
+      "annualAmount": 1835632,
+      "outstanding": 211223,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000581-1-bill",
+        "sellerId": "vendor-0000581-1",
+        "customerId": "co-0000581",
+        "customerName": "Cedar Bend Roofing, Inc.",
+        "issued": "2025-12-10",
+        "due": "2026-01-09",
+        "amount": 211223,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000581-1",
+      "ordered": "2025-12-24",
+      "deliveryId": "DN-0000581-1",
+      "delivered": "2025-12-29",
+      "invoiceId": "co-0001223-inv-0007"
+    },
+    {
+      "orderId": "PO-0000581-2",
+      "ordered": "2025-11-12",
+      "deliveryId": "DN-0000581-2",
+      "delivered": "2025-11-18",
+      "invoiceId": "co-0001237-inv-0018"
+    }
+  ]
+}

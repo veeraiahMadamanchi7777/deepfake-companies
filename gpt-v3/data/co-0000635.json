@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000635",
+  "source": "gpt-v2/dataset/companies/001/co-0000635.json",
+  "design": 3,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 90970,
+      "owedByCustomers": 94889,
+      "stock": 0,
+      "machines": 4696,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 5549,
+      "bankLoans": 17543,
+      "otherDebts": 0,
+      "ownersValue": 167463
+    },
+    "2024": {
+      "cash": 99885,
+      "owedByCustomers": 104188,
+      "stock": 0,
+      "machines": 5156,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 6093,
+      "bankLoans": 19262,
+      "otherDebts": 0,
+      "ownersValue": 183874
+    },
+    "2025": {
+      "cash": 112349,
+      "owedByCustomers": 117189,
+      "stock": 0,
+      "machines": 5799,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 6853,
+      "bankLoans": 21666,
+      "otherDebts": 0,
+      "ownersValue": 206818
+    }
+  },
+  "bank": {
+    "name": "Alderbrook Test Bank",
+    "account": "TEST-0000635",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 112169,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 28616,
+        "balance": 140785
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -2058,
+        "balance": 138727
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -4862,
+        "balance": 133865
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 28615,
+        "balance": 162480
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -34775,
+        "balance": 127705
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 28615,
+        "balance": 156320
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -4861,
+        "balance": 151459
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 28615,
+        "balance": 180074
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -34775,
+        "balance": 145299
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -32950,
+        "balance": 112349
+      }
+    ],
+    "closing": 112349
+  },
+  "salesIds": [
+    "co-0000635-inv-0004",
+    "co-0000635-inv-0008",
+    "co-0000635-inv-0017",
+    "co-0000635-inv-0002",
+    "co-0000635-inv-0009"
+  ],
+  "billIds": [
+    "co-0000632-inv-0034",
+    "co-0001257-inv-0005",
+    "vendor-0000635-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000635-1",
+      "name": "Laurel Creek Business Supply, LLC",
+      "annualAmount": 69745,
+      "outstanding": 3057,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000635-1-bill",
+        "sellerId": "vendor-0000635-1",
+        "customerId": "co-0000635",
+        "customerName": "Stone Grove Protective Services, Inc.",
+        "issued": "2025-12-11",
+        "due": "2026-01-10",
+        "amount": 3057,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000635-1",
+      "ordered": "2025-12-11",
+      "deliveryId": "DN-0000635-1",
+      "delivered": "2025-12-18",
+      "invoiceId": "co-0000632-inv-0034"
+    },
+    {
+      "orderId": "PO-0000635-2",
+      "ordered": "2025-12-14",
+      "deliveryId": "DN-0000635-2",
+      "delivered": "2025-12-24",
+      "invoiceId": "co-0001257-inv-0005"
+    }
+  ]
+}

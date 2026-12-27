@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000222",
+  "source": "gpt-v2/dataset/companies/000/co-0000222.json",
+  "design": 6,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 62170,
+      "owedByCustomers": 42968,
+      "stock": 35570,
+      "machines": 26172,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 49045,
+      "bankLoans": 20283,
+      "otherDebts": 0,
+      "ownersValue": 97552
+    },
+    "2024": {
+      "cash": 62112,
+      "owedByCustomers": 42928,
+      "stock": 35537,
+      "machines": 26147,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 48999,
+      "bankLoans": 20264,
+      "otherDebts": 0,
+      "ownersValue": 97461
+    },
+    "2025": {
+      "cash": 62076,
+      "owedByCustomers": 42903,
+      "stock": 35516,
+      "machines": 26132,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 48971,
+      "bankLoans": 20252,
+      "otherDebts": 0,
+      "ownersValue": 97404
+    }
+  },
+  "bank": {
+    "name": "Foxhaven Test Bank",
+    "account": "TEST-0000222",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 60691,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 23099,
+        "balance": 83790
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -4719,
+        "balance": 79071
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -20005,
+        "balance": 59066
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 23098,
+        "balance": 82164
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -16838,
+        "balance": 65326
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 23098,
+        "balance": 88424
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -20005,
+        "balance": 68419
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 23098,
+        "balance": 91517
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -16838,
+        "balance": 74679
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -12603,
+        "balance": 62076
+      }
+    ],
+    "closing": 62076
+  },
+  "salesIds": [
+    "co-0000222-inv-0012",
+    "co-0000222-inv-0014",
+    "co-0000222-inv-0008",
+    "co-0000222-inv-0016",
+    "co-0000222-inv-0010"
+  ],
+  "billIds": [
+    "co-0000212-inv-0026",
+    "co-0001499-inv-0004",
+    "vendor-0000222-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000222-1",
+      "name": "Highland Lane Business Supply, LLC",
+      "annualAmount": 372961,
+      "outstanding": 42916,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000222-1-bill",
+        "sellerId": "vendor-0000222-1",
+        "customerId": "co-0000222",
+        "customerName": "Mill Rock Auto Care, LLC",
+        "issued": "2025-12-14",
+        "due": "2026-01-13",
+        "amount": 42916,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000222-1",
+      "ordered": "2025-12-06",
+      "deliveryId": "DN-0000222-1",
+      "delivered": "2025-12-17",
+      "invoiceId": "co-0000212-inv-0026"
+    },
+    {
+      "orderId": "PO-0000222-2",
+      "ordered": "2025-12-08",
+      "deliveryId": "DN-0000222-2",
+      "delivered": "2025-12-18",
+      "invoiceId": "co-0001499-inv-0004"
+    }
+  ]
+}

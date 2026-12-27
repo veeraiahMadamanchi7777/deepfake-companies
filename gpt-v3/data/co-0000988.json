@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000988",
+  "source": "gpt-v2/dataset/companies/001/co-0000988.json",
+  "design": 4,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 552890,
+      "owedByCustomers": 465977,
+      "stock": 0,
+      "machines": 19826,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 66669,
+      "bankLoans": 206762,
+      "otherDebts": 0,
+      "ownersValue": 765262
+    },
+    "2024": {
+      "cash": 590436,
+      "owedByCustomers": 497621,
+      "stock": 0,
+      "machines": 21172,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 71196,
+      "bankLoans": 220803,
+      "otherDebts": 0,
+      "ownersValue": 817230
+    },
+    "2025": {
+      "cash": 590942,
+      "owedByCustomers": 498047,
+      "stock": 0,
+      "machines": 21190,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 71257,
+      "bankLoans": 220992,
+      "otherDebts": 0,
+      "ownersValue": 817930
+    }
+  },
+  "bank": {
+    "name": "Willowbend Test Bank",
+    "account": "TEST-0000988",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 559781,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 94935,
+        "balance": 654716
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -10747,
+        "balance": 643969
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -39431,
+        "balance": 604538
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 94935,
+        "balance": 699473
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -95604,
+        "balance": 603869
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 94935,
+        "balance": 698804
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -39430,
+        "balance": 659374
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 94935,
+        "balance": 754309
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -95604,
+        "balance": 658705
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -67763,
+        "balance": 590942
+      }
+    ],
+    "closing": 590942
+  },
+  "salesIds": [
+    "co-0000988-inv-0067",
+    "co-0000988-inv-0004",
+    "co-0000988-inv-0061",
+    "co-0000988-inv-0033",
+    "co-0000988-inv-0081"
+  ],
+  "billIds": [
+    "co-0000325-inv-0006",
+    "co-0001617-inv-0051",
+    "vendor-0000988-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000988-1",
+      "name": "Highland Bridge Business Supply, LLC",
+      "annualAmount": 726457,
+      "outstanding": 57719,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000988-1-bill",
+        "sellerId": "vendor-0000988-1",
+        "customerId": "co-0000988",
+        "customerName": "Maple Crossing IT Services, Inc.",
+        "issued": "2025-12-21",
+        "due": "2026-01-20",
+        "amount": 57719,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000988-1",
+      "ordered": "2025-12-09",
+      "deliveryId": "DN-0000988-1",
+      "delivered": "2025-12-17",
+      "invoiceId": "co-0000325-inv-0006"
+    },
+    {
+      "orderId": "PO-0000988-2",
+      "ordered": "2025-12-09",
+      "deliveryId": "DN-0000988-2",
+      "delivered": "2025-12-16",
+      "invoiceId": "co-0001617-inv-0051"
+    }
+  ]
+}

@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001478",
+  "source": "gpt-v2/dataset/companies/002/co-0001478.json",
+  "design": 6,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 278278,
+      "owedByCustomers": 77349,
+      "stock": 74396,
+      "machines": 21812,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 45567,
+      "bankLoans": 39086,
+      "otherDebts": 0,
+      "ownersValue": 367182
+    },
+    "2024": {
+      "cash": 293181,
+      "owedByCustomers": 81492,
+      "stock": 78380,
+      "machines": 22980,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 48008,
+      "bankLoans": 41180,
+      "otherDebts": 0,
+      "ownersValue": 386845
+    },
+    "2025": {
+      "cash": 346431,
+      "owedByCustomers": 96293,
+      "stock": 92616,
+      "machines": 27154,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 56727,
+      "bankLoans": 48659,
+      "otherDebts": 0,
+      "ownersValue": 457108
+    }
+  },
+  "bank": {
+    "name": "Foxhaven Test Bank",
+    "account": "TEST-0001478",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 330073,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 66374,
+        "balance": 396447
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -14212,
+        "balance": 382235
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -52168,
+        "balance": 330067
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 66374,
+        "balance": 396441
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -45696,
+        "balance": 350745
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 66374,
+        "balance": 417119
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -52168,
+        "balance": 364951
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 66374,
+        "balance": 431325
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -45696,
+        "balance": 385629
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -39198,
+        "balance": 346431
+      }
+    ],
+    "closing": 346431
+  },
+  "salesIds": [
+    "co-0001478-inv-0001",
+    "co-0001478-inv-0004",
+    "co-0001478-inv-0003",
+    "co-0001478-inv-0008",
+    "co-0001478-inv-0002"
+  ],
+  "billIds": [
+    "co-0001499-inv-0002",
+    "co-0000836-inv-0023",
+    "vendor-0001478-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001478-1",
+      "name": "Laurel Park Business Supply, LLC",
+      "annualAmount": 1029678,
+      "outstanding": 45137,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001478-1-bill",
+        "sellerId": "vendor-0001478-1",
+        "customerId": "co-0001478",
+        "customerName": "Aspen Ridge Auto Care, LLC",
+        "issued": "2025-12-13",
+        "due": "2026-01-12",
+        "amount": 45137,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001478-1",
+      "ordered": "2025-12-02",
+      "deliveryId": "DN-0001478-1",
+      "delivered": "2025-12-16",
+      "invoiceId": "co-0001499-inv-0002"
+    },
+    {
+      "orderId": "PO-0001478-2",
+      "ordered": "2025-12-19",
+      "deliveryId": "DN-0001478-2",
+      "delivered": "2025-12-31",
+      "invoiceId": "co-0000836-inv-0023"
+    }
+  ]
+}

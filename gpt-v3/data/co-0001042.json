@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001042",
+  "source": "gpt-v2/dataset/companies/002/co-0001042.json",
+  "design": 2,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 205960,
+      "owedByCustomers": 725635,
+      "stock": 0,
+      "machines": 4178383,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 227273,
+      "bankLoans": 1949708,
+      "otherDebts": 0,
+      "ownersValue": 2932997
+    },
+    "2024": {
+      "cash": 217889,
+      "owedByCustomers": 767664,
+      "stock": 0,
+      "machines": 4420396,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 240437,
+      "bankLoans": 2062636,
+      "otherDebts": 0,
+      "ownersValue": 3102876
+    },
+    "2025": {
+      "cash": 205609,
+      "owedByCustomers": 724399,
+      "stock": 0,
+      "machines": 4171268,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 226886,
+      "bankLoans": 1946388,
+      "otherDebts": 0,
+      "ownersValue": 2928002
+    }
+  },
+  "bank": {
+    "name": "Foxhaven Test Bank",
+    "account": "TEST-0001042",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 202498,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 150363,
+        "balance": 352861
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -29608,
+        "balance": 323253
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -121141,
+        "balance": 202112
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 150363,
+        "balance": 352475
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -105692,
+        "balance": 246783
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 150363,
+        "balance": 397146
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -121141,
+        "balance": 276005
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 150362,
+        "balance": 426367
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -105692,
+        "balance": 320675
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -115066,
+        "balance": 205609
+      }
+    ],
+    "closing": 205609
+  },
+  "salesIds": [
+    "co-0001042-inv-0002",
+    "co-0001042-inv-0001",
+    "co-0001042-inv-0005",
+    "co-0001042-inv-0010",
+    "co-0001042-inv-0003"
+  ],
+  "billIds": [
+    "co-0001695-inv-0002",
+    "co-0001695-inv-0001",
+    "vendor-0001042-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001042-1",
+      "name": "West Park Business Supply, LLC",
+      "annualAmount": 2475130,
+      "outstanding": 183092,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001042-1-bill",
+        "sellerId": "vendor-0001042-1",
+        "customerId": "co-0001042",
+        "customerName": "Chang Transport, LLC",
+        "issued": "2025-12-03",
+        "due": "2026-01-02",
+        "amount": 183092,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001042-1",
+      "ordered": "2025-11-19",
+      "deliveryId": "DN-0001042-1",
+      "delivered": "2025-12-04",
+      "invoiceId": "co-0001695-inv-0002"
+    },
+    {
+      "orderId": "PO-0001042-2",
+      "ordered": "2025-10-22",
+      "deliveryId": "DN-0001042-2",
+      "delivered": "2025-11-07",
+      "invoiceId": "co-0001695-inv-0001"
+    }
+  ]
+}

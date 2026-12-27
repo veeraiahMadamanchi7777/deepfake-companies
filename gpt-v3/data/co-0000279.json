@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000279",
+  "source": "gpt-v2/dataset/companies/000/co-0000279.json",
+  "design": 7,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 199999,
+      "owedByCustomers": 177906,
+      "stock": 0,
+      "machines": 476481,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 48304,
+      "bankLoans": 197201,
+      "otherDebts": 0,
+      "ownersValue": 608881
+    },
+    "2024": {
+      "cash": 212216,
+      "owedByCustomers": 188773,
+      "stock": 0,
+      "machines": 505586,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 51254,
+      "bankLoans": 209247,
+      "otherDebts": 0,
+      "ownersValue": 646074
+    },
+    "2025": {
+      "cash": 220595,
+      "owedByCustomers": 196226,
+      "stock": 0,
+      "machines": 525548,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 53278,
+      "bankLoans": 217509,
+      "otherDebts": 0,
+      "ownersValue": 671582
+    }
+  },
+  "bank": {
+    "name": "Alderbrook Test Bank",
+    "account": "TEST-0000279",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 204845,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 33656,
+        "balance": 238501
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -4620,
+        "balance": 233881
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -27406,
+        "balance": 206475
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 33656,
+        "balance": 240131
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -22271,
+        "balance": 217860
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 33656,
+        "balance": 251516
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -27406,
+        "balance": 224110
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 33656,
+        "balance": 257766
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -22271,
+        "balance": 235495
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -14900,
+        "balance": 220595
+      }
+    ],
+    "closing": 220595
+  },
+  "salesIds": [
+    "co-0000279-inv-0002",
+    "co-0000279-inv-0001",
+    "co-0000279-inv-0017",
+    "co-0000279-inv-0007",
+    "co-0000279-inv-0003"
+  ],
+  "billIds": [
+    "co-0000901-inv-0057",
+    "co-0000899-inv-0006",
+    "vendor-0000279-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000279-1",
+      "name": "Valley Bridge Business Supply, LLC",
+      "annualAmount": 532534,
+      "outstanding": 37934,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000279-1-bill",
+        "sellerId": "vendor-0000279-1",
+        "customerId": "co-0000279",
+        "customerName": "Nashville Transport, Inc.",
+        "issued": "2025-12-05",
+        "due": "2026-01-04",
+        "amount": 37934,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000279-1",
+      "ordered": "2025-12-07",
+      "deliveryId": "DN-0000279-1",
+      "delivered": "2025-12-20",
+      "invoiceId": "co-0000901-inv-0057"
+    },
+    {
+      "orderId": "PO-0000279-2",
+      "ordered": "2025-12-06",
+      "deliveryId": "DN-0000279-2",
+      "delivered": "2025-12-14",
+      "invoiceId": "co-0000899-inv-0006"
+    }
+  ]
+}

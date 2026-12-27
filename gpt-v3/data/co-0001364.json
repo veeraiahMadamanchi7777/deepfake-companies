@@ -1,0 +1,180 @@
+{
+  "companyId": "co-0001364",
+  "source": "gpt-v2/dataset/companies/002/co-0001364.json",
+  "design": 4,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 733507,
+      "owedByCustomers": 111423,
+      "stock": 118808,
+      "machines": 287711,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 154395,
+      "bankLoans": 79338,
+      "otherDebts": 0,
+      "ownersValue": 1017716
+    },
+    "2024": {
+      "cash": 789989,
+      "owedByCustomers": 120002,
+      "stock": 127957,
+      "machines": 309865,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 166283,
+      "bankLoans": 85447,
+      "otherDebts": 0,
+      "ownersValue": 1096083
+    },
+    "2025": {
+      "cash": 789650,
+      "owedByCustomers": 119951,
+      "stock": 127902,
+      "machines": 309732,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 166212,
+      "bankLoans": 85410,
+      "otherDebts": 0,
+      "ownersValue": 1095613
+    }
+  },
+  "bank": {
+    "name": "Willowbend Test Bank",
+    "account": "TEST-0001364",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 805488,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 121615,
+        "balance": 927103
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -25787,
+        "balance": 901316
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -62748,
+        "balance": 838568
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 121615,
+        "balance": 960183
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -129146,
+        "balance": 831037
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 121614,
+        "balance": 952651
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -62747,
+        "balance": 889904
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 121614,
+        "balance": 1011518
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -129146,
+        "balance": 882372
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -92722,
+        "balance": 789650
+      }
+    ],
+    "closing": 789650
+  },
+  "salesIds": [
+    "co-0001364-inv-0015",
+    "co-0001364-inv-0001",
+    "co-0001364-inv-0011",
+    "co-0001364-inv-0017",
+    "co-0001364-inv-0003"
+  ],
+  "billIds": [
+    "co-0001365-inv-0037",
+    "vendor-0001364-1-bill",
+    "vendor-0001364-2-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001364-1",
+      "name": "Haven Creek Business Supply, LLC",
+      "annualAmount": 487007,
+      "outstanding": 48034,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001364-1-bill",
+        "sellerId": "vendor-0001364-1",
+        "customerId": "co-0001364",
+        "customerName": "Foster Animal Hospital, LLC",
+        "issued": "2025-12-02",
+        "due": "2026-01-01",
+        "amount": 48034,
+        "description": "Operating supplies"
+      }
+    },
+    {
+      "companyId": "vendor-0001364-2",
+      "name": "Highland Bridge Equipment Care, LLC",
+      "annualAmount": 487007,
+      "outstanding": 48033,
+      "supplies": "Equipment servicing",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001364-2-bill",
+        "sellerId": "vendor-0001364-2",
+        "customerId": "co-0001364",
+        "customerName": "Foster Animal Hospital, LLC",
+        "issued": "2025-12-02",
+        "due": "2026-01-01",
+        "amount": 48033,
+        "description": "Equipment servicing"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001364-1",
+      "ordered": "2025-12-25",
+      "deliveryId": "DN-0001364-1",
+      "delivered": "2025-12-29",
+      "invoiceId": "co-0001365-inv-0037"
+    },
+    {
+      "orderId": "PO-0001364-2",
+      "ordered": "2025-11-21",
+      "deliveryId": "DN-0001364-2",
+      "delivered": "2025-12-02",
+      "invoiceId": "vendor-0001364-1-bill"
+    }
+  ]
+}

@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000847",
+  "source": "gpt-v2/dataset/companies/001/co-0000847.json",
+  "design": 7,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 348123,
+      "owedByCustomers": 720337,
+      "stock": 0,
+      "machines": 3878645,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 352164,
+      "bankLoans": 1533060,
+      "otherDebts": 0,
+      "ownersValue": 3061881
+    },
+    "2024": {
+      "cash": 354748,
+      "owedByCustomers": 734045,
+      "stock": 0,
+      "machines": 3952457,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 358865,
+      "bankLoans": 1562235,
+      "otherDebts": 0,
+      "ownersValue": 3120150
+    },
+    "2025": {
+      "cash": 327325,
+      "owedByCustomers": 677301,
+      "stock": 0,
+      "machines": 3646920,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 331124,
+      "bankLoans": 1441469,
+      "otherDebts": 0,
+      "ownersValue": 2878953
+    }
+  },
+  "bank": {
+    "name": "Alderbrook Test Bank",
+    "account": "TEST-0000847",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 327370,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 153696,
+        "balance": 481066
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -23320,
+        "balance": 457746
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -130245,
+        "balance": 327501
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 153696,
+        "balance": 481197
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -105946,
+        "balance": 375251
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 153695,
+        "balance": 528946
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -130244,
+        "balance": 398702
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 153695,
+        "balance": 552397
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -105946,
+        "balance": 446451
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -119126,
+        "balance": 327325
+      }
+    ],
+    "closing": 327325
+  },
+  "salesIds": [
+    "co-0000847-inv-0007",
+    "co-0000847-inv-0004",
+    "co-0000847-inv-0009",
+    "co-0000847-inv-0006",
+    "co-0000847-inv-0002"
+  ],
+  "billIds": [
+    "co-0000846-inv-0004",
+    "co-0001494-inv-0007",
+    "vendor-0000847-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000847-1",
+      "name": "Valley Lane Business Supply, LLC",
+      "annualAmount": 2771383,
+      "outstanding": 280935,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000847-1-bill",
+        "sellerId": "vendor-0000847-1",
+        "customerId": "co-0000847",
+        "customerName": "Canyon Square Transport, LLC",
+        "issued": "2025-12-23",
+        "due": "2026-01-22",
+        "amount": 280935,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000847-1",
+      "ordered": "2025-11-16",
+      "deliveryId": "DN-0000847-1",
+      "delivered": "2025-11-21",
+      "invoiceId": "co-0000846-inv-0004"
+    },
+    {
+      "orderId": "PO-0000847-2",
+      "ordered": "2025-12-16",
+      "deliveryId": "DN-0000847-2",
+      "delivered": "2025-12-24",
+      "invoiceId": "co-0001494-inv-0007"
+    }
+  ]
+}

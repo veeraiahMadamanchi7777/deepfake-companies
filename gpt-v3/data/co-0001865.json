@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001865",
+  "source": "gpt-v2/dataset/companies/003/co-0001865.json",
+  "design": 1,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 293817,
+      "owedByCustomers": 440581,
+      "stock": 0,
+      "machines": 1777384,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 111029,
+      "bankLoans": 358590,
+      "otherDebts": 0,
+      "ownersValue": 2042163
+    },
+    "2024": {
+      "cash": 324228,
+      "owedByCustomers": 486183,
+      "stock": 0,
+      "machines": 1961350,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 122521,
+      "bankLoans": 395706,
+      "otherDebts": 0,
+      "ownersValue": 2253534
+    },
+    "2025": {
+      "cash": 353573,
+      "owedByCustomers": 530186,
+      "stock": 0,
+      "machines": 2138868,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 133610,
+      "bankLoans": 431520,
+      "otherDebts": 0,
+      "ownersValue": 2457497
+    }
+  },
+  "bank": {
+    "name": "Stonefield Test Bank",
+    "account": "TEST-0001865",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 329775,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 87953,
+        "balance": 417728
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -11666,
+        "balance": 406062
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -76771,
+        "balance": 329291
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 87953,
+        "balance": 417244
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -56133,
+        "balance": 361111
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 87952,
+        "balance": 449063
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -76770,
+        "balance": 372293
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 87952,
+        "balance": 460245
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -56133,
+        "balance": 404112
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -50539,
+        "balance": 353573
+      }
+    ],
+    "closing": 353573
+  },
+  "salesIds": [
+    "co-0001865-inv-0006",
+    "co-0001865-inv-0009",
+    "co-0001865-inv-0002",
+    "co-0001865-inv-0011",
+    "co-0001865-inv-0013"
+  ],
+  "billIds": [
+    "co-0001225-inv-0004",
+    "co-0001225-inv-0003",
+    "vendor-0001865-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001865-1",
+      "name": "Valley Lane Business Supply, LLC",
+      "annualAmount": 1455957,
+      "outstanding": 67812,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001865-1-bill",
+        "sellerId": "vendor-0001865-1",
+        "customerId": "co-0001865",
+        "customerName": "Phoenix Transport, LLC",
+        "issued": "2025-12-16",
+        "due": "2026-01-15",
+        "amount": 67812,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001865-1",
+      "ordered": "2025-12-18",
+      "deliveryId": "DN-0001865-1",
+      "delivered": "2025-12-27",
+      "invoiceId": "co-0001225-inv-0004"
+    },
+    {
+      "orderId": "PO-0001865-2",
+      "ordered": "2025-09-01",
+      "deliveryId": "DN-0001865-2",
+      "delivered": "2025-09-11",
+      "invoiceId": "co-0001225-inv-0003"
+    }
+  ]
+}

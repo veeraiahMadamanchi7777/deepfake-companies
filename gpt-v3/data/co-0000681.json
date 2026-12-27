@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000681",
+  "source": "gpt-v2/dataset/companies/001/co-0000681.json",
+  "design": 1,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 50379,
+      "owedByCustomers": 124063,
+      "stock": 9012,
+      "machines": 70923,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 38065,
+      "bankLoans": 39705,
+      "otherDebts": 0,
+      "ownersValue": 176607
+    },
+    "2024": {
+      "cash": 51967,
+      "owedByCustomers": 127974,
+      "stock": 9296,
+      "machines": 73159,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 39265,
+      "bankLoans": 40957,
+      "otherDebts": 0,
+      "ownersValue": 182174
+    },
+    "2025": {
+      "cash": 52021,
+      "owedByCustomers": 128107,
+      "stock": 9306,
+      "machines": 73235,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 39306,
+      "bankLoans": 40999,
+      "otherDebts": 0,
+      "ownersValue": 182364
+    }
+  },
+  "bank": {
+    "name": "Stonefield Test Bank",
+    "account": "TEST-0000681",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 47729,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 32053,
+        "balance": 79782
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -3341,
+        "balance": 76441
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -15725,
+        "balance": 60716
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 32052,
+        "balance": 92768
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -30838,
+        "balance": 61930
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 32052,
+        "balance": 93982
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -15725,
+        "balance": 78257
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 32052,
+        "balance": 110309
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -30838,
+        "balance": 79471
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -27450,
+        "balance": 52021
+      }
+    ],
+    "closing": 52021
+  },
+  "salesIds": [
+    "co-0000681-inv-0001",
+    "co-0000681-inv-0015",
+    "co-0000681-inv-0013",
+    "co-0000681-inv-0011",
+    "co-0000681-inv-0007"
+  ],
+  "billIds": [
+    "co-0001954-inv-0002",
+    "co-0001954-inv-0001",
+    "vendor-0000681-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000681-1",
+      "name": "Laurel Bridge Business Supply, LLC",
+      "annualAmount": 279322,
+      "outstanding": 30611,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000681-1-bill",
+        "sellerId": "vendor-0000681-1",
+        "customerId": "co-0000681",
+        "customerName": "Brook Ridge Landscaping, LLC",
+        "issued": "2025-12-10",
+        "due": "2026-01-09",
+        "amount": 30611,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000681-1",
+      "ordered": "2025-11-30",
+      "deliveryId": "DN-0000681-1",
+      "delivered": "2025-12-10",
+      "invoiceId": "co-0001954-inv-0002"
+    },
+    {
+      "orderId": "PO-0000681-2",
+      "ordered": "2025-10-17",
+      "deliveryId": "DN-0000681-2",
+      "delivered": "2025-10-27",
+      "invoiceId": "co-0001954-inv-0001"
+    }
+  ]
+}

@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001625",
+  "source": "gpt-v2/dataset/companies/003/co-0001625.json",
+  "design": 1,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 357802,
+      "owedByCustomers": 55107,
+      "stock": 23683,
+      "machines": 85598,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 132799,
+      "bankLoans": 25091,
+      "otherDebts": 0,
+      "ownersValue": 364300
+    },
+    "2024": {
+      "cash": 392567,
+      "owedByCustomers": 60462,
+      "stock": 25985,
+      "machines": 93915,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 145702,
+      "bankLoans": 27528,
+      "otherDebts": 0,
+      "ownersValue": 399699
+    },
+    "2025": {
+      "cash": 424390,
+      "owedByCustomers": 65363,
+      "stock": 28091,
+      "machines": 101528,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 157513,
+      "bankLoans": 29760,
+      "otherDebts": 0,
+      "ownersValue": 432099
+    }
+  },
+  "bank": {
+    "name": "Stonefield Test Bank",
+    "account": "TEST-0001625",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 457059,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 91578,
+        "balance": 548637
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -24187,
+        "balance": 524450
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -71202,
+        "balance": 453248
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 91578,
+        "balance": 544826
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -87738,
+        "balance": 457088
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 91578,
+        "balance": 548666
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -71201,
+        "balance": 477465
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 91578,
+        "balance": 569043
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -87738,
+        "balance": 481305
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -56915,
+        "balance": 424390
+      }
+    ],
+    "closing": 424390
+  },
+  "salesIds": [
+    "co-0001625-inv-0013",
+    "co-0001625-inv-0007",
+    "co-0001625-inv-0011",
+    "co-0001625-inv-0003",
+    "co-0001625-inv-0001"
+  ],
+  "billIds": [
+    "co-0000970-inv-0001",
+    "co-0000330-inv-0002",
+    "vendor-0001625-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001625-1",
+      "name": "Pine Lane Business Supply, LLC",
+      "annualAmount": 675766,
+      "outstanding": 66651,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001625-1-bill",
+        "sellerId": "vendor-0001625-1",
+        "customerId": "co-0001625",
+        "customerName": "Hickory Run Kitchen, LLC",
+        "issued": "2025-12-17",
+        "due": "2026-01-16",
+        "amount": 66651,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001625-1",
+      "ordered": "2025-12-05",
+      "deliveryId": "DN-0001625-1",
+      "delivered": "2025-12-10",
+      "invoiceId": "co-0000970-inv-0001"
+    },
+    {
+      "orderId": "PO-0001625-2",
+      "ordered": "2025-12-14",
+      "deliveryId": "DN-0001625-2",
+      "delivered": "2025-12-29",
+      "invoiceId": "co-0000330-inv-0002"
+    }
+  ]
+}

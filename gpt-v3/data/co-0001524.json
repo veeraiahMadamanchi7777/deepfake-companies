@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001524",
+  "source": "gpt-v2/dataset/companies/003/co-0001524.json",
+  "design": 4,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 257835,
+      "owedByCustomers": 205105,
+      "stock": 0,
+      "machines": 175304,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 34625,
+      "bankLoans": 133938,
+      "otherDebts": 0,
+      "ownersValue": 469681
+    },
+    "2024": {
+      "cash": 268750,
+      "owedByCustomers": 213788,
+      "stock": 0,
+      "machines": 182725,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 36091,
+      "bankLoans": 139608,
+      "otherDebts": 0,
+      "ownersValue": 489564
+    },
+    "2025": {
+      "cash": 306683,
+      "owedByCustomers": 243963,
+      "stock": 0,
+      "machines": 208516,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 41185,
+      "bankLoans": 159313,
+      "otherDebts": 0,
+      "ownersValue": 558664
+    }
+  },
+  "bank": {
+    "name": "Willowbend Test Bank",
+    "account": "TEST-0001524",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 315277,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 33285,
+        "balance": 348562
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -7800,
+        "balance": 340762
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -20538,
+        "balance": 320224
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 33284,
+        "balance": 353508
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -34812,
+        "balance": 318696
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 33284,
+        "balance": 351980
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -20537,
+        "balance": 331443
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 33284,
+        "balance": 364727
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -34812,
+        "balance": 329915
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -23232,
+        "balance": 306683
+      }
+    ],
+    "closing": 306683
+  },
+  "salesIds": [
+    "co-0001524-inv-0002",
+    "co-0001524-inv-0010",
+    "co-0001524-inv-0004",
+    "co-0001524-inv-0006",
+    "co-0001524-inv-0008"
+  ],
+  "billIds": [
+    "co-0001514-inv-0004",
+    "co-0001536-inv-0005",
+    "vendor-0001524-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001524-1",
+      "name": "West Park Business Supply, LLC",
+      "annualAmount": 400970,
+      "outstanding": 30759,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001524-1-bill",
+        "sellerId": "vendor-0001524-1",
+        "customerId": "co-0001524",
+        "customerName": "Highland Hill Courier Service, LLC",
+        "issued": "2025-12-15",
+        "due": "2026-01-14",
+        "amount": 30759,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001524-1",
+      "ordered": "2025-12-21",
+      "deliveryId": "DN-0001524-1",
+      "delivered": "2025-12-29",
+      "invoiceId": "co-0001514-inv-0004"
+    },
+    {
+      "orderId": "PO-0001524-2",
+      "ordered": "2025-11-17",
+      "deliveryId": "DN-0001524-2",
+      "delivered": "2025-11-21",
+      "invoiceId": "co-0001536-inv-0005"
+    }
+  ]
+}

@@ -1,0 +1,180 @@
+{
+  "companyId": "co-0001893",
+  "source": "gpt-v2/dataset/companies/003/co-0001893.json",
+  "design": 5,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 497782,
+      "owedByCustomers": 474209,
+      "stock": 41088,
+      "machines": 232559,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 71175,
+      "bankLoans": 147720,
+      "otherDebts": 0,
+      "ownersValue": 1026743
+    },
+    "2024": {
+      "cash": 529406,
+      "owedByCustomers": 504335,
+      "stock": 43698,
+      "machines": 247333,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 75697,
+      "bankLoans": 157104,
+      "otherDebts": 0,
+      "ownersValue": 1091971
+    },
+    "2025": {
+      "cash": 586809,
+      "owedByCustomers": 559020,
+      "stock": 48436,
+      "machines": 274151,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 83905,
+      "bankLoans": 174139,
+      "otherDebts": 0,
+      "ownersValue": 1210372
+    }
+  },
+  "bank": {
+    "name": "Stonefield Test Bank",
+    "account": "TEST-0001893",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 592196,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 75606,
+        "balance": 667802
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -31588,
+        "balance": 636214
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -38770,
+        "balance": 597444
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 75606,
+        "balance": 673050
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -73158,
+        "balance": 599892
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 75606,
+        "balance": 675498
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -38770,
+        "balance": 636728
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 75606,
+        "balance": 712334
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -73158,
+        "balance": 639176
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -52367,
+        "balance": 586809
+      }
+    ],
+    "closing": 586809
+  },
+  "salesIds": [
+    "co-0001893-inv-0010",
+    "co-0001893-inv-0014",
+    "co-0001893-inv-0006",
+    "co-0001893-inv-0022",
+    "co-0001893-inv-0031"
+  ],
+  "billIds": [
+    "co-0000638-inv-0041",
+    "vendor-0001893-1-bill",
+    "vendor-0001893-2-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001893-1",
+      "name": "Highland Point Business Supply, LLC",
+      "annualAmount": 331188,
+      "outstanding": 30851,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001893-1-bill",
+        "sellerId": "vendor-0001893-1",
+        "customerId": "co-0001893",
+        "customerName": "Cedar Creek Linen Service, Inc.",
+        "issued": "2025-12-11",
+        "due": "2026-01-10",
+        "amount": 30851,
+        "description": "Operating supplies"
+      }
+    },
+    {
+      "companyId": "vendor-0001893-2",
+      "name": "Laurel Point Equipment Care, LLC",
+      "annualAmount": 331187,
+      "outstanding": 30850,
+      "supplies": "Equipment servicing",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001893-2-bill",
+        "sellerId": "vendor-0001893-2",
+        "customerId": "co-0001893",
+        "customerName": "Cedar Creek Linen Service, Inc.",
+        "issued": "2025-12-16",
+        "due": "2026-01-15",
+        "amount": 30850,
+        "description": "Equipment servicing"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001893-1",
+      "ordered": "2025-12-08",
+      "deliveryId": "DN-0001893-1",
+      "delivered": "2025-12-24",
+      "invoiceId": "co-0000638-inv-0041"
+    },
+    {
+      "orderId": "PO-0001893-2",
+      "ordered": "2025-12-04",
+      "deliveryId": "DN-0001893-2",
+      "delivered": "2025-12-11",
+      "invoiceId": "vendor-0001893-1-bill"
+    }
+  ]
+}

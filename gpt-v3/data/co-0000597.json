@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000597",
+  "source": "gpt-v2/dataset/companies/001/co-0000597.json",
+  "design": 5,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 150331,
+      "owedByCustomers": 171218,
+      "stock": 16861,
+      "machines": 86332,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 72777,
+      "bankLoans": 36202,
+      "otherDebts": 0,
+      "ownersValue": 315763
+    },
+    "2024": {
+      "cash": 163572,
+      "owedByCustomers": 186298,
+      "stock": 18347,
+      "machines": 93936,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 79187,
+      "bankLoans": 39391,
+      "otherDebts": 0,
+      "ownersValue": 343575
+    },
+    "2025": {
+      "cash": 157879,
+      "owedByCustomers": 179814,
+      "stock": 17708,
+      "machines": 90667,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 76431,
+      "bankLoans": 38020,
+      "otherDebts": 0,
+      "ownersValue": 331617
+    }
+  },
+  "bank": {
+    "name": "Stonefield Test Bank",
+    "account": "TEST-0000597",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 145444,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 48767,
+        "balance": 194211
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -13720,
+        "balance": 180491
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -29923,
+        "balance": 150568
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 48767,
+        "balance": 199335
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -38133,
+        "balance": 161202
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 48767,
+        "balance": 209969
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -29922,
+        "balance": 180047
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 48767,
+        "balance": 228814
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -38133,
+        "balance": 190681
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -32802,
+        "balance": 157879
+      }
+    ],
+    "closing": 157879
+  },
+  "salesIds": [
+    "co-0000597-inv-0002",
+    "co-0000597-inv-0011",
+    "co-0000597-inv-0003",
+    "co-0000597-inv-0018",
+    "co-0000597-inv-0005"
+  ],
+  "billIds": [
+    "co-0001880-inv-0099",
+    "co-0001865-inv-0013",
+    "vendor-0000597-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000597-1",
+      "name": "West Lane Business Supply, LLC",
+      "annualAmount": 409447,
+      "outstanding": 40384,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000597-1-bill",
+        "sellerId": "vendor-0000597-1",
+        "customerId": "co-0000597",
+        "customerName": "Canyon Field Baking Co., Inc.",
+        "issued": "2025-12-17",
+        "due": "2026-01-16",
+        "amount": 40384,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000597-1",
+      "ordered": "2025-12-08",
+      "deliveryId": "DN-0000597-1",
+      "delivered": "2025-12-21",
+      "invoiceId": "co-0001880-inv-0099"
+    },
+    {
+      "orderId": "PO-0000597-2",
+      "ordered": "2025-12-10",
+      "deliveryId": "DN-0000597-2",
+      "delivered": "2025-12-23",
+      "invoiceId": "co-0001865-inv-0013"
+    }
+  ]
+}

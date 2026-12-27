@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000578",
+  "source": "gpt-v2/dataset/companies/001/co-0000578.json",
+  "design": 2,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 400253,
+      "owedByCustomers": 136727,
+      "stock": 44994,
+      "machines": 239014,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 62340,
+      "bankLoans": 59191,
+      "otherDebts": 0,
+      "ownersValue": 699457
+    },
+    "2024": {
+      "cash": 427980,
+      "owedByCustomers": 146198,
+      "stock": 48111,
+      "machines": 255571,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 66658,
+      "bankLoans": 63291,
+      "otherDebts": 0,
+      "ownersValue": 747911
+    },
+    "2025": {
+      "cash": 469507,
+      "owedByCustomers": 160384,
+      "stock": 52779,
+      "machines": 280369,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 73126,
+      "bankLoans": 69432,
+      "otherDebts": 0,
+      "ownersValue": 820481
+    }
+  },
+  "bank": {
+    "name": "Foxhaven Test Bank",
+    "account": "TEST-0000578",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 496170,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 52988,
+        "balance": 549158
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -8575,
+        "balance": 540583
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -40134,
+        "balance": 500449
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 52988,
+        "balance": 553437
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -52642,
+        "balance": 500795
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 52987,
+        "balance": 553782
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -40134,
+        "balance": 513648
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 52987,
+        "balance": 566635
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -52642,
+        "balance": 513993
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -44486,
+        "balance": 469507
+      }
+    ],
+    "closing": 469507
+  },
+  "salesIds": [
+    "co-0000578-inv-0017",
+    "co-0000578-inv-0012",
+    "co-0000578-inv-0015",
+    "co-0000578-inv-0010",
+    "co-0000578-inv-0019"
+  ],
+  "billIds": [
+    "co-0001224-inv-0004",
+    "co-0000594-inv-0009",
+    "vendor-0000578-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000578-1",
+      "name": "Haven Bridge Business Supply, LLC",
+      "annualAmount": 602780,
+      "outstanding": 46241,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000578-1-bill",
+        "sellerId": "vendor-0000578-1",
+        "customerId": "co-0000578",
+        "customerName": "Lincoln Ridge Plumbing, LLC",
+        "issued": "2025-12-16",
+        "due": "2026-01-15",
+        "amount": 46241,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000578-1",
+      "ordered": "2025-11-30",
+      "deliveryId": "DN-0000578-1",
+      "delivered": "2025-12-06",
+      "invoiceId": "co-0001224-inv-0004"
+    },
+    {
+      "orderId": "PO-0000578-2",
+      "ordered": "2025-12-03",
+      "deliveryId": "DN-0000578-2",
+      "delivered": "2025-12-17",
+      "invoiceId": "co-0000594-inv-0009"
+    }
+  ]
+}

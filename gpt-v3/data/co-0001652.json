@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001652",
+  "source": "gpt-v2/dataset/companies/003/co-0001652.json",
+  "design": 4,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 42008,
+      "owedByCustomers": 108744,
+      "stock": 50726,
+      "machines": 72400,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 39778,
+      "bankLoans": 10771,
+      "otherDebts": 0,
+      "ownersValue": 223329
+    },
+    "2024": {
+      "cash": 44281,
+      "owedByCustomers": 114628,
+      "stock": 53471,
+      "machines": 76318,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 41930,
+      "bankLoans": 11354,
+      "otherDebts": 0,
+      "ownersValue": 235414
+    },
+    "2025": {
+      "cash": 44398,
+      "owedByCustomers": 114931,
+      "stock": 53612,
+      "machines": 76520,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 42041,
+      "bankLoans": 11384,
+      "otherDebts": 0,
+      "ownersValue": 236036
+    }
+  },
+  "bank": {
+    "name": "Willowbend Test Bank",
+    "account": "TEST-0001652",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 42830,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 27796,
+        "balance": 70626
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -3826,
+        "balance": 66800
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -20907,
+        "balance": 45893
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 27796,
+        "balance": 73689
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -21504,
+        "balance": 52185
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 27796,
+        "balance": 79981
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -20906,
+        "balance": 59075
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 27796,
+        "balance": 86871
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -21504,
+        "balance": 65367
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -20969,
+        "balance": 44398
+      }
+    ],
+    "closing": 44398
+  },
+  "salesIds": [
+    "co-0001652-inv-0002",
+    "co-0001652-inv-0017",
+    "co-0001652-inv-0012",
+    "co-0001652-inv-0007",
+    "co-0001652-inv-0003"
+  ],
+  "billIds": [
+    "co-0000379-inv-0002",
+    "co-0000368-inv-0002",
+    "vendor-0001652-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001652-1",
+      "name": "Pine Bridge Business Supply, LLC",
+      "annualAmount": 315106,
+      "outstanding": 21583,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001652-1-bill",
+        "sellerId": "vendor-0001652-1",
+        "customerId": "co-0001652",
+        "customerName": "Birch Rock Cabinetry, LLC",
+        "issued": "2025-12-11",
+        "due": "2026-01-10",
+        "amount": 21583,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001652-1",
+      "ordered": "2025-11-29",
+      "deliveryId": "DN-0001652-1",
+      "delivered": "2025-12-04",
+      "invoiceId": "co-0000379-inv-0002"
+    },
+    {
+      "orderId": "PO-0001652-2",
+      "ordered": "2025-11-27",
+      "deliveryId": "DN-0001652-2",
+      "delivered": "2025-12-05",
+      "invoiceId": "co-0000368-inv-0002"
+    }
+  ]
+}

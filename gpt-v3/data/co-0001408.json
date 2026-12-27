@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001408",
+  "source": "gpt-v2/dataset/companies/002/co-0001408.json",
+  "design": 8,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 522853,
+      "owedByCustomers": 503371,
+      "stock": 0,
+      "machines": 66681,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 76275,
+      "bankLoans": 192204,
+      "otherDebts": 0,
+      "ownersValue": 824426
+    },
+    "2024": {
+      "cash": 557929,
+      "owedByCustomers": 537140,
+      "stock": 0,
+      "machines": 71155,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 81391,
+      "bankLoans": 205098,
+      "otherDebts": 0,
+      "ownersValue": 879735
+    },
+    "2025": {
+      "cash": 603072,
+      "owedByCustomers": 580601,
+      "stock": 0,
+      "machines": 76912,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 87977,
+      "bankLoans": 221693,
+      "otherDebts": 0,
+      "ownersValue": 950915
+    }
+  },
+  "bank": {
+    "name": "Willowbend Test Bank",
+    "account": "TEST-0001408",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 622538,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 148842,
+        "balance": 771380
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -12383,
+        "balance": 758997
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -44812,
+        "balance": 714185
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 148842,
+        "balance": 863027
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -167733,
+        "balance": 695294
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 148841,
+        "balance": 844135
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -44811,
+        "balance": 799324
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 148841,
+        "balance": 948165
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -167733,
+        "balance": 780432
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -177360,
+        "balance": 603072
+      }
+    ],
+    "closing": 603072
+  },
+  "salesIds": [
+    "co-0001408-inv-0002",
+    "co-0001408-inv-0013",
+    "co-0001408-inv-0006",
+    "co-0001408-inv-0011",
+    "co-0001408-inv-0009"
+  ],
+  "billIds": [
+    "co-0001384-inv-0056",
+    "co-0000750-inv-0015",
+    "vendor-0001408-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001408-1",
+      "name": "West Point Business Supply, LLC",
+      "annualAmount": 715528,
+      "outstanding": 45088,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001408-1-bill",
+        "sellerId": "vendor-0001408-1",
+        "customerId": "co-0001408",
+        "customerName": "Atlanta Architects, LLC",
+        "issued": "2025-12-07",
+        "due": "2026-01-06",
+        "amount": 45088,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001408-1",
+      "ordered": "2025-12-01",
+      "deliveryId": "DN-0001408-1",
+      "delivered": "2025-12-09",
+      "invoiceId": "co-0001384-inv-0056"
+    },
+    {
+      "orderId": "PO-0001408-2",
+      "ordered": "2025-11-11",
+      "deliveryId": "DN-0001408-2",
+      "delivered": "2025-11-25",
+      "invoiceId": "co-0000750-inv-0015"
+    }
+  ]
+}

@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001371",
+  "source": "gpt-v2/dataset/companies/002/co-0001371.json",
+  "design": 3,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 46326,
+      "owedByCustomers": 68634,
+      "stock": 8309,
+      "machines": 18950,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 16944,
+      "bankLoans": 27177,
+      "otherDebts": 0,
+      "ownersValue": 98098
+    },
+    "2024": {
+      "cash": 49953,
+      "owedByCustomers": 74009,
+      "stock": 8960,
+      "machines": 20434,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 18271,
+      "bankLoans": 29305,
+      "otherDebts": 0,
+      "ownersValue": 105780
+    },
+    "2025": {
+      "cash": 52637,
+      "owedByCustomers": 77985,
+      "stock": 9441,
+      "machines": 21532,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 19253,
+      "bankLoans": 30880,
+      "otherDebts": 0,
+      "ownersValue": 111462
+    }
+  },
+  "bank": {
+    "name": "Alderbrook Test Bank",
+    "account": "TEST-0001371",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 49330,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 17593,
+        "balance": 66923
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -7387,
+        "balance": 59536
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -7557,
+        "balance": 51979
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 17593,
+        "balance": 69572
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -16004,
+        "balance": 53568
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 17593,
+        "balance": 71161
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -7557,
+        "balance": 63604
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 17593,
+        "balance": 81197
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -16004,
+        "balance": 65193
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -12556,
+        "balance": 52637
+      }
+    ],
+    "closing": 52637
+  },
+  "salesIds": [
+    "co-0001371-inv-0002",
+    "co-0001371-inv-0001",
+    "co-0001371-inv-0007",
+    "co-0001371-inv-0003",
+    "co-0001371-inv-0010"
+  ],
+  "billIds": [
+    "co-0002000-inv-0002",
+    "co-0002000-inv-0001",
+    "vendor-0001371-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001371-1",
+      "name": "Haven Lane Business Supply, LLC",
+      "annualAmount": 139963,
+      "outstanding": 15338,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001371-1-bill",
+        "sellerId": "vendor-0001371-1",
+        "customerId": "co-0001371",
+        "customerName": "Rivera Linen Service, Inc.",
+        "issued": "2025-12-07",
+        "due": "2026-01-06",
+        "amount": 15338,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001371-1",
+      "ordered": "2025-11-30",
+      "deliveryId": "DN-0001371-1",
+      "delivered": "2025-12-05",
+      "invoiceId": "co-0002000-inv-0002"
+    },
+    {
+      "orderId": "PO-0001371-2",
+      "ordered": "2025-11-07",
+      "deliveryId": "DN-0001371-2",
+      "delivered": "2025-11-11",
+      "invoiceId": "co-0002000-inv-0001"
+    }
+  ]
+}

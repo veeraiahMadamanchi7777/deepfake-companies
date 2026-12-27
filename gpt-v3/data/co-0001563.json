@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001563",
+  "source": "gpt-v2/dataset/companies/003/co-0001563.json",
+  "design": 3,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 445301,
+      "owedByCustomers": 364484,
+      "stock": 94265,
+      "machines": 643546,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 123724,
+      "bankLoans": 161428,
+      "otherDebts": 0,
+      "ownersValue": 1262444
+    },
+    "2024": {
+      "cash": 447490,
+      "owedByCustomers": 366276,
+      "stock": 94728,
+      "machines": 646709,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 124333,
+      "bankLoans": 162222,
+      "otherDebts": 0,
+      "ownersValue": 1268648
+    },
+    "2025": {
+      "cash": 412540,
+      "owedByCustomers": 337669,
+      "stock": 87330,
+      "machines": 596200,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 114622,
+      "bankLoans": 149552,
+      "otherDebts": 0,
+      "ownersValue": 1169565
+    }
+  },
+  "bank": {
+    "name": "Alderbrook Test Bank",
+    "account": "TEST-0001563",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 431432,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 109011,
+        "balance": 540443
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -19722,
+        "balance": 520721
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -66408,
+        "balance": 454313
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 109011,
+        "balance": 563324
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -105867,
+        "balance": 457457
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 109011,
+        "balance": 566468
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -66407,
+        "balance": 500061
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 109011,
+        "balance": 609072
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -105867,
+        "balance": 503205
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -90665,
+        "balance": 412540
+      }
+    ],
+    "closing": 412540
+  },
+  "salesIds": [
+    "co-0001563-inv-0002",
+    "co-0001563-inv-0018",
+    "co-0001563-inv-0012",
+    "co-0001563-inv-0014",
+    "co-0001563-inv-0005"
+  ],
+  "billIds": [
+    "co-0001562-inv-0013",
+    "co-0000903-inv-0010",
+    "vendor-0001563-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001563-1",
+      "name": "Haven Park Business Supply, LLC",
+      "annualAmount": 986806,
+      "outstanding": 40554,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001563-1-bill",
+        "sellerId": "vendor-0001563-1",
+        "customerId": "co-0001563",
+        "customerName": "Uptown Plumbing, LLC",
+        "issued": "2025-12-18",
+        "due": "2026-01-17",
+        "amount": 40554,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001563-1",
+      "ordered": "2025-11-02",
+      "deliveryId": "DN-0001563-1",
+      "delivered": "2025-11-08",
+      "invoiceId": "co-0001562-inv-0013"
+    },
+    {
+      "orderId": "PO-0001563-2",
+      "ordered": "2025-11-23",
+      "deliveryId": "DN-0001563-2",
+      "delivered": "2025-12-05",
+      "invoiceId": "co-0000903-inv-0010"
+    }
+  ]
+}

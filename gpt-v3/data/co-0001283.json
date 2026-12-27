@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001283",
+  "source": "gpt-v2/dataset/companies/002/co-0001283.json",
+  "design": 3,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 405839,
+      "owedByCustomers": 202934,
+      "stock": 84477,
+      "machines": 483866,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 116920,
+      "bankLoans": 80410,
+      "otherDebts": 0,
+      "ownersValue": 979786
+    },
+    "2024": {
+      "cash": 412260,
+      "owedByCustomers": 206145,
+      "stock": 85814,
+      "machines": 491522,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 118770,
+      "bankLoans": 81682,
+      "otherDebts": 0,
+      "ownersValue": 995289
+    },
+    "2025": {
+      "cash": 410180,
+      "owedByCustomers": 205105,
+      "stock": 85381,
+      "machines": 489042,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 118171,
+      "bankLoans": 81270,
+      "otherDebts": 0,
+      "ownersValue": 990267
+    }
+  },
+  "bank": {
+    "name": "Alderbrook Test Bank",
+    "account": "TEST-0001283",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 398491,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 59142,
+        "balance": 457633
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -6630,
+        "balance": 451003
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -49943,
+        "balance": 401060
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 59142,
+        "balance": 460202
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -41562,
+        "balance": 418640
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 59142,
+        "balance": 477782
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -49942,
+        "balance": 427840
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 59142,
+        "balance": 486982
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -41562,
+        "balance": 445420
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -35240,
+        "balance": 410180
+      }
+    ],
+    "closing": 410180
+  },
+  "salesIds": [
+    "co-0001283-inv-0009",
+    "co-0001283-inv-0005",
+    "co-0001283-inv-0003",
+    "co-0001283-inv-0001",
+    "co-0001283-inv-0007"
+  ],
+  "billIds": [
+    "co-0001299-inv-0006",
+    "co-0001299-inv-0005",
+    "vendor-0001283-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001283-1",
+      "name": "Laurel Creek Business Supply, LLC",
+      "annualAmount": 853354,
+      "outstanding": 70139,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001283-1-bill",
+        "sellerId": "vendor-0001283-1",
+        "customerId": "co-0001283",
+        "customerName": "Aspen Park Heating & Air, Inc.",
+        "issued": "2025-12-13",
+        "due": "2026-01-12",
+        "amount": 70139,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001283-1",
+      "ordered": "2025-11-23",
+      "deliveryId": "DN-0001283-1",
+      "delivered": "2025-11-28",
+      "invoiceId": "co-0001299-inv-0006"
+    },
+    {
+      "orderId": "PO-0001283-2",
+      "ordered": "2025-08-14",
+      "deliveryId": "DN-0001283-2",
+      "delivered": "2025-08-24",
+      "invoiceId": "co-0001299-inv-0005"
+    }
+  ]
+}

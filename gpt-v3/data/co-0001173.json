@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001173",
+  "source": "gpt-v2/dataset/companies/002/co-0001173.json",
+  "design": 5,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 265869,
+      "owedByCustomers": 50868,
+      "stock": 4241,
+      "machines": 258212,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 21183,
+      "bankLoans": 17013,
+      "otherDebts": 0,
+      "ownersValue": 540994
+    },
+    "2024": {
+      "cash": 265491,
+      "owedByCustomers": 50796,
+      "stock": 4235,
+      "machines": 257844,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 21153,
+      "bankLoans": 16989,
+      "otherDebts": 0,
+      "ownersValue": 540224
+    },
+    "2025": {
+      "cash": 291869,
+      "owedByCustomers": 55843,
+      "stock": 4656,
+      "machines": 283463,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 23255,
+      "bankLoans": 18677,
+      "otherDebts": 0,
+      "ownersValue": 593899
+    }
+  },
+  "bank": {
+    "name": "Stonefield Test Bank",
+    "account": "TEST-0001173",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 309133,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 27674,
+        "balance": 336807
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -38331,
+        "balance": 298476
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -10115,
+        "balance": 288361
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 27673,
+        "balance": 316034
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -26371,
+        "balance": 289663
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 27673,
+        "balance": 317336
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -10115,
+        "balance": 307221
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 27673,
+        "balance": 334894
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -26371,
+        "balance": 308523
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -16654,
+        "balance": 291869
+      }
+    ],
+    "closing": 291869
+  },
+  "salesIds": [
+    "co-0001173-inv-0007",
+    "co-0001173-inv-0011",
+    "co-0001173-inv-0004",
+    "co-0001173-inv-0009",
+    "co-0001173-inv-0001"
+  ],
+  "billIds": [
+    "co-0001156-inv-0005",
+    "co-0001156-inv-0006",
+    "vendor-0001173-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001173-1",
+      "name": "Stone Park Business Supply, LLC",
+      "annualAmount": 132972,
+      "outstanding": 12751,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001173-1-bill",
+        "sellerId": "vendor-0001173-1",
+        "customerId": "co-0001173",
+        "customerName": "Summit View Inn, Inc.",
+        "issued": "2025-12-16",
+        "due": "2026-01-15",
+        "amount": 12751,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001173-1",
+      "ordered": "2025-10-14",
+      "deliveryId": "DN-0001173-1",
+      "delivered": "2025-10-22",
+      "invoiceId": "co-0001156-inv-0005"
+    },
+    {
+      "orderId": "PO-0001173-2",
+      "ordered": "2025-10-30",
+      "deliveryId": "DN-0001173-2",
+      "delivered": "2025-11-05",
+      "invoiceId": "co-0001156-inv-0006"
+    }
+  ]
+}

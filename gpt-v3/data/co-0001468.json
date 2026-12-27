@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001468",
+  "source": "gpt-v2/dataset/companies/002/co-0001468.json",
+  "design": 4,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 55275,
+      "owedByCustomers": 143840,
+      "stock": 9946,
+      "machines": 95247,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 25502,
+      "bankLoans": 40311,
+      "otherDebts": 0,
+      "ownersValue": 238495
+    },
+    "2024": {
+      "cash": 60551,
+      "owedByCustomers": 157570,
+      "stock": 10895,
+      "machines": 104339,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 27936,
+      "bankLoans": 44159,
+      "otherDebts": 0,
+      "ownersValue": 261260
+    },
+    "2025": {
+      "cash": 66443,
+      "owedByCustomers": 172902,
+      "stock": 11955,
+      "machines": 114491,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 30654,
+      "bankLoans": 48456,
+      "otherDebts": 0,
+      "ownersValue": 286681
+    }
+  },
+  "bank": {
+    "name": "Willowbend Test Bank",
+    "account": "TEST-0001468",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 67647,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 41473,
+        "balance": 109120
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -7770,
+        "balance": 101350
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -20201,
+        "balance": 81149
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 41473,
+        "balance": 122622
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -40367,
+        "balance": 82255
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 41472,
+        "balance": 123727
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -20201,
+        "balance": 103526
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 41472,
+        "balance": 144998
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -40367,
+        "balance": 104631
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -38188,
+        "balance": 66443
+      }
+    ],
+    "closing": 66443
+  },
+  "salesIds": [
+    "co-0001468-inv-0003",
+    "co-0001468-inv-0009",
+    "co-0001468-inv-0005",
+    "co-0001468-inv-0015",
+    "co-0001468-inv-0013"
+  ],
+  "billIds": [
+    "co-0000801-inv-0002",
+    "co-0000832-inv-0004",
+    "vendor-0001468-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001468-1",
+      "name": "Valley Bridge Business Supply, LLC",
+      "annualAmount": 315215,
+      "outstanding": 17272,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001468-1-bill",
+        "sellerId": "vendor-0001468-1",
+        "customerId": "co-0001468",
+        "customerName": "Baker Family Landscaping, LLC",
+        "issued": "2025-12-23",
+        "due": "2026-01-22",
+        "amount": 17272,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001468-1",
+      "ordered": "2025-12-01",
+      "deliveryId": "DN-0001468-1",
+      "delivered": "2025-12-08",
+      "invoiceId": "co-0000801-inv-0002"
+    },
+    {
+      "orderId": "PO-0001468-2",
+      "ordered": "2025-12-17",
+      "deliveryId": "DN-0001468-2",
+      "delivered": "2025-12-26",
+      "invoiceId": "co-0000832-inv-0004"
+    }
+  ]
+}

@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000488",
+  "source": "gpt-v2/dataset/companies/000/co-0000488.json",
+  "design": 8,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 144447,
+      "owedByCustomers": 76300,
+      "stock": 4616,
+      "machines": 2477,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 9567,
+      "bankLoans": 7116,
+      "otherDebts": 0,
+      "ownersValue": 211157
+    },
+    "2024": {
+      "cash": 152011,
+      "owedByCustomers": 80295,
+      "stock": 4858,
+      "machines": 2607,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 10068,
+      "bankLoans": 7489,
+      "otherDebts": 0,
+      "ownersValue": 222214
+    },
+    "2025": {
+      "cash": 159772,
+      "owedByCustomers": 84395,
+      "stock": 5106,
+      "machines": 2740,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 10582,
+      "bankLoans": 7871,
+      "otherDebts": 0,
+      "ownersValue": 233560
+    }
+  },
+  "bank": {
+    "name": "Willowbend Test Bank",
+    "account": "TEST-0000488",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 148916,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 22936,
+        "balance": 171852
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -1375,
+        "balance": 170477
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -5177,
+        "balance": 165300
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 22936,
+        "balance": 188236
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -25879,
+        "balance": 162357
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 22935,
+        "balance": 185292
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -5176,
+        "balance": 180116
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 22935,
+        "balance": 203051
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -25879,
+        "balance": 177172
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -17400,
+        "balance": 159772
+      }
+    ],
+    "closing": 159772
+  },
+  "salesIds": [
+    "co-0000488-inv-0008",
+    "co-0000488-inv-0005",
+    "co-0000488-inv-0014",
+    "co-0000488-inv-0010",
+    "co-0000488-inv-0012"
+  ],
+  "billIds": [
+    "co-0001762-inv-0029",
+    "co-0001769-inv-0002",
+    "vendor-0000488-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000488-1",
+      "name": "Valley Point Business Supply, LLC",
+      "annualAmount": 98507,
+      "outstanding": 8366,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000488-1-bill",
+        "sellerId": "vendor-0000488-1",
+        "customerId": "co-0000488",
+        "customerName": "Harbor Bridge Cleaning Services, Inc.",
+        "issued": "2025-12-17",
+        "due": "2026-01-16",
+        "amount": 8366,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000488-1",
+      "ordered": "2025-12-04",
+      "deliveryId": "DN-0000488-1",
+      "delivered": "2025-12-19",
+      "invoiceId": "co-0001762-inv-0029"
+    },
+    {
+      "orderId": "PO-0000488-2",
+      "ordered": "2025-12-03",
+      "deliveryId": "DN-0000488-2",
+      "delivered": "2025-12-13",
+      "invoiceId": "co-0001769-inv-0002"
+    }
+  ]
+}

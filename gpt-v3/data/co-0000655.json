@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000655",
+  "source": "gpt-v2/dataset/companies/001/co-0000655.json",
+  "design": 7,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 340629,
+      "owedByCustomers": 258797,
+      "stock": 0,
+      "machines": 248474,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 38289,
+      "bankLoans": 96756,
+      "otherDebts": 0,
+      "ownersValue": 712855
+    },
+    "2024": {
+      "cash": 348590,
+      "owedByCustomers": 264845,
+      "stock": 0,
+      "machines": 254281,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 39184,
+      "bankLoans": 99018,
+      "otherDebts": 0,
+      "ownersValue": 729514
+    },
+    "2025": {
+      "cash": 336590,
+      "owedByCustomers": 255728,
+      "stock": 0,
+      "machines": 245528,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 37835,
+      "bankLoans": 95609,
+      "otherDebts": 0,
+      "ownersValue": 704402
+    }
+  },
+  "bank": {
+    "name": "Alderbrook Test Bank",
+    "account": "TEST-0000655",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 314757,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 43342,
+        "balance": 358099
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -7126,
+        "balance": 350973
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -18492,
+        "balance": 332481
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 43342,
+        "balance": 375823
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -38529,
+        "balance": 337294
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 43342,
+        "balance": 380636
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -18491,
+        "balance": 362145
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 43342,
+        "balance": 405487
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -38529,
+        "balance": 366958
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -30368,
+        "balance": 336590
+      }
+    ],
+    "closing": 336590
+  },
+  "salesIds": [
+    "co-0000655-inv-0015",
+    "co-0000655-inv-0005",
+    "co-0000655-inv-0001",
+    "co-0000655-inv-0013",
+    "co-0000655-inv-0017"
+  ],
+  "billIds": [
+    "co-0001290-inv-0023",
+    "co-0001927-inv-0006",
+    "vendor-0000655-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000655-1",
+      "name": "Laurel Point Business Supply, LLC",
+      "annualAmount": 375463,
+      "outstanding": 32917,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000655-1-bill",
+        "sellerId": "vendor-0000655-1",
+        "customerId": "co-0000655",
+        "customerName": "Jackson Courier Service, Inc.",
+        "issued": "2025-12-10",
+        "due": "2026-01-09",
+        "amount": 32917,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000655-1",
+      "ordered": "2025-12-11",
+      "deliveryId": "DN-0000655-1",
+      "delivered": "2025-12-16",
+      "invoiceId": "co-0001290-inv-0023"
+    },
+    {
+      "orderId": "PO-0000655-2",
+      "ordered": "2025-12-14",
+      "deliveryId": "DN-0000655-2",
+      "delivered": "2025-12-21",
+      "invoiceId": "co-0001927-inv-0006"
+    }
+  ]
+}

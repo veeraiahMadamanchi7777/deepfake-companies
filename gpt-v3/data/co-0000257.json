@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000257",
+  "source": "gpt-v2/dataset/companies/000/co-0000257.json",
+  "design": 1,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 432931,
+      "owedByCustomers": 240344,
+      "stock": 27456,
+      "machines": 170456,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 45867,
+      "bankLoans": 37493,
+      "otherDebts": 0,
+      "ownersValue": 787827
+    },
+    "2024": {
+      "cash": 453670,
+      "owedByCustomers": 251858,
+      "stock": 28771,
+      "machines": 178622,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 48064,
+      "bankLoans": 39289,
+      "otherDebts": 0,
+      "ownersValue": 825568
+    },
+    "2025": {
+      "cash": 477961,
+      "owedByCustomers": 265343,
+      "stock": 30312,
+      "machines": 188186,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 50638,
+      "bankLoans": 41393,
+      "otherDebts": 0,
+      "ownersValue": 869771
+    }
+  },
+  "bank": {
+    "name": "Stonefield Test Bank",
+    "account": "TEST-0000257",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 495183,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 47831,
+        "balance": 543014
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -22242,
+        "balance": 520772
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -24263,
+        "balance": 496509
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 47830,
+        "balance": 544339
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -47983,
+        "balance": 496356
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 47830,
+        "balance": 544186
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -24263,
+        "balance": 519923
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 47830,
+        "balance": 567753
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -47983,
+        "balance": 519770
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -41809,
+        "balance": 477961
+      }
+    ],
+    "closing": 477961
+  },
+  "salesIds": [
+    "co-0000257-inv-0004",
+    "co-0000257-inv-0002",
+    "co-0000257-inv-0001",
+    "co-0000257-inv-0003",
+    "co-0000257-inv-0005"
+  ],
+  "billIds": [
+    "co-0000904-inv-0009",
+    "co-0001554-inv-0023",
+    "vendor-0000257-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000257-1",
+      "name": "Stone Park Business Supply, LLC",
+      "annualAmount": 451951,
+      "outstanding": 32194,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000257-1-bill",
+        "sellerId": "vendor-0000257-1",
+        "customerId": "co-0000257",
+        "customerName": "Fox Terrace Linen Service, LLC",
+        "issued": "2025-12-09",
+        "due": "2026-01-08",
+        "amount": 32194,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000257-1",
+      "ordered": "2025-12-10",
+      "deliveryId": "DN-0000257-1",
+      "delivered": "2025-12-26",
+      "invoiceId": "co-0000904-inv-0009"
+    },
+    {
+      "orderId": "PO-0000257-2",
+      "ordered": "2025-12-09",
+      "deliveryId": "DN-0000257-2",
+      "delivered": "2025-12-25",
+      "invoiceId": "co-0001554-inv-0023"
+    }
+  ]
+}

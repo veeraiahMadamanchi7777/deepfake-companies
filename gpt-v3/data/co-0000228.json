@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000228",
+  "source": "gpt-v2/dataset/companies/000/co-0000228.json",
+  "design": 4,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 180234,
+      "owedByCustomers": 88346,
+      "stock": 25829,
+      "machines": 92043,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 50283,
+      "bankLoans": 24927,
+      "otherDebts": 0,
+      "ownersValue": 311242
+    },
+    "2024": {
+      "cash": 198256,
+      "owedByCustomers": 97180,
+      "stock": 28412,
+      "machines": 101246,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 55311,
+      "bankLoans": 27420,
+      "otherDebts": 0,
+      "ownersValue": 342363
+    },
+    "2025": {
+      "cash": 216441,
+      "owedByCustomers": 106094,
+      "stock": 31018,
+      "machines": 110533,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 60384,
+      "bankLoans": 29935,
+      "otherDebts": 0,
+      "ownersValue": 373767
+    }
+  },
+  "bank": {
+    "name": "Willowbend Test Bank",
+    "account": "TEST-0000228",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 230897,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 25262,
+        "balance": 256159
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -4533,
+        "balance": 251626
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -20510,
+        "balance": 231116
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 25261,
+        "balance": 256377
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -25696,
+        "balance": 230681
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 25261,
+        "balance": 255942
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -20510,
+        "balance": 235432
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 25261,
+        "balance": 260693
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -25696,
+        "balance": 234997
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -18556,
+        "balance": 216441
+      }
+    ],
+    "closing": 216441
+  },
+  "salesIds": [
+    "co-0000228-inv-0001",
+    "co-0000228-inv-0005",
+    "co-0000228-inv-0012",
+    "co-0000228-inv-0015",
+    "co-0000228-inv-0003"
+  ],
+  "billIds": [
+    "co-0000874-inv-0005",
+    "co-0000874-inv-0004",
+    "vendor-0000228-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000228-1",
+      "name": "West Lane Business Supply, LLC",
+      "annualAmount": 309180,
+      "outstanding": 34730,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000228-1-bill",
+        "sellerId": "vendor-0000228-1",
+        "customerId": "co-0000228",
+        "customerName": "Willow Dale Electric, LLC",
+        "issued": "2025-12-03",
+        "due": "2026-01-02",
+        "amount": 34730,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000228-1",
+      "ordered": "2025-12-15",
+      "deliveryId": "DN-0000228-1",
+      "delivered": "2025-12-25",
+      "invoiceId": "co-0000874-inv-0005"
+    },
+    {
+      "orderId": "PO-0000228-2",
+      "ordered": "2025-10-23",
+      "deliveryId": "DN-0000228-2",
+      "delivered": "2025-11-04",
+      "invoiceId": "co-0000874-inv-0004"
+    }
+  ]
+}

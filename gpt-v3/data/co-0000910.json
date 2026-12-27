@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000910",
+  "source": "gpt-v2/dataset/companies/001/co-0000910.json",
+  "design": 6,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 463939,
+      "owedByCustomers": 54414,
+      "stock": 0,
+      "machines": 140487,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 39683,
+      "bankLoans": 22373,
+      "otherDebts": 0,
+      "ownersValue": 596784
+    },
+    "2024": {
+      "cash": 474511,
+      "owedByCustomers": 55654,
+      "stock": 0,
+      "machines": 143688,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 40588,
+      "bankLoans": 22883,
+      "otherDebts": 0,
+      "ownersValue": 610382
+    },
+    "2025": {
+      "cash": 395554,
+      "owedByCustomers": 46393,
+      "stock": 0,
+      "machines": 119779,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 33834,
+      "bankLoans": 19075,
+      "otherDebts": 0,
+      "ownersValue": 508817
+    }
+  },
+  "bank": {
+    "name": "Foxhaven Test Bank",
+    "account": "TEST-0000910",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 403001,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 103526,
+        "balance": 506527
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -15628,
+        "balance": 490899
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -12443,
+        "balance": 478456
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 103526,
+        "balance": 581982
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -131633,
+        "balance": 450349
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 103526,
+        "balance": 553875
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -12442,
+        "balance": 541433
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 103526,
+        "balance": 644959
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -131633,
+        "balance": 513326
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -117772,
+        "balance": 395554
+      }
+    ],
+    "closing": 395554
+  },
+  "salesIds": [
+    "co-0000910-inv-0003",
+    "co-0000910-inv-0016",
+    "co-0000910-inv-0022",
+    "co-0000910-inv-0001",
+    "co-0000910-inv-0014"
+  ],
+  "billIds": [
+    "co-0000257-inv-0002",
+    "co-0000257-inv-0001",
+    "vendor-0000910-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000910-1",
+      "name": "Haven Park Business Supply, LLC",
+      "annualAmount": 104546,
+      "outstanding": 4296,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000910-1-bill",
+        "sellerId": "vendor-0000910-1",
+        "customerId": "co-0000910",
+        "customerName": "Baker Physical Therapy, LLC",
+        "issued": "2025-12-18",
+        "due": "2026-01-17",
+        "amount": 4296,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000910-1",
+      "ordered": "2025-11-23",
+      "deliveryId": "DN-0000910-1",
+      "delivered": "2025-11-29",
+      "invoiceId": "co-0000257-inv-0002"
+    },
+    {
+      "orderId": "PO-0000910-2",
+      "ordered": "2025-10-30",
+      "deliveryId": "DN-0000910-2",
+      "delivered": "2025-11-08",
+      "invoiceId": "co-0000257-inv-0001"
+    }
+  ]
+}

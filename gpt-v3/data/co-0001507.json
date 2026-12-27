@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001507",
+  "source": "gpt-v2/dataset/companies/003/co-0001507.json",
+  "design": 3,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 557428,
+      "owedByCustomers": 307112,
+      "stock": 0,
+      "machines": 697797,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 142932,
+      "bankLoans": 275919,
+      "otherDebts": 0,
+      "ownersValue": 1143486
+    },
+    "2024": {
+      "cash": 600967,
+      "owedByCustomers": 331099,
+      "stock": 0,
+      "machines": 752300,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 154096,
+      "bankLoans": 297470,
+      "otherDebts": 0,
+      "ownersValue": 1232800
+    },
+    "2025": {
+      "cash": 639706,
+      "owedByCustomers": 352442,
+      "stock": 0,
+      "machines": 800794,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 164029,
+      "bankLoans": 316645,
+      "otherDebts": 0,
+      "ownersValue": 1312268
+    }
+  },
+  "bank": {
+    "name": "Alderbrook Test Bank",
+    "account": "TEST-0001507",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 683090,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 52912,
+        "balance": 736002
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -9121,
+        "balance": 726881
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -58953,
+        "balance": 667928
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 52912,
+        "balance": 720840
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -43717,
+        "balance": 677123
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 52912,
+        "balance": 730035
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -58952,
+        "balance": 671083
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 52911,
+        "balance": 723994
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -43717,
+        "balance": 680277
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -40571,
+        "balance": 639706
+      }
+    ],
+    "closing": 639706
+  },
+  "salesIds": [
+    "co-0001507-inv-0004",
+    "co-0001507-inv-0013",
+    "co-0001507-inv-0009",
+    "co-0001507-inv-0011",
+    "co-0001507-inv-0021"
+  ],
+  "billIds": [
+    "co-0001525-inv-0005",
+    "co-0001525-inv-0004",
+    "vendor-0001507-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001507-1",
+      "name": "Highland Park Business Supply, LLC",
+      "annualAmount": 1052801,
+      "outstanding": 129797,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001507-1-bill",
+        "sellerId": "vendor-0001507-1",
+        "customerId": "co-0001507",
+        "customerName": "Harbor Point Transport, LLC",
+        "issued": "2025-12-23",
+        "due": "2026-01-22",
+        "amount": 129797,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001507-1",
+      "ordered": "2025-12-08",
+      "deliveryId": "DN-0001507-1",
+      "delivered": "2025-12-24",
+      "invoiceId": "co-0001525-inv-0005"
+    },
+    {
+      "orderId": "PO-0001507-2",
+      "ordered": "2025-11-06",
+      "deliveryId": "DN-0001507-2",
+      "delivered": "2025-11-17",
+      "invoiceId": "co-0001525-inv-0004"
+    }
+  ]
+}

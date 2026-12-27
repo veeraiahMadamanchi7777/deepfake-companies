@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000271",
+  "source": "gpt-v2/dataset/companies/000/co-0000271.json",
+  "design": 7,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 273402,
+      "owedByCustomers": 9658,
+      "stock": 31108,
+      "machines": 265618,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 34325,
+      "bankLoans": 71282,
+      "otherDebts": 0,
+      "ownersValue": 474179
+    },
+    "2024": {
+      "cash": 297506,
+      "owedByCustomers": 10509,
+      "stock": 33851,
+      "machines": 289036,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 37351,
+      "bankLoans": 77567,
+      "otherDebts": 0,
+      "ownersValue": 515984
+    },
+    "2025": {
+      "cash": 309900,
+      "owedByCustomers": 10947,
+      "stock": 35261,
+      "machines": 301077,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 38907,
+      "bankLoans": 80798,
+      "otherDebts": 0,
+      "ownersValue": 537480
+    }
+  },
+  "bank": {
+    "name": "Alderbrook Test Bank",
+    "account": "TEST-0000271",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 296389,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 55728,
+        "balance": 352117
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -6458,
+        "balance": 345659
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -20625,
+        "balance": 325034
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 55727,
+        "balance": 380761
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -55758,
+        "balance": 325003
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 55727,
+        "balance": 380730
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -20625,
+        "balance": 360105
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 55727,
+        "balance": 415832
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -55758,
+        "balance": 360074
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -50174,
+        "balance": 309900
+      }
+    ],
+    "closing": 309900
+  },
+  "salesIds": [
+    "co-0000271-inv-0005",
+    "co-0000271-inv-0003",
+    "co-0000271-inv-0011",
+    "co-0000271-inv-0009",
+    "co-0000271-inv-0007"
+  ],
+  "billIds": [
+    "co-0001542-inv-0007",
+    "co-0000911-inv-0022",
+    "vendor-0000271-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000271-1",
+      "name": "Valley Park Business Supply, LLC",
+      "annualAmount": 331660,
+      "outstanding": 26351,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000271-1-bill",
+        "sellerId": "vendor-0000271-1",
+        "customerId": "co-0000271",
+        "customerName": "West End Dental Care, LLC",
+        "issued": "2025-12-12",
+        "due": "2026-01-11",
+        "amount": 26351,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000271-1",
+      "ordered": "2025-12-20",
+      "deliveryId": "DN-0000271-1",
+      "delivered": "2025-12-29",
+      "invoiceId": "co-0001542-inv-0007"
+    },
+    {
+      "orderId": "PO-0000271-2",
+      "ordered": "2025-12-02",
+      "deliveryId": "DN-0000271-2",
+      "delivered": "2025-12-06",
+      "invoiceId": "co-0000911-inv-0022"
+    }
+  ]
+}

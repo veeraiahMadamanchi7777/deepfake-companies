@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000017",
+  "source": "gpt-v2/dataset/companies/000/co-0000017.json",
+  "design": 1,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 431059,
+      "owedByCustomers": 404910,
+      "stock": 26266,
+      "machines": 101517,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 73229,
+      "bankLoans": 84647,
+      "otherDebts": 0,
+      "ownersValue": 805876
+    },
+    "2024": {
+      "cash": 452681,
+      "owedByCustomers": 425220,
+      "stock": 27583,
+      "machines": 106610,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 76903,
+      "bankLoans": 88893,
+      "otherDebts": 0,
+      "ownersValue": 846298
+    },
+    "2025": {
+      "cash": 451218,
+      "owedByCustomers": 423846,
+      "stock": 27494,
+      "machines": 106265,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 76654,
+      "bankLoans": 88606,
+      "otherDebts": 0,
+      "ownersValue": 843563
+    }
+  },
+  "bank": {
+    "name": "Stonefield Test Bank",
+    "account": "TEST-0000017",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 427888,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 67944,
+        "balance": 495832
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -14464,
+        "balance": 481368
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -46461,
+        "balance": 434907
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 67943,
+        "balance": 502850
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -47962,
+        "balance": 454888
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 67943,
+        "balance": 522831
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -46460,
+        "balance": 476371
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 67943,
+        "balance": 544314
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -47962,
+        "balance": 496352
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -45134,
+        "balance": 451218
+      }
+    ],
+    "closing": 451218
+  },
+  "salesIds": [
+    "co-0000017-inv-0002",
+    "co-0000017-inv-0001",
+    "co-0000017-inv-0009",
+    "co-0000017-inv-0011",
+    "co-0000017-inv-0007"
+  ],
+  "billIds": [
+    "co-0001931-inv-0017",
+    "co-0001931-inv-0018",
+    "vendor-0000017-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000017-1",
+      "name": "Haven Point Business Supply, LLC",
+      "annualAmount": 738813,
+      "outstanding": 46555,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000017-1-bill",
+        "sellerId": "vendor-0000017-1",
+        "customerId": "co-0000017",
+        "customerName": "Chestnut Bend Baking Co., LLC",
+        "issued": "2025-12-10",
+        "due": "2026-01-09",
+        "amount": 46555,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000017-1",
+      "ordered": "2025-11-10",
+      "deliveryId": "DN-0000017-1",
+      "delivered": "2025-11-23",
+      "invoiceId": "co-0001931-inv-0017"
+    },
+    {
+      "orderId": "PO-0000017-2",
+      "ordered": "2025-12-01",
+      "deliveryId": "DN-0000017-2",
+      "delivered": "2025-12-15",
+      "invoiceId": "co-0001931-inv-0018"
+    }
+  ]
+}

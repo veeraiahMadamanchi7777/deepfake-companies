@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000454",
+  "source": "gpt-v2/dataset/companies/000/co-0000454.json",
+  "design": 6,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 298861,
+      "owedByCustomers": 167469,
+      "stock": 68049,
+      "machines": 99110,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 76388,
+      "bankLoans": 96700,
+      "otherDebts": 0,
+      "ownersValue": 460401
+    },
+    "2024": {
+      "cash": 310194,
+      "owedByCustomers": 173819,
+      "stock": 70630,
+      "machines": 102868,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 79285,
+      "bankLoans": 100367,
+      "otherDebts": 0,
+      "ownersValue": 477859
+    },
+    "2025": {
+      "cash": 311482,
+      "owedByCustomers": 174541,
+      "stock": 70923,
+      "machines": 103295,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 79614,
+      "bankLoans": 100784,
+      "otherDebts": 0,
+      "ownersValue": 479843
+    }
+  },
+  "bank": {
+    "name": "Foxhaven Test Bank",
+    "account": "TEST-0000454",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 314632,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 36834,
+        "balance": 351466
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -8816,
+        "balance": 342650
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -27657,
+        "balance": 314993
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 36834,
+        "balance": 351827
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -31404,
+        "balance": 320423
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 36834,
+        "balance": 357257
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -27657,
+        "balance": 329600
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 36834,
+        "balance": 366434
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -31404,
+        "balance": 335030
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -23548,
+        "balance": 311482
+      }
+    ],
+    "closing": 311482
+  },
+  "salesIds": [
+    "co-0000454-inv-0011",
+    "co-0000454-inv-0009",
+    "co-0000454-inv-0005",
+    "co-0000454-inv-0007",
+    "co-0000454-inv-0003"
+  ],
+  "billIds": [
+    "co-0000473-inv-0004",
+    "co-0001744-inv-0002",
+    "vendor-0000454-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000454-1",
+      "name": "Valley Park Business Supply, LLC",
+      "annualAmount": 453358,
+      "outstanding": 54651,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000454-1-bill",
+        "sellerId": "vendor-0000454-1",
+        "customerId": "co-0000454",
+        "customerName": "Grand Hill Cabinetry, LLC",
+        "issued": "2025-12-06",
+        "due": "2026-01-05",
+        "amount": 54651,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000454-1",
+      "ordered": "2025-11-29",
+      "deliveryId": "DN-0000454-1",
+      "delivered": "2025-12-09",
+      "invoiceId": "co-0000473-inv-0004"
+    },
+    {
+      "orderId": "PO-0000454-2",
+      "ordered": "2025-11-27",
+      "deliveryId": "DN-0000454-2",
+      "delivered": "2025-12-02",
+      "invoiceId": "co-0001744-inv-0002"
+    }
+  ]
+}

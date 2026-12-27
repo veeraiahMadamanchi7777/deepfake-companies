@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001231",
+  "source": "gpt-v2/dataset/companies/002/co-0001231.json",
+  "design": 7,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 58816,
+      "owedByCustomers": 145341,
+      "stock": 46631,
+      "machines": 297598,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 67946,
+      "bankLoans": 146873,
+      "otherDebts": 0,
+      "ownersValue": 333567
+    },
+    "2024": {
+      "cash": 61494,
+      "owedByCustomers": 151958,
+      "stock": 48754,
+      "machines": 311148,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 71040,
+      "bankLoans": 153561,
+      "otherDebts": 0,
+      "ownersValue": 348753
+    },
+    "2025": {
+      "cash": 53531,
+      "owedByCustomers": 132281,
+      "stock": 42441,
+      "machines": 270857,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 61841,
+      "bankLoans": 133676,
+      "otherDebts": 0,
+      "ownersValue": 303593
+    }
+  },
+  "bank": {
+    "name": "Alderbrook Test Bank",
+    "account": "TEST-0001231",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 55052,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 33977,
+        "balance": 89029
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -5198,
+        "balance": 83831
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -24825,
+        "balance": 59006
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 33977,
+        "balance": 92983
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -27267,
+        "balance": 65716
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 33977,
+        "balance": 99693
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -24825,
+        "balance": 74868
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 33976,
+        "balance": 108844
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -27267,
+        "balance": 81577
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -28046,
+        "balance": 53531
+      }
+    ],
+    "closing": 53531
+  },
+  "salesIds": [
+    "co-0001231-inv-0005",
+    "co-0001231-inv-0007",
+    "co-0001231-inv-0014",
+    "co-0001231-inv-0012",
+    "co-0001231-inv-0003"
+  ],
+  "billIds": [
+    "co-0001857-inv-0003",
+    "co-0001875-inv-0014",
+    "vendor-0001231-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001231-1",
+      "name": "Pine Creek Business Supply, LLC",
+      "annualAmount": 448385,
+      "outstanding": 51595,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001231-1-bill",
+        "sellerId": "vendor-0001231-1",
+        "customerId": "co-0001231",
+        "customerName": "Highland Falls Heating & Air, LLC",
+        "issued": "2025-12-23",
+        "due": "2026-01-22",
+        "amount": 51595,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001231-1",
+      "ordered": "2025-11-23",
+      "deliveryId": "DN-0001231-1",
+      "delivered": "2025-12-07",
+      "invoiceId": "co-0001857-inv-0003"
+    },
+    {
+      "orderId": "PO-0001231-2",
+      "ordered": "2025-12-05",
+      "deliveryId": "DN-0001231-2",
+      "delivered": "2025-12-20",
+      "invoiceId": "co-0001875-inv-0014"
+    }
+  ]
+}

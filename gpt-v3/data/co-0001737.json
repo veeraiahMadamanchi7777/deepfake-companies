@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001737",
+  "source": "gpt-v2/dataset/companies/003/co-0001737.json",
+  "design": 1,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 98527,
+      "owedByCustomers": 205515,
+      "stock": 14584,
+      "machines": 68613,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 157004,
+      "bankLoans": 6256,
+      "otherDebts": 0,
+      "ownersValue": 223979
+    },
+    "2024": {
+      "cash": 103627,
+      "owedByCustomers": 216154,
+      "stock": 15339,
+      "machines": 72165,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 165131,
+      "bankLoans": 6580,
+      "otherDebts": 0,
+      "ownersValue": 235574
+    },
+    "2025": {
+      "cash": 88278,
+      "owedByCustomers": 184137,
+      "stock": 13067,
+      "machines": 61476,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 140672,
+      "bankLoans": 5605,
+      "otherDebts": 0,
+      "ownersValue": 200681
+    }
+  },
+  "bank": {
+    "name": "Stonefield Test Bank",
+    "account": "TEST-0001737",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 83531,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 37351,
+        "balance": 120882
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -4803,
+        "balance": 116079
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -49683,
+        "balance": 66396
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 37351,
+        "balance": 103747
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -14338,
+        "balance": 89409
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 37350,
+        "balance": 126759
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -49682,
+        "balance": 77077
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 37350,
+        "balance": 114427
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -14338,
+        "balance": 100089
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -11811,
+        "balance": 88278
+      }
+    ],
+    "closing": 88278
+  },
+  "salesIds": [
+    "co-0001737-inv-0002",
+    "co-0001737-inv-0001",
+    "co-0001737-inv-0018",
+    "co-0001737-inv-0012",
+    "co-0001737-inv-0010"
+  ],
+  "billIds": [
+    "co-0001755-inv-0006",
+    "co-0001755-inv-0005",
+    "vendor-0001737-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001737-1",
+      "name": "Stone Creek Business Supply, LLC",
+      "annualAmount": 861427,
+      "outstanding": 89683,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001737-1-bill",
+        "sellerId": "vendor-0001737-1",
+        "customerId": "co-0001737",
+        "customerName": "Birch Rock Produce Supply, Inc.",
+        "issued": "2025-12-21",
+        "due": "2026-01-20",
+        "amount": 89683,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001737-1",
+      "ordered": "2025-11-21",
+      "deliveryId": "DN-0001737-1",
+      "delivered": "2025-12-05",
+      "invoiceId": "co-0001755-inv-0006"
+    },
+    {
+      "orderId": "PO-0001737-2",
+      "ordered": "2025-11-08",
+      "deliveryId": "DN-0001737-2",
+      "delivered": "2025-11-13",
+      "invoiceId": "co-0001755-inv-0005"
+    }
+  ]
+}

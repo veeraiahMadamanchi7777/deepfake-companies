@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001285",
+  "source": "gpt-v2/dataset/companies/002/co-0001285.json",
+  "design": 5,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 169357,
+      "owedByCustomers": 45629,
+      "stock": 20595,
+      "machines": 35842,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 37213,
+      "bankLoans": 9386,
+      "otherDebts": 0,
+      "ownersValue": 224824
+    },
+    "2024": {
+      "cash": 180929,
+      "owedByCustomers": 48747,
+      "stock": 22002,
+      "machines": 38291,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 39756,
+      "bankLoans": 10028,
+      "otherDebts": 0,
+      "ownersValue": 240185
+    },
+    "2025": {
+      "cash": 195407,
+      "owedByCustomers": 52648,
+      "stock": 23763,
+      "machines": 41355,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 42937,
+      "bankLoans": 10830,
+      "otherDebts": 0,
+      "ownersValue": 259406
+    }
+  },
+  "bank": {
+    "name": "Stonefield Test Bank",
+    "account": "TEST-0001285",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 189923,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 24583,
+        "balance": 214506
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -2848,
+        "balance": 211658
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -21259,
+        "balance": 190399
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 24582,
+        "balance": 214981
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -15425,
+        "balance": 199556
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 24582,
+        "balance": 224138
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -21258,
+        "balance": 202880
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 24582,
+        "balance": 227462
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -15425,
+        "balance": 212037
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -16630,
+        "balance": 195407
+      }
+    ],
+    "closing": 195407
+  },
+  "salesIds": [
+    "co-0001285-inv-0013",
+    "co-0001285-inv-0005",
+    "co-0001285-inv-0003",
+    "co-0001285-inv-0011",
+    "co-0001285-inv-0019"
+  ],
+  "billIds": [
+    "co-0000642-inv-0007",
+    "co-0001310-inv-0022",
+    "vendor-0001285-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001285-1",
+      "name": "West Park Business Supply, LLC",
+      "annualAmount": 396258,
+      "outstanding": 30398,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001285-1-bill",
+        "sellerId": "vendor-0001285-1",
+        "customerId": "co-0001285",
+        "customerName": "Lake Hollow Roofing, Inc.",
+        "issued": "2025-12-09",
+        "due": "2026-01-08",
+        "amount": 30398,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001285-1",
+      "ordered": "2025-11-26",
+      "deliveryId": "DN-0001285-1",
+      "delivered": "2025-12-07",
+      "invoiceId": "co-0000642-inv-0007"
+    },
+    {
+      "orderId": "PO-0001285-2",
+      "ordered": "2025-12-13",
+      "deliveryId": "DN-0001285-2",
+      "delivered": "2025-12-21",
+      "invoiceId": "co-0001310-inv-0022"
+    }
+  ]
+}

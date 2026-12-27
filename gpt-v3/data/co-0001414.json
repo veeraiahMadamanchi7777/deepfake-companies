@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001414",
+  "source": "gpt-v2/dataset/companies/002/co-0001414.json",
+  "design": 6,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 47194,
+      "owedByCustomers": 63125,
+      "stock": 0,
+      "machines": 3346,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 5485,
+      "bankLoans": 16365,
+      "otherDebts": 0,
+      "ownersValue": 91815
+    },
+    "2024": {
+      "cash": 51806,
+      "owedByCustomers": 69294,
+      "stock": 0,
+      "machines": 3673,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 6021,
+      "bankLoans": 17964,
+      "otherDebts": 0,
+      "ownersValue": 100788
+    },
+    "2025": {
+      "cash": 54090,
+      "owedByCustomers": 72349,
+      "stock": 0,
+      "machines": 3835,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 6286,
+      "bankLoans": 18756,
+      "otherDebts": 0,
+      "ownersValue": 105232
+    }
+  },
+  "bank": {
+    "name": "Foxhaven Test Bank",
+    "account": "TEST-0001414",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 58184,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 19629,
+        "balance": 77813
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -1348,
+        "balance": 76465
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -2968,
+        "balance": 73497
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 19629,
+        "balance": 93126
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -27004,
+        "balance": 66122
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 19629,
+        "balance": 85751
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -2967,
+        "balance": 82784
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 19628,
+        "balance": 102412
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -27004,
+        "balance": 75408
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -21318,
+        "balance": 54090
+      }
+    ],
+    "closing": 54090
+  },
+  "salesIds": [
+    "co-0001414-inv-0002",
+    "co-0001414-inv-0006",
+    "co-0001414-inv-0001",
+    "co-0001414-inv-0008",
+    "co-0001414-inv-0005"
+  ],
+  "billIds": [
+    "co-0000149-inv-0021",
+    "co-0001415-inv-0040",
+    "vendor-0001414-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001414-1",
+      "name": "Highland Bridge Business Supply, LLC",
+      "annualAmount": 51168,
+      "outstanding": 3505,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001414-1-bill",
+        "sellerId": "vendor-0001414-1",
+        "customerId": "co-0001414",
+        "customerName": "West Springs Protective Services, LLC",
+        "issued": "2025-12-07",
+        "due": "2026-01-06",
+        "amount": 3505,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001414-1",
+      "ordered": "2025-12-16",
+      "deliveryId": "DN-0001414-1",
+      "delivered": "2025-12-26",
+      "invoiceId": "co-0000149-inv-0021"
+    },
+    {
+      "orderId": "PO-0001414-2",
+      "ordered": "2025-11-21",
+      "deliveryId": "DN-0001414-2",
+      "delivered": "2025-12-03",
+      "invoiceId": "co-0001415-inv-0040"
+    }
+  ]
+}

@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001322",
+  "source": "gpt-v2/dataset/companies/002/co-0001322.json",
+  "design": 2,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 91502,
+      "owedByCustomers": 145332,
+      "stock": 78484,
+      "machines": 154627,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 67177,
+      "bankLoans": 99297,
+      "otherDebts": 0,
+      "ownersValue": 303471
+    },
+    "2024": {
+      "cash": 95838,
+      "owedByCustomers": 152219,
+      "stock": 82203,
+      "machines": 161954,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 70360,
+      "bankLoans": 104002,
+      "otherDebts": 0,
+      "ownersValue": 317852
+    },
+    "2025": {
+      "cash": 85752,
+      "owedByCustomers": 136200,
+      "stock": 73552,
+      "machines": 144911,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 62956,
+      "bankLoans": 93057,
+      "otherDebts": 0,
+      "ownersValue": 284402
+    }
+  },
+  "bank": {
+    "name": "Foxhaven Test Bank",
+    "account": "TEST-0001322",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 91225,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 37938,
+        "balance": 129163
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -9092,
+        "balance": 120071
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -28682,
+        "balance": 91389
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 37938,
+        "balance": 129327
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -30862,
+        "balance": 98465
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 37938,
+        "balance": 136403
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -28682,
+        "balance": 107721
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 37937,
+        "balance": 145658
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -30862,
+        "balance": 114796
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -29044,
+        "balance": 85752
+      }
+    ],
+    "closing": 85752
+  },
+  "salesIds": [
+    "co-0001322-inv-0007",
+    "co-0001322-inv-0005",
+    "co-0001322-inv-0011",
+    "co-0001322-inv-0003",
+    "co-0001322-inv-0009"
+  ],
+  "billIds": [
+    "co-0001323-inv-0005",
+    "co-0001323-inv-0004",
+    "vendor-0001322-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001322-1",
+      "name": "Laurel Point Business Supply, LLC",
+      "annualAmount": 450585,
+      "outstanding": 46910,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001322-1-bill",
+        "sellerId": "vendor-0001322-1",
+        "customerId": "co-0001322",
+        "customerName": "Cypress Rock Cabinetry, Inc.",
+        "issued": "2025-12-15",
+        "due": "2026-01-14",
+        "amount": 46910,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001322-1",
+      "ordered": "2025-11-23",
+      "deliveryId": "DN-0001322-1",
+      "delivered": "2025-12-02",
+      "invoiceId": "co-0001323-inv-0005"
+    },
+    {
+      "orderId": "PO-0001322-2",
+      "ordered": "2025-11-04",
+      "deliveryId": "DN-0001322-2",
+      "delivered": "2025-11-16",
+      "invoiceId": "co-0001323-inv-0004"
+    }
+  ]
+}

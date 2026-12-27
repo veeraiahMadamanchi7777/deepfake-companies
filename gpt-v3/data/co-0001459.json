@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001459",
+  "source": "gpt-v2/dataset/companies/002/co-0001459.json",
+  "design": 3,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 95367,
+      "owedByCustomers": 10311,
+      "stock": 21277,
+      "machines": 39944,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 24645,
+      "bankLoans": 2655,
+      "otherDebts": 0,
+      "ownersValue": 139599
+    },
+    "2024": {
+      "cash": 96049,
+      "owedByCustomers": 10385,
+      "stock": 21429,
+      "machines": 40229,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 24821,
+      "bankLoans": 2674,
+      "otherDebts": 0,
+      "ownersValue": 140597
+    },
+    "2025": {
+      "cash": 105448,
+      "owedByCustomers": 11401,
+      "stock": 23526,
+      "machines": 44166,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 27250,
+      "bankLoans": 2936,
+      "otherDebts": 0,
+      "ownersValue": 154355
+    }
+  },
+  "bank": {
+    "name": "Alderbrook Test Bank",
+    "account": "TEST-0001459",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 100172,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 22868,
+        "balance": 123040
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -5310,
+        "balance": 117730
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -11542,
+        "balance": 106188
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 22868,
+        "balance": 129056
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -20033,
+        "balance": 109023
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 22867,
+        "balance": 131890
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -11542,
+        "balance": 120348
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 22867,
+        "balance": 143215
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -20033,
+        "balance": 123182
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -17734,
+        "balance": 105448
+      }
+    ],
+    "closing": 105448
+  },
+  "salesIds": [
+    "co-0001459-inv-0004",
+    "co-0001459-inv-0002",
+    "co-0001459-inv-0006",
+    "co-0001459-inv-0009",
+    "co-0001459-inv-0001"
+  ],
+  "billIds": [
+    "co-0000187-inv-0054",
+    "co-0000168-inv-0013",
+    "vendor-0001459-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001459-1",
+      "name": "West Park Business Supply, LLC",
+      "annualAmount": 145145,
+      "outstanding": 17099,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001459-1-bill",
+        "sellerId": "vendor-0001459-1",
+        "customerId": "co-0001459",
+        "customerName": "Stone Falls Animal Hospital, LLC",
+        "issued": "2025-12-19",
+        "due": "2026-01-18",
+        "amount": 17099,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001459-1",
+      "ordered": "2025-11-27",
+      "deliveryId": "DN-0001459-1",
+      "delivered": "2025-12-08",
+      "invoiceId": "co-0000187-inv-0054"
+    },
+    {
+      "orderId": "PO-0001459-2",
+      "ordered": "2025-12-12",
+      "deliveryId": "DN-0001459-2",
+      "delivered": "2025-12-16",
+      "invoiceId": "co-0000168-inv-0013"
+    }
+  ]
+}

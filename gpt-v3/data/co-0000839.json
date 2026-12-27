@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000839",
+  "source": "gpt-v2/dataset/companies/001/co-0000839.json",
+  "design": 7,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 463034,
+      "owedByCustomers": 130566,
+      "stock": 123787,
+      "machines": 54525,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 115079,
+      "bankLoans": 64277,
+      "otherDebts": 0,
+      "ownersValue": 592556
+    },
+    "2024": {
+      "cash": 481492,
+      "owedByCustomers": 135771,
+      "stock": 128722,
+      "machines": 56699,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 119666,
+      "bankLoans": 66839,
+      "otherDebts": 0,
+      "ownersValue": 616179
+    },
+    "2025": {
+      "cash": 524330,
+      "owedByCustomers": 147850,
+      "stock": 140174,
+      "machines": 61743,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 130313,
+      "bankLoans": 72786,
+      "otherDebts": 0,
+      "ownersValue": 670998
+    }
+  },
+  "bank": {
+    "name": "Alderbrook Test Bank",
+    "account": "TEST-0000839",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 487764,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 103762,
+        "balance": 591526
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -22066,
+        "balance": 569460
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -78956,
+        "balance": 490504
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 103762,
+        "balance": 594266
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -75704,
+        "balance": 518562
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 103761,
+        "balance": 622323
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -78956,
+        "balance": 543367
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 103761,
+        "balance": 647128
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -75704,
+        "balance": 571424
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -47094,
+        "balance": 524330
+      }
+    ],
+    "closing": 524330
+  },
+  "salesIds": [
+    "co-0000839-inv-0005",
+    "co-0000839-inv-0013",
+    "co-0000839-inv-0014",
+    "co-0000839-inv-0016",
+    "co-0000839-inv-0002"
+  ],
+  "billIds": [
+    "co-0001498-inv-0004",
+    "co-0000204-inv-0013",
+    "vendor-0000839-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000839-1",
+      "name": "Pine Park Business Supply, LLC",
+      "annualAmount": 1531121,
+      "outstanding": 100676,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000839-1-bill",
+        "sellerId": "vendor-0000839-1",
+        "customerId": "co-0000839",
+        "customerName": "Bailey Auto Care, LLC",
+        "issued": "2025-12-17",
+        "due": "2026-01-16",
+        "amount": 100676,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000839-1",
+      "ordered": "2025-12-19",
+      "deliveryId": "DN-0000839-1",
+      "delivered": "2025-12-25",
+      "invoiceId": "co-0001498-inv-0004"
+    },
+    {
+      "orderId": "PO-0000839-2",
+      "ordered": "2025-12-13",
+      "deliveryId": "DN-0000839-2",
+      "delivered": "2025-12-27",
+      "invoiceId": "co-0000204-inv-0013"
+    }
+  ]
+}

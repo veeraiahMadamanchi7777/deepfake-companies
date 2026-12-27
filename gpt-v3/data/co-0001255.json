@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001255",
+  "source": "gpt-v2/dataset/companies/002/co-0001255.json",
+  "design": 7,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 185113,
+      "owedByCustomers": 212097,
+      "stock": 0,
+      "machines": 34802,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 22917,
+      "bankLoans": 40933,
+      "otherDebts": 0,
+      "ownersValue": 368162
+    },
+    "2024": {
+      "cash": 200555,
+      "owedByCustomers": 229789,
+      "stock": 0,
+      "machines": 37705,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 24828,
+      "bankLoans": 44348,
+      "otherDebts": 0,
+      "ownersValue": 398873
+    },
+    "2025": {
+      "cash": 218314,
+      "owedByCustomers": 250137,
+      "stock": 0,
+      "machines": 41044,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 27027,
+      "bankLoans": 48275,
+      "otherDebts": 0,
+      "ownersValue": 434193
+    }
+  },
+  "bank": {
+    "name": "Alderbrook Test Bank",
+    "account": "TEST-0001255",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 228137,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 62355,
+        "balance": 290492
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -6175,
+        "balance": 284317
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -19125,
+        "balance": 265192
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 62354,
+        "balance": 327546
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -76192,
+        "balance": 251354
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 62354,
+        "balance": 313708
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -19125,
+        "balance": 294583
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 62354,
+        "balance": 356937
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -76192,
+        "balance": 280745
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -62431,
+        "balance": 218314
+      }
+    ],
+    "closing": 218314
+  },
+  "salesIds": [
+    "co-0001255-inv-0004",
+    "co-0001255-inv-0012",
+    "co-0001255-inv-0007",
+    "co-0001255-inv-0014",
+    "co-0001255-inv-0018"
+  ],
+  "billIds": [
+    "co-0001903-inv-0011",
+    "co-0001907-inv-0012",
+    "vendor-0001255-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001255-1",
+      "name": "West Bridge Business Supply, LLC",
+      "annualAmount": 396432,
+      "outstanding": 21722,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001255-1-bill",
+        "sellerId": "vendor-0001255-1",
+        "customerId": "co-0001255",
+        "customerName": "Nelson Architects, LLC",
+        "issued": "2025-12-09",
+        "due": "2026-01-08",
+        "amount": 21722,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001255-1",
+      "ordered": "2025-11-21",
+      "deliveryId": "DN-0001255-1",
+      "delivered": "2025-12-05",
+      "invoiceId": "co-0001903-inv-0011"
+    },
+    {
+      "orderId": "PO-0001255-2",
+      "ordered": "2025-12-20",
+      "deliveryId": "DN-0001255-2",
+      "delivered": "2025-12-27",
+      "invoiceId": "co-0001907-inv-0012"
+    }
+  ]
+}

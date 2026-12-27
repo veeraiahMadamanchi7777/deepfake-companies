@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001014",
+  "source": "gpt-v2/dataset/companies/002/co-0001014.json",
+  "design": 6,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 793037,
+      "owedByCustomers": 533243,
+      "stock": 183666,
+      "machines": 646986,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 179507,
+      "bankLoans": 400106,
+      "otherDebts": 0,
+      "ownersValue": 1577319
+    },
+    "2024": {
+      "cash": 799536,
+      "owedByCustomers": 537613,
+      "stock": 185171,
+      "machines": 652289,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 180978,
+      "bankLoans": 403385,
+      "otherDebts": 0,
+      "ownersValue": 1590246
+    },
+    "2025": {
+      "cash": 879027,
+      "owedByCustomers": 591063,
+      "stock": 203581,
+      "machines": 717140,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 198971,
+      "bankLoans": 443490,
+      "otherDebts": 0,
+      "ownersValue": 1748350
+    }
+  },
+  "bank": {
+    "name": "Foxhaven Test Bank",
+    "account": "TEST-0001014",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 874807,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 144900,
+        "balance": 1019707
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -17000,
+        "balance": 1002707
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -119082,
+        "balance": 883625
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 144900,
+        "balance": 1028525
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -112125,
+        "balance": 916400
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 144900,
+        "balance": 1061300
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -119082,
+        "balance": 942218
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 144900,
+        "balance": 1087118
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -112125,
+        "balance": 974993
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -95966,
+        "balance": 879027
+      }
+    ],
+    "closing": 879027
+  },
+  "salesIds": [
+    "co-0001014-inv-0002",
+    "co-0001014-inv-0006",
+    "co-0001014-inv-0013",
+    "co-0001014-inv-0011",
+    "co-0001014-inv-0015"
+  ],
+  "billIds": [
+    "co-0000360-inv-0002",
+    "co-0000995-inv-0002",
+    "vendor-0001014-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001014-1",
+      "name": "Haven Lane Business Supply, LLC",
+      "annualAmount": 1992299,
+      "outstanding": 114625,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001014-1-bill",
+        "sellerId": "vendor-0001014-1",
+        "customerId": "co-0001014",
+        "customerName": "Grand Station Heating & Air, LLC",
+        "issued": "2025-12-16",
+        "due": "2026-01-15",
+        "amount": 114625,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001014-1",
+      "ordered": "2025-12-09",
+      "deliveryId": "DN-0001014-1",
+      "delivered": "2025-12-19",
+      "invoiceId": "co-0000360-inv-0002"
+    },
+    {
+      "orderId": "PO-0001014-2",
+      "ordered": "2025-11-05",
+      "deliveryId": "DN-0001014-2",
+      "delivered": "2025-11-19",
+      "invoiceId": "co-0000995-inv-0002"
+    }
+  ]
+}

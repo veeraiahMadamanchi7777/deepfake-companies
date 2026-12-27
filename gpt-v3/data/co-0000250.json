@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000250",
+  "source": "gpt-v2/dataset/companies/000/co-0000250.json",
+  "design": 2,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 128780,
+      "owedByCustomers": 90843,
+      "stock": 0,
+      "machines": 12389,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 9024,
+      "bankLoans": 40059,
+      "otherDebts": 0,
+      "ownersValue": 182929
+    },
+    "2024": {
+      "cash": 128495,
+      "owedByCustomers": 90642,
+      "stock": 0,
+      "machines": 12362,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 9004,
+      "bankLoans": 39971,
+      "otherDebts": 0,
+      "ownersValue": 182524
+    },
+    "2025": {
+      "cash": 137726,
+      "owedByCustomers": 97154,
+      "stock": 0,
+      "machines": 13250,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 9651,
+      "bankLoans": 42842,
+      "otherDebts": 0,
+      "ownersValue": 195637
+    }
+  },
+  "bank": {
+    "name": "Foxhaven Test Bank",
+    "account": "TEST-0000250",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 130337,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 19351,
+        "balance": 149688
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -2217,
+        "balance": 147471
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -4483,
+        "balance": 142988
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 19351,
+        "balance": 162339
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -21154,
+        "balance": 141185
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 19351,
+        "balance": 160536
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -4482,
+        "balance": 156054
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 19351,
+        "balance": 175405
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -21154,
+        "balance": 154251
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -16525,
+        "balance": 137726
+      }
+    ],
+    "closing": 137726
+  },
+  "salesIds": [
+    "co-0000250-inv-0002",
+    "co-0000250-inv-0001",
+    "co-0000250-inv-0011",
+    "co-0000250-inv-0014",
+    "co-0000250-inv-0019"
+  ],
+  "billIds": [
+    "co-0000240-inv-0015",
+    "co-0001508-inv-0012",
+    "vendor-0000250-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000250-1",
+      "name": "Stone Creek Business Supply, LLC",
+      "annualAmount": 76925,
+      "outstanding": 6955,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000250-1-bill",
+        "sellerId": "vendor-0000250-1",
+        "customerId": "co-0000250",
+        "customerName": "Fox Springs Design Studio, LLC",
+        "issued": "2025-12-18",
+        "due": "2026-01-17",
+        "amount": 6955,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000250-1",
+      "ordered": "2025-11-21",
+      "deliveryId": "DN-0000250-1",
+      "delivered": "2025-12-06",
+      "invoiceId": "co-0000240-inv-0015"
+    },
+    {
+      "orderId": "PO-0000250-2",
+      "ordered": "2025-11-07",
+      "deliveryId": "DN-0000250-2",
+      "delivered": "2025-11-11",
+      "invoiceId": "co-0001508-inv-0012"
+    }
+  ]
+}

@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000966",
+  "source": "gpt-v2/dataset/companies/001/co-0000966.json",
+  "design": 6,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 663046,
+      "owedByCustomers": 63810,
+      "stock": 326838,
+      "machines": 52266,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 692461,
+      "bankLoans": 0,
+      "otherDebts": 0,
+      "ownersValue": 413499
+    },
+    "2024": {
+      "cash": 685306,
+      "owedByCustomers": 65952,
+      "stock": 337811,
+      "machines": 54021,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 715708,
+      "bankLoans": 0,
+      "otherDebts": 0,
+      "ownersValue": 427382
+    },
+    "2025": {
+      "cash": 786889,
+      "owedByCustomers": 75728,
+      "stock": 387885,
+      "machines": 62028,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 821798,
+      "bankLoans": 0,
+      "otherDebts": 0,
+      "ownersValue": 490732
+    }
+  },
+  "bank": {
+    "name": "Foxhaven Test Bank",
+    "account": "TEST-0000966",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 835400,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 212657,
+        "balance": 1048057
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -37737,
+        "balance": 1010320
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -327727,
+        "balance": 682593
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 212656,
+        "balance": 895249
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -74321,
+        "balance": 820928
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 212656,
+        "balance": 1033584
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -327726,
+        "balance": 705858
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 212656,
+        "balance": 918514
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -74321,
+        "balance": 844193
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -57304,
+        "balance": 786889
+      }
+    ],
+    "closing": 786889
+  },
+  "salesIds": [
+    "co-0000966-inv-0007",
+    "co-0000966-inv-0001",
+    "co-0000966-inv-0003",
+    "co-0000966-inv-0010",
+    "co-0000966-inv-0005"
+  ],
+  "billIds": [
+    "co-0001619-inv-0006",
+    "co-0000970-inv-0010",
+    "vendor-0000966-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000966-1",
+      "name": "Stone Bridge Business Supply, LLC",
+      "annualAmount": 4032160,
+      "outstanding": 220940,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000966-1-bill",
+        "sellerId": "vendor-0000966-1",
+        "customerId": "co-0000966",
+        "customerName": "River Heights Market, Inc.",
+        "issued": "2025-12-21",
+        "due": "2026-01-20",
+        "amount": 220940,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000966-1",
+      "ordered": "2025-10-24",
+      "deliveryId": "DN-0000966-1",
+      "delivered": "2025-11-05",
+      "invoiceId": "co-0001619-inv-0006"
+    },
+    {
+      "orderId": "PO-0000966-2",
+      "ordered": "2025-11-04",
+      "deliveryId": "DN-0000966-2",
+      "delivered": "2025-11-20",
+      "invoiceId": "co-0000970-inv-0010"
+    }
+  ]
+}

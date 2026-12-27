@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000492",
+  "source": "gpt-v2/dataset/companies/000/co-0000492.json",
+  "design": 4,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 110714,
+      "owedByCustomers": 222971,
+      "stock": 95957,
+      "machines": 130626,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 58632,
+      "bankLoans": 131299,
+      "otherDebts": 0,
+      "ownersValue": 370337
+    },
+    "2024": {
+      "cash": 114863,
+      "owedByCustomers": 231327,
+      "stock": 99553,
+      "machines": 135521,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 60829,
+      "bankLoans": 136219,
+      "otherDebts": 0,
+      "ownersValue": 384216
+    },
+    "2025": {
+      "cash": 118151,
+      "owedByCustomers": 237948,
+      "stock": 102402,
+      "machines": 139400,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 62570,
+      "bankLoans": 140118,
+      "otherDebts": 0,
+      "ownersValue": 395213
+    }
+  },
+  "bank": {
+    "name": "Willowbend Test Bank",
+    "account": "TEST-0000492",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 116391,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 54956,
+        "balance": 171347
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -16729,
+        "balance": 154618
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -43260,
+        "balance": 111358
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 54956,
+        "balance": 166314
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -42638,
+        "balance": 123676
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 54956,
+        "balance": 178632
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -43260,
+        "balance": 135372
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 54955,
+        "balance": 190327
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -42638,
+        "balance": 147689
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -29538,
+        "balance": 118151
+      }
+    ],
+    "closing": 118151
+  },
+  "salesIds": [
+    "co-0000492-inv-0010",
+    "co-0000492-inv-0014",
+    "co-0000492-inv-0008",
+    "co-0000492-inv-0020",
+    "co-0000492-inv-0006"
+  ],
+  "billIds": [
+    "co-0001147-inv-0002",
+    "co-0001792-inv-0002",
+    "vendor-0000492-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000492-1",
+      "name": "Stone Bridge Business Supply, LLC",
+      "annualAmount": 770816,
+      "outstanding": 44348,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000492-1-bill",
+        "sellerId": "vendor-0000492-1",
+        "customerId": "co-0000492",
+        "customerName": "Sacramento Fleet Repair, Inc.",
+        "issued": "2025-12-14",
+        "due": "2026-01-13",
+        "amount": 44348,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000492-1",
+      "ordered": "2025-12-15",
+      "deliveryId": "DN-0000492-1",
+      "delivered": "2025-12-26",
+      "invoiceId": "co-0001147-inv-0002"
+    },
+    {
+      "orderId": "PO-0000492-2",
+      "ordered": "2025-12-23",
+      "deliveryId": "DN-0000492-2",
+      "delivered": "2025-12-31",
+      "invoiceId": "co-0001792-inv-0002"
+    }
+  ]
+}

@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001204",
+  "source": "gpt-v2/dataset/companies/002/co-0001204.json",
+  "design": 4,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 260779,
+      "owedByCustomers": 192522,
+      "stock": 19971,
+      "machines": 1453429,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 70587,
+      "bankLoans": 458061,
+      "otherDebts": 0,
+      "ownersValue": 1398053
+    },
+    "2024": {
+      "cash": 286074,
+      "owedByCustomers": 211196,
+      "stock": 21908,
+      "machines": 1594409,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 77434,
+      "bankLoans": 502492,
+      "otherDebts": 0,
+      "ownersValue": 1533661
+    },
+    "2025": {
+      "cash": 288720,
+      "owedByCustomers": 213150,
+      "stock": 22111,
+      "machines": 1609158,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 78150,
+      "bankLoans": 507140,
+      "otherDebts": 0,
+      "ownersValue": 1547849
+    }
+  },
+  "bank": {
+    "name": "Willowbend Test Bank",
+    "account": "TEST-0001204",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 275395,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 134833,
+        "balance": 410228
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -187235,
+        "balance": 222993
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -48039,
+        "balance": 174954
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 134833,
+        "balance": 309787
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -82362,
+        "balance": 227425
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 134833,
+        "balance": 362258
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -48038,
+        "balance": 314220
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 134833,
+        "balance": 449053
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -82362,
+        "balance": 366691
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -77971,
+        "balance": 288720
+      }
+    ],
+    "closing": 288720
+  },
+  "salesIds": [
+    "co-0001204-inv-0005",
+    "co-0001204-inv-0013",
+    "co-0001204-inv-0009",
+    "co-0001204-inv-0012",
+    "co-0001204-inv-0004"
+  ],
+  "billIds": [
+    "co-0001196-inv-0002",
+    "co-0001196-inv-0001",
+    "vendor-0001204-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001204-1",
+      "name": "Haven Bridge Business Supply, LLC",
+      "annualAmount": 299530,
+      "outstanding": 26260,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001204-1-bill",
+        "sellerId": "vendor-0001204-1",
+        "customerId": "co-0001204",
+        "customerName": "Westside Inn, Inc.",
+        "issued": "2025-12-10",
+        "due": "2026-01-09",
+        "amount": 26260,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001204-1",
+      "ordered": "2025-12-07",
+      "deliveryId": "DN-0001204-1",
+      "delivered": "2025-12-13",
+      "invoiceId": "co-0001196-inv-0002"
+    },
+    {
+      "orderId": "PO-0001204-2",
+      "ordered": "2025-11-08",
+      "deliveryId": "DN-0001204-2",
+      "delivered": "2025-11-13",
+      "invoiceId": "co-0001196-inv-0001"
+    }
+  ]
+}

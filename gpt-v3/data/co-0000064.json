@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000064",
+  "source": "gpt-v2/dataset/companies/000/co-0000064.json",
+  "design": 8,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 127557,
+      "owedByCustomers": 77278,
+      "stock": 76568,
+      "machines": 93942,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 69335,
+      "bankLoans": 73182,
+      "otherDebts": 0,
+      "ownersValue": 232828
+    },
+    "2024": {
+      "cash": 140219,
+      "owedByCustomers": 84949,
+      "stock": 84168,
+      "machines": 103267,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 76218,
+      "bankLoans": 80446,
+      "otherDebts": 0,
+      "ownersValue": 255939
+    },
+    "2025": {
+      "cash": 150233,
+      "owedByCustomers": 91016,
+      "stock": 90179,
+      "machines": 110642,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 81661,
+      "bankLoans": 86191,
+      "otherDebts": 0,
+      "ownersValue": 274218
+    }
+  },
+  "bank": {
+    "name": "Willowbend Test Bank",
+    "account": "TEST-0000064",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 163224,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 64031,
+        "balance": 227255
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -18897,
+        "balance": 208358
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -50796,
+        "balance": 157562
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 64031,
+        "balance": 221593
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -57067,
+        "balance": 164526
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 64031,
+        "balance": 228557
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -50795,
+        "balance": 177762
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 64030,
+        "balance": 241792
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -57067,
+        "balance": 184725
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -34492,
+        "balance": 150233
+      }
+    ],
+    "closing": 150233
+  },
+  "salesIds": [
+    "co-0000064-inv-0007",
+    "co-0000064-inv-0009",
+    "co-0000064-inv-0011",
+    "co-0000064-inv-0006",
+    "co-0000064-inv-0004"
+  ],
+  "billIds": [
+    "co-0001337-inv-0002",
+    "co-0001337-inv-0001",
+    "vendor-0000064-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000064-1",
+      "name": "Laurel Bridge Business Supply, LLC",
+      "annualAmount": 1023959,
+      "outstanding": 56107,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000064-1-bill",
+        "sellerId": "vendor-0000064-1",
+        "customerId": "co-0000064",
+        "customerName": "Park View Auto Care, LLC",
+        "issued": "2025-12-07",
+        "due": "2026-01-06",
+        "amount": 56107,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000064-1",
+      "ordered": "2025-12-06",
+      "deliveryId": "DN-0000064-1",
+      "delivered": "2025-12-16",
+      "invoiceId": "co-0001337-inv-0002"
+    },
+    {
+      "orderId": "PO-0000064-2",
+      "ordered": "2025-10-28",
+      "deliveryId": "DN-0000064-2",
+      "delivered": "2025-11-12",
+      "invoiceId": "co-0001337-inv-0001"
+    }
+  ]
+}

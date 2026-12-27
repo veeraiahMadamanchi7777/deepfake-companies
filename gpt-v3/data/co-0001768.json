@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001768",
+  "source": "gpt-v2/dataset/companies/003/co-0001768.json",
+  "design": 8,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 418092,
+      "owedByCustomers": 13453,
+      "stock": 41496,
+      "machines": 330836,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 66853,
+      "bankLoans": 152617,
+      "otherDebts": 0,
+      "ownersValue": 584407
+    },
+    "2024": {
+      "cash": 443216,
+      "owedByCustomers": 14261,
+      "stock": 43990,
+      "machines": 350716,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 70870,
+      "bankLoans": 161788,
+      "otherDebts": 0,
+      "ownersValue": 619525
+    },
+    "2025": {
+      "cash": 517259,
+      "owedByCustomers": 16644,
+      "stock": 51339,
+      "machines": 409307,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 82710,
+      "bankLoans": 188816,
+      "otherDebts": 0,
+      "ownersValue": 723023
+    }
+  },
+  "bank": {
+    "name": "Willowbend Test Bank",
+    "account": "TEST-0001768",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 521421,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 70519,
+        "balance": 591940
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -10208,
+        "balance": 581732
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -30030,
+        "balance": 551702
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 70518,
+        "balance": 622220
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -71508,
+        "balance": 550712
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 70518,
+        "balance": 621230
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -30030,
+        "balance": 591200
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 70518,
+        "balance": 661718
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -71508,
+        "balance": 590210
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -72951,
+        "balance": 517259
+      }
+    ],
+    "closing": 517259
+  },
+  "salesIds": [
+    "co-0001768-inv-0003",
+    "co-0001768-inv-0015",
+    "co-0001768-inv-0011",
+    "co-0001768-inv-0001",
+    "co-0001768-inv-0005"
+  ],
+  "billIds": [
+    "co-0001769-inv-0004",
+    "co-0001769-inv-0003",
+    "vendor-0001768-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001768-1",
+      "name": "Pine Bridge Business Supply, LLC",
+      "annualAmount": 413264,
+      "outstanding": 45289,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001768-1-bill",
+        "sellerId": "vendor-0001768-1",
+        "customerId": "co-0001768",
+        "customerName": "Old Town Dental Care, LLC",
+        "issued": "2025-12-07",
+        "due": "2026-01-06",
+        "amount": 45289,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001768-1",
+      "ordered": "2025-12-06",
+      "deliveryId": "DN-0001768-1",
+      "delivered": "2025-12-19",
+      "invoiceId": "co-0001769-inv-0004"
+    },
+    {
+      "orderId": "PO-0001768-2",
+      "ordered": "2025-10-23",
+      "deliveryId": "DN-0001768-2",
+      "delivered": "2025-10-31",
+      "invoiceId": "co-0001769-inv-0003"
+    }
+  ]
+}

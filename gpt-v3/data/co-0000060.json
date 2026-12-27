@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000060",
+  "source": "gpt-v2/dataset/companies/000/co-0000060.json",
+  "design": 4,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 107272,
+      "owedByCustomers": 106060,
+      "stock": 46177,
+      "machines": 65089,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 29695,
+      "bankLoans": 74824,
+      "otherDebts": 0,
+      "ownersValue": 220079
+    },
+    "2024": {
+      "cash": 107709,
+      "owedByCustomers": 106492,
+      "stock": 46365,
+      "machines": 65354,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 29816,
+      "bankLoans": 75129,
+      "otherDebts": 0,
+      "ownersValue": 220975
+    },
+    "2025": {
+      "cash": 108406,
+      "owedByCustomers": 107181,
+      "stock": 46665,
+      "machines": 65777,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 30009,
+      "bankLoans": 75615,
+      "otherDebts": 0,
+      "ownersValue": 222405
+    }
+  },
+  "bank": {
+    "name": "Willowbend Test Bank",
+    "account": "TEST-0000060",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 113701,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 22728,
+        "balance": 136429
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -4642,
+        "balance": 131787
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -19714,
+        "balance": 112073
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 22728,
+        "balance": 134801
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -17871,
+        "balance": 116930
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 22728,
+        "balance": 139658
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -19714,
+        "balance": 119944
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 22727,
+        "balance": 142671
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -17871,
+        "balance": 124800
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -16394,
+        "balance": 108406
+      }
+    ],
+    "closing": 108406
+  },
+  "salesIds": [
+    "co-0000060-inv-0001",
+    "co-0000060-inv-0002",
+    "co-0000060-inv-0014",
+    "co-0000060-inv-0003",
+    "co-0000060-inv-0008"
+  ],
+  "billIds": [
+    "co-0000050-inv-0008",
+    "co-0000050-inv-0007",
+    "vendor-0000060-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000060-1",
+      "name": "Stone Park Business Supply, LLC",
+      "annualAmount": 335716,
+      "outstanding": 17476,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000060-1-bill",
+        "sellerId": "vendor-0000060-1",
+        "customerId": "co-0000060",
+        "customerName": "Charlotte Fleet Repair, LLC",
+        "issued": "2025-12-13",
+        "due": "2026-01-12",
+        "amount": 17476,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000060-1",
+      "ordered": "2025-12-05",
+      "deliveryId": "DN-0000060-1",
+      "delivered": "2025-12-14",
+      "invoiceId": "co-0000050-inv-0008"
+    },
+    {
+      "orderId": "PO-0000060-2",
+      "ordered": "2025-11-06",
+      "deliveryId": "DN-0000060-2",
+      "delivered": "2025-11-13",
+      "invoiceId": "co-0000050-inv-0007"
+    }
+  ]
+}

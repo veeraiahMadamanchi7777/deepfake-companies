@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001607",
+  "source": "gpt-v2/dataset/companies/003/co-0001607.json",
+  "design": 7,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 310627,
+      "owedByCustomers": 374189,
+      "stock": 110108,
+      "machines": 470258,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 218786,
+      "bankLoans": 183416,
+      "otherDebts": 0,
+      "ownersValue": 862980
+    },
+    "2024": {
+      "cash": 337622,
+      "owedByCustomers": 406708,
+      "stock": 119676,
+      "machines": 511125,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 237800,
+      "bankLoans": 199355,
+      "otherDebts": 0,
+      "ownersValue": 937976
+    },
+    "2025": {
+      "cash": 376321,
+      "owedByCustomers": 453326,
+      "stock": 133394,
+      "machines": 569712,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 265057,
+      "bankLoans": 222206,
+      "otherDebts": 0,
+      "ownersValue": 1045490
+    }
+  },
+  "bank": {
+    "name": "Alderbrook Test Bank",
+    "account": "TEST-0001607",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 387928,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 148244,
+        "balance": 536172
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -27467,
+        "balance": 508705
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -101435,
+        "balance": 407270
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 148244,
+        "balance": 555514
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -123929,
+        "balance": 431585
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 148244,
+        "balance": 579829
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -101435,
+        "balance": 478394
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 148244,
+        "balance": 626638
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -123929,
+        "balance": 502709
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -126388,
+        "balance": 376321
+      }
+    ],
+    "closing": 376321
+  },
+  "salesIds": [
+    "co-0001607-inv-0004",
+    "co-0001607-inv-0005",
+    "co-0001607-inv-0024",
+    "co-0001607-inv-0028",
+    "co-0001607-inv-0022"
+  ],
+  "billIds": [
+    "co-0000991-inv-0002",
+    "co-0000348-inv-0009",
+    "vendor-0001607-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001607-1",
+      "name": "Highland Lane Business Supply, LLC",
+      "annualAmount": 1553803,
+      "outstanding": 166023,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001607-1-bill",
+        "sellerId": "vendor-0001607-1",
+        "customerId": "co-0001607",
+        "customerName": "Lee & Evans Plumbing, LLC",
+        "issued": "2025-12-22",
+        "due": "2026-01-21",
+        "amount": 166023,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001607-1",
+      "ordered": "2025-11-23",
+      "deliveryId": "DN-0001607-1",
+      "delivered": "2025-11-28",
+      "invoiceId": "co-0000991-inv-0002"
+    },
+    {
+      "orderId": "PO-0001607-2",
+      "ordered": "2025-12-15",
+      "deliveryId": "DN-0001607-2",
+      "delivered": "2025-12-23",
+      "invoiceId": "co-0000348-inv-0009"
+    }
+  ]
+}

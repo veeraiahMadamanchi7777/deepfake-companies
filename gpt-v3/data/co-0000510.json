@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000510",
+  "source": "gpt-v2/dataset/companies/001/co-0000510.json",
+  "design": 6,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 228404,
+      "owedByCustomers": 572981,
+      "stock": 52124,
+      "machines": 261679,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 123709,
+      "bankLoans": 163468,
+      "otherDebts": 0,
+      "ownersValue": 828011
+    },
+    "2024": {
+      "cash": 237638,
+      "owedByCustomers": 596145,
+      "stock": 54231,
+      "machines": 272258,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 128710,
+      "bankLoans": 170076,
+      "otherDebts": 0,
+      "ownersValue": 861486
+    },
+    "2025": {
+      "cash": 228748,
+      "owedByCustomers": 573844,
+      "stock": 52202,
+      "machines": 262073,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 123895,
+      "bankLoans": 163714,
+      "otherDebts": 0,
+      "ownersValue": 829258
+    }
+  },
+  "bank": {
+    "name": "Foxhaven Test Bank",
+    "account": "TEST-0000510",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 235157,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 107748,
+        "balance": 342905
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -54133,
+        "balance": 288772
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -61070,
+        "balance": 227702
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 107748,
+        "balance": 335450
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -95688,
+        "balance": 239762
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 107748,
+        "balance": 347510
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -61070,
+        "balance": 286440
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 107748,
+        "balance": 394188
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -95688,
+        "balance": 298500
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -69752,
+        "balance": 228748
+      }
+    ],
+    "closing": 228748
+  },
+  "salesIds": [
+    "co-0000510-inv-0007",
+    "co-0000510-inv-0004",
+    "co-0000510-inv-0002",
+    "co-0000510-inv-0008",
+    "co-0000510-inv-0006"
+  ],
+  "billIds": [
+    "co-0001129-inv-0002",
+    "co-0001129-inv-0001",
+    "vendor-0000510-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000510-1",
+      "name": "West Bridge Business Supply, LLC",
+      "annualAmount": 1138646,
+      "outstanding": 90468,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000510-1-bill",
+        "sellerId": "vendor-0000510-1",
+        "customerId": "co-0000510",
+        "customerName": "Cypress Hollow Greenhouses, LLC",
+        "issued": "2025-12-05",
+        "due": "2026-01-04",
+        "amount": 90468,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000510-1",
+      "ordered": "2025-11-19",
+      "deliveryId": "DN-0000510-1",
+      "delivered": "2025-11-24",
+      "invoiceId": "co-0001129-inv-0002"
+    },
+    {
+      "orderId": "PO-0000510-2",
+      "ordered": "2025-10-29",
+      "deliveryId": "DN-0000510-2",
+      "delivered": "2025-11-05",
+      "invoiceId": "co-0001129-inv-0001"
+    }
+  ]
+}

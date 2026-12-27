@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001200",
+  "source": "gpt-v2/dataset/companies/002/co-0001200.json",
+  "design": 8,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 260450,
+      "owedByCustomers": 21100,
+      "stock": 45449,
+      "machines": 95356,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 40882,
+      "bankLoans": 20211,
+      "otherDebts": 0,
+      "ownersValue": 361262
+    },
+    "2024": {
+      "cash": 264702,
+      "owedByCustomers": 21444,
+      "stock": 46191,
+      "machines": 96913,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 41550,
+      "bankLoans": 20541,
+      "otherDebts": 0,
+      "ownersValue": 367159
+    },
+    "2025": {
+      "cash": 272004,
+      "owedByCustomers": 22036,
+      "stock": 47465,
+      "machines": 99586,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 42696,
+      "bankLoans": 21108,
+      "otherDebts": 0,
+      "ownersValue": 377287
+    }
+  },
+  "bank": {
+    "name": "Willowbend Test Bank",
+    "account": "TEST-0001200",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 285913,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 46979,
+        "balance": 332892
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -8710,
+        "balance": 324182
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -23286,
+        "balance": 300896
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 46979,
+        "balance": 347875
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -48379,
+        "balance": 299496
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 46979,
+        "balance": 346475
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -23286,
+        "balance": 323189
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 46978,
+        "balance": 370167
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -48379,
+        "balance": 321788
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -49784,
+        "balance": 272004
+      }
+    ],
+    "closing": 272004
+  },
+  "salesIds": [
+    "co-0001200-inv-0006",
+    "co-0001200-inv-0002",
+    "co-0001200-inv-0011",
+    "co-0001200-inv-0001",
+    "co-0001200-inv-0009"
+  ],
+  "billIds": [
+    "co-0000553-inv-0028",
+    "co-0000553-inv-0027",
+    "vendor-0001200-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001200-1",
+      "name": "West Park Business Supply, LLC",
+      "annualAmount": 384145,
+      "outstanding": 21049,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001200-1-bill",
+        "sellerId": "vendor-0001200-1",
+        "customerId": "co-0001200",
+        "customerName": "Southside Animal Hospital, Inc.",
+        "issued": "2025-12-10",
+        "due": "2026-01-09",
+        "amount": 21049,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001200-1",
+      "ordered": "2025-12-18",
+      "deliveryId": "DN-0001200-1",
+      "delivered": "2025-12-24",
+      "invoiceId": "co-0000553-inv-0028"
+    },
+    {
+      "orderId": "PO-0001200-2",
+      "ordered": "2025-07-26",
+      "deliveryId": "DN-0001200-2",
+      "delivered": "2025-08-10",
+      "invoiceId": "co-0000553-inv-0027"
+    }
+  ]
+}

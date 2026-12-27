@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000971",
+  "source": "gpt-v2/dataset/companies/001/co-0000971.json",
+  "design": 3,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 720796,
+      "owedByCustomers": 347613,
+      "stock": 0,
+      "machines": 53259,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 60987,
+      "bankLoans": 74024,
+      "otherDebts": 0,
+      "ownersValue": 986657
+    },
+    "2024": {
+      "cash": 741947,
+      "owedByCustomers": 357813,
+      "stock": 0,
+      "machines": 54822,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 62776,
+      "bankLoans": 76196,
+      "otherDebts": 0,
+      "ownersValue": 1015610
+    },
+    "2025": {
+      "cash": 798227,
+      "owedByCustomers": 384955,
+      "stock": 0,
+      "machines": 58980,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 67538,
+      "bankLoans": 81976,
+      "otherDebts": 0,
+      "ownersValue": 1092648
+    }
+  },
+  "bank": {
+    "name": "Alderbrook Test Bank",
+    "account": "TEST-0000971",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 812209,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 99676,
+        "balance": 911885
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -13493,
+        "balance": 898392
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -31814,
+        "balance": 866578
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 99676,
+        "balance": 966254
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -112788,
+        "balance": 853466
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 99676,
+        "balance": 953142
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -31814,
+        "balance": 921328
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 99676,
+        "balance": 1021004
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -112788,
+        "balance": 908216
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -109989,
+        "balance": 798227
+      }
+    ],
+    "closing": 798227
+  },
+  "salesIds": [
+    "co-0000971-inv-0004",
+    "co-0000971-inv-0002",
+    "co-0000971-inv-0010",
+    "co-0000971-inv-0006",
+    "co-0000971-inv-0008"
+  ],
+  "billIds": [
+    "co-0000343-inv-0005",
+    "co-0001609-inv-0052",
+    "vendor-0000971-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000971-1",
+      "name": "Haven Creek Business Supply, LLC",
+      "annualAmount": 549039,
+      "outstanding": 57160,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000971-1-bill",
+        "sellerId": "vendor-0000971-1",
+        "customerId": "co-0000971",
+        "customerName": "Pine Meadow Architects, Inc.",
+        "issued": "2025-12-11",
+        "due": "2026-01-10",
+        "amount": 57160,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000971-1",
+      "ordered": "2025-11-24",
+      "deliveryId": "DN-0000971-1",
+      "delivered": "2025-12-05",
+      "invoiceId": "co-0000343-inv-0005"
+    },
+    {
+      "orderId": "PO-0000971-2",
+      "ordered": "2025-12-15",
+      "deliveryId": "DN-0000971-2",
+      "delivered": "2025-12-20",
+      "invoiceId": "co-0001609-inv-0052"
+    }
+  ]
+}

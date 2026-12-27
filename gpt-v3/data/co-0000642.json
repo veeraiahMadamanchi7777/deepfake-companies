@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000642",
+  "source": "gpt-v2/dataset/companies/001/co-0000642.json",
+  "design": 2,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 175896,
+      "owedByCustomers": 321165,
+      "stock": 148042,
+      "machines": 159545,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 111293,
+      "bankLoans": 184731,
+      "otherDebts": 0,
+      "ownersValue": 508624
+    },
+    "2024": {
+      "cash": 192313,
+      "owedByCustomers": 351140,
+      "stock": 161859,
+      "machines": 174436,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 121681,
+      "bankLoans": 201972,
+      "otherDebts": 0,
+      "ownersValue": 556095
+    },
+    "2025": {
+      "cash": 210393,
+      "owedByCustomers": 384151,
+      "stock": 177076,
+      "machines": 190835,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 133120,
+      "bankLoans": 220960,
+      "otherDebts": 0,
+      "ownersValue": 608375
+    }
+  },
+  "bank": {
+    "name": "Foxhaven Test Bank",
+    "account": "TEST-0000642",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 219637,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 64661,
+        "balance": 284298
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -13137,
+        "balance": 271161
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -64120,
+        "balance": 207041
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 64661,
+        "balance": 271702
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -43712,
+        "balance": 227990
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 64660,
+        "balance": 292650
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -64120,
+        "balance": 228530
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 64660,
+        "balance": 293190
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -43712,
+        "balance": 249478
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -39085,
+        "balance": 210393
+      }
+    ],
+    "closing": 210393
+  },
+  "salesIds": [
+    "co-0000642-inv-0007",
+    "co-0000642-inv-0003",
+    "co-0000642-inv-0004",
+    "co-0000642-inv-0011",
+    "co-0000642-inv-0013"
+  ],
+  "billIds": [
+    "co-0000002-inv-0004",
+    "co-0000002-inv-0003",
+    "vendor-0000642-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000642-1",
+      "name": "Pine Park Business Supply, LLC",
+      "annualAmount": 959534,
+      "outstanding": 94639,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000642-1-bill",
+        "sellerId": "vendor-0000642-1",
+        "customerId": "co-0000642",
+        "customerName": "Hawthorn Landing Steel Fabrication, LLC",
+        "issued": "2025-12-06",
+        "due": "2026-01-05",
+        "amount": 94639,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000642-1",
+      "ordered": "2025-11-29",
+      "deliveryId": "DN-0000642-1",
+      "delivered": "2025-12-12",
+      "invoiceId": "co-0000002-inv-0004"
+    },
+    {
+      "orderId": "PO-0000642-2",
+      "ordered": "2025-10-14",
+      "deliveryId": "DN-0000642-2",
+      "delivered": "2025-10-18",
+      "invoiceId": "co-0000002-inv-0003"
+    }
+  ]
+}

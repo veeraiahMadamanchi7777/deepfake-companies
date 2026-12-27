@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000521",
+  "source": "gpt-v2/dataset/companies/001/co-0000521.json",
+  "design": 1,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 102363,
+      "owedByCustomers": 91699,
+      "stock": 0,
+      "machines": 2998,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 5407,
+      "bankLoans": 20016,
+      "otherDebts": 0,
+      "ownersValue": 171637
+    },
+    "2024": {
+      "cash": 110149,
+      "owedByCustomers": 98673,
+      "stock": 0,
+      "machines": 3226,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 5818,
+      "bankLoans": 21538,
+      "otherDebts": 0,
+      "ownersValue": 184692
+    },
+    "2025": {
+      "cash": 111607,
+      "owedByCustomers": 99979,
+      "stock": 0,
+      "machines": 3269,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 5895,
+      "bankLoans": 21823,
+      "otherDebts": 0,
+      "ownersValue": 187137
+    }
+  },
+  "bank": {
+    "name": "Stonefield Test Bank",
+    "account": "TEST-0000521",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 103750,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 18801,
+        "balance": 122551
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -907,
+        "balance": 121644
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -2475,
+        "balance": 119169
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 18801,
+        "balance": 137970
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -21042,
+        "balance": 116928
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 18800,
+        "balance": 135728
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -2474,
+        "balance": 133254
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 18800,
+        "balance": 152054
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -21042,
+        "balance": 131012
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -19405,
+        "balance": 111607
+      }
+    ],
+    "closing": 111607
+  },
+  "salesIds": [
+    "co-0000521-inv-0003",
+    "co-0000521-inv-0001",
+    "co-0000521-inv-0019",
+    "co-0000521-inv-0011",
+    "co-0000521-inv-0009"
+  ],
+  "billIds": [
+    "co-0001797-inv-0026",
+    "co-0001177-inv-0031",
+    "vendor-0000521-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000521-1",
+      "name": "Laurel Lane Business Supply, LLC",
+      "annualAmount": 42311,
+      "outstanding": 4637,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000521-1-bill",
+        "sellerId": "vendor-0000521-1",
+        "customerId": "co-0000521",
+        "customerName": "Park & Patel Protective Services, LLC",
+        "issued": "2025-12-02",
+        "due": "2026-01-01",
+        "amount": 4637,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000521-1",
+      "ordered": "2025-12-09",
+      "deliveryId": "DN-0000521-1",
+      "delivered": "2025-12-25",
+      "invoiceId": "co-0001797-inv-0026"
+    },
+    {
+      "orderId": "PO-0000521-2",
+      "ordered": "2025-11-17",
+      "deliveryId": "DN-0000521-2",
+      "delivered": "2025-12-03",
+      "invoiceId": "co-0001177-inv-0031"
+    }
+  ]
+}

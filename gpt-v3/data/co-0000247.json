@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000247",
+  "source": "gpt-v2/dataset/companies/000/co-0000247.json",
+  "design": 7,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 106418,
+      "owedByCustomers": 17934,
+      "stock": 0,
+      "machines": 30892,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 13128,
+      "bankLoans": 731,
+      "otherDebts": 0,
+      "ownersValue": 141385
+    },
+    "2024": {
+      "cash": 116401,
+      "owedByCustomers": 19616,
+      "stock": 0,
+      "machines": 33790,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 14359,
+      "bankLoans": 799,
+      "otherDebts": 0,
+      "ownersValue": 154649
+    },
+    "2025": {
+      "cash": 125098,
+      "owedByCustomers": 21082,
+      "stock": 0,
+      "machines": 36315,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 15432,
+      "bankLoans": 859,
+      "otherDebts": 0,
+      "ownersValue": 166204
+    }
+  },
+  "bank": {
+    "name": "Alderbrook Test Bank",
+    "account": "TEST-0000247",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 116875,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 47326,
+        "balance": 164201
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -7317,
+        "balance": 156884
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -6748,
+        "balance": 150136
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 47326,
+        "balance": 197462
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -54079,
+        "balance": 143383
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 47326,
+        "balance": 190709
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -6748,
+        "balance": 183961
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 47325,
+        "balance": 231286
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -54079,
+        "balance": 177207
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -52109,
+        "balance": 125098
+      }
+    ],
+    "closing": 125098
+  },
+  "salesIds": [
+    "co-0000247-inv-0008",
+    "co-0000247-inv-0006",
+    "co-0000247-inv-0012",
+    "co-0000247-inv-0002",
+    "co-0000247-inv-0010"
+  ],
+  "billIds": [
+    "co-0000256-inv-0004",
+    "co-0000256-inv-0003",
+    "vendor-0000247-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000247-1",
+      "name": "Valley Lane Business Supply, LLC",
+      "annualAmount": 83540,
+      "outstanding": 5722,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000247-1-bill",
+        "sellerId": "vendor-0000247-1",
+        "customerId": "co-0000247",
+        "customerName": "Cypress Valley Physical Therapy, LLC",
+        "issued": "2025-12-03",
+        "due": "2026-01-02",
+        "amount": 5722,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000247-1",
+      "ordered": "2025-12-01",
+      "deliveryId": "DN-0000247-1",
+      "delivered": "2025-12-13",
+      "invoiceId": "co-0000256-inv-0004"
+    },
+    {
+      "orderId": "PO-0000247-2",
+      "ordered": "2025-10-07",
+      "deliveryId": "DN-0000247-2",
+      "delivered": "2025-10-23",
+      "invoiceId": "co-0000256-inv-0003"
+    }
+  ]
+}

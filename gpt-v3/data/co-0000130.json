@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000130",
+  "source": "gpt-v2/dataset/companies/000/co-0000130.json",
+  "design": 2,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 119118,
+      "owedByCustomers": 40923,
+      "stock": 46430,
+      "machines": 20151,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 68740,
+      "bankLoans": 8942,
+      "otherDebts": 0,
+      "ownersValue": 148940
+    },
+    "2024": {
+      "cash": 125476,
+      "owedByCustomers": 43108,
+      "stock": 48908,
+      "machines": 21227,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 72409,
+      "bankLoans": 9419,
+      "otherDebts": 0,
+      "ownersValue": 156891
+    },
+    "2025": {
+      "cash": 140732,
+      "owedByCustomers": 48349,
+      "stock": 54855,
+      "machines": 23808,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 81213,
+      "bankLoans": 10564,
+      "otherDebts": 0,
+      "ownersValue": 175967
+    }
+  },
+  "bank": {
+    "name": "Foxhaven Test Bank",
+    "account": "TEST-0000130",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 136875,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 35258,
+        "balance": 172133
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -6497,
+        "balance": 165636
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -30899,
+        "balance": 134737
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 35258,
+        "balance": 169995
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -24546,
+        "balance": 145449
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 35258,
+        "balance": 180707
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -30898,
+        "balance": 149809
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 35258,
+        "balance": 185067
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -24546,
+        "balance": 160521
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -19789,
+        "balance": 140732
+      }
+    ],
+    "closing": 140732
+  },
+  "salesIds": [
+    "co-0000130-inv-0002",
+    "co-0000130-inv-0005",
+    "co-0000130-inv-0006",
+    "co-0000130-inv-0004",
+    "co-0000130-inv-0007"
+  ],
+  "billIds": [
+    "co-0000781-inv-0016",
+    "co-0001424-inv-0009",
+    "vendor-0000130-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000130-1",
+      "name": "West Point Business Supply, LLC",
+      "annualAmount": 581706,
+      "outstanding": 65342,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000130-1-bill",
+        "sellerId": "vendor-0000130-1",
+        "customerId": "co-0000130",
+        "customerName": "Cooper Auto Care, LLC",
+        "issued": "2025-12-10",
+        "due": "2026-01-09",
+        "amount": 65342,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000130-1",
+      "ordered": "2025-12-01",
+      "deliveryId": "DN-0000130-1",
+      "delivered": "2025-12-05",
+      "invoiceId": "co-0000781-inv-0016"
+    },
+    {
+      "orderId": "PO-0000130-2",
+      "ordered": "2025-11-29",
+      "deliveryId": "DN-0000130-2",
+      "delivered": "2025-12-11",
+      "invoiceId": "co-0001424-inv-0009"
+    }
+  ]
+}

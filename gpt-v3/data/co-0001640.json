@@ -1,0 +1,180 @@
+{
+  "companyId": "co-0001640",
+  "source": "gpt-v2/dataset/companies/003/co-0001640.json",
+  "design": 8,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 529161,
+      "owedByCustomers": 790160,
+      "stock": 227610,
+      "machines": 403110,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 117693,
+      "bankLoans": 478108,
+      "otherDebts": 0,
+      "ownersValue": 1354240
+    },
+    "2024": {
+      "cash": 553598,
+      "owedByCustomers": 826650,
+      "stock": 238121,
+      "machines": 421726,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 123128,
+      "bankLoans": 500188,
+      "otherDebts": 0,
+      "ownersValue": 1416779
+    },
+    "2025": {
+      "cash": 541988,
+      "owedByCustomers": 809314,
+      "stock": 233127,
+      "machines": 412882,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 120546,
+      "bankLoans": 489698,
+      "otherDebts": 0,
+      "ownersValue": 1387067
+    }
+  },
+  "bank": {
+    "name": "Willowbend Test Bank",
+    "account": "TEST-0001640",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 526164,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 130517,
+        "balance": 656681
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -25050,
+        "balance": 631631
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -98486,
+        "balance": 533145
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 130516,
+        "balance": 663661
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -97588,
+        "balance": 566073
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 130516,
+        "balance": 696589
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -98485,
+        "balance": 598104
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 130516,
+        "balance": 728620
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -97588,
+        "balance": 631032
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -89044,
+        "balance": 541988
+      }
+    ],
+    "closing": 541988
+  },
+  "salesIds": [
+    "co-0001640-inv-0002",
+    "co-0001640-inv-0004",
+    "co-0001640-inv-0003",
+    "co-0001640-inv-0006",
+    "co-0001640-inv-0001"
+  ],
+  "billIds": [
+    "co-0001018-inv-0003",
+    "vendor-0001640-1-bill",
+    "vendor-0001640-2-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001640-1",
+      "name": "Laurel Lane Business Supply, LLC",
+      "annualAmount": 929262,
+      "outstanding": 40735,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001640-1-bill",
+        "sellerId": "vendor-0001640-1",
+        "customerId": "co-0001640",
+        "customerName": "Hawthorn Grove Fleet Repair, Inc.",
+        "issued": "2025-12-12",
+        "due": "2026-01-11",
+        "amount": 40735,
+        "description": "Operating supplies"
+      }
+    },
+    {
+      "companyId": "vendor-0001640-2",
+      "name": "Valley Lane Equipment Care, LLC",
+      "annualAmount": 929262,
+      "outstanding": 40735,
+      "supplies": "Equipment servicing",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001640-2-bill",
+        "sellerId": "vendor-0001640-2",
+        "customerId": "co-0001640",
+        "customerName": "Hawthorn Grove Fleet Repair, Inc.",
+        "issued": "2025-12-04",
+        "due": "2026-01-03",
+        "amount": 40735,
+        "description": "Equipment servicing"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001640-1",
+      "ordered": "2025-12-17",
+      "deliveryId": "DN-0001640-1",
+      "delivered": "2025-12-30",
+      "invoiceId": "co-0001018-inv-0003"
+    },
+    {
+      "orderId": "PO-0001640-2",
+      "ordered": "2025-12-08",
+      "deliveryId": "DN-0001640-2",
+      "delivered": "2025-12-12",
+      "invoiceId": "vendor-0001640-1-bill"
+    }
+  ]
+}

@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001142",
+  "source": "gpt-v2/dataset/companies/002/co-0001142.json",
+  "design": 6,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 288257,
+      "owedByCustomers": 279049,
+      "stock": 27249,
+      "machines": 370457,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 82118,
+      "bankLoans": 193680,
+      "otherDebts": 0,
+      "ownersValue": 689214
+    },
+    "2024": {
+      "cash": 303717,
+      "owedByCustomers": 294014,
+      "stock": 28710,
+      "machines": 390326,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 86522,
+      "bankLoans": 204068,
+      "otherDebts": 0,
+      "ownersValue": 726177
+    },
+    "2025": {
+      "cash": 328127,
+      "owedByCustomers": 317645,
+      "stock": 31018,
+      "machines": 421697,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 93476,
+      "bankLoans": 220469,
+      "otherDebts": 0,
+      "ownersValue": 784542
+    }
+  },
+  "bank": {
+    "name": "Foxhaven Test Bank",
+    "account": "TEST-0001142",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 337886,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 95628,
+        "balance": 433514
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -14500,
+        "balance": 419014
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -52415,
+        "balance": 366599
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 95628,
+        "balance": 462227
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -94617,
+        "balance": 367610
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 95628,
+        "balance": 463238
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -52414,
+        "balance": 410824
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 95628,
+        "balance": 506452
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -94617,
+        "balance": 411835
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -83708,
+        "balance": 328127
+      }
+    ],
+    "closing": 328127
+  },
+  "salesIds": [
+    "co-0001142-inv-0013",
+    "co-0001142-inv-0009",
+    "co-0001142-inv-0002",
+    "co-0001142-inv-0004",
+    "co-0001142-inv-0011"
+  ],
+  "billIds": [
+    "co-0000510-inv-0007",
+    "co-0001137-inv-0009",
+    "vendor-0001142-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001142-1",
+      "name": "Highland Creek Business Supply, LLC",
+      "annualAmount": 962193,
+      "outstanding": 65904,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001142-1-bill",
+        "sellerId": "vendor-0001142-1",
+        "customerId": "co-0001142",
+        "customerName": "Willow Lake Landscaping, Inc.",
+        "issued": "2025-12-14",
+        "due": "2026-01-13",
+        "amount": 65904,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001142-1",
+      "ordered": "2025-10-29",
+      "deliveryId": "DN-0001142-1",
+      "delivered": "2025-11-05",
+      "invoiceId": "co-0000510-inv-0007"
+    },
+    {
+      "orderId": "PO-0001142-2",
+      "ordered": "2025-12-15",
+      "deliveryId": "DN-0001142-2",
+      "delivered": "2025-12-31",
+      "invoiceId": "co-0001137-inv-0009"
+    }
+  ]
+}

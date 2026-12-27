@@ -1,0 +1,180 @@
+{
+  "companyId": "co-0001908",
+  "source": "gpt-v2/dataset/companies/003/co-0001908.json",
+  "design": 4,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 52179,
+      "owedByCustomers": 2789,
+      "stock": 853,
+      "machines": 9518,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 6429,
+      "bankLoans": 0,
+      "otherDebts": 0,
+      "ownersValue": 58910
+    },
+    "2024": {
+      "cash": 52704,
+      "owedByCustomers": 2817,
+      "stock": 861,
+      "machines": 9614,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 6493,
+      "bankLoans": 0,
+      "otherDebts": 0,
+      "ownersValue": 59503
+    },
+    "2025": {
+      "cash": 59835,
+      "owedByCustomers": 3198,
+      "stock": 978,
+      "machines": 10915,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 7372,
+      "bankLoans": 0,
+      "otherDebts": 0,
+      "ownersValue": 67554
+    }
+  },
+  "bank": {
+    "name": "Willowbend Test Bank",
+    "account": "TEST-0001908",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 57693,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 11759,
+        "balance": 69452
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -4164,
+        "balance": 65288
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -3719,
+        "balance": 61569
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 11758,
+        "balance": 73327
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -10862,
+        "balance": 62465
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 11758,
+        "balance": 74223
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -3718,
+        "balance": 70505
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 11758,
+        "balance": 82263
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -10862,
+        "balance": 71401
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -11566,
+        "balance": 59835
+      }
+    ],
+    "closing": 59835
+  },
+  "salesIds": [
+    "co-0001908-inv-0003",
+    "co-0001908-inv-0013",
+    "co-0001908-inv-0011",
+    "co-0001908-inv-0001",
+    "co-0001908-inv-0009"
+  ],
+  "billIds": [
+    "co-0000617-inv-0001",
+    "vendor-0001908-1-bill",
+    "vendor-0001908-2-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001908-1",
+      "name": "Valley Lane Business Supply, LLC",
+      "annualAmount": 23265,
+      "outstanding": 2040,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001908-1-bill",
+        "sellerId": "vendor-0001908-1",
+        "customerId": "co-0001908",
+        "customerName": "Oak View Learning Center, LLC",
+        "issued": "2025-12-02",
+        "due": "2026-01-01",
+        "amount": 2040,
+        "description": "Operating supplies"
+      }
+    },
+    {
+      "companyId": "vendor-0001908-2",
+      "name": "Laurel Creek Equipment Care, LLC",
+      "annualAmount": 23265,
+      "outstanding": 2039,
+      "supplies": "Equipment servicing",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001908-2-bill",
+        "sellerId": "vendor-0001908-2",
+        "customerId": "co-0001908",
+        "customerName": "Oak View Learning Center, LLC",
+        "issued": "2025-12-02",
+        "due": "2026-01-01",
+        "amount": 2039,
+        "description": "Equipment servicing"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001908-1",
+      "ordered": "2025-12-18",
+      "deliveryId": "DN-0001908-1",
+      "delivered": "2025-12-31",
+      "invoiceId": "co-0000617-inv-0001"
+    },
+    {
+      "orderId": "PO-0001908-2",
+      "ordered": "2025-11-26",
+      "deliveryId": "DN-0001908-2",
+      "delivered": "2025-12-02",
+      "invoiceId": "vendor-0001908-1-bill"
+    }
+  ]
+}

@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000244",
+  "source": "gpt-v2/dataset/companies/000/co-0000244.json",
+  "design": 4,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 559900,
+      "owedByCustomers": 386703,
+      "stock": 184310,
+      "machines": 196295,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 109958,
+      "bankLoans": 114246,
+      "otherDebts": 0,
+      "ownersValue": 1103004
+    },
+    "2024": {
+      "cash": 616717,
+      "owedByCustomers": 425944,
+      "stock": 203013,
+      "machines": 216215,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 121116,
+      "bankLoans": 125840,
+      "otherDebts": 0,
+      "ownersValue": 1214933
+    },
+    "2025": {
+      "cash": 637508,
+      "owedByCustomers": 440304,
+      "stock": 209857,
+      "machines": 223504,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 125199,
+      "bankLoans": 130082,
+      "otherDebts": 0,
+      "ownersValue": 1255892
+    }
+  },
+  "bank": {
+    "name": "Willowbend Test Bank",
+    "account": "TEST-0000244",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 691482,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 69503,
+        "balance": 760985
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -18847,
+        "balance": 742138
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -75990,
+        "balance": 666148
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 69503,
+        "balance": 735651
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -61208,
+        "balance": 674443
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 69502,
+        "balance": 743945
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -75989,
+        "balance": 667956
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 69502,
+        "balance": 737458
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -61208,
+        "balance": 676250
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -38742,
+        "balance": 637508
+      }
+    ],
+    "closing": 637508
+  },
+  "salesIds": [
+    "co-0000244-inv-0003",
+    "co-0000244-inv-0002",
+    "co-0000244-inv-0001",
+    "co-0000244-inv-0006",
+    "co-0000244-inv-0007"
+  ],
+  "billIds": [
+    "co-0000882-inv-0006",
+    "co-0000882-inv-0005",
+    "vendor-0000244-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000244-1",
+      "name": "West Creek Business Supply, LLC",
+      "annualAmount": 1054125,
+      "outstanding": 69312,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000244-1-bill",
+        "sellerId": "vendor-0000244-1",
+        "customerId": "co-0000244",
+        "customerName": "Perez Steel Fabrication, Inc.",
+        "issued": "2025-12-23",
+        "due": "2026-01-22",
+        "amount": 69312,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000244-1",
+      "ordered": "2025-12-14",
+      "deliveryId": "DN-0000244-1",
+      "delivered": "2025-12-19",
+      "invoiceId": "co-0000882-inv-0006"
+    },
+    {
+      "orderId": "PO-0000244-2",
+      "ordered": "2025-10-26",
+      "deliveryId": "DN-0000244-2",
+      "delivered": "2025-11-04",
+      "invoiceId": "co-0000882-inv-0005"
+    }
+  ]
+}

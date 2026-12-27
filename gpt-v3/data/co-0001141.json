@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001141",
+  "source": "gpt-v2/dataset/companies/002/co-0001141.json",
+  "design": 5,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 289782,
+      "owedByCustomers": 174580,
+      "stock": 8873,
+      "machines": 8684,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 15970,
+      "bankLoans": 73468,
+      "otherDebts": 0,
+      "ownersValue": 392481
+    },
+    "2024": {
+      "cash": 306165,
+      "owedByCustomers": 184450,
+      "stock": 9375,
+      "machines": 9175,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 16873,
+      "bankLoans": 77622,
+      "otherDebts": 0,
+      "ownersValue": 414670
+    },
+    "2025": {
+      "cash": 351033,
+      "owedByCustomers": 211481,
+      "stock": 10749,
+      "machines": 10520,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 19346,
+      "bankLoans": 88997,
+      "otherDebts": 0,
+      "ownersValue": 475440
+    }
+  },
+  "bank": {
+    "name": "Stonefield Test Bank",
+    "account": "TEST-0001141",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 333023,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 45191,
+        "balance": 378214
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -3271,
+        "balance": 374943
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -10899,
+        "balance": 364044
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 45190,
+        "balance": 409234
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -49604,
+        "balance": 359630
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 45190,
+        "balance": 404820
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -10899,
+        "balance": 393921
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 45190,
+        "balance": 439111
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -49604,
+        "balance": 389507
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -38474,
+        "balance": 351033
+      }
+    ],
+    "closing": 351033
+  },
+  "salesIds": [
+    "co-0001141-inv-0006",
+    "co-0001141-inv-0022",
+    "co-0001141-inv-0055",
+    "co-0001141-inv-0021",
+    "co-0001141-inv-0005"
+  ],
+  "billIds": [
+    "co-0001124-inv-0009",
+    "co-0000505-inv-0004",
+    "vendor-0001141-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001141-1",
+      "name": "Highland Point Business Supply, LLC",
+      "annualAmount": 198919,
+      "outstanding": 12535,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001141-1-bill",
+        "sellerId": "vendor-0001141-1",
+        "customerId": "co-0001141",
+        "customerName": "Pine Crossing Cleaning Services, Inc.",
+        "issued": "2025-12-17",
+        "due": "2026-01-16",
+        "amount": 12535,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001141-1",
+      "ordered": "2025-11-29",
+      "deliveryId": "DN-0001141-1",
+      "delivered": "2025-12-14",
+      "invoiceId": "co-0001124-inv-0009"
+    },
+    {
+      "orderId": "PO-0001141-2",
+      "ordered": "2025-11-14",
+      "deliveryId": "DN-0001141-2",
+      "delivered": "2025-11-21",
+      "invoiceId": "co-0000505-inv-0004"
+    }
+  ]
+}

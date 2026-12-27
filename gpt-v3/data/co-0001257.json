@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001257",
+  "source": "gpt-v2/dataset/companies/002/co-0001257.json",
+  "design": 1,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 192498,
+      "owedByCustomers": 163354,
+      "stock": 0,
+      "machines": 26666,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 25930,
+      "bankLoans": 36338,
+      "otherDebts": 0,
+      "ownersValue": 320250
+    },
+    "2024": {
+      "cash": 200713,
+      "owedByCustomers": 170326,
+      "stock": 0,
+      "machines": 27804,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 27037,
+      "bankLoans": 37889,
+      "otherDebts": 0,
+      "ownersValue": 333917
+    },
+    "2025": {
+      "cash": 214322,
+      "owedByCustomers": 181874,
+      "stock": 0,
+      "machines": 29689,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 28870,
+      "bankLoans": 40458,
+      "otherDebts": 0,
+      "ownersValue": 356557
+    }
+  },
+  "bank": {
+    "name": "Stonefield Test Bank",
+    "account": "TEST-0001257",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 199661,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 49852,
+        "balance": 249513
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -6048,
+        "balance": 243465
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -12799,
+        "balance": 230666
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 49851,
+        "balance": 280517
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -56246,
+        "balance": 224271
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 49851,
+        "balance": 274122
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -12799,
+        "balance": 261323
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 49851,
+        "balance": 311174
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -56246,
+        "balance": 254928
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -40606,
+        "balance": 214322
+      }
+    ],
+    "closing": 214322
+  },
+  "salesIds": [
+    "co-0001257-inv-0014",
+    "co-0001257-inv-0023",
+    "co-0001257-inv-0037",
+    "co-0001257-inv-0017",
+    "co-0001257-inv-0005"
+  ],
+  "billIds": [
+    "co-0001907-inv-0017",
+    "co-0000632-inv-0020",
+    "vendor-0001257-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001257-1",
+      "name": "West Point Business Supply, LLC",
+      "annualAmount": 245683,
+      "outstanding": 23559,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001257-1-bill",
+        "sellerId": "vendor-0001257-1",
+        "customerId": "co-0001257",
+        "customerName": "Summit Park Design Studio, LLC",
+        "issued": "2025-12-04",
+        "due": "2026-01-03",
+        "amount": 23559,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001257-1",
+      "ordered": "2025-11-08",
+      "deliveryId": "DN-0001257-1",
+      "delivered": "2025-11-15",
+      "invoiceId": "co-0001907-inv-0017"
+    },
+    {
+      "orderId": "PO-0001257-2",
+      "ordered": "2025-12-15",
+      "deliveryId": "DN-0001257-2",
+      "delivered": "2025-12-24",
+      "invoiceId": "co-0000632-inv-0020"
+    }
+  ]
+}

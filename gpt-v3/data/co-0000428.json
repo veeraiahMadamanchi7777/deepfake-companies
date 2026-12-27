@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000428",
+  "source": "gpt-v2/dataset/companies/000/co-0000428.json",
+  "design": 4,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 182983,
+      "owedByCustomers": 262874,
+      "stock": 82640,
+      "machines": 469373,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 58877,
+      "bankLoans": 178798,
+      "otherDebts": 0,
+      "ownersValue": 760195
+    },
+    "2024": {
+      "cash": 195565,
+      "owedByCustomers": 280951,
+      "stock": 88323,
+      "machines": 501650,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 62926,
+      "bankLoans": 191093,
+      "otherDebts": 0,
+      "ownersValue": 812470
+    },
+    "2025": {
+      "cash": 204960,
+      "owedByCustomers": 294447,
+      "stock": 92566,
+      "machines": 525748,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 65949,
+      "bankLoans": 200273,
+      "otherDebts": 0,
+      "ownersValue": 851499
+    }
+  },
+  "bank": {
+    "name": "Willowbend Test Bank",
+    "account": "TEST-0000428",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 212892,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 37876,
+        "balance": 250768
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -6622,
+        "balance": 244146
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -28730,
+        "balance": 215416
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 37875,
+        "balance": 253291
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -31333,
+        "balance": 221958
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 37875,
+        "balance": 259833
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -28730,
+        "balance": 231103
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 37875,
+        "balance": 268978
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -31333,
+        "balance": 237645
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -32685,
+        "balance": 204960
+      }
+    ],
+    "closing": 204960
+  },
+  "salesIds": [
+    "co-0000428-inv-0015",
+    "co-0000428-inv-0011",
+    "co-0000428-inv-0001",
+    "co-0000428-inv-0018",
+    "co-0000428-inv-0005"
+  ],
+  "billIds": [
+    "co-0000439-inv-0002",
+    "co-0001713-inv-0011",
+    "vendor-0000428-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000428-1",
+      "name": "West Bridge Business Supply, LLC",
+      "annualAmount": 428931,
+      "outstanding": 35255,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000428-1-bill",
+        "sellerId": "vendor-0000428-1",
+        "customerId": "co-0000428",
+        "customerName": "Spring Springs Machine Works, Inc.",
+        "issued": "2025-12-23",
+        "due": "2026-01-22",
+        "amount": 35255,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000428-1",
+      "ordered": "2025-11-05",
+      "deliveryId": "DN-0000428-1",
+      "delivered": "2025-11-16",
+      "invoiceId": "co-0000439-inv-0002"
+    },
+    {
+      "orderId": "PO-0000428-2",
+      "ordered": "2025-11-26",
+      "deliveryId": "DN-0000428-2",
+      "delivered": "2025-12-11",
+      "invoiceId": "co-0001713-inv-0011"
+    }
+  ]
+}

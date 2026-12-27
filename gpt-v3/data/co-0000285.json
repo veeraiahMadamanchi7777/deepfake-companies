@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000285",
+  "source": "gpt-v2/dataset/companies/000/co-0000285.json",
+  "design": 5,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 299703,
+      "owedByCustomers": 173448,
+      "stock": 80953,
+      "machines": 116316,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 83964,
+      "bankLoans": 42482,
+      "otherDebts": 0,
+      "ownersValue": 543974
+    },
+    "2024": {
+      "cash": 321629,
+      "owedByCustomers": 186137,
+      "stock": 86876,
+      "machines": 124825,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 90107,
+      "bankLoans": 45590,
+      "otherDebts": 0,
+      "ownersValue": 583770
+    },
+    "2025": {
+      "cash": 322107,
+      "owedByCustomers": 186414,
+      "stock": 87005,
+      "machines": 125011,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 90241,
+      "bankLoans": 45658,
+      "otherDebts": 0,
+      "ownersValue": 584638
+    }
+  },
+  "bank": {
+    "name": "Stonefield Test Bank",
+    "account": "TEST-0000285",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 316213,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 44588,
+        "balance": 360801
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -9481,
+        "balance": 351320
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -33929,
+        "balance": 317391
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 44588,
+        "balance": 361979
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -33938,
+        "balance": 328041
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 44588,
+        "balance": 372629
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -33928,
+        "balance": 338701
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 44587,
+        "balance": 383288
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -33938,
+        "balance": 349350
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -27243,
+        "balance": 322107
+      }
+    ],
+    "closing": 322107
+  },
+  "salesIds": [
+    "co-0000285-inv-0019",
+    "co-0000285-inv-0005",
+    "co-0000285-inv-0015",
+    "co-0000285-inv-0007",
+    "co-0000285-inv-0003"
+  ],
+  "billIds": [
+    "co-0000902-inv-0007",
+    "co-0000902-inv-0006",
+    "vendor-0000285-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000285-1",
+      "name": "Valley Park Business Supply, LLC",
+      "annualAmount": 573405,
+      "outstanding": 64410,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000285-1-bill",
+        "sellerId": "vendor-0000285-1",
+        "customerId": "co-0000285",
+        "customerName": "Copper Terrace Cabinetry, LLC",
+        "issued": "2025-12-18",
+        "due": "2026-01-17",
+        "amount": 64410,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000285-1",
+      "ordered": "2025-12-03",
+      "deliveryId": "DN-0000285-1",
+      "delivered": "2025-12-16",
+      "invoiceId": "co-0000902-inv-0007"
+    },
+    {
+      "orderId": "PO-0000285-2",
+      "ordered": "2025-11-01",
+      "deliveryId": "DN-0000285-2",
+      "delivered": "2025-11-08",
+      "invoiceId": "co-0000902-inv-0006"
+    }
+  ]
+}

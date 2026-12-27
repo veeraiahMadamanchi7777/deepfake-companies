@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000457",
+  "source": "gpt-v2/dataset/companies/000/co-0000457.json",
+  "design": 1,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 344888,
+      "owedByCustomers": 1207746,
+      "stock": 67104,
+      "machines": 616734,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 422896,
+      "bankLoans": 439420,
+      "otherDebts": 0,
+      "ownersValue": 1374156
+    },
+    "2024": {
+      "cash": 379167,
+      "owedByCustomers": 1327785,
+      "stock": 73774,
+      "machines": 678031,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 464928,
+      "bankLoans": 483094,
+      "otherDebts": 0,
+      "ownersValue": 1510735
+    },
+    "2025": {
+      "cash": 365722,
+      "owedByCustomers": 1280703,
+      "stock": 71158,
+      "machines": 653989,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 448442,
+      "bankLoans": 465964,
+      "otherDebts": 0,
+      "ownersValue": 1457166
+    }
+  },
+  "bank": {
+    "name": "Stonefield Test Bank",
+    "account": "TEST-0000457",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 334611,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 197151,
+        "balance": 531762
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -28047,
+        "balance": 503715
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -270550,
+        "balance": 233165
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 197151,
+        "balance": 430316
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -60092,
+        "balance": 370224
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 197151,
+        "balance": 567375
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -270549,
+        "balance": 296826
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 197151,
+        "balance": 493977
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -60092,
+        "balance": 433885
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -68163,
+        "balance": 365722
+      }
+    ],
+    "closing": 365722
+  },
+  "salesIds": [
+    "co-0000457-inv-0007",
+    "co-0000457-inv-0001",
+    "co-0000457-inv-0006",
+    "co-0000457-inv-0003",
+    "co-0000457-inv-0005"
+  ],
+  "billIds": [
+    "co-0000478-inv-0001",
+    "co-0000473-inv-0008",
+    "vendor-0000457-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000457-1",
+      "name": "Laurel Point Business Supply, LLC",
+      "annualAmount": 5389742,
+      "outstanding": 295328,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000457-1-bill",
+        "sellerId": "vendor-0000457-1",
+        "customerId": "co-0000457",
+        "customerName": "Adams & Jones Produce Supply, LLC",
+        "issued": "2025-12-16",
+        "due": "2026-01-15",
+        "amount": 295328,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000457-1",
+      "ordered": "2025-12-02",
+      "deliveryId": "DN-0000457-1",
+      "delivered": "2025-12-16",
+      "invoiceId": "co-0000478-inv-0001"
+    },
+    {
+      "orderId": "PO-0000457-2",
+      "ordered": "2025-11-06",
+      "deliveryId": "DN-0000457-2",
+      "delivered": "2025-11-19",
+      "invoiceId": "co-0000473-inv-0008"
+    }
+  ]
+}

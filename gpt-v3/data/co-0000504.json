@@ -1,0 +1,180 @@
+{
+  "companyId": "co-0000504",
+  "source": "gpt-v2/dataset/companies/001/co-0000504.json",
+  "design": 8,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 789203,
+      "owedByCustomers": 989644,
+      "stock": 0,
+      "machines": 3834414,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 217524,
+      "bankLoans": 1261969,
+      "otherDebts": 0,
+      "ownersValue": 4133768
+    },
+    "2024": {
+      "cash": 809313,
+      "owedByCustomers": 1014862,
+      "stock": 0,
+      "machines": 3932122,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 223067,
+      "bankLoans": 1294127,
+      "otherDebts": 0,
+      "ownersValue": 4239103
+    },
+    "2025": {
+      "cash": 803395,
+      "owedByCustomers": 1007440,
+      "stock": 0,
+      "machines": 3903367,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 221436,
+      "bankLoans": 1284663,
+      "otherDebts": 0,
+      "ownersValue": 4208103
+    }
+  },
+  "bank": {
+    "name": "Willowbend Test Bank",
+    "account": "TEST-0000504",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 849212,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 152597,
+        "balance": 1001809
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -31866,
+        "balance": 969943
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -149064,
+        "balance": 820879
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 152597,
+        "balance": 973476
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -113308,
+        "balance": 860168
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 152596,
+        "balance": 1012764
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -149064,
+        "balance": 863700
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 152596,
+        "balance": 1016296
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -113308,
+        "balance": 902988
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -99593,
+        "balance": 803395
+      }
+    ],
+    "closing": 803395
+  },
+  "salesIds": [
+    "co-0000504-inv-0015",
+    "co-0000504-inv-0007",
+    "co-0000504-inv-0012",
+    "co-0000504-inv-0009",
+    "co-0000504-inv-0002"
+  ],
+  "billIds": [
+    "co-0001767-inv-0005",
+    "vendor-0000504-1-bill",
+    "vendor-0000504-2-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000504-1",
+      "name": "Laurel Creek Business Supply, LLC",
+      "annualAmount": 1465757,
+      "outstanding": 96379,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000504-1-bill",
+        "sellerId": "vendor-0000504-1",
+        "customerId": "co-0000504",
+        "customerName": "Walnut Rock Transport, Inc.",
+        "issued": "2025-12-02",
+        "due": "2026-01-01",
+        "amount": 96379,
+        "description": "Operating supplies"
+      }
+    },
+    {
+      "companyId": "vendor-0000504-2",
+      "name": "Stone Creek Equipment Care, LLC",
+      "annualAmount": 1465756,
+      "outstanding": 96378,
+      "supplies": "Equipment servicing",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000504-2-bill",
+        "sellerId": "vendor-0000504-2",
+        "customerId": "co-0000504",
+        "customerName": "Walnut Rock Transport, Inc.",
+        "issued": "2025-12-13",
+        "due": "2026-01-12",
+        "amount": 96378,
+        "description": "Equipment servicing"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000504-1",
+      "ordered": "2025-12-14",
+      "deliveryId": "DN-0000504-1",
+      "delivered": "2025-12-29",
+      "invoiceId": "co-0001767-inv-0005"
+    },
+    {
+      "orderId": "PO-0000504-2",
+      "ordered": "2025-11-26",
+      "deliveryId": "DN-0000504-2",
+      "delivered": "2025-12-02",
+      "invoiceId": "vendor-0000504-1-bill"
+    }
+  ]
+}

@@ -1,0 +1,180 @@
+{
+  "companyId": "co-0000652",
+  "source": "gpt-v2/dataset/companies/001/co-0000652.json",
+  "design": 4,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 99900,
+      "owedByCustomers": 78850,
+      "stock": 46413,
+      "machines": 73774,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 34683,
+      "bankLoans": 25944,
+      "otherDebts": 0,
+      "ownersValue": 238310
+    },
+    "2024": {
+      "cash": 101529,
+      "owedByCustomers": 80136,
+      "stock": 47170,
+      "machines": 74978,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 35248,
+      "bankLoans": 26367,
+      "otherDebts": 0,
+      "ownersValue": 242198
+    },
+    "2025": {
+      "cash": 107813,
+      "owedByCustomers": 85096,
+      "stock": 50089,
+      "machines": 79618,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 37430,
+      "bankLoans": 27999,
+      "otherDebts": 0,
+      "ownersValue": 257187
+    }
+  },
+  "bank": {
+    "name": "Willowbend Test Bank",
+    "account": "TEST-0000652",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 107129,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 26397,
+        "balance": 133526
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -6210,
+        "balance": 127316
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -21160,
+        "balance": 106156
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 26397,
+        "balance": 132553
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -19688,
+        "balance": 112865
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 26396,
+        "balance": 139261
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -21160,
+        "balance": 118101
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 26396,
+        "balance": 144497
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -19688,
+        "balance": 124809
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -16996,
+        "balance": 107813
+      }
+    ],
+    "closing": 107813
+  },
+  "salesIds": [
+    "co-0000652-inv-0006",
+    "co-0000652-inv-0004",
+    "co-0000652-inv-0008",
+    "co-0000652-inv-0002",
+    "co-0000652-inv-0003"
+  ],
+  "billIds": [
+    "co-0000008-inv-0092",
+    "vendor-0000652-1-bill",
+    "vendor-0000652-2-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000652-1",
+      "name": "Highland Lane Business Supply, LLC",
+      "annualAmount": 182512,
+      "outstanding": 9501,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000652-1-bill",
+        "sellerId": "vendor-0000652-1",
+        "customerId": "co-0000652",
+        "customerName": "Hawthorn Landing Fleet Repair, Inc.",
+        "issued": "2025-12-07",
+        "due": "2026-01-06",
+        "amount": 9501,
+        "description": "Operating supplies"
+      }
+    },
+    {
+      "companyId": "vendor-0000652-2",
+      "name": "Highland Creek Equipment Care, LLC",
+      "annualAmount": 182512,
+      "outstanding": 9500,
+      "supplies": "Equipment servicing",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000652-2-bill",
+        "sellerId": "vendor-0000652-2",
+        "customerId": "co-0000652",
+        "customerName": "Hawthorn Landing Fleet Repair, Inc.",
+        "issued": "2025-12-22",
+        "due": "2026-01-21",
+        "amount": 9500,
+        "description": "Equipment servicing"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000652-1",
+      "ordered": "2025-12-14",
+      "deliveryId": "DN-0000652-1",
+      "delivered": "2025-12-18",
+      "invoiceId": "co-0000008-inv-0092"
+    },
+    {
+      "orderId": "PO-0000652-2",
+      "ordered": "2025-11-23",
+      "deliveryId": "DN-0000652-2",
+      "delivered": "2025-12-07",
+      "invoiceId": "vendor-0000652-1-bill"
+    }
+  ]
+}

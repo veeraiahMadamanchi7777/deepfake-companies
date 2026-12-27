@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001302",
+  "source": "gpt-v2/dataset/companies/002/co-0001302.json",
+  "design": 6,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 131564,
+      "owedByCustomers": 150412,
+      "stock": 47313,
+      "machines": 105392,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 58440,
+      "bankLoans": 78051,
+      "otherDebts": 0,
+      "ownersValue": 298190
+    },
+    "2024": {
+      "cash": 144793,
+      "owedByCustomers": 165537,
+      "stock": 52070,
+      "machines": 115990,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 64316,
+      "bankLoans": 85900,
+      "otherDebts": 0,
+      "ownersValue": 328174
+    },
+    "2025": {
+      "cash": 151583,
+      "owedByCustomers": 173299,
+      "stock": 54512,
+      "machines": 121429,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 67332,
+      "bankLoans": 89928,
+      "otherDebts": 0,
+      "ownersValue": 343563
+    }
+  },
+  "bank": {
+    "name": "Foxhaven Test Bank",
+    "account": "TEST-0001302",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 139775,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 56185,
+        "balance": 195960
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -6885,
+        "balance": 189075
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -36045,
+        "balance": 153030
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 56185,
+        "balance": 209215
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -45933,
+        "balance": 163282
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 56184,
+        "balance": 219466
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -36045,
+        "balance": 183421
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 56184,
+        "balance": 239605
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -45933,
+        "balance": 193672
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -42089,
+        "balance": 151583
+      }
+    ],
+    "closing": 151583
+  },
+  "salesIds": [
+    "co-0001302-inv-0001",
+    "co-0001302-inv-0003",
+    "co-0001302-inv-0009",
+    "co-0001302-inv-0007",
+    "co-0001302-inv-0005"
+  ],
+  "billIds": [
+    "co-0001927-inv-0004",
+    "co-0001929-inv-0006",
+    "vendor-0001302-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001302-1",
+      "name": "Pine Creek Business Supply, LLC",
+      "annualAmount": 534701,
+      "outstanding": 42483,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001302-1-bill",
+        "sellerId": "vendor-0001302-1",
+        "customerId": "co-0001302",
+        "customerName": "Kansas City Electric, LLC",
+        "issued": "2025-12-04",
+        "due": "2026-01-03",
+        "amount": 42483,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001302-1",
+      "ordered": "2025-12-09",
+      "deliveryId": "DN-0001302-1",
+      "delivered": "2025-12-24",
+      "invoiceId": "co-0001927-inv-0004"
+    },
+    {
+      "orderId": "PO-0001302-2",
+      "ordered": "2025-12-15",
+      "deliveryId": "DN-0001302-2",
+      "delivered": "2025-12-31",
+      "invoiceId": "co-0001929-inv-0006"
+    }
+  ]
+}

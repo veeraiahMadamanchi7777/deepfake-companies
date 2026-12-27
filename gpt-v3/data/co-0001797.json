@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001797",
+  "source": "gpt-v2/dataset/companies/003/co-0001797.json",
+  "design": 5,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 239104,
+      "owedByCustomers": 178096,
+      "stock": 0,
+      "machines": 6695,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 31129,
+      "bankLoans": 38072,
+      "otherDebts": 0,
+      "ownersValue": 354694
+    },
+    "2024": {
+      "cash": 262023,
+      "owedByCustomers": 195167,
+      "stock": 0,
+      "machines": 7336,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 34113,
+      "bankLoans": 41721,
+      "otherDebts": 0,
+      "ownersValue": 388692
+    },
+    "2025": {
+      "cash": 240656,
+      "owedByCustomers": 179252,
+      "stock": 0,
+      "machines": 6738,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 31331,
+      "bankLoans": 38319,
+      "otherDebts": 0,
+      "ownersValue": 356996
+    }
+  },
+  "bank": {
+    "name": "Stonefield Test Bank",
+    "account": "TEST-0001797",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 237998,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 31450,
+        "balance": 269448
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -1987,
+        "balance": 267461
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -13659,
+        "balance": 253802
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 31450,
+        "balance": 285252
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -30708,
+        "balance": 254544
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 31450,
+        "balance": 285994
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -13659,
+        "balance": 272335
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 31449,
+        "balance": 303784
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -30708,
+        "balance": 273076
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -32420,
+        "balance": 240656
+      }
+    ],
+    "closing": 240656
+  },
+  "salesIds": [
+    "co-0001797-inv-0026",
+    "co-0001797-inv-0019",
+    "co-0001797-inv-0001",
+    "co-0001797-inv-0005",
+    "co-0001797-inv-0007"
+  ],
+  "billIds": [
+    "co-0001794-inv-0001",
+    "co-0001818-inv-0020",
+    "vendor-0001797-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001797-1",
+      "name": "West Lane Business Supply, LLC",
+      "annualAmount": 263360,
+      "outstanding": 26697,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001797-1-bill",
+        "sellerId": "vendor-0001797-1",
+        "customerId": "co-0001797",
+        "customerName": "Kumar IT Services, Inc.",
+        "issued": "2025-12-23",
+        "due": "2026-01-22",
+        "amount": 26697,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001797-1",
+      "ordered": "2025-11-25",
+      "deliveryId": "DN-0001797-1",
+      "delivered": "2025-12-01",
+      "invoiceId": "co-0001794-inv-0001"
+    },
+    {
+      "orderId": "PO-0001797-2",
+      "ordered": "2025-12-19",
+      "deliveryId": "DN-0001797-2",
+      "delivered": "2025-12-28",
+      "invoiceId": "co-0001818-inv-0020"
+    }
+  ]
+}

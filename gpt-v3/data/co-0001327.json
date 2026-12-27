@@ -1,0 +1,180 @@
+{
+  "companyId": "co-0001327",
+  "source": "gpt-v2/dataset/companies/002/co-0001327.json",
+  "design": 7,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 305369,
+      "owedByCustomers": 21865,
+      "stock": 37411,
+      "machines": 134551,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 42803,
+      "bankLoans": 36923,
+      "otherDebts": 0,
+      "ownersValue": 419470
+    },
+    "2024": {
+      "cash": 317184,
+      "owedByCustomers": 22711,
+      "stock": 38858,
+      "machines": 139757,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 44459,
+      "bankLoans": 38352,
+      "otherDebts": 0,
+      "ownersValue": 435699
+    },
+    "2025": {
+      "cash": 365335,
+      "owedByCustomers": 26159,
+      "stock": 44757,
+      "machines": 160973,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 51208,
+      "bankLoans": 44174,
+      "otherDebts": 0,
+      "ownersValue": 501842
+    }
+  },
+  "bank": {
+    "name": "Alderbrook Test Bank",
+    "account": "TEST-0001327",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 362723,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 43559,
+        "balance": 406282
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -6175,
+        "balance": 400107
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -21958,
+        "balance": 378149
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 43559,
+        "balance": 421708
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -46521,
+        "balance": 375187
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 43559,
+        "balance": 418746
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -21957,
+        "balance": 396789
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 43559,
+        "balance": 440348
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -46521,
+        "balance": 393827
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -28492,
+        "balance": 365335
+      }
+    ],
+    "closing": 365335
+  },
+  "salesIds": [
+    "co-0001327-inv-0003",
+    "co-0001327-inv-0009",
+    "co-0001327-inv-0001",
+    "co-0001327-inv-0005",
+    "co-0001327-inv-0011"
+  ],
+  "billIds": [
+    "co-0001331-inv-0018",
+    "vendor-0001327-1-bill",
+    "vendor-0001327-2-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001327-1",
+      "name": "Laurel Bridge Business Supply, LLC",
+      "annualAmount": 162562,
+      "outstanding": 11580,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001327-1-bill",
+        "sellerId": "vendor-0001327-1",
+        "customerId": "co-0001327",
+        "customerName": "Spring Crossing Animal Hospital, LLC",
+        "issued": "2025-12-04",
+        "due": "2026-01-03",
+        "amount": 11580,
+        "description": "Operating supplies"
+      }
+    },
+    {
+      "companyId": "vendor-0001327-2",
+      "name": "Stone Creek Equipment Care, LLC",
+      "annualAmount": 162561,
+      "outstanding": 11579,
+      "supplies": "Equipment servicing",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001327-2-bill",
+        "sellerId": "vendor-0001327-2",
+        "customerId": "co-0001327",
+        "customerName": "Spring Crossing Animal Hospital, LLC",
+        "issued": "2025-12-02",
+        "due": "2026-01-01",
+        "amount": 11579,
+        "description": "Equipment servicing"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001327-1",
+      "ordered": "2025-11-29",
+      "deliveryId": "DN-0001327-1",
+      "delivered": "2025-12-05",
+      "invoiceId": "co-0001331-inv-0018"
+    },
+    {
+      "orderId": "PO-0001327-2",
+      "ordered": "2025-11-28",
+      "deliveryId": "DN-0001327-2",
+      "delivered": "2025-12-04",
+      "invoiceId": "vendor-0001327-1-bill"
+    }
+  ]
+}

@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000798",
+  "source": "gpt-v2/dataset/companies/001/co-0000798.json",
+  "design": 6,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 449619,
+      "owedByCustomers": 707465,
+      "stock": 233229,
+      "machines": 1034923,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 222858,
+      "bankLoans": 275234,
+      "otherDebts": 0,
+      "ownersValue": 1927144
+    },
+    "2024": {
+      "cash": 489077,
+      "owedByCustomers": 769552,
+      "stock": 253697,
+      "machines": 1125747,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 242417,
+      "bankLoans": 299388,
+      "otherDebts": 0,
+      "ownersValue": 2096268
+    },
+    "2025": {
+      "cash": 478426,
+      "owedByCustomers": 752792,
+      "stock": 248172,
+      "machines": 1101230,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 237137,
+      "bankLoans": 292868,
+      "otherDebts": 0,
+      "ownersValue": 2050615
+    }
+  },
+  "bank": {
+    "name": "Foxhaven Test Bank",
+    "account": "TEST-0000798",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 445654,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 200904,
+        "balance": 646558
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -25428,
+        "balance": 621130
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -145165,
+        "balance": 475965
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 200904,
+        "balance": 676869
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -165558,
+        "balance": 511311
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 200903,
+        "balance": 712214
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -145164,
+        "balance": 567050
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 200903,
+        "balance": 767953
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -165558,
+        "balance": 602395
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -123969,
+        "balance": 478426
+      }
+    ],
+    "closing": 478426
+  },
+  "salesIds": [
+    "co-0000798-inv-0001",
+    "co-0000798-inv-0024",
+    "co-0000798-inv-0014",
+    "co-0000798-inv-0010",
+    "co-0000798-inv-0016"
+  ],
+  "billIds": [
+    "co-0001417-inv-0004",
+    "co-0001429-inv-0009",
+    "vendor-0000798-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000798-1",
+      "name": "Highland Creek Business Supply, LLC",
+      "annualAmount": 2877778,
+      "outstanding": 189224,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000798-1-bill",
+        "sellerId": "vendor-0000798-1",
+        "customerId": "co-0000798",
+        "customerName": "Cedar Grove Heating & Air, LLC",
+        "issued": "2025-12-04",
+        "due": "2026-01-03",
+        "amount": 189224,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000798-1",
+      "ordered": "2025-11-28",
+      "deliveryId": "DN-0000798-1",
+      "delivered": "2025-12-07",
+      "invoiceId": "co-0001417-inv-0004"
+    },
+    {
+      "orderId": "PO-0000798-2",
+      "ordered": "2025-12-19",
+      "deliveryId": "DN-0000798-2",
+      "delivered": "2025-12-24",
+      "invoiceId": "co-0001429-inv-0009"
+    }
+  ]
+}

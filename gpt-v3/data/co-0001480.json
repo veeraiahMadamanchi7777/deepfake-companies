@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001480",
+  "source": "gpt-v2/dataset/companies/002/co-0001480.json",
+  "design": 8,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 327143,
+      "owedByCustomers": 344862,
+      "stock": 0,
+      "machines": 41408,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 48406,
+      "bankLoans": 154067,
+      "otherDebts": 0,
+      "ownersValue": 510940
+    },
+    "2024": {
+      "cash": 345462,
+      "owedByCustomers": 364172,
+      "stock": 0,
+      "machines": 43727,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 51116,
+      "bankLoans": 162694,
+      "otherDebts": 0,
+      "ownersValue": 539551
+    },
+    "2025": {
+      "cash": 372891,
+      "owedByCustomers": 393087,
+      "stock": 0,
+      "machines": 47199,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 55175,
+      "bankLoans": 175612,
+      "otherDebts": 0,
+      "ownersValue": 582390
+    }
+  },
+  "bank": {
+    "name": "Willowbend Test Bank",
+    "account": "TEST-0001480",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 382611,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 72322,
+        "balance": 454933
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -11100,
+        "balance": 443833
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -20320,
+        "balance": 423513
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 72321,
+        "balance": 495834
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -89817,
+        "balance": 406017
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 72321,
+        "balance": 478338
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -20319,
+        "balance": 458019
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 72321,
+        "balance": 530340
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -89817,
+        "balance": 440523
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -67632,
+        "balance": 372891
+      }
+    ],
+    "closing": 372891
+  },
+  "salesIds": [
+    "co-0001480-inv-0035",
+    "co-0001480-inv-0003",
+    "co-0001480-inv-0024",
+    "co-0001480-inv-0033",
+    "co-0001480-inv-0029"
+  ],
+  "billIds": [
+    "co-0000853-inv-0075",
+    "co-0001498-inv-0016",
+    "vendor-0001480-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001480-1",
+      "name": "Laurel Creek Business Supply, LLC",
+      "annualAmount": 336173,
+      "outstanding": 41446,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001480-1-bill",
+        "sellerId": "vendor-0001480-1",
+        "customerId": "co-0001480",
+        "customerName": "Downtown Design Studio, LLC",
+        "issued": "2025-12-04",
+        "due": "2026-01-03",
+        "amount": 41446,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001480-1",
+      "ordered": "2025-11-27",
+      "deliveryId": "DN-0001480-1",
+      "delivered": "2025-12-12",
+      "invoiceId": "co-0000853-inv-0075"
+    },
+    {
+      "orderId": "PO-0001480-2",
+      "ordered": "2025-12-10",
+      "deliveryId": "DN-0001480-2",
+      "delivered": "2025-12-21",
+      "invoiceId": "co-0001498-inv-0016"
+    }
+  ]
+}

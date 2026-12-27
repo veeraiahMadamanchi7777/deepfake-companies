@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001508",
+  "source": "gpt-v2/dataset/companies/003/co-0001508.json",
+  "design": 4,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 58321,
+      "owedByCustomers": 186501,
+      "stock": 0,
+      "machines": 10333,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 12866,
+      "bankLoans": 27362,
+      "otherDebts": 0,
+      "ownersValue": 214927
+    },
+    "2024": {
+      "cash": 58925,
+      "owedByCustomers": 188432,
+      "stock": 0,
+      "machines": 10440,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 12999,
+      "bankLoans": 27645,
+      "otherDebts": 0,
+      "ownersValue": 217153
+    },
+    "2025": {
+      "cash": 51812,
+      "owedByCustomers": 165685,
+      "stock": 0,
+      "machines": 9180,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 11430,
+      "bankLoans": 24308,
+      "otherDebts": 0,
+      "ownersValue": 190939
+    }
+  },
+  "bank": {
+    "name": "Willowbend Test Bank",
+    "account": "TEST-0001508",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 53791,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 40845,
+        "balance": 94636
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -3333,
+        "balance": 91303
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -5549,
+        "balance": 85754
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 40845,
+        "balance": 126599
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -52017,
+        "balance": 74582
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 40845,
+        "balance": 115427
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -5549,
+        "balance": 109878
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 40845,
+        "balance": 150723
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -52017,
+        "balance": 98706
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -46894,
+        "balance": 51812
+      }
+    ],
+    "closing": 51812
+  },
+  "salesIds": [
+    "co-0001508-inv-0033",
+    "co-0001508-inv-0022",
+    "co-0001508-inv-0048",
+    "co-0001508-inv-0087",
+    "co-0001508-inv-0012"
+  ],
+  "billIds": [
+    "co-0001536-inv-0002",
+    "co-0001536-inv-0001",
+    "vendor-0001508-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001508-1",
+      "name": "Laurel Creek Business Supply, LLC",
+      "annualAmount": 75569,
+      "outstanding": 6004,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001508-1-bill",
+        "sellerId": "vendor-0001508-1",
+        "customerId": "co-0001508",
+        "customerName": "Birch Park Protective Services, Inc.",
+        "issued": "2025-12-10",
+        "due": "2026-01-09",
+        "amount": 6004,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001508-1",
+      "ordered": "2025-12-02",
+      "deliveryId": "DN-0001508-1",
+      "delivered": "2025-12-16",
+      "invoiceId": "co-0001536-inv-0002"
+    },
+    {
+      "orderId": "PO-0001508-2",
+      "ordered": "2025-09-11",
+      "deliveryId": "DN-0001508-2",
+      "delivered": "2025-09-15",
+      "invoiceId": "co-0001536-inv-0001"
+    }
+  ]
+}

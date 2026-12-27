@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000802",
+  "source": "gpt-v2/dataset/companies/001/co-0000802.json",
+  "design": 2,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 97058,
+      "owedByCustomers": 185557,
+      "stock": 0,
+      "machines": 615479,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 71816,
+      "bankLoans": 292696,
+      "otherDebts": 0,
+      "ownersValue": 533582
+    },
+    "2024": {
+      "cash": 102336,
+      "owedByCustomers": 195648,
+      "stock": 0,
+      "machines": 648950,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 75721,
+      "bankLoans": 308614,
+      "otherDebts": 0,
+      "ownersValue": 562599
+    },
+    "2025": {
+      "cash": 111502,
+      "owedByCustomers": 213171,
+      "stock": 0,
+      "machines": 707074,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 82503,
+      "bankLoans": 336255,
+      "otherDebts": 0,
+      "ownersValue": 612989
+    }
+  },
+  "bank": {
+    "name": "Foxhaven Test Bank",
+    "account": "TEST-0000802",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 105570,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 38386,
+        "balance": 143956
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -7095,
+        "balance": 136861
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -34607,
+        "balance": 102254
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 38385,
+        "balance": 140639
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -24325,
+        "balance": 116314
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 38385,
+        "balance": 154699
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -34607,
+        "balance": 120092
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 38385,
+        "balance": 158477
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -24325,
+        "balance": 134152
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -22650,
+        "balance": 111502
+      }
+    ],
+    "closing": 111502
+  },
+  "salesIds": [
+    "co-0000802-inv-0002",
+    "co-0000802-inv-0001",
+    "co-0000802-inv-0007",
+    "co-0000802-inv-0003",
+    "co-0000802-inv-0005"
+  ],
+  "billIds": [
+    "co-0001463-inv-0002",
+    "co-0001463-inv-0001",
+    "vendor-0000802-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000802-1",
+      "name": "Laurel Park Business Supply, LLC",
+      "annualAmount": 613315,
+      "outstanding": 60491,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000802-1-bill",
+        "sellerId": "vendor-0000802-1",
+        "customerId": "co-0000802",
+        "customerName": "Cypress Landing Transport, LLC",
+        "issued": "2025-12-16",
+        "due": "2026-01-15",
+        "amount": 60491,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000802-1",
+      "ordered": "2025-11-21",
+      "deliveryId": "DN-0000802-1",
+      "delivered": "2025-12-01",
+      "invoiceId": "co-0001463-inv-0002"
+    },
+    {
+      "orderId": "PO-0000802-2",
+      "ordered": "2025-10-21",
+      "deliveryId": "DN-0000802-2",
+      "delivered": "2025-10-26",
+      "invoiceId": "co-0001463-inv-0001"
+    }
+  ]
+}

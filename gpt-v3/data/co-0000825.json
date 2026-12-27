@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000825",
+  "source": "gpt-v2/dataset/companies/001/co-0000825.json",
+  "design": 1,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 122639,
+      "owedByCustomers": 5536,
+      "stock": 2267,
+      "machines": 24494,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 12437,
+      "bankLoans": 0,
+      "otherDebts": 0,
+      "ownersValue": 142499
+    },
+    "2024": {
+      "cash": 129867,
+      "owedByCustomers": 5863,
+      "stock": 2401,
+      "machines": 25937,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 13170,
+      "bankLoans": 0,
+      "otherDebts": 0,
+      "ownersValue": 150898
+    },
+    "2025": {
+      "cash": 136165,
+      "owedByCustomers": 6147,
+      "stock": 2517,
+      "machines": 27195,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 13809,
+      "bankLoans": 0,
+      "otherDebts": 0,
+      "ownersValue": 158215
+    }
+  },
+  "bank": {
+    "name": "Stonefield Test Bank",
+    "account": "TEST-0000825",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 147359,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 30728,
+        "balance": 178087
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -21060,
+        "balance": 157027
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -9569,
+        "balance": 147458
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 30728,
+        "balance": 178186
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -34254,
+        "balance": 143932
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 30727,
+        "balance": 174659
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -9569,
+        "balance": 165090
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 30727,
+        "balance": 195817
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -34254,
+        "balance": 161563
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -25398,
+        "balance": 136165
+      }
+    ],
+    "closing": 136165
+  },
+  "salesIds": [
+    "co-0000825-inv-0013",
+    "co-0000825-inv-0017",
+    "co-0000825-inv-0010",
+    "co-0000825-inv-0015",
+    "co-0000825-inv-0001"
+  ],
+  "billIds": [
+    "co-0000182-inv-0002",
+    "co-0000829-inv-0022",
+    "vendor-0000825-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000825-1",
+      "name": "Haven Lane Business Supply, LLC",
+      "annualAmount": 134391,
+      "outstanding": 6628,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000825-1-bill",
+        "sellerId": "vendor-0000825-1",
+        "customerId": "co-0000825",
+        "customerName": "Summit Run Learning Center, LLC",
+        "issued": "2025-12-02",
+        "due": "2026-01-01",
+        "amount": 6628,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000825-1",
+      "ordered": "2025-12-08",
+      "deliveryId": "DN-0000825-1",
+      "delivered": "2025-12-13",
+      "invoiceId": "co-0000182-inv-0002"
+    },
+    {
+      "orderId": "PO-0000825-2",
+      "ordered": "2025-11-27",
+      "deliveryId": "DN-0000825-2",
+      "delivered": "2025-12-05",
+      "invoiceId": "co-0000829-inv-0022"
+    }
+  ]
+}

@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001562",
+  "source": "gpt-v2/dataset/companies/003/co-0001562.json",
+  "design": 2,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 278758,
+      "owedByCustomers": 120315,
+      "stock": 91986,
+      "machines": 96649,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 71556,
+      "bankLoans": 40306,
+      "otherDebts": 0,
+      "ownersValue": 475846
+    },
+    "2024": {
+      "cash": 280445,
+      "owedByCustomers": 121043,
+      "stock": 92543,
+      "machines": 97234,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 71989,
+      "bankLoans": 40550,
+      "otherDebts": 0,
+      "ownersValue": 478726
+    },
+    "2025": {
+      "cash": 304643,
+      "owedByCustomers": 131487,
+      "stock": 100528,
+      "machines": 105624,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 78201,
+      "bankLoans": 44049,
+      "otherDebts": 0,
+      "ownersValue": 520032
+    }
+  },
+  "bank": {
+    "name": "Foxhaven Test Bank",
+    "account": "TEST-0001562",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 320618,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 71889,
+        "balance": 392507
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -20444,
+        "balance": 372063
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -56625,
+        "balance": 315438
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 71889,
+        "balance": 387327
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -64388,
+        "balance": 322939
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 71888,
+        "balance": 394827
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -56624,
+        "balance": 338203
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 71888,
+        "balance": 410091
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -64388,
+        "balance": 345703
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -41060,
+        "balance": 304643
+      }
+    ],
+    "closing": 304643
+  },
+  "salesIds": [
+    "co-0001562-inv-0005",
+    "co-0001562-inv-0013",
+    "co-0001562-inv-0003",
+    "co-0001562-inv-0002",
+    "co-0001562-inv-0011"
+  ],
+  "billIds": [
+    "co-0001541-inv-0006",
+    "co-0000913-inv-0024",
+    "vendor-0001562-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001562-1",
+      "name": "West Creek Business Supply, LLC",
+      "annualAmount": 1135256,
+      "outstanding": 52875,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001562-1-bill",
+        "sellerId": "vendor-0001562-1",
+        "customerId": "co-0001562",
+        "customerName": "White Auto Care, Inc.",
+        "issued": "2025-12-15",
+        "due": "2026-01-14",
+        "amount": 52875,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001562-1",
+      "ordered": "2025-12-09",
+      "deliveryId": "DN-0001562-1",
+      "delivered": "2025-12-13",
+      "invoiceId": "co-0001541-inv-0006"
+    },
+    {
+      "orderId": "PO-0001562-2",
+      "ordered": "2025-12-01",
+      "deliveryId": "DN-0001562-2",
+      "delivered": "2025-12-16",
+      "invoiceId": "co-0000913-inv-0024"
+    }
+  ]
+}

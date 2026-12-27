@@ -1,0 +1,180 @@
+{
+  "companyId": "co-0000653",
+  "source": "gpt-v2/dataset/companies/001/co-0000653.json",
+  "design": 5,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 36338,
+      "owedByCustomers": 95778,
+      "stock": 4552,
+      "machines": 5508,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 8601,
+      "bankLoans": 27722,
+      "otherDebts": 0,
+      "ownersValue": 105853
+    },
+    "2024": {
+      "cash": 38531,
+      "owedByCustomers": 101558,
+      "stock": 4827,
+      "machines": 5840,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 9120,
+      "bankLoans": 29395,
+      "otherDebts": 0,
+      "ownersValue": 112241
+    },
+    "2025": {
+      "cash": 38207,
+      "owedByCustomers": 100703,
+      "stock": 4786,
+      "machines": 5791,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 9043,
+      "bankLoans": 29147,
+      "otherDebts": 0,
+      "ownersValue": 111297
+    }
+  },
+  "bank": {
+    "name": "Stonefield Test Bank",
+    "account": "TEST-0000653",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 40836,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 19682,
+        "balance": 60518
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -1445,
+        "balance": 59073
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -4853,
+        "balance": 54220
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 19682,
+        "balance": 73902
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -24712,
+        "balance": 49190
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 19682,
+        "balance": 68872
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -4852,
+        "balance": 64020
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 19681,
+        "balance": 83701
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -24712,
+        "balance": 58989
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -20782,
+        "balance": 38207
+      }
+    ],
+    "closing": 38207
+  },
+  "salesIds": [
+    "co-0000653-inv-0004",
+    "co-0000653-inv-0011",
+    "co-0000653-inv-0019",
+    "co-0000653-inv-0010",
+    "co-0000653-inv-0003"
+  ],
+  "billIds": [
+    "co-0001937-inv-0030",
+    "vendor-0000653-1-bill",
+    "vendor-0000653-2-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000653-1",
+      "name": "Haven Point Business Supply, LLC",
+      "annualAmount": 37072,
+      "outstanding": 1828,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000653-1-bill",
+        "sellerId": "vendor-0000653-1",
+        "customerId": "co-0000653",
+        "customerName": "Westside Cleaning Services, LLC",
+        "issued": "2025-12-21",
+        "due": "2026-01-20",
+        "amount": 1828,
+        "description": "Operating supplies"
+      }
+    },
+    {
+      "companyId": "vendor-0000653-2",
+      "name": "West Bridge Equipment Care, LLC",
+      "annualAmount": 37072,
+      "outstanding": 1828,
+      "supplies": "Equipment servicing",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000653-2-bill",
+        "sellerId": "vendor-0000653-2",
+        "customerId": "co-0000653",
+        "customerName": "Westside Cleaning Services, LLC",
+        "issued": "2025-12-05",
+        "due": "2026-01-04",
+        "amount": 1828,
+        "description": "Equipment servicing"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000653-1",
+      "ordered": "2025-11-08",
+      "deliveryId": "DN-0000653-1",
+      "delivered": "2025-11-15",
+      "invoiceId": "co-0001937-inv-0030"
+    },
+    {
+      "orderId": "PO-0000653-2",
+      "ordered": "2025-12-13",
+      "deliveryId": "DN-0000653-2",
+      "delivered": "2025-12-21",
+      "invoiceId": "vendor-0000653-1-bill"
+    }
+  ]
+}

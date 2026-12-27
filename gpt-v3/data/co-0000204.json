@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000204",
+  "source": "gpt-v2/dataset/companies/000/co-0000204.json",
+  "design": 4,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 382883,
+      "owedByCustomers": 461821,
+      "stock": 0,
+      "machines": 46814,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 29428,
+      "bankLoans": 206337,
+      "otherDebts": 0,
+      "ownersValue": 655753
+    },
+    "2024": {
+      "cash": 403847,
+      "owedByCustomers": 487107,
+      "stock": 0,
+      "machines": 49377,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 31039,
+      "bankLoans": 217635,
+      "otherDebts": 0,
+      "ownersValue": 691657
+    },
+    "2025": {
+      "cash": 414619,
+      "owedByCustomers": 500100,
+      "stock": 0,
+      "machines": 50694,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 31867,
+      "bankLoans": 223440,
+      "otherDebts": 0,
+      "ownersValue": 710106
+    }
+  },
+  "bank": {
+    "name": "Willowbend Test Bank",
+    "account": "TEST-0000204",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 443093,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 66507,
+        "balance": 509600
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -10780,
+        "balance": 498820
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -18558,
+        "balance": 480262
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 66507,
+        "balance": 546769
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -88288,
+        "balance": 458481
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 66506,
+        "balance": 524987
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -18557,
+        "balance": 506430
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 66506,
+        "balance": 572936
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -88288,
+        "balance": 484648
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -70029,
+        "balance": 414619
+      }
+    ],
+    "closing": 414619
+  },
+  "salesIds": [
+    "co-0000204-inv-0005",
+    "co-0000204-inv-0016",
+    "co-0000204-inv-0008",
+    "co-0000204-inv-0002",
+    "co-0000204-inv-0013"
+  ],
+  "billIds": [
+    "co-0001497-inv-0009",
+    "co-0000853-inv-0013",
+    "vendor-0000204-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000204-1",
+      "name": "Haven Lane Business Supply, LLC",
+      "annualAmount": 305469,
+      "outstanding": 13390,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000204-1-bill",
+        "sellerId": "vendor-0000204-1",
+        "customerId": "co-0000204",
+        "customerName": "Portland Design Studio, LLC",
+        "issued": "2025-12-21",
+        "due": "2026-01-20",
+        "amount": 13390,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000204-1",
+      "ordered": "2025-12-22",
+      "deliveryId": "DN-0000204-1",
+      "delivered": "2025-12-26",
+      "invoiceId": "co-0001497-inv-0009"
+    },
+    {
+      "orderId": "PO-0000204-2",
+      "ordered": "2025-12-01",
+      "deliveryId": "DN-0000204-2",
+      "delivered": "2025-12-17",
+      "invoiceId": "co-0000853-inv-0013"
+    }
+  ]
+}

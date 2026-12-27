@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000594",
+  "source": "gpt-v2/dataset/companies/001/co-0000594.json",
+  "design": 2,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 266581,
+      "owedByCustomers": 101063,
+      "stock": 100563,
+      "machines": 130444,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 91718,
+      "bankLoans": 42529,
+      "otherDebts": 0,
+      "ownersValue": 464404
+    },
+    "2024": {
+      "cash": 287876,
+      "owedByCustomers": 109136,
+      "stock": 108596,
+      "machines": 140864,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 99045,
+      "bankLoans": 45927,
+      "otherDebts": 0,
+      "ownersValue": 501500
+    },
+    "2025": {
+      "cash": 286862,
+      "owedByCustomers": 108752,
+      "stock": 108214,
+      "machines": 140368,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 98696,
+      "bankLoans": 45765,
+      "otherDebts": 0,
+      "ownersValue": 499735
+    }
+  },
+  "bank": {
+    "name": "Foxhaven Test Bank",
+    "account": "TEST-0000594",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 291666,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 76803,
+        "balance": 368469
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -19635,
+        "balance": 348834
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -60954,
+        "balance": 287880
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 76803,
+        "balance": 364683
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -62346,
+        "balance": 302337
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 76803,
+        "balance": 379140
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -60954,
+        "balance": 318186
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 76802,
+        "balance": 394988
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -62346,
+        "balance": 332642
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -45780,
+        "balance": 286862
+      }
+    ],
+    "closing": 286862
+  },
+  "salesIds": [
+    "co-0000594-inv-0007",
+    "co-0000594-inv-0002",
+    "co-0000594-inv-0005",
+    "co-0000594-inv-0012",
+    "co-0000594-inv-0009"
+  ],
+  "billIds": [
+    "co-0001224-inv-0008",
+    "co-0001233-inv-0015",
+    "vendor-0000594-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000594-1",
+      "name": "Highland Lane Business Supply, LLC",
+      "annualAmount": 1213043,
+      "outstanding": 59821,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000594-1-bill",
+        "sellerId": "vendor-0000594-1",
+        "customerId": "co-0000594",
+        "customerName": "Green Field Auto Care, LLC",
+        "issued": "2025-12-07",
+        "due": "2026-01-06",
+        "amount": 59821,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000594-1",
+      "ordered": "2025-12-16",
+      "deliveryId": "DN-0000594-1",
+      "delivered": "2025-12-23",
+      "invoiceId": "co-0001224-inv-0008"
+    },
+    {
+      "orderId": "PO-0000594-2",
+      "ordered": "2025-12-24",
+      "deliveryId": "DN-0000594-2",
+      "delivered": "2025-12-30",
+      "invoiceId": "co-0001233-inv-0015"
+    }
+  ]
+}

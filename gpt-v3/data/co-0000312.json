@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000312",
+  "source": "gpt-v2/dataset/companies/000/co-0000312.json",
+  "design": 8,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 278933,
+      "owedByCustomers": 307139,
+      "stock": 0,
+      "machines": 11609,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 16998,
+      "bankLoans": 39354,
+      "otherDebts": 0,
+      "ownersValue": 541329
+    },
+    "2024": {
+      "cash": 282570,
+      "owedByCustomers": 311143,
+      "stock": 0,
+      "machines": 11760,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 17220,
+      "bankLoans": 39867,
+      "otherDebts": 0,
+      "ownersValue": 548386
+    },
+    "2025": {
+      "cash": 325990,
+      "owedByCustomers": 358954,
+      "stock": 0,
+      "machines": 13567,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 19866,
+      "bankLoans": 45993,
+      "otherDebts": 0,
+      "ownersValue": 632652
+    }
+  },
+  "bank": {
+    "name": "Willowbend Test Bank",
+    "account": "TEST-0000312",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 301027,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 55982,
+        "balance": 357009
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -4345,
+        "balance": 352664
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -8277,
+        "balance": 344387
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 55981,
+        "balance": 400368
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -61675,
+        "balance": 338693
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 55981,
+        "balance": 394674
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -8277,
+        "balance": 386397
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 55981,
+        "balance": 442378
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -61675,
+        "balance": 380703
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -54713,
+        "balance": 325990
+      }
+    ],
+    "closing": 325990
+  },
+  "salesIds": [
+    "co-0000312-inv-0031",
+    "co-0000312-inv-0026",
+    "co-0000312-inv-0015",
+    "co-0000312-inv-0022",
+    "co-0000312-inv-0009"
+  ],
+  "billIds": [
+    "co-0000942-inv-0014",
+    "co-0000942-inv-0013",
+    "vendor-0000312-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000312-1",
+      "name": "West Point Business Supply, LLC",
+      "annualAmount": 115084,
+      "outstanding": 8513,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000312-1-bill",
+        "sellerId": "vendor-0000312-1",
+        "customerId": "co-0000312",
+        "customerName": "Summit Oaks Protective Services, LLC",
+        "issued": "2025-12-22",
+        "due": "2026-01-21",
+        "amount": 8513,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000312-1",
+      "ordered": "2025-12-17",
+      "deliveryId": "DN-0000312-1",
+      "delivered": "2025-12-26",
+      "invoiceId": "co-0000942-inv-0014"
+    },
+    {
+      "orderId": "PO-0000312-2",
+      "ordered": "2025-11-14",
+      "deliveryId": "DN-0000312-2",
+      "delivered": "2025-11-27",
+      "invoiceId": "co-0000942-inv-0013"
+    }
+  ]
+}

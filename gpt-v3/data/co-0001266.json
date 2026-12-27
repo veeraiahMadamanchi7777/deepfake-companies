@@ -1,0 +1,180 @@
+{
+  "companyId": "co-0001266",
+  "source": "gpt-v2/dataset/companies/002/co-0001266.json",
+  "design": 2,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 268982,
+      "owedByCustomers": 256390,
+      "stock": 19407,
+      "machines": 115009,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 34218,
+      "bankLoans": 130438,
+      "otherDebts": 0,
+      "ownersValue": 495132
+    },
+    "2024": {
+      "cash": 269590,
+      "owedByCustomers": 256969,
+      "stock": 19451,
+      "machines": 115268,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 34296,
+      "bankLoans": 130733,
+      "otherDebts": 0,
+      "ownersValue": 496249
+    },
+    "2025": {
+      "cash": 319455,
+      "owedByCustomers": 304500,
+      "stock": 23049,
+      "machines": 136589,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 40639,
+      "bankLoans": 154914,
+      "otherDebts": 0,
+      "ownersValue": 588040
+    }
+  },
+  "bank": {
+    "name": "Foxhaven Test Bank",
+    "account": "TEST-0001266",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 332285,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 31272,
+        "balance": 363557
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -11732,
+        "balance": 351825
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -18450,
+        "balance": 333375
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 31272,
+        "balance": 364647
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -31146,
+        "balance": 333501
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 31272,
+        "balance": 364773
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -18449,
+        "balance": 346324
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 31271,
+        "balance": 377595
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -31146,
+        "balance": 346449
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -26994,
+        "balance": 319455
+      }
+    ],
+    "closing": 319455
+  },
+  "salesIds": [
+    "co-0001266-inv-0005",
+    "co-0001266-inv-0013",
+    "co-0001266-inv-0017",
+    "co-0001266-inv-0003",
+    "co-0001266-inv-0001"
+  ],
+  "billIds": [
+    "co-0001920-inv-0003",
+    "vendor-0001266-1-bill",
+    "vendor-0001266-2-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001266-1",
+      "name": "Highland Bridge Business Supply, LLC",
+      "annualAmount": 143834,
+      "outstanding": 8276,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001266-1-bill",
+        "sellerId": "vendor-0001266-1",
+        "customerId": "co-0001266",
+        "customerName": "Houston Linen Service, Inc.",
+        "issued": "2025-12-05",
+        "due": "2026-01-04",
+        "amount": 8276,
+        "description": "Operating supplies"
+      }
+    },
+    {
+      "companyId": "vendor-0001266-2",
+      "name": "Laurel Creek Equipment Care, LLC",
+      "annualAmount": 143834,
+      "outstanding": 8275,
+      "supplies": "Equipment servicing",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001266-2-bill",
+        "sellerId": "vendor-0001266-2",
+        "customerId": "co-0001266",
+        "customerName": "Houston Linen Service, Inc.",
+        "issued": "2025-12-16",
+        "due": "2026-01-15",
+        "amount": 8275,
+        "description": "Equipment servicing"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001266-1",
+      "ordered": "2025-12-11",
+      "deliveryId": "DN-0001266-1",
+      "delivered": "2025-12-17",
+      "invoiceId": "co-0001920-inv-0003"
+    },
+    {
+      "orderId": "PO-0001266-2",
+      "ordered": "2025-11-23",
+      "deliveryId": "DN-0001266-2",
+      "delivered": "2025-12-05",
+      "invoiceId": "vendor-0001266-1-bill"
+    }
+  ]
+}

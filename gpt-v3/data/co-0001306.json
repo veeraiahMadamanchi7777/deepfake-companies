@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001306",
+  "source": "gpt-v2/dataset/companies/002/co-0001306.json",
+  "design": 2,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 412693,
+      "owedByCustomers": 306990,
+      "stock": 30798,
+      "machines": 129283,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 109726,
+      "bankLoans": 107333,
+      "otherDebts": 0,
+      "ownersValue": 662705
+    },
+    "2024": {
+      "cash": 453200,
+      "owedByCustomers": 337122,
+      "stock": 33821,
+      "machines": 141972,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 120496,
+      "bankLoans": 117868,
+      "otherDebts": 0,
+      "ownersValue": 727751
+    },
+    "2025": {
+      "cash": 505807,
+      "owedByCustomers": 376255,
+      "stock": 37747,
+      "machines": 158452,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 134483,
+      "bankLoans": 131550,
+      "otherDebts": 0,
+      "ownersValue": 812228
+    }
+  },
+  "bank": {
+    "name": "Foxhaven Test Bank",
+    "account": "TEST-0001306",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 497208,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 81068,
+        "balance": 578276
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -17283,
+        "balance": 560993
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -63785,
+        "balance": 497208
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 81068,
+        "balance": 578276
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -60583,
+        "balance": 517693
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 81068,
+        "balance": 598761
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -63785,
+        "balance": 534976
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 81067,
+        "balance": 616043
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -60583,
+        "balance": 555460
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -49653,
+        "balance": 505807
+      }
+    ],
+    "closing": 505807
+  },
+  "salesIds": [
+    "co-0001306-inv-0020",
+    "co-0001306-inv-0008",
+    "co-0001306-inv-0002",
+    "co-0001306-inv-0016",
+    "co-0001306-inv-0007"
+  ],
+  "billIds": [
+    "co-0000648-inv-0002",
+    "co-0000648-inv-0001",
+    "vendor-0001306-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001306-1",
+      "name": "Haven Creek Business Supply, LLC",
+      "annualAmount": 934877,
+      "outstanding": 53787,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001306-1-bill",
+        "sellerId": "vendor-0001306-1",
+        "customerId": "co-0001306",
+        "customerName": "Copper Bend Baking Co., LLC",
+        "issued": "2025-12-03",
+        "due": "2026-01-02",
+        "amount": 53787,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001306-1",
+      "ordered": "2025-11-08",
+      "deliveryId": "DN-0001306-1",
+      "delivered": "2025-11-24",
+      "invoiceId": "co-0000648-inv-0002"
+    },
+    {
+      "orderId": "PO-0001306-2",
+      "ordered": "2025-10-15",
+      "deliveryId": "DN-0001306-2",
+      "delivered": "2025-10-25",
+      "invoiceId": "co-0000648-inv-0001"
+    }
+  ]
+}

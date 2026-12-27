@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001450",
+  "source": "gpt-v2/dataset/companies/002/co-0001450.json",
+  "design": 2,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 136108,
+      "owedByCustomers": 91613,
+      "stock": 0,
+      "machines": 10686,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 14345,
+      "bankLoans": 34508,
+      "otherDebts": 0,
+      "ownersValue": 189554
+    },
+    "2024": {
+      "cash": 144131,
+      "owedByCustomers": 97014,
+      "stock": 0,
+      "machines": 11316,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 15191,
+      "bankLoans": 36542,
+      "otherDebts": 0,
+      "ownersValue": 200728
+    },
+    "2025": {
+      "cash": 146696,
+      "owedByCustomers": 98740,
+      "stock": 0,
+      "machines": 11517,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 15461,
+      "bankLoans": 37192,
+      "otherDebts": 0,
+      "ownersValue": 204300
+    }
+  },
+  "bank": {
+    "name": "Foxhaven Test Bank",
+    "account": "TEST-0001450",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 151579,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 21238,
+        "balance": 172817
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -3150,
+        "balance": 169667
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -6444,
+        "balance": 163223
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 21237,
+        "balance": 184460
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -25508,
+        "balance": 158952
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 21237,
+        "balance": 180189
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -6444,
+        "balance": 173745
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 21237,
+        "balance": 194982
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -25508,
+        "balance": 169474
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -22778,
+        "balance": 146696
+      }
+    ],
+    "closing": 146696
+  },
+  "salesIds": [
+    "co-0001450-inv-0007",
+    "co-0001450-inv-0004",
+    "co-0001450-inv-0009",
+    "co-0001450-inv-0002",
+    "co-0001450-inv-0012"
+  ],
+  "billIds": [
+    "co-0000829-inv-0067",
+    "co-0001470-inv-0041",
+    "vendor-0001450-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001450-1",
+      "name": "West Point Business Supply, LLC",
+      "annualAmount": 109294,
+      "outstanding": 9582,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001450-1-bill",
+        "sellerId": "vendor-0001450-1",
+        "customerId": "co-0001450",
+        "customerName": "Willow Square Design Studio, Inc.",
+        "issued": "2025-12-06",
+        "due": "2026-01-05",
+        "amount": 9582,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001450-1",
+      "ordered": "2025-11-17",
+      "deliveryId": "DN-0001450-1",
+      "delivered": "2025-11-29",
+      "invoiceId": "co-0000829-inv-0067"
+    },
+    {
+      "orderId": "PO-0001450-2",
+      "ordered": "2025-12-01",
+      "deliveryId": "DN-0001450-2",
+      "delivered": "2025-12-15",
+      "invoiceId": "co-0001470-inv-0041"
+    }
+  ]
+}

@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000743",
+  "source": "gpt-v2/dataset/companies/001/co-0000743.json",
+  "design": 7,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 979578,
+      "owedByCustomers": 1399162,
+      "stock": 419683,
+      "machines": 3311779,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 274376,
+      "bankLoans": 1682324,
+      "otherDebts": 0,
+      "ownersValue": 4153502
+    },
+    "2024": {
+      "cash": 1076947,
+      "owedByCustomers": 1538236,
+      "stock": 461398,
+      "machines": 3640964,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 301649,
+      "bankLoans": 1849544,
+      "otherDebts": 0,
+      "ownersValue": 4566352
+    },
+    "2025": {
+      "cash": 1126398,
+      "owedByCustomers": 1608869,
+      "stock": 482585,
+      "machines": 3808150,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 315500,
+      "bankLoans": 1934472,
+      "otherDebts": 0,
+      "ownersValue": 4776030
+    }
+  },
+  "bank": {
+    "name": "Alderbrook Test Bank",
+    "account": "TEST-0000743",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 1153627,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 206343,
+        "balance": 1359970
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -53341,
+        "balance": 1306629
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -149782,
+        "balance": 1156847
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 206343,
+        "balance": 1363190
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -182612,
+        "balance": 1180578
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 206343,
+        "balance": 1386921
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -149782,
+        "balance": 1237139
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 206343,
+        "balance": 1443482
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -182612,
+        "balance": 1260870
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -134472,
+        "balance": 1126398
+      }
+    ],
+    "closing": 1126398
+  },
+  "salesIds": [
+    "co-0000743-inv-0006",
+    "co-0000743-inv-0007",
+    "co-0000743-inv-0004",
+    "co-0000743-inv-0005",
+    "co-0000743-inv-0002"
+  ],
+  "billIds": [
+    "co-0000745-inv-0002",
+    "co-0000745-inv-0001",
+    "vendor-0000743-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000743-1",
+      "name": "Pine Lane Business Supply, LLC",
+      "annualAmount": 2768970,
+      "outstanding": 235173,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000743-1-bill",
+        "sellerId": "vendor-0000743-1",
+        "customerId": "co-0000743",
+        "customerName": "Fair Bend Machine Works, LLC",
+        "issued": "2025-12-02",
+        "due": "2026-01-01",
+        "amount": 235173,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000743-1",
+      "ordered": "2025-12-05",
+      "deliveryId": "DN-0000743-1",
+      "delivered": "2025-12-09",
+      "invoiceId": "co-0000745-inv-0002"
+    },
+    {
+      "orderId": "PO-0000743-2",
+      "ordered": "2025-09-26",
+      "deliveryId": "DN-0000743-2",
+      "delivered": "2025-10-06",
+      "invoiceId": "co-0000745-inv-0001"
+    }
+  ]
+}

@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000974",
+  "source": "gpt-v2/dataset/companies/001/co-0000974.json",
+  "design": 6,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 800850,
+      "owedByCustomers": 677821,
+      "stock": 216532,
+      "machines": 191365,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 211496,
+      "bankLoans": 228443,
+      "otherDebts": 0,
+      "ownersValue": 1446629
+    },
+    "2024": {
+      "cash": 818652,
+      "owedByCustomers": 692889,
+      "stock": 221345,
+      "machines": 195619,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 216198,
+      "bankLoans": 233521,
+      "otherDebts": 0,
+      "ownersValue": 1478786
+    },
+    "2025": {
+      "cash": 848976,
+      "owedByCustomers": 718554,
+      "stock": 229544,
+      "machines": 202865,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 224206,
+      "bankLoans": 242171,
+      "otherDebts": 0,
+      "ownersValue": 1533562
+    }
+  },
+  "bank": {
+    "name": "Foxhaven Test Bank",
+    "account": "TEST-0000974",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 916238,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 99539,
+        "balance": 1015777
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -35449,
+        "balance": 980328
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -96972,
+        "balance": 883356
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 99539,
+        "balance": 982895
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -84471,
+        "balance": 898424
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 99538,
+        "balance": 997962
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -96971,
+        "balance": 900991
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 99538,
+        "balance": 1000529
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -84471,
+        "balance": 916058
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -67082,
+        "balance": 848976
+      }
+    ],
+    "closing": 848976
+  },
+  "salesIds": [
+    "co-0000974-inv-0002",
+    "co-0000974-inv-0001",
+    "co-0000974-inv-0016",
+    "co-0000974-inv-0021",
+    "co-0000974-inv-0008"
+  ],
+  "billIds": [
+    "co-0000346-inv-0004",
+    "co-0000346-inv-0003",
+    "vendor-0000974-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000974-1",
+      "name": "Haven Creek Business Supply, LLC",
+      "annualAmount": 1819238,
+      "outstanding": 179432,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000974-1-bill",
+        "sellerId": "vendor-0000974-1",
+        "customerId": "co-0000974",
+        "customerName": "Perez Fleet Repair, LLC",
+        "issued": "2025-12-20",
+        "due": "2026-01-19",
+        "amount": 179432,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000974-1",
+      "ordered": "2025-12-03",
+      "deliveryId": "DN-0000974-1",
+      "delivered": "2025-12-13",
+      "invoiceId": "co-0000346-inv-0004"
+    },
+    {
+      "orderId": "PO-0000974-2",
+      "ordered": "2025-10-27",
+      "deliveryId": "DN-0000974-2",
+      "delivered": "2025-11-09",
+      "invoiceId": "co-0000346-inv-0003"
+    }
+  ]
+}

@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000812",
+  "source": "gpt-v2/dataset/companies/001/co-0000812.json",
+  "design": 4,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 283290,
+      "owedByCustomers": 15731,
+      "stock": 11392,
+      "machines": 51813,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 88015,
+      "bankLoans": 7477,
+      "otherDebts": 0,
+      "ownersValue": 266734
+    },
+    "2024": {
+      "cash": 284882,
+      "owedByCustomers": 15820,
+      "stock": 11456,
+      "machines": 52104,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 88510,
+      "bankLoans": 7519,
+      "otherDebts": 0,
+      "ownersValue": 268233
+    },
+    "2025": {
+      "cash": 321639,
+      "owedByCustomers": 17861,
+      "stock": 12934,
+      "machines": 58827,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 99930,
+      "bankLoans": 8489,
+      "otherDebts": 0,
+      "ownersValue": 302842
+    }
+  },
+  "bank": {
+    "name": "Willowbend Test Bank",
+    "account": "TEST-0000812",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 309411,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 48829,
+        "balance": 358240
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -11310,
+        "balance": 346930
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -32784,
+        "balance": 314146
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 48828,
+        "balance": 362974
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -38071,
+        "balance": 324903
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 48828,
+        "balance": 373731
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -32784,
+        "balance": 340947
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 48828,
+        "balance": 389775
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -38071,
+        "balance": 351704
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -30065,
+        "balance": 321639
+      }
+    ],
+    "closing": 321639
+  },
+  "salesIds": [
+    "co-0000812-inv-0017",
+    "co-0000812-inv-0014",
+    "co-0000812-inv-0011",
+    "co-0000812-inv-0003",
+    "co-0000812-inv-0008"
+  ],
+  "billIds": [
+    "co-0000175-inv-0004",
+    "co-0001466-inv-0002",
+    "vendor-0000812-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000812-1",
+      "name": "Highland Park Business Supply, LLC",
+      "annualAmount": 114793,
+      "outstanding": 7548,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000812-1-bill",
+        "sellerId": "vendor-0000812-1",
+        "customerId": "co-0000812",
+        "customerName": "Uptown Kitchen, Inc.",
+        "issued": "2025-12-22",
+        "due": "2026-01-21",
+        "amount": 7548,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000812-1",
+      "ordered": "2025-11-13",
+      "deliveryId": "DN-0000812-1",
+      "delivered": "2025-11-26",
+      "invoiceId": "co-0000175-inv-0004"
+    },
+    {
+      "orderId": "PO-0000812-2",
+      "ordered": "2025-12-06",
+      "deliveryId": "DN-0000812-2",
+      "delivered": "2025-12-21",
+      "invoiceId": "co-0001466-inv-0002"
+    }
+  ]
+}

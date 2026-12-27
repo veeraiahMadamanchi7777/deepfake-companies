@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000456",
+  "source": "gpt-v2/dataset/companies/000/co-0000456.json",
+  "design": 8,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 170718,
+      "owedByCustomers": 109597,
+      "stock": 60280,
+      "machines": 196358,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 88499,
+      "bankLoans": 21641,
+      "otherDebts": 0,
+      "ownersValue": 426813
+    },
+    "2024": {
+      "cash": 170539,
+      "owedByCustomers": 109482,
+      "stock": 60217,
+      "machines": 196152,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 88406,
+      "bankLoans": 21618,
+      "otherDebts": 0,
+      "ownersValue": 426366
+    },
+    "2025": {
+      "cash": 186977,
+      "owedByCustomers": 120035,
+      "stock": 66021,
+      "machines": 215058,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 96927,
+      "bankLoans": 23702,
+      "otherDebts": 0,
+      "ownersValue": 467462
+    }
+  },
+  "bank": {
+    "name": "Willowbend Test Bank",
+    "account": "TEST-0000456",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 202132,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 42233,
+        "balance": 244365
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -6632,
+        "balance": 237733
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -38618,
+        "balance": 199115
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 42233,
+        "balance": 241348
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -35050,
+        "balance": 206298
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 42232,
+        "balance": 248530
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -38618,
+        "balance": 209912
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 42232,
+        "balance": 252144
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -35050,
+        "balance": 217094
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -30117,
+        "balance": 186977
+      }
+    ],
+    "closing": 186977
+  },
+  "salesIds": [
+    "co-0000456-inv-0001",
+    "co-0000456-inv-0003",
+    "co-0000456-inv-0006",
+    "co-0000456-inv-0004",
+    "co-0000456-inv-0005"
+  ],
+  "billIds": [
+    "co-0000455-inv-0002",
+    "co-0000455-inv-0001",
+    "vendor-0000456-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000456-1",
+      "name": "Laurel Creek Business Supply, LLC",
+      "annualAmount": 523440,
+      "outstanding": 54495,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000456-1-bill",
+        "sellerId": "vendor-0000456-1",
+        "customerId": "co-0000456",
+        "customerName": "Barton Springs Heating & Air, LLC",
+        "issued": "2025-12-03",
+        "due": "2026-01-02",
+        "amount": 54495,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000456-1",
+      "ordered": "2025-12-18",
+      "deliveryId": "DN-0000456-1",
+      "delivered": "2025-12-31",
+      "invoiceId": "co-0000455-inv-0002"
+    },
+    {
+      "orderId": "PO-0000456-2",
+      "ordered": "2025-09-27",
+      "deliveryId": "DN-0000456-2",
+      "delivered": "2025-10-13",
+      "invoiceId": "co-0000455-inv-0001"
+    }
+  ]
+}

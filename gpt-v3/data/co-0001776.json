@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001776",
+  "source": "gpt-v2/dataset/companies/003/co-0001776.json",
+  "design": 8,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 92964,
+      "owedByCustomers": 175486,
+      "stock": 71130,
+      "machines": 190776,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 108291,
+      "bankLoans": 123931,
+      "otherDebts": 0,
+      "ownersValue": 298134
+    },
+    "2024": {
+      "cash": 92965,
+      "owedByCustomers": 175488,
+      "stock": 71130,
+      "machines": 190778,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 108292,
+      "bankLoans": 123932,
+      "otherDebts": 0,
+      "ownersValue": 298137
+    },
+    "2025": {
+      "cash": 105415,
+      "owedByCustomers": 198989,
+      "stock": 80656,
+      "machines": 216327,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 122794,
+      "bankLoans": 140529,
+      "otherDebts": 0,
+      "ownersValue": 338064
+    }
+  },
+  "bank": {
+    "name": "Willowbend Test Bank",
+    "account": "TEST-0001776",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 107408,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 70197,
+        "balance": 177605
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -10146,
+        "balance": 167459
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -53332,
+        "balance": 114127
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 70197,
+        "balance": 184324
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -59171,
+        "balance": 125153
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 70197,
+        "balance": 195350
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -53332,
+        "balance": 142018
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 70196,
+        "balance": 212214
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -59171,
+        "balance": 153043
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -47628,
+        "balance": 105415
+      }
+    ],
+    "closing": 105415
+  },
+  "salesIds": [
+    "co-0001776-inv-0003",
+    "co-0001776-inv-0006",
+    "co-0001776-inv-0002",
+    "co-0001776-inv-0008",
+    "co-0001776-inv-0009"
+  ],
+  "billIds": [
+    "co-0001778-inv-0008",
+    "co-0001778-inv-0007",
+    "vendor-0001776-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001776-1",
+      "name": "Highland Point Business Supply, LLC",
+      "annualAmount": 898163,
+      "outstanding": 98429,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001776-1-bill",
+        "sellerId": "vendor-0001776-1",
+        "customerId": "co-0001776",
+        "customerName": "Lake Terrace Electric, LLC",
+        "issued": "2025-12-23",
+        "due": "2026-01-22",
+        "amount": 98429,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001776-1",
+      "ordered": "2025-11-22",
+      "deliveryId": "DN-0001776-1",
+      "delivered": "2025-12-02",
+      "invoiceId": "co-0001778-inv-0008"
+    },
+    {
+      "orderId": "PO-0001776-2",
+      "ordered": "2025-10-08",
+      "deliveryId": "DN-0001776-2",
+      "delivered": "2025-10-23",
+      "invoiceId": "co-0001778-inv-0007"
+    }
+  ]
+}

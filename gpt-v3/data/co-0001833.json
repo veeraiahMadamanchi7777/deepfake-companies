@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001833",
+  "source": "gpt-v2/dataset/companies/003/co-0001833.json",
+  "design": 1,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 93978,
+      "owedByCustomers": 219431,
+      "stock": 0,
+      "machines": 13457,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 11820,
+      "bankLoans": 19908,
+      "otherDebts": 0,
+      "ownersValue": 295138
+    },
+    "2024": {
+      "cash": 95220,
+      "owedByCustomers": 222329,
+      "stock": 0,
+      "machines": 13634,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 11976,
+      "bankLoans": 20171,
+      "otherDebts": 0,
+      "ownersValue": 299036
+    },
+    "2025": {
+      "cash": 82919,
+      "owedByCustomers": 193608,
+      "stock": 0,
+      "machines": 11873,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 10429,
+      "bankLoans": 17565,
+      "otherDebts": 0,
+      "ownersValue": 260406
+    }
+  },
+  "bank": {
+    "name": "Stonefield Test Bank",
+    "account": "TEST-0001833",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 79828,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 47745,
+        "balance": 127573
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -4138,
+        "balance": 123435
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -6342,
+        "balance": 117093
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 47745,
+        "balance": 164838
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -62200,
+        "balance": 102638
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 47744,
+        "balance": 150382
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -6341,
+        "balance": 144041
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 47744,
+        "balance": 191785
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -62200,
+        "balance": 129585
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -46666,
+        "balance": 82919
+      }
+    ],
+    "closing": 82919
+  },
+  "salesIds": [
+    "co-0001833-inv-0012",
+    "co-0001833-inv-0008",
+    "co-0001833-inv-0032",
+    "co-0001833-inv-0043",
+    "co-0001833-inv-0019"
+  ],
+  "billIds": [
+    "co-0001845-inv-0058",
+    "co-0001194-inv-0078",
+    "vendor-0001833-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001833-1",
+      "name": "Highland Park Business Supply, LLC",
+      "annualAmount": 104242,
+      "outstanding": 6569,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001833-1-bill",
+        "sellerId": "vendor-0001833-1",
+        "customerId": "co-0001833",
+        "customerName": "Walnut Oaks Protective Services, LLC",
+        "issued": "2025-12-02",
+        "due": "2026-01-01",
+        "amount": 6569,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001833-1",
+      "ordered": "2025-11-24",
+      "deliveryId": "DN-0001833-1",
+      "delivered": "2025-12-03",
+      "invoiceId": "co-0001845-inv-0058"
+    },
+    {
+      "orderId": "PO-0001833-2",
+      "ordered": "2025-12-19",
+      "deliveryId": "DN-0001833-2",
+      "delivered": "2025-12-28",
+      "invoiceId": "co-0001194-inv-0078"
+    }
+  ]
+}

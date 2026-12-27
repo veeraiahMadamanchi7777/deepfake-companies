@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001725",
+  "source": "gpt-v2/dataset/companies/003/co-0001725.json",
+  "design": 5,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 158311,
+      "owedByCustomers": 115087,
+      "stock": 0,
+      "machines": 10574,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 13510,
+      "bankLoans": 15669,
+      "otherDebts": 0,
+      "ownersValue": 254793
+    },
+    "2024": {
+      "cash": 174099,
+      "owedByCustomers": 126565,
+      "stock": 0,
+      "machines": 11628,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 14857,
+      "bankLoans": 17231,
+      "otherDebts": 0,
+      "ownersValue": 280204
+    },
+    "2025": {
+      "cash": 206207,
+      "owedByCustomers": 149906,
+      "stock": 0,
+      "machines": 13773,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 17597,
+      "bankLoans": 20409,
+      "otherDebts": 0,
+      "ownersValue": 331880
+    }
+  },
+  "bank": {
+    "name": "Stonefield Test Bank",
+    "account": "TEST-0001725",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 195248,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 28368,
+        "balance": 223616
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -2000,
+        "balance": 221616
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -8566,
+        "balance": 213050
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 28367,
+        "balance": 241417
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -30596,
+        "balance": 210821
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 28367,
+        "balance": 239188
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -8566,
+        "balance": 230622
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 28367,
+        "balance": 258989
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -30596,
+        "balance": 228393
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -22186,
+        "balance": 206207
+      }
+    ],
+    "closing": 206207
+  },
+  "salesIds": [
+    "co-0001725-inv-0015",
+    "co-0001725-inv-0003",
+    "co-0001725-inv-0021",
+    "co-0001725-inv-0019",
+    "co-0001725-inv-0006"
+  ],
+  "billIds": [
+    "co-0001076-inv-0029",
+    "co-0001723-inv-0038",
+    "vendor-0001725-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001725-1",
+      "name": "Laurel Creek Business Supply, LLC",
+      "annualAmount": 170946,
+      "outstanding": 13114,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001725-1-bill",
+        "sellerId": "vendor-0001725-1",
+        "customerId": "co-0001725",
+        "customerName": "South Dale Architects, Inc.",
+        "issued": "2025-12-18",
+        "due": "2026-01-17",
+        "amount": 13114,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001725-1",
+      "ordered": "2025-11-19",
+      "deliveryId": "DN-0001725-1",
+      "delivered": "2025-12-01",
+      "invoiceId": "co-0001076-inv-0029"
+    },
+    {
+      "orderId": "PO-0001725-2",
+      "ordered": "2025-11-26",
+      "deliveryId": "DN-0001725-2",
+      "delivered": "2025-12-07",
+      "invoiceId": "co-0001723-inv-0038"
+    }
+  ]
+}

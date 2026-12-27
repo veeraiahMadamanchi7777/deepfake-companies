@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001239",
+  "source": "gpt-v2/dataset/companies/002/co-0001239.json",
+  "design": 7,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 48721,
+      "owedByCustomers": 170667,
+      "stock": 0,
+      "machines": 7908,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 8817,
+      "bankLoans": 56150,
+      "otherDebts": 0,
+      "ownersValue": 162329
+    },
+    "2024": {
+      "cash": 48843,
+      "owedByCustomers": 171094,
+      "stock": 0,
+      "machines": 7927,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 8840,
+      "bankLoans": 56291,
+      "otherDebts": 0,
+      "ownersValue": 162733
+    },
+    "2025": {
+      "cash": 56918,
+      "owedByCustomers": 199381,
+      "stock": 0,
+      "machines": 9238,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 10301,
+      "bankLoans": 65597,
+      "otherDebts": 0,
+      "ownersValue": 189639
+    }
+  },
+  "bank": {
+    "name": "Alderbrook Test Bank",
+    "account": "TEST-0001239",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 52588,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 47840,
+        "balance": 100428
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -3972,
+        "balance": 96456
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -7487,
+        "balance": 88969
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 47840,
+        "balance": 136809
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -59188,
+        "balance": 77621
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 47840,
+        "balance": 125461
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -7487,
+        "balance": 117974
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 47839,
+        "balance": 165813
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -59188,
+        "balance": 106625
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -49707,
+        "balance": 56918
+      }
+    ],
+    "closing": 56918
+  },
+  "salesIds": [
+    "co-0001239-inv-0020",
+    "co-0001239-inv-0030",
+    "co-0001239-inv-0002",
+    "co-0001239-inv-0001",
+    "co-0001239-inv-0006"
+  ],
+  "billIds": [
+    "co-0000595-inv-0026",
+    "co-0001880-inv-0105",
+    "vendor-0001239-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001239-1",
+      "name": "Pine Park Business Supply, LLC",
+      "annualAmount": 129893,
+      "outstanding": 5694,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001239-1-bill",
+        "sellerId": "vendor-0001239-1",
+        "customerId": "co-0001239",
+        "customerName": "Sanchez & Nguyen Protective Services, LLC",
+        "issued": "2025-12-18",
+        "due": "2026-01-17",
+        "amount": 5694,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001239-1",
+      "ordered": "2025-10-20",
+      "deliveryId": "DN-0001239-1",
+      "delivered": "2025-11-01",
+      "invoiceId": "co-0000595-inv-0026"
+    },
+    {
+      "orderId": "PO-0001239-2",
+      "ordered": "2025-12-11",
+      "deliveryId": "DN-0001239-2",
+      "delivered": "2025-12-24",
+      "invoiceId": "co-0001880-inv-0105"
+    }
+  ]
+}

@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001785",
+  "source": "gpt-v2/dataset/companies/003/co-0001785.json",
+  "design": 1,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 311555,
+      "owedByCustomers": 568832,
+      "stock": 0,
+      "machines": 71588,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 64914,
+      "bankLoans": 264954,
+      "otherDebts": 0,
+      "ownersValue": 622107
+    },
+    "2024": {
+      "cash": 312211,
+      "owedByCustomers": 570031,
+      "stock": 0,
+      "machines": 71738,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 65051,
+      "bankLoans": 265512,
+      "otherDebts": 0,
+      "ownersValue": 623417
+    },
+    "2025": {
+      "cash": 281797,
+      "owedByCustomers": 514501,
+      "stock": 0,
+      "machines": 64750,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 58714,
+      "bankLoans": 239647,
+      "otherDebts": 0,
+      "ownersValue": 562687
+    }
+  },
+  "bank": {
+    "name": "Stonefield Test Bank",
+    "account": "TEST-0001785",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 278245,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 163462,
+        "balance": 441707
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -18167,
+        "balance": 423540
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -41595,
+        "balance": 381945
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 163462,
+        "balance": 545407
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -180546,
+        "balance": 364861
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 163461,
+        "balance": 528322
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -41595,
+        "balance": 486727
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 163461,
+        "balance": 650188
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -180546,
+        "balance": 469642
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -187845,
+        "balance": 281797
+      }
+    ],
+    "closing": 281797
+  },
+  "salesIds": [
+    "co-0001785-inv-0005",
+    "co-0001785-inv-0010",
+    "co-0001785-inv-0014",
+    "co-0001785-inv-0015",
+    "co-0001785-inv-0007"
+  ],
+  "billIds": [
+    "co-0001126-inv-0017",
+    "co-0001147-inv-0018",
+    "vendor-0001785-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001785-1",
+      "name": "Haven Point Business Supply, LLC",
+      "annualAmount": 834606,
+      "outstanding": 38872,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001785-1-bill",
+        "sellerId": "vendor-0001785-1",
+        "customerId": "co-0001785",
+        "customerName": "Walker Architects, Inc.",
+        "issued": "2025-12-12",
+        "due": "2026-01-11",
+        "amount": 38872,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001785-1",
+      "ordered": "2025-12-19",
+      "deliveryId": "DN-0001785-1",
+      "delivered": "2025-12-24",
+      "invoiceId": "co-0001126-inv-0017"
+    },
+    {
+      "orderId": "PO-0001785-2",
+      "ordered": "2025-11-30",
+      "deliveryId": "DN-0001785-2",
+      "delivered": "2025-12-07",
+      "invoiceId": "co-0001147-inv-0018"
+    }
+  ]
+}

@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001145",
+  "source": "gpt-v2/dataset/companies/002/co-0001145.json",
+  "design": 1,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 76475,
+      "owedByCustomers": 127157,
+      "stock": 62838,
+      "machines": 66639,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 33538,
+      "bankLoans": 40417,
+      "otherDebts": 0,
+      "ownersValue": 259154
+    },
+    "2024": {
+      "cash": 81498,
+      "owedByCustomers": 135509,
+      "stock": 66965,
+      "machines": 71016,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 35741,
+      "bankLoans": 43072,
+      "otherDebts": 0,
+      "ownersValue": 276175
+    },
+    "2025": {
+      "cash": 86960,
+      "owedByCustomers": 144590,
+      "stock": 71453,
+      "machines": 75775,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 38136,
+      "bankLoans": 45958,
+      "otherDebts": 0,
+      "ownersValue": 294684
+    }
+  },
+  "bank": {
+    "name": "Stonefield Test Bank",
+    "account": "TEST-0001145",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 89517,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 28976,
+        "balance": 118493
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -5328,
+        "balance": 113165
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -25874,
+        "balance": 87291
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 28975,
+        "balance": 116266
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -21183,
+        "balance": 95083
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 28975,
+        "balance": 124058
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -25873,
+        "balance": 98185
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 28975,
+        "balance": 127160
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -21183,
+        "balance": 105977
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -19017,
+        "balance": 86960
+      }
+    ],
+    "closing": 86960
+  },
+  "salesIds": [
+    "co-0001145-inv-0002",
+    "co-0001145-inv-0001",
+    "co-0001145-inv-0003",
+    "co-0001145-inv-0008",
+    "co-0001145-inv-0023"
+  ],
+  "billIds": [
+    "co-0001792-inv-0005",
+    "co-0001792-inv-0004",
+    "vendor-0001145-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001145-1",
+      "name": "West Creek Business Supply, LLC",
+      "annualAmount": 475485,
+      "outstanding": 28659,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001145-1-bill",
+        "sellerId": "vendor-0001145-1",
+        "customerId": "co-0001145",
+        "customerName": "North Springs Steel Fabrication, Inc.",
+        "issued": "2025-12-12",
+        "due": "2026-01-11",
+        "amount": 28659,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001145-1",
+      "ordered": "2025-12-19",
+      "deliveryId": "DN-0001145-1",
+      "delivered": "2025-12-30",
+      "invoiceId": "co-0001792-inv-0005"
+    },
+    {
+      "orderId": "PO-0001145-2",
+      "ordered": "2025-10-22",
+      "deliveryId": "DN-0001145-2",
+      "delivered": "2025-10-27",
+      "invoiceId": "co-0001792-inv-0004"
+    }
+  ]
+}

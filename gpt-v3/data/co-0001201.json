@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001201",
+  "source": "gpt-v2/dataset/companies/002/co-0001201.json",
+  "design": 1,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 62719,
+      "owedByCustomers": 4471,
+      "stock": 1129,
+      "machines": 8429,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 7589,
+      "bankLoans": 0,
+      "otherDebts": 0,
+      "ownersValue": 69159
+    },
+    "2024": {
+      "cash": 67547,
+      "owedByCustomers": 4816,
+      "stock": 1216,
+      "machines": 9078,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 8173,
+      "bankLoans": 0,
+      "otherDebts": 0,
+      "ownersValue": 74484
+    },
+    "2025": {
+      "cash": 77047,
+      "owedByCustomers": 5493,
+      "stock": 1387,
+      "machines": 10355,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 9323,
+      "bankLoans": 0,
+      "otherDebts": 0,
+      "ownersValue": 84959
+    }
+  },
+  "bank": {
+    "name": "Stonefield Test Bank",
+    "account": "TEST-0001201",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 78300,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 14748,
+        "balance": 93048
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -6327,
+        "balance": 86721
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -5272,
+        "balance": 81449
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 14747,
+        "balance": 96196
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -15671,
+        "balance": 80525
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 14747,
+        "balance": 95272
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -5272,
+        "balance": 90000
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 14747,
+        "balance": 104747
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -15671,
+        "balance": 89076
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -12029,
+        "balance": 77047
+      }
+    ],
+    "closing": 77047
+  },
+  "salesIds": [
+    "co-0001201-inv-0007",
+    "co-0001201-inv-0015",
+    "co-0001201-inv-0010",
+    "co-0001201-inv-0003",
+    "co-0001201-inv-0001"
+  ],
+  "billIds": [
+    "co-0000575-inv-0002",
+    "co-0000575-inv-0001",
+    "vendor-0001201-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001201-1",
+      "name": "West Bridge Business Supply, LLC",
+      "annualAmount": 81146,
+      "outstanding": 7114,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001201-1-bill",
+        "sellerId": "vendor-0001201-1",
+        "customerId": "co-0001201",
+        "customerName": "Copper Hollow Learning Center, Inc.",
+        "issued": "2025-12-16",
+        "due": "2026-01-15",
+        "amount": 7114,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001201-1",
+      "ordered": "2025-12-15",
+      "deliveryId": "DN-0001201-1",
+      "delivered": "2025-12-24",
+      "invoiceId": "co-0000575-inv-0002"
+    },
+    {
+      "orderId": "PO-0001201-2",
+      "ordered": "2025-11-11",
+      "deliveryId": "DN-0001201-2",
+      "delivered": "2025-11-26",
+      "invoiceId": "co-0000575-inv-0001"
+    }
+  ]
+}

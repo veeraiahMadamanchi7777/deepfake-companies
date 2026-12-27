@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000148",
+  "source": "gpt-v2/dataset/companies/000/co-0000148.json",
+  "design": 4,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 145729,
+      "owedByCustomers": 220407,
+      "stock": 19476,
+      "machines": 60797,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 48537,
+      "bankLoans": 70296,
+      "otherDebts": 0,
+      "ownersValue": 327576
+    },
+    "2024": {
+      "cash": 158545,
+      "owedByCustomers": 239791,
+      "stock": 21189,
+      "machines": 66144,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 52806,
+      "bankLoans": 76478,
+      "otherDebts": 0,
+      "ownersValue": 356385
+    },
+    "2025": {
+      "cash": 187740,
+      "owedByCustomers": 283947,
+      "stock": 25091,
+      "machines": 78324,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 62530,
+      "bankLoans": 90561,
+      "otherDebts": 0,
+      "ownersValue": 422011
+    }
+  },
+  "bank": {
+    "name": "Willowbend Test Bank",
+    "account": "TEST-0000148",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 187800,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 43828,
+        "balance": 231628
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -16621,
+        "balance": 215007
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -29354,
+        "balance": 185653
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 43827,
+        "balance": 229480
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -35208,
+        "balance": 194272
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 43827,
+        "balance": 238099
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -29353,
+        "balance": 208746
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 43827,
+        "balance": 252573
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -35208,
+        "balance": 217365
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -29625,
+        "balance": 187740
+      }
+    ],
+    "closing": 187740
+  },
+  "salesIds": [
+    "co-0000148-inv-0003",
+    "co-0000148-inv-0011",
+    "co-0000148-inv-0007",
+    "co-0000148-inv-0020",
+    "co-0000148-inv-0019"
+  ],
+  "billIds": [
+    "co-0000147-inv-0009",
+    "co-0000779-inv-0012",
+    "vendor-0000148-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000148-1",
+      "name": "Laurel Lane Business Supply, LLC",
+      "annualAmount": 523998,
+      "outstanding": 47375,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000148-1-bill",
+        "sellerId": "vendor-0000148-1",
+        "customerId": "co-0000148",
+        "customerName": "Fox Heights Greenhouses, Inc.",
+        "issued": "2025-12-04",
+        "due": "2026-01-03",
+        "amount": 47375,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000148-1",
+      "ordered": "2025-10-02",
+      "deliveryId": "DN-0000148-1",
+      "delivered": "2025-10-14",
+      "invoiceId": "co-0000147-inv-0009"
+    },
+    {
+      "orderId": "PO-0000148-2",
+      "ordered": "2025-11-18",
+      "deliveryId": "DN-0000148-2",
+      "delivered": "2025-12-01",
+      "invoiceId": "co-0000779-inv-0012"
+    }
+  ]
+}

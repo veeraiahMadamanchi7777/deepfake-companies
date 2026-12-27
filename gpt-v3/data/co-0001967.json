@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001967",
+  "source": "gpt-v2/dataset/companies/003/co-0001967.json",
+  "design": 7,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 129213,
+      "owedByCustomers": 186955,
+      "stock": 15168,
+      "machines": 879901,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 64522,
+      "bankLoans": 35000,
+      "otherDebts": 0,
+      "ownersValue": 1111715
+    },
+    "2024": {
+      "cash": 130905,
+      "owedByCustomers": 189403,
+      "stock": 15367,
+      "machines": 891424,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 65367,
+      "bankLoans": 35459,
+      "otherDebts": 0,
+      "ownersValue": 1126273
+    },
+    "2025": {
+      "cash": 147313,
+      "owedByCustomers": 213143,
+      "stock": 17293,
+      "machines": 1003157,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 73560,
+      "bankLoans": 39903,
+      "otherDebts": 0,
+      "ownersValue": 1267443
+    }
+  },
+  "bank": {
+    "name": "Alderbrook Test Bank",
+    "account": "TEST-0001967",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 135341,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 103528,
+        "balance": 238869
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -124190,
+        "balance": 114679
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -37572,
+        "balance": 77107
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 103528,
+        "balance": 180635
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -71767,
+        "balance": 108868
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 103527,
+        "balance": 212395
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -37571,
+        "balance": 174824
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 103527,
+        "balance": 278351
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -71767,
+        "balance": 206584
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -59271,
+        "balance": 147313
+      }
+    ],
+    "closing": 147313
+  },
+  "salesIds": [
+    "co-0001967-inv-0008",
+    "co-0001967-inv-0017",
+    "co-0001967-inv-0005",
+    "co-0001967-inv-0001",
+    "co-0001967-inv-0003"
+  ],
+  "billIds": [
+    "co-0001963-inv-0002",
+    "co-0001963-inv-0001",
+    "vendor-0001967-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001967-1",
+      "name": "Haven Bridge Business Supply, LLC",
+      "annualAmount": 142124,
+      "outstanding": 11292,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001967-1-bill",
+        "sellerId": "vendor-0001967-1",
+        "customerId": "co-0001967",
+        "customerName": "Gomez Family Inn, LLC",
+        "issued": "2025-12-12",
+        "due": "2026-01-11",
+        "amount": 11292,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001967-1",
+      "ordered": "2025-12-02",
+      "deliveryId": "DN-0001967-1",
+      "delivered": "2025-12-10",
+      "invoiceId": "co-0001963-inv-0002"
+    },
+    {
+      "orderId": "PO-0001967-2",
+      "ordered": "2025-11-16",
+      "deliveryId": "DN-0001967-2",
+      "delivered": "2025-11-22",
+      "invoiceId": "co-0001963-inv-0001"
+    }
+  ]
+}

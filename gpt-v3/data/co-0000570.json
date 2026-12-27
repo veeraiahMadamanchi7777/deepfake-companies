@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000570",
+  "source": "gpt-v2/dataset/companies/001/co-0000570.json",
+  "design": 2,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 1162074,
+      "owedByCustomers": 1115997,
+      "stock": 303051,
+      "machines": 300207,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 163427,
+      "bankLoans": 445145,
+      "otherDebts": 0,
+      "ownersValue": 2272757
+    },
+    "2024": {
+      "cash": 1198307,
+      "owedByCustomers": 1150793,
+      "stock": 312500,
+      "machines": 309568,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 168522,
+      "bankLoans": 459024,
+      "otherDebts": 0,
+      "ownersValue": 2343622
+    },
+    "2025": {
+      "cash": 1394807,
+      "owedByCustomers": 1339502,
+      "stock": 363744,
+      "machines": 360331,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 196157,
+      "bankLoans": 534296,
+      "otherDebts": 0,
+      "ownersValue": 2727931
+    }
+  },
+  "bank": {
+    "name": "Foxhaven Test Bank",
+    "account": "TEST-0000570",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 1300439,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 190330,
+        "balance": 1490769
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -47178,
+        "balance": 1443591
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -153665,
+        "balance": 1289926
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 190330,
+        "balance": 1480256
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -112154,
+        "balance": 1368102
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 190329,
+        "balance": 1558431
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -153665,
+        "balance": 1404766
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 190329,
+        "balance": 1595095
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -112154,
+        "balance": 1482941
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -88134,
+        "balance": 1394807
+      }
+    ],
+    "closing": 1394807
+  },
+  "salesIds": [
+    "co-0000570-inv-0006",
+    "co-0000570-inv-0003",
+    "co-0000570-inv-0002",
+    "co-0000570-inv-0004",
+    "co-0000570-inv-0005"
+  ],
+  "billIds": [
+    "co-0001827-inv-0009",
+    "co-0000546-inv-0010",
+    "vendor-0000570-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000570-1",
+      "name": "Pine Bridge Business Supply, LLC",
+      "annualAmount": 2827767,
+      "outstanding": 147199,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000570-1-bill",
+        "sellerId": "vendor-0000570-1",
+        "customerId": "co-0000570",
+        "customerName": "North Field Fleet Repair, Inc.",
+        "issued": "2025-12-10",
+        "due": "2026-01-09",
+        "amount": 147199,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000570-1",
+      "ordered": "2025-12-10",
+      "deliveryId": "DN-0000570-1",
+      "delivered": "2025-12-25",
+      "invoiceId": "co-0001827-inv-0009"
+    },
+    {
+      "orderId": "PO-0000570-2",
+      "ordered": "2025-12-11",
+      "deliveryId": "DN-0000570-2",
+      "delivered": "2025-12-20",
+      "invoiceId": "co-0000546-inv-0010"
+    }
+  ]
+}

@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000165",
+  "source": "gpt-v2/dataset/companies/000/co-0000165.json",
+  "design": 5,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 372946,
+      "owedByCustomers": 237081,
+      "stock": 93255,
+      "machines": 197572,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 77749,
+      "bankLoans": 104954,
+      "otherDebts": 0,
+      "ownersValue": 718151
+    },
+    "2024": {
+      "cash": 409442,
+      "owedByCustomers": 260281,
+      "stock": 102381,
+      "machines": 216906,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 85357,
+      "bankLoans": 115225,
+      "otherDebts": 0,
+      "ownersValue": 788428
+    },
+    "2025": {
+      "cash": 435669,
+      "owedByCustomers": 276954,
+      "stock": 108939,
+      "machines": 230800,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 90825,
+      "bankLoans": 122606,
+      "otherDebts": 0,
+      "ownersValue": 838931
+    }
+  },
+  "bank": {
+    "name": "Stonefield Test Bank",
+    "account": "TEST-0000165",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 442280,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 69484,
+        "balance": 511764
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -17374,
+        "balance": 494390
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -55226,
+        "balance": 439164
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 69484,
+        "balance": 508648
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -52346,
+        "balance": 456302
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 69484,
+        "balance": 525786
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -55226,
+        "balance": 470560
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 69483,
+        "balance": 540043
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -52346,
+        "balance": 487697
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -52028,
+        "balance": 435669
+      }
+    ],
+    "closing": 435669
+  },
+  "salesIds": [
+    "co-0000165-inv-0003",
+    "co-0000165-inv-0005",
+    "co-0000165-inv-0006",
+    "co-0000165-inv-0008",
+    "co-0000165-inv-0001"
+  ],
+  "billIds": [
+    "co-0000173-inv-0008",
+    "co-0001444-inv-0027",
+    "vendor-0000165-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000165-1",
+      "name": "Haven Park Business Supply, LLC",
+      "annualAmount": 870652,
+      "outstanding": 35780,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000165-1-bill",
+        "sellerId": "vendor-0000165-1",
+        "customerId": "co-0000165",
+        "customerName": "Boston Printing, LLC",
+        "issued": "2025-12-12",
+        "due": "2026-01-11",
+        "amount": 35780,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000165-1",
+      "ordered": "2025-12-02",
+      "deliveryId": "DN-0000165-1",
+      "delivered": "2025-12-06",
+      "invoiceId": "co-0000173-inv-0008"
+    },
+    {
+      "orderId": "PO-0000165-2",
+      "ordered": "2025-12-10",
+      "deliveryId": "DN-0000165-2",
+      "delivered": "2025-12-26",
+      "invoiceId": "co-0001444-inv-0027"
+    }
+  ]
+}

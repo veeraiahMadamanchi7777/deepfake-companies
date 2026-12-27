@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001848",
+  "source": "gpt-v2/dataset/companies/003/co-0001848.json",
+  "design": 8,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 249514,
+      "owedByCustomers": 322756,
+      "stock": 139290,
+      "machines": 107601,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 110355,
+      "bankLoans": 78419,
+      "otherDebts": 0,
+      "ownersValue": 630387
+    },
+    "2024": {
+      "cash": 260654,
+      "owedByCustomers": 337166,
+      "stock": 145509,
+      "machines": 112405,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 115282,
+      "bankLoans": 81920,
+      "otherDebts": 0,
+      "ownersValue": 658532
+    },
+    "2025": {
+      "cash": 263794,
+      "owedByCustomers": 341228,
+      "stock": 147262,
+      "machines": 113759,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 116671,
+      "bankLoans": 82907,
+      "otherDebts": 0,
+      "ownersValue": 666465
+    }
+  },
+  "bank": {
+    "name": "Willowbend Test Bank",
+    "account": "TEST-0001848",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 254658,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 72918,
+        "balance": 327576
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -16397,
+        "balance": 311179
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -57426,
+        "balance": 253753
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 72918,
+        "balance": 326671
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -51275,
+        "balance": 275396
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 72918,
+        "balance": 348314
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -57426,
+        "balance": 290888
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 72918,
+        "balance": 363806
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -51275,
+        "balance": 312531
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -48737,
+        "balance": 263794
+      }
+    ],
+    "closing": 263794
+  },
+  "salesIds": [
+    "co-0001848-inv-0001",
+    "co-0001848-inv-0002",
+    "co-0001848-inv-0004",
+    "co-0001848-inv-0006",
+    "co-0001848-inv-0009"
+  ],
+  "billIds": [
+    "co-0001190-inv-0090",
+    "co-0001835-inv-0010",
+    "vendor-0001848-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001848-1",
+      "name": "Highland Park Business Supply, LLC",
+      "annualAmount": 909036,
+      "outstanding": 77206,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001848-1-bill",
+        "sellerId": "vendor-0001848-1",
+        "customerId": "co-0001848",
+        "customerName": "Summit Springs Cabinetry, LLC",
+        "issued": "2025-12-17",
+        "due": "2026-01-16",
+        "amount": 77206,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001848-1",
+      "ordered": "2025-11-30",
+      "deliveryId": "DN-0001848-1",
+      "delivered": "2025-12-11",
+      "invoiceId": "co-0001190-inv-0090"
+    },
+    {
+      "orderId": "PO-0001848-2",
+      "ordered": "2025-12-11",
+      "deliveryId": "DN-0001848-2",
+      "delivered": "2025-12-27",
+      "invoiceId": "co-0001835-inv-0010"
+    }
+  ]
+}

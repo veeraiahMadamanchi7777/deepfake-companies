@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001684",
+  "source": "gpt-v2/dataset/companies/003/co-0001684.json",
+  "design": 4,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 208013,
+      "owedByCustomers": 12191,
+      "stock": 3401,
+      "machines": 34629,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 38175,
+      "bankLoans": 0,
+      "otherDebts": 0,
+      "ownersValue": 220059
+    },
+    "2024": {
+      "cash": 210037,
+      "owedByCustomers": 12309,
+      "stock": 3434,
+      "machines": 34966,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 38547,
+      "bankLoans": 0,
+      "otherDebts": 0,
+      "ownersValue": 222199
+    },
+    "2025": {
+      "cash": 224755,
+      "owedByCustomers": 13172,
+      "stock": 3675,
+      "machines": 37416,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 41248,
+      "bankLoans": 0,
+      "otherDebts": 0,
+      "ownersValue": 237770
+    }
+  },
+  "bank": {
+    "name": "Willowbend Test Bank",
+    "account": "TEST-0001684",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 238461,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 47131,
+        "balance": 285592
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -19917,
+        "balance": 265675
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -13974,
+        "balance": 251701
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 47131,
+        "balance": 298832
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -52767,
+        "balance": 246065
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 47131,
+        "balance": 293196
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -13974,
+        "balance": 279222
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 47131,
+        "balance": 326353
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -52767,
+        "balance": 273586
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -48831,
+        "balance": 224755
+      }
+    ],
+    "closing": 224755
+  },
+  "salesIds": [
+    "co-0001684-inv-0003",
+    "co-0001684-inv-0001",
+    "co-0001684-inv-0012",
+    "co-0001684-inv-0008",
+    "co-0001684-inv-0010"
+  ],
+  "billIds": [
+    "co-0001673-inv-0004",
+    "co-0001673-inv-0003",
+    "vendor-0001684-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001684-1",
+      "name": "Haven Point Business Supply, LLC",
+      "annualAmount": 230539,
+      "outstanding": 28423,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001684-1-bill",
+        "sellerId": "vendor-0001684-1",
+        "customerId": "co-0001684",
+        "customerName": "Bennett Family Learning Center, Inc.",
+        "issued": "2025-12-05",
+        "due": "2026-01-04",
+        "amount": 28423,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001684-1",
+      "ordered": "2025-12-16",
+      "deliveryId": "DN-0001684-1",
+      "delivered": "2025-12-24",
+      "invoiceId": "co-0001673-inv-0004"
+    },
+    {
+      "orderId": "PO-0001684-2",
+      "ordered": "2025-11-20",
+      "deliveryId": "DN-0001684-2",
+      "delivered": "2025-12-04",
+      "invoiceId": "co-0001673-inv-0003"
+    }
+  ]
+}

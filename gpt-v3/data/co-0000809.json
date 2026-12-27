@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000809",
+  "source": "gpt-v2/dataset/companies/001/co-0000809.json",
+  "design": 1,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 384910,
+      "owedByCustomers": 312229,
+      "stock": 99662,
+      "machines": 101898,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 78029,
+      "bankLoans": 193231,
+      "otherDebts": 0,
+      "ownersValue": 627439
+    },
+    "2024": {
+      "cash": 383988,
+      "owedByCustomers": 311481,
+      "stock": 99423,
+      "machines": 101654,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 77842,
+      "bankLoans": 192768,
+      "otherDebts": 0,
+      "ownersValue": 625936
+    },
+    "2025": {
+      "cash": 384900,
+      "owedByCustomers": 312221,
+      "stock": 99659,
+      "machines": 101895,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 78027,
+      "bankLoans": 193226,
+      "otherDebts": 0,
+      "ownersValue": 627422
+    }
+  },
+  "bank": {
+    "name": "Stonefield Test Bank",
+    "account": "TEST-0000809",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 393041,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 39052,
+        "balance": 432093
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -11319,
+        "balance": 420774
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -36087,
+        "balance": 384687
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 39051,
+        "balance": 423738
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -28508,
+        "balance": 395230
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 39051,
+        "balance": 434281
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -36087,
+        "balance": 398194
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 39051,
+        "balance": 437245
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -28508,
+        "balance": 408737
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -23837,
+        "balance": 384900
+      }
+    ],
+    "closing": 384900
+  },
+  "salesIds": [
+    "co-0000809-inv-0003",
+    "co-0000809-inv-0020",
+    "co-0000809-inv-0018",
+    "co-0000809-inv-0007",
+    "co-0000809-inv-0013"
+  ],
+  "billIds": [
+    "co-0000188-inv-0001",
+    "co-0000188-inv-0002",
+    "vendor-0000809-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000809-1",
+      "name": "Valley Point Business Supply, LLC",
+      "annualAmount": 473770,
+      "outstanding": 49324,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000809-1-bill",
+        "sellerId": "vendor-0000809-1",
+        "customerId": "co-0000809",
+        "customerName": "Chestnut Meadow Steel Fabrication, Inc.",
+        "issued": "2025-12-04",
+        "due": "2026-01-03",
+        "amount": 49324,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000809-1",
+      "ordered": "2025-11-08",
+      "deliveryId": "DN-0000809-1",
+      "delivered": "2025-11-20",
+      "invoiceId": "co-0000188-inv-0001"
+    },
+    {
+      "orderId": "PO-0000809-2",
+      "ordered": "2025-12-14",
+      "deliveryId": "DN-0000809-2",
+      "delivered": "2025-12-18",
+      "invoiceId": "co-0000188-inv-0002"
+    }
+  ]
+}

@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000662",
+  "source": "gpt-v2/dataset/companies/001/co-0000662.json",
+  "design": 6,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 46062,
+      "owedByCustomers": 15214,
+      "stock": 34404,
+      "machines": 90511,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 39962,
+      "bankLoans": 10443,
+      "otherDebts": 0,
+      "ownersValue": 135786
+    },
+    "2024": {
+      "cash": 48617,
+      "owedByCustomers": 16058,
+      "stock": 36312,
+      "machines": 95532,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 42179,
+      "bankLoans": 11023,
+      "otherDebts": 0,
+      "ownersValue": 143317
+    },
+    "2025": {
+      "cash": 53391,
+      "owedByCustomers": 17635,
+      "stock": 39878,
+      "machines": 104913,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 46321,
+      "bankLoans": 12105,
+      "otherDebts": 0,
+      "ownersValue": 157391
+    }
+  },
+  "bank": {
+    "name": "Foxhaven Test Bank",
+    "account": "TEST-0000662",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 54090,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 34272,
+        "balance": 88362
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -4618,
+        "balance": 83744
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -19564,
+        "balance": 64180
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 34272,
+        "balance": 98452
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -33338,
+        "balance": 65114
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 34272,
+        "balance": 99386
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -19564,
+        "balance": 79822
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 34271,
+        "balance": 114093
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -33338,
+        "balance": 80755
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -27364,
+        "balance": 53391
+      }
+    ],
+    "closing": 53391
+  },
+  "salesIds": [
+    "co-0000662-inv-0014",
+    "co-0000662-inv-0016",
+    "co-0000662-inv-0004",
+    "co-0000662-inv-0018",
+    "co-0000662-inv-0011"
+  ],
+  "billIds": [
+    "co-0000668-inv-0004",
+    "co-0000668-inv-0003",
+    "vendor-0000662-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000662-1",
+      "name": "Valley Park Business Supply, LLC",
+      "annualAmount": 295129,
+      "outstanding": 33151,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000662-1-bill",
+        "sellerId": "vendor-0000662-1",
+        "customerId": "co-0000662",
+        "customerName": "Highland River Animal Hospital, Inc.",
+        "issued": "2025-12-14",
+        "due": "2026-01-13",
+        "amount": 33151,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000662-1",
+      "ordered": "2025-12-14",
+      "deliveryId": "DN-0000662-1",
+      "delivered": "2025-12-24",
+      "invoiceId": "co-0000668-inv-0004"
+    },
+    {
+      "orderId": "PO-0000662-2",
+      "ordered": "2025-11-23",
+      "deliveryId": "DN-0000662-2",
+      "delivered": "2025-12-03",
+      "invoiceId": "co-0000668-inv-0003"
+    }
+  ]
+}

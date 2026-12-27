@@ -1,0 +1,180 @@
+{
+  "companyId": "co-0000120",
+  "source": "gpt-v2/dataset/companies/000/co-0000120.json",
+  "design": 8,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 876743,
+      "owedByCustomers": 14048,
+      "stock": 55115,
+      "machines": 328578,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 62162,
+      "bankLoans": 123709,
+      "otherDebts": 0,
+      "ownersValue": 1088613
+    },
+    "2024": {
+      "cash": 909168,
+      "owedByCustomers": 14568,
+      "stock": 57154,
+      "machines": 340730,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 64461,
+      "bankLoans": 128284,
+      "otherDebts": 0,
+      "ownersValue": 1128875
+    },
+    "2025": {
+      "cash": 933207,
+      "owedByCustomers": 14953,
+      "stock": 58665,
+      "machines": 349739,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 66165,
+      "bankLoans": 131676,
+      "otherDebts": 0,
+      "ownersValue": 1158723
+    }
+  },
+  "bank": {
+    "name": "Willowbend Test Bank",
+    "account": "TEST-0000120",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 850720,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 116132,
+        "balance": 966852
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -11183,
+        "balance": 955669
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -34315,
+        "balance": 921354
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 116132,
+        "balance": 1037486
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -114208,
+        "balance": 923278
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 116131,
+        "balance": 1039409
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -34315,
+        "balance": 1005094
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 116131,
+        "balance": 1121225
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -114208,
+        "balance": 1007017
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -73810,
+        "balance": 933207
+      }
+    ],
+    "closing": 933207
+  },
+  "salesIds": [
+    "co-0000120-inv-0013",
+    "co-0000120-inv-0003",
+    "co-0000120-inv-0001",
+    "co-0000120-inv-0007",
+    "co-0000120-inv-0015"
+  ],
+  "billIds": [
+    "co-0000111-inv-0001",
+    "vendor-0000120-1-bill",
+    "vendor-0000120-2-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000120-1",
+      "name": "Stone Bridge Business Supply, LLC",
+      "annualAmount": 246347,
+      "outstanding": 18223,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000120-1-bill",
+        "sellerId": "vendor-0000120-1",
+        "customerId": "co-0000120",
+        "customerName": "Silver Dale Dental Care, LLC",
+        "issued": "2025-12-06",
+        "due": "2026-01-05",
+        "amount": 18223,
+        "description": "Operating supplies"
+      }
+    },
+    {
+      "companyId": "vendor-0000120-2",
+      "name": "Stone Creek Equipment Care, LLC",
+      "annualAmount": 246346,
+      "outstanding": 18223,
+      "supplies": "Equipment servicing",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000120-2-bill",
+        "sellerId": "vendor-0000120-2",
+        "customerId": "co-0000120",
+        "customerName": "Silver Dale Dental Care, LLC",
+        "issued": "2025-12-10",
+        "due": "2026-01-09",
+        "amount": 18223,
+        "description": "Equipment servicing"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000120-1",
+      "ordered": "2025-11-22",
+      "deliveryId": "DN-0000120-1",
+      "delivered": "2025-12-01",
+      "invoiceId": "co-0000111-inv-0001"
+    },
+    {
+      "orderId": "PO-0000120-2",
+      "ordered": "2025-11-23",
+      "deliveryId": "DN-0000120-2",
+      "delivered": "2025-12-06",
+      "invoiceId": "vendor-0000120-1-bill"
+    }
+  ]
+}

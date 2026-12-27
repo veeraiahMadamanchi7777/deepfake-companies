@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000294",
+  "source": "gpt-v2/dataset/companies/000/co-0000294.json",
+  "design": 6,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 94951,
+      "owedByCustomers": 25190,
+      "stock": 28039,
+      "machines": 16340,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 20856,
+      "bankLoans": 16771,
+      "otherDebts": 0,
+      "ownersValue": 126893
+    },
+    "2024": {
+      "cash": 102499,
+      "owedByCustomers": 27193,
+      "stock": 30268,
+      "machines": 17639,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 22514,
+      "bankLoans": 18104,
+      "otherDebts": 0,
+      "ownersValue": 136981
+    },
+    "2025": {
+      "cash": 109568,
+      "owedByCustomers": 29068,
+      "stock": 32355,
+      "machines": 18856,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 24067,
+      "bankLoans": 19353,
+      "otherDebts": 0,
+      "ownersValue": 146427
+    }
+  },
+  "bank": {
+    "name": "Foxhaven Test Bank",
+    "account": "TEST-0000294",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 118317,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 19404,
+        "balance": 137721
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -4336,
+        "balance": 133385
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -18225,
+        "balance": 115160
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 19404,
+        "balance": 134564
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -16492,
+        "balance": 118072
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 19404,
+        "balance": 137476
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -18224,
+        "balance": 119252
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 19404,
+        "balance": 138656
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -16492,
+        "balance": 122164
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -12596,
+        "balance": 109568
+      }
+    ],
+    "closing": 109568
+  },
+  "salesIds": [
+    "co-0000294-inv-0002",
+    "co-0000294-inv-0003",
+    "co-0000294-inv-0001",
+    "co-0000294-inv-0007",
+    "co-0000294-inv-0012"
+  ],
+  "billIds": [
+    "co-0000311-inv-0052",
+    "co-0000933-inv-0004",
+    "vendor-0000294-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000294-1",
+      "name": "Valley Point Business Supply, LLC",
+      "annualAmount": 346027,
+      "outstanding": 14220,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000294-1-bill",
+        "sellerId": "vendor-0000294-1",
+        "customerId": "co-0000294",
+        "customerName": "Aspen Square Auto Care, LLC",
+        "issued": "2025-12-14",
+        "due": "2026-01-13",
+        "amount": 14220,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000294-1",
+      "ordered": "2025-12-11",
+      "deliveryId": "DN-0000294-1",
+      "delivered": "2025-12-17",
+      "invoiceId": "co-0000311-inv-0052"
+    },
+    {
+      "orderId": "PO-0000294-2",
+      "ordered": "2025-12-12",
+      "deliveryId": "DN-0000294-2",
+      "delivered": "2025-12-19",
+      "invoiceId": "co-0000933-inv-0004"
+    }
+  ]
+}

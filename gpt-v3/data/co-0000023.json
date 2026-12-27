@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000023",
+  "source": "gpt-v2/dataset/companies/000/co-0000023.json",
+  "design": 7,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 93446,
+      "owedByCustomers": 4947,
+      "stock": 2829,
+      "machines": 14177,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 18160,
+      "bankLoans": 0,
+      "otherDebts": 0,
+      "ownersValue": 97239
+    },
+    "2024": {
+      "cash": 103018,
+      "owedByCustomers": 5454,
+      "stock": 3119,
+      "machines": 15629,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 20020,
+      "bankLoans": 0,
+      "otherDebts": 0,
+      "ownersValue": 107200
+    },
+    "2025": {
+      "cash": 105539,
+      "owedByCustomers": 5587,
+      "stock": 3195,
+      "machines": 16012,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 20510,
+      "bankLoans": 0,
+      "otherDebts": 0,
+      "ownersValue": 109823
+    }
+  },
+  "bank": {
+    "name": "Alderbrook Test Bank",
+    "account": "TEST-0000023",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 108358,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 11327,
+        "balance": 119685
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -1658,
+        "balance": 118027
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -8098,
+        "balance": 109929
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 11327,
+        "balance": 121256
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -10650,
+        "balance": 110606
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 11327,
+        "balance": 121933
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -8097,
+        "balance": 113836
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 11326,
+        "balance": 125162
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -10650,
+        "balance": 114512
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -8973,
+        "balance": 105539
+      }
+    ],
+    "closing": 105539
+  },
+  "salesIds": [
+    "co-0000023-inv-0021",
+    "co-0000023-inv-0013",
+    "co-0000023-inv-0002",
+    "co-0000023-inv-0007",
+    "co-0000023-inv-0011"
+  ],
+  "billIds": [
+    "co-0001306-inv-0020",
+    "co-0000668-inv-0002",
+    "vendor-0000023-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000023-1",
+      "name": "Highland Park Business Supply, LLC",
+      "annualAmount": 80799,
+      "outstanding": 7526,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000023-1-bill",
+        "sellerId": "vendor-0000023-1",
+        "customerId": "co-0000023",
+        "customerName": "Nguyen & Ramirez Kitchen, Inc.",
+        "issued": "2025-12-12",
+        "due": "2026-01-11",
+        "amount": 7526,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000023-1",
+      "ordered": "2025-11-30",
+      "deliveryId": "DN-0000023-1",
+      "delivered": "2025-12-15",
+      "invoiceId": "co-0001306-inv-0020"
+    },
+    {
+      "orderId": "PO-0000023-2",
+      "ordered": "2025-12-09",
+      "deliveryId": "DN-0000023-2",
+      "delivered": "2025-12-25",
+      "invoiceId": "co-0000668-inv-0002"
+    }
+  ]
+}

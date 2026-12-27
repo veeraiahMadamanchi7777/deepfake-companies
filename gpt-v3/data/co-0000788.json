@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000788",
+  "source": "gpt-v2/dataset/companies/001/co-0000788.json",
+  "design": 4,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 127409,
+      "owedByCustomers": 146320,
+      "stock": 0,
+      "machines": 23528,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 25374,
+      "bankLoans": 27394,
+      "otherDebts": 0,
+      "ownersValue": 244489
+    },
+    "2024": {
+      "cash": 130057,
+      "owedByCustomers": 149362,
+      "stock": 0,
+      "machines": 24017,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 25902,
+      "bankLoans": 27963,
+      "otherDebts": 0,
+      "ownersValue": 249571
+    },
+    "2025": {
+      "cash": 134959,
+      "owedByCustomers": 154991,
+      "stock": 0,
+      "machines": 24922,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 26878,
+      "bankLoans": 29017,
+      "otherDebts": 0,
+      "ownersValue": 258977
+    }
+  },
+  "bank": {
+    "name": "Willowbend Test Bank",
+    "account": "TEST-0000788",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 123698,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 38394,
+        "balance": 162092
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -4165,
+        "balance": 157927
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -10586,
+        "balance": 147341
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 38394,
+        "balance": 185735
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -43733,
+        "balance": 142002
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 38394,
+        "balance": 180396
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -10585,
+        "balance": 169811
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 38393,
+        "balance": 208204
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -43733,
+        "balance": 164471
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -29512,
+        "balance": 134959
+      }
+    ],
+    "closing": 134959
+  },
+  "salesIds": [
+    "co-0000788-inv-0014",
+    "co-0000788-inv-0006",
+    "co-0000788-inv-0004",
+    "co-0000788-inv-0012",
+    "co-0000788-inv-0001"
+  ],
+  "billIds": [
+    "co-0001420-inv-0017",
+    "co-0001420-inv-0016",
+    "vendor-0000788-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000788-1",
+      "name": "West Park Business Supply, LLC",
+      "annualAmount": 197977,
+      "outstanding": 20069,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000788-1-bill",
+        "sellerId": "vendor-0000788-1",
+        "customerId": "co-0000788",
+        "customerName": "Minneapolis Design Studio, Inc.",
+        "issued": "2025-12-10",
+        "due": "2026-01-09",
+        "amount": 20069,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000788-1",
+      "ordered": "2025-10-30",
+      "deliveryId": "DN-0000788-1",
+      "delivered": "2025-11-07",
+      "invoiceId": "co-0001420-inv-0017"
+    },
+    {
+      "orderId": "PO-0000788-2",
+      "ordered": "2025-10-21",
+      "deliveryId": "DN-0000788-2",
+      "delivered": "2025-10-29",
+      "invoiceId": "co-0001420-inv-0016"
+    }
+  ]
+}

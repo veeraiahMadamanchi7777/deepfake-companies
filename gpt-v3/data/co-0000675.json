@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000675",
+  "source": "gpt-v2/dataset/companies/001/co-0000675.json",
+  "design": 3,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 115458,
+      "owedByCustomers": 93693,
+      "stock": 50877,
+      "machines": 119107,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 75495,
+      "bankLoans": 8133,
+      "otherDebts": 0,
+      "ownersValue": 295507
+    },
+    "2024": {
+      "cash": 116942,
+      "owedByCustomers": 94897,
+      "stock": 51531,
+      "machines": 120638,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 76465,
+      "bankLoans": 8238,
+      "otherDebts": 0,
+      "ownersValue": 299305
+    },
+    "2025": {
+      "cash": 122143,
+      "owedByCustomers": 99118,
+      "stock": 53823,
+      "machines": 126004,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 79866,
+      "bankLoans": 8604,
+      "otherDebts": 0,
+      "ownersValue": 312618
+    }
+  },
+  "bank": {
+    "name": "Alderbrook Test Bank",
+    "account": "TEST-0000675",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 119077,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 56325,
+        "balance": 175402
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -9611,
+        "balance": 165791
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -48151,
+        "balance": 117640
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 56325,
+        "balance": 173965
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -44588,
+        "balance": 129377
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 56325,
+        "balance": 185702
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -48150,
+        "balance": 137552
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 56324,
+        "balance": 193876
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -44588,
+        "balance": 149288
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -27145,
+        "balance": 122143
+      }
+    ],
+    "closing": 122143
+  },
+  "salesIds": [
+    "co-0000675-inv-0001",
+    "co-0000675-inv-0003",
+    "co-0000675-inv-0008",
+    "co-0000675-inv-0011",
+    "co-0000675-inv-0010"
+  ],
+  "billIds": [
+    "co-0001966-inv-0021",
+    "co-0000038-inv-0001",
+    "vendor-0000675-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000675-1",
+      "name": "Highland Creek Business Supply, LLC",
+      "annualAmount": 758048,
+      "outstanding": 51921,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000675-1-bill",
+        "sellerId": "vendor-0000675-1",
+        "customerId": "co-0000675",
+        "customerName": "West End Roofing, LLC",
+        "issued": "2025-12-21",
+        "due": "2026-01-20",
+        "amount": 51921,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000675-1",
+      "ordered": "2025-12-17",
+      "deliveryId": "DN-0000675-1",
+      "delivered": "2025-12-25",
+      "invoiceId": "co-0001966-inv-0021"
+    },
+    {
+      "orderId": "PO-0000675-2",
+      "ordered": "2025-12-09",
+      "deliveryId": "DN-0000675-2",
+      "delivered": "2025-12-14",
+      "invoiceId": "co-0000038-inv-0001"
+    }
+  ]
+}

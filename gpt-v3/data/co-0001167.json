@@ -1,0 +1,180 @@
+{
+  "companyId": "co-0001167",
+  "source": "gpt-v2/dataset/companies/002/co-0001167.json",
+  "design": 7,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 174093,
+      "owedByCustomers": 302475,
+      "stock": 107303,
+      "machines": 658239,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 94609,
+      "bankLoans": 244095,
+      "otherDebts": 0,
+      "ownersValue": 903406
+    },
+    "2024": {
+      "cash": 186317,
+      "owedByCustomers": 323713,
+      "stock": 114837,
+      "machines": 704456,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 101252,
+      "bankLoans": 261233,
+      "otherDebts": 0,
+      "ownersValue": 966838
+    },
+    "2025": {
+      "cash": 189788,
+      "owedByCustomers": 329744,
+      "stock": 116977,
+      "machines": 717580,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 103138,
+      "bankLoans": 266100,
+      "otherDebts": 0,
+      "ownersValue": 984851
+    }
+  },
+  "bank": {
+    "name": "Alderbrook Test Bank",
+    "account": "TEST-0001167",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 181647,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 52297,
+        "balance": 233944
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -9225,
+        "balance": 224719
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -36307,
+        "balance": 188412
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 52296,
+        "balance": 240708
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -40971,
+        "balance": 199737
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 52296,
+        "balance": 252033
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -36306,
+        "balance": 215727
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 52296,
+        "balance": 268023
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -40971,
+        "balance": 227052
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -37264,
+        "balance": 189788
+      }
+    ],
+    "closing": 189788
+  },
+  "salesIds": [
+    "co-0001167-inv-0005",
+    "co-0001167-inv-0025",
+    "co-0001167-inv-0003",
+    "co-0001167-inv-0017",
+    "co-0001167-inv-0007"
+  ],
+  "billIds": [
+    "co-0001159-inv-0038",
+    "vendor-0001167-1-bill",
+    "vendor-0001167-2-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001167-1",
+      "name": "Valley Bridge Business Supply, LLC",
+      "annualAmount": 305413,
+      "outstanding": 35980,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001167-1-bill",
+        "sellerId": "vendor-0001167-1",
+        "customerId": "co-0001167",
+        "customerName": "Columbus Machine Works, LLC",
+        "issued": "2025-12-23",
+        "due": "2026-01-22",
+        "amount": 35980,
+        "description": "Operating supplies"
+      }
+    },
+    {
+      "companyId": "vendor-0001167-2",
+      "name": "Haven Bridge Equipment Care, LLC",
+      "annualAmount": 305413,
+      "outstanding": 35980,
+      "supplies": "Equipment servicing",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001167-2-bill",
+        "sellerId": "vendor-0001167-2",
+        "customerId": "co-0001167",
+        "customerName": "Columbus Machine Works, LLC",
+        "issued": "2025-12-17",
+        "due": "2026-01-16",
+        "amount": 35980,
+        "description": "Equipment servicing"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001167-1",
+      "ordered": "2025-11-26",
+      "deliveryId": "DN-0001167-1",
+      "delivered": "2025-12-06",
+      "invoiceId": "co-0001159-inv-0038"
+    },
+    {
+      "orderId": "PO-0001167-2",
+      "ordered": "2025-12-19",
+      "deliveryId": "DN-0001167-2",
+      "delivered": "2025-12-23",
+      "invoiceId": "vendor-0001167-1-bill"
+    }
+  ]
+}

@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000931",
+  "source": "gpt-v2/dataset/companies/001/co-0000931.json",
+  "design": 3,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 49336,
+      "owedByCustomers": 71056,
+      "stock": 0,
+      "machines": 7486,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 8312,
+      "bankLoans": 23071,
+      "otherDebts": 0,
+      "ownersValue": 96495
+    },
+    "2024": {
+      "cash": 50186,
+      "owedByCustomers": 72280,
+      "stock": 0,
+      "machines": 7615,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 8456,
+      "bankLoans": 23468,
+      "otherDebts": 0,
+      "ownersValue": 98157
+    },
+    "2025": {
+      "cash": 48271,
+      "owedByCustomers": 69522,
+      "stock": 0,
+      "machines": 7324,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 8133,
+      "bankLoans": 22573,
+      "otherDebts": 0,
+      "ownersValue": 94411
+    }
+  },
+  "bank": {
+    "name": "Alderbrook Test Bank",
+    "account": "TEST-0000931",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 46200,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 18817,
+        "balance": 65017
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -2347,
+        "balance": 62670
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -4227,
+        "balance": 58443
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 18817,
+        "balance": 77260
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -22921,
+        "balance": 54339
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 18817,
+        "balance": 73156
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -4226,
+        "balance": 68930
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 18816,
+        "balance": 87746
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -22921,
+        "balance": 64825
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -16554,
+        "balance": 48271
+      }
+    ],
+    "closing": 48271
+  },
+  "salesIds": [
+    "co-0000931-inv-0001",
+    "co-0000931-inv-0006",
+    "co-0000931-inv-0004",
+    "co-0000931-inv-0005",
+    "co-0000931-inv-0003"
+  ],
+  "billIds": [
+    "co-0001574-inv-0011",
+    "co-0000315-inv-0021",
+    "vendor-0000931-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000931-1",
+      "name": "Laurel Point Business Supply, LLC",
+      "annualAmount": 58825,
+      "outstanding": 4029,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000931-1-bill",
+        "sellerId": "vendor-0000931-1",
+        "customerId": "co-0000931",
+        "customerName": "Wind Brook Design Studio, LLC",
+        "issued": "2025-12-19",
+        "due": "2026-01-18",
+        "amount": 4029,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000931-1",
+      "ordered": "2025-10-20",
+      "deliveryId": "DN-0000931-1",
+      "delivered": "2025-10-27",
+      "invoiceId": "co-0001574-inv-0011"
+    },
+    {
+      "orderId": "PO-0000931-2",
+      "ordered": "2025-11-09",
+      "deliveryId": "DN-0000931-2",
+      "delivered": "2025-11-21",
+      "invoiceId": "co-0000315-inv-0021"
+    }
+  ]
+}

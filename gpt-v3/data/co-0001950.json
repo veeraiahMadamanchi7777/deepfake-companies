@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001950",
+  "source": "gpt-v2/dataset/companies/003/co-0001950.json",
+  "design": 6,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 539495,
+      "owedByCustomers": 314627,
+      "stock": 49843,
+      "machines": 165728,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 144356,
+      "bankLoans": 66621,
+      "otherDebts": 0,
+      "ownersValue": 858716
+    },
+    "2024": {
+      "cash": 541202,
+      "owedByCustomers": 315622,
+      "stock": 50001,
+      "machines": 166252,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 144813,
+      "bankLoans": 66832,
+      "otherDebts": 0,
+      "ownersValue": 861432
+    },
+    "2025": {
+      "cash": 560157,
+      "owedByCustomers": 326677,
+      "stock": 51752,
+      "machines": 172075,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 149885,
+      "bankLoans": 69173,
+      "otherDebts": 0,
+      "ownersValue": 891603
+    }
+  },
+  "bank": {
+    "name": "Foxhaven Test Bank",
+    "account": "TEST-0001950",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 607942,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 82977,
+        "balance": 690919
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -33383,
+        "balance": 657536
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -60543,
+        "balance": 596993
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 82977,
+        "balance": 679970
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -83725,
+        "balance": 596245
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 82976,
+        "balance": 679221
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -60543,
+        "balance": 618678
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 82976,
+        "balance": 701654
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -83725,
+        "balance": 617929
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -57772,
+        "balance": 560157
+      }
+    ],
+    "closing": 560157
+  },
+  "salesIds": [
+    "co-0001950-inv-0004",
+    "co-0001950-inv-0008",
+    "co-0001950-inv-0001",
+    "co-0001950-inv-0010",
+    "co-0001950-inv-0003"
+  ],
+  "billIds": [
+    "co-0000009-inv-0007",
+    "co-0000003-inv-0004",
+    "vendor-0001950-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001950-1",
+      "name": "Highland Bridge Business Supply, LLC",
+      "annualAmount": 1189676,
+      "outstanding": 120597,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001950-1-bill",
+        "sellerId": "vendor-0001950-1",
+        "customerId": "co-0001950",
+        "customerName": "Kansas City Greenhouses, LLC",
+        "issued": "2025-12-03",
+        "due": "2026-01-02",
+        "amount": 120597,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001950-1",
+      "ordered": "2025-11-28",
+      "deliveryId": "DN-0001950-1",
+      "delivered": "2025-12-14",
+      "invoiceId": "co-0000009-inv-0007"
+    },
+    {
+      "orderId": "PO-0001950-2",
+      "ordered": "2025-12-05",
+      "deliveryId": "DN-0001950-2",
+      "delivered": "2025-12-14",
+      "invoiceId": "co-0000003-inv-0004"
+    }
+  ]
+}

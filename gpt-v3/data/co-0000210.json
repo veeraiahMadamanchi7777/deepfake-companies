@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000210",
+  "source": "gpt-v2/dataset/companies/000/co-0000210.json",
+  "design": 2,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 304463,
+      "owedByCustomers": 36737,
+      "stock": 235676,
+      "machines": 39696,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 365355,
+      "bankLoans": 0,
+      "otherDebts": 0,
+      "ownersValue": 251217
+    },
+    "2024": {
+      "cash": 316439,
+      "owedByCustomers": 38182,
+      "stock": 244947,
+      "machines": 41257,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 379728,
+      "bankLoans": 0,
+      "otherDebts": 0,
+      "ownersValue": 261097
+    },
+    "2025": {
+      "cash": 316599,
+      "owedByCustomers": 38201,
+      "stock": 245070,
+      "machines": 41278,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 379919,
+      "bankLoans": 0,
+      "otherDebts": 0,
+      "ownersValue": 261229
+    }
+  },
+  "bank": {
+    "name": "Foxhaven Test Bank",
+    "account": "TEST-0000210",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 295523,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 147983,
+        "balance": 443506
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -16159,
+        "balance": 427347
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -207062,
+        "balance": 220285
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 147982,
+        "balance": 368267
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -52296,
+        "balance": 315971
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 147982,
+        "balance": 463953
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -207062,
+        "balance": 256891
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 147982,
+        "balance": 404873
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -52296,
+        "balance": 352577
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -35978,
+        "balance": 316599
+      }
+    ],
+    "closing": 316599
+  },
+  "salesIds": [
+    "co-0000210-inv-0003",
+    "co-0000210-inv-0012",
+    "co-0000210-inv-0008",
+    "co-0000210-inv-0006",
+    "co-0000210-inv-0001"
+  ],
+  "billIds": [
+    "co-0001493-inv-0002",
+    "co-0001493-inv-0001",
+    "vendor-0000210-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000210-1",
+      "name": "Highland Bridge Business Supply, LLC",
+      "annualAmount": 1745021,
+      "outstanding": 191235,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000210-1-bill",
+        "sellerId": "vendor-0000210-1",
+        "customerId": "co-0000210",
+        "customerName": "Chang & Phillips Market, Inc.",
+        "issued": "2025-12-04",
+        "due": "2026-01-03",
+        "amount": 191235,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000210-1",
+      "ordered": "2025-12-15",
+      "deliveryId": "DN-0000210-1",
+      "delivered": "2025-12-20",
+      "invoiceId": "co-0001493-inv-0002"
+    },
+    {
+      "orderId": "PO-0000210-2",
+      "ordered": "2025-11-11",
+      "deliveryId": "DN-0000210-2",
+      "delivered": "2025-11-24",
+      "invoiceId": "co-0001493-inv-0001"
+    }
+  ]
+}

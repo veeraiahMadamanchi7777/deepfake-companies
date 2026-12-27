@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000142",
+  "source": "gpt-v2/dataset/companies/000/co-0000142.json",
+  "design": 6,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 164216,
+      "owedByCustomers": 107541,
+      "stock": 0,
+      "machines": 5445,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 6967,
+      "bankLoans": 35280,
+      "otherDebts": 0,
+      "ownersValue": 234955
+    },
+    "2024": {
+      "cash": 169675,
+      "owedByCustomers": 111116,
+      "stock": 0,
+      "machines": 5626,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 7198,
+      "bankLoans": 36453,
+      "otherDebts": 0,
+      "ownersValue": 242766
+    },
+    "2025": {
+      "cash": 181573,
+      "owedByCustomers": 118908,
+      "stock": 0,
+      "machines": 6020,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 7703,
+      "bankLoans": 39009,
+      "otherDebts": 0,
+      "ownersValue": 259789
+    }
+  },
+  "bank": {
+    "name": "Foxhaven Test Bank",
+    "account": "TEST-0000142",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 180209,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 23161,
+        "balance": 203370
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -1435,
+        "balance": 201935
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -4268,
+        "balance": 197667
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 23161,
+        "balance": 220828
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -28575,
+        "balance": 192253
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 23160,
+        "balance": 215413
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -4267,
+        "balance": 211146
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 23160,
+        "balance": 234306
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -28575,
+        "balance": 205731
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -24158,
+        "balance": 181573
+      }
+    ],
+    "closing": 181573
+  },
+  "salesIds": [
+    "co-0000142-inv-0002",
+    "co-0000142-inv-0001",
+    "co-0000142-inv-0006",
+    "co-0000142-inv-0012",
+    "co-0000142-inv-0010"
+  ],
+  "billIds": [
+    "co-0000144-inv-0006",
+    "co-0000781-inv-0008",
+    "vendor-0000142-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000142-1",
+      "name": "West Creek Business Supply, LLC",
+      "annualAmount": 78054,
+      "outstanding": 4918,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000142-1-bill",
+        "sellerId": "vendor-0000142-1",
+        "customerId": "co-0000142",
+        "customerName": "Ford Software, Inc.",
+        "issued": "2025-12-21",
+        "due": "2026-01-20",
+        "amount": 4918,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000142-1",
+      "ordered": "2025-12-12",
+      "deliveryId": "DN-0000142-1",
+      "delivered": "2025-12-19",
+      "invoiceId": "co-0000144-inv-0006"
+    },
+    {
+      "orderId": "PO-0000142-2",
+      "ordered": "2025-12-18",
+      "deliveryId": "DN-0000142-2",
+      "delivered": "2025-12-22",
+      "invoiceId": "co-0000781-inv-0008"
+    }
+  ]
+}

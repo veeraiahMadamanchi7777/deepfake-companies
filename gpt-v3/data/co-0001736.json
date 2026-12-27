@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001736",
+  "source": "gpt-v2/dataset/companies/003/co-0001736.json",
+  "design": 8,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 383999,
+      "owedByCustomers": 118823,
+      "stock": 33466,
+      "machines": 113842,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 53085,
+      "bankLoans": 59537,
+      "otherDebts": 0,
+      "ownersValue": 537508
+    },
+    "2024": {
+      "cash": 385557,
+      "owedByCustomers": 119305,
+      "stock": 33601,
+      "machines": 114303,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 53300,
+      "bankLoans": 59778,
+      "otherDebts": 0,
+      "ownersValue": 539688
+    },
+    "2025": {
+      "cash": 403568,
+      "owedByCustomers": 124878,
+      "stock": 35171,
+      "machines": 119643,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 55790,
+      "bankLoans": 62571,
+      "otherDebts": 0,
+      "ownersValue": 564899
+    }
+  },
+  "bank": {
+    "name": "Willowbend Test Bank",
+    "account": "TEST-0001736",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 397070,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 44049,
+        "balance": 441119
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -7122,
+        "balance": 433997
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -26745,
+        "balance": 407252
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 44049,
+        "balance": 451301
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -36996,
+        "balance": 414305
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 44049,
+        "balance": 458354
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -26744,
+        "balance": 431610
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 44048,
+        "balance": 475658
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -36996,
+        "balance": 438662
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -35094,
+        "balance": 403568
+      }
+    ],
+    "closing": 403568
+  },
+  "salesIds": [
+    "co-0001736-inv-0002",
+    "co-0001736-inv-0007",
+    "co-0001736-inv-0011",
+    "co-0001736-inv-0005",
+    "co-0001736-inv-0009"
+  ],
+  "billIds": [
+    "co-0000471-inv-0004",
+    "co-0000471-inv-0003",
+    "vendor-0001736-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001736-1",
+      "name": "Laurel Lane Business Supply, LLC",
+      "annualAmount": 435267,
+      "outstanding": 34583,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001736-1-bill",
+        "sellerId": "vendor-0001736-1",
+        "customerId": "co-0001736",
+        "customerName": "Grand Dale Plumbing, LLC",
+        "issued": "2025-12-19",
+        "due": "2026-01-18",
+        "amount": 34583,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001736-1",
+      "ordered": "2025-12-19",
+      "deliveryId": "DN-0001736-1",
+      "delivered": "2025-12-26",
+      "invoiceId": "co-0000471-inv-0004"
+    },
+    {
+      "orderId": "PO-0001736-2",
+      "ordered": "2025-10-13",
+      "deliveryId": "DN-0001736-2",
+      "delivered": "2025-10-29",
+      "invoiceId": "co-0000471-inv-0003"
+    }
+  ]
+}

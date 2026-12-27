@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001646",
+  "source": "gpt-v2/dataset/companies/003/co-0001646.json",
+  "design": 6,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 50070,
+      "owedByCustomers": 100888,
+      "stock": 24904,
+      "machines": 15935,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 42036,
+      "bankLoans": 34303,
+      "otherDebts": 0,
+      "ownersValue": 115458
+    },
+    "2024": {
+      "cash": 50260,
+      "owedByCustomers": 101271,
+      "stock": 24999,
+      "machines": 15995,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 42196,
+      "bankLoans": 34433,
+      "otherDebts": 0,
+      "ownersValue": 115896
+    },
+    "2025": {
+      "cash": 53608,
+      "owedByCustomers": 108018,
+      "stock": 26664,
+      "machines": 17061,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 45007,
+      "bankLoans": 36727,
+      "otherDebts": 0,
+      "ownersValue": 123617
+    }
+  },
+  "bank": {
+    "name": "Foxhaven Test Bank",
+    "account": "TEST-0001646",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 49630,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 25415,
+        "balance": 75045
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -2748,
+        "balance": 72297
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -17631,
+        "balance": 54666
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 25415,
+        "balance": 80081
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -20867,
+        "balance": 59214
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 25415,
+        "balance": 84629
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -17631,
+        "balance": 66998
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 25414,
+        "balance": 92412
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -20867,
+        "balance": 71545
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -17937,
+        "balance": 53608
+      }
+    ],
+    "closing": 53608
+  },
+  "salesIds": [
+    "co-0001646-inv-0002",
+    "co-0001646-inv-0007",
+    "co-0001646-inv-0013",
+    "co-0001646-inv-0005",
+    "co-0001646-inv-0003"
+  ],
+  "billIds": [
+    "co-0001010-inv-0002",
+    "co-0001010-inv-0001",
+    "vendor-0001646-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001646-1",
+      "name": "Highland Creek Business Supply, LLC",
+      "annualAmount": 244875,
+      "outstanding": 27507,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001646-1-bill",
+        "sellerId": "vendor-0001646-1",
+        "customerId": "co-0001646",
+        "customerName": "Pine Field Electric, LLC",
+        "issued": "2025-12-04",
+        "due": "2026-01-03",
+        "amount": 27507,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001646-1",
+      "ordered": "2025-11-25",
+      "deliveryId": "DN-0001646-1",
+      "delivered": "2025-12-11",
+      "invoiceId": "co-0001010-inv-0002"
+    },
+    {
+      "orderId": "PO-0001646-2",
+      "ordered": "2025-11-12",
+      "deliveryId": "DN-0001646-2",
+      "delivered": "2025-11-27",
+      "invoiceId": "co-0001010-inv-0001"
+    }
+  ]
+}

@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000401",
+  "source": "gpt-v2/dataset/companies/000/co-0000401.json",
+  "design": 1,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 389925,
+      "owedByCustomers": 13819,
+      "stock": 42782,
+      "machines": 311952,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 34033,
+      "bankLoans": 68573,
+      "otherDebts": 0,
+      "ownersValue": 655872
+    },
+    "2024": {
+      "cash": 412755,
+      "owedByCustomers": 14629,
+      "stock": 45287,
+      "machines": 330217,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 36026,
+      "bankLoans": 72588,
+      "otherDebts": 0,
+      "ownersValue": 694274
+    },
+    "2025": {
+      "cash": 448630,
+      "owedByCustomers": 15900,
+      "stock": 49223,
+      "machines": 358918,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 39157,
+      "bankLoans": 78897,
+      "otherDebts": 0,
+      "ownersValue": 754617
+    }
+  },
+  "bank": {
+    "name": "Stonefield Test Bank",
+    "account": "TEST-0000401",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 487659,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 64322,
+        "balance": 551981
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -11208,
+        "balance": 540773
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -28793,
+        "balance": 511980
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 64321,
+        "balance": 576301
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -79188,
+        "balance": 497113
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 64321,
+        "balance": 561434
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -28792,
+        "balance": 532642
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 64321,
+        "balance": 596963
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -79188,
+        "balance": 517775
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -69145,
+        "balance": 448630
+      }
+    ],
+    "closing": 448630
+  },
+  "salesIds": [
+    "co-0000401-inv-0003",
+    "co-0000401-inv-0011",
+    "co-0000401-inv-0021",
+    "co-0000401-inv-0017",
+    "co-0000401-inv-0013"
+  ],
+  "billIds": [
+    "co-0000414-inv-0004",
+    "co-0001048-inv-0018",
+    "vendor-0000401-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000401-1",
+      "name": "Haven Bridge Business Supply, LLC",
+      "annualAmount": 392541,
+      "outstanding": 24735,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000401-1-bill",
+        "sellerId": "vendor-0000401-1",
+        "customerId": "co-0000401",
+        "customerName": "Bennett Family Dental Care, LLC",
+        "issued": "2025-12-02",
+        "due": "2026-01-01",
+        "amount": 24735,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000401-1",
+      "ordered": "2025-12-14",
+      "deliveryId": "DN-0000401-1",
+      "delivered": "2025-12-29",
+      "invoiceId": "co-0000414-inv-0004"
+    },
+    {
+      "orderId": "PO-0000401-2",
+      "ordered": "2025-11-25",
+      "deliveryId": "DN-0000401-2",
+      "delivered": "2025-12-10",
+      "invoiceId": "co-0001048-inv-0018"
+    }
+  ]
+}

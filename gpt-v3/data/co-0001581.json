@@ -1,0 +1,180 @@
+{
+  "companyId": "co-0001581",
+  "source": "gpt-v2/dataset/companies/003/co-0001581.json",
+  "design": 5,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 248052,
+      "owedByCustomers": 290909,
+      "stock": 69589,
+      "machines": 238445,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 101425,
+      "bankLoans": 138923,
+      "otherDebts": 0,
+      "ownersValue": 606647
+    },
+    "2024": {
+      "cash": 248100,
+      "owedByCustomers": 290965,
+      "stock": 69602,
+      "machines": 238491,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 101445,
+      "bankLoans": 138950,
+      "otherDebts": 0,
+      "ownersValue": 606763
+    },
+    "2025": {
+      "cash": 272626,
+      "owedByCustomers": 319728,
+      "stock": 76483,
+      "machines": 262067,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 111473,
+      "bankLoans": 152686,
+      "otherDebts": 0,
+      "ownersValue": 666745
+    }
+  },
+  "bank": {
+    "name": "Stonefield Test Bank",
+    "account": "TEST-0001581",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 259816,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 100091,
+        "balance": 359907
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -14190,
+        "balance": 345717
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -58159,
+        "balance": 287558
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 100090,
+        "balance": 387648
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -89342,
+        "balance": 298306
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 100090,
+        "balance": 398396
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -58159,
+        "balance": 340237
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 100090,
+        "balance": 440327
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -89342,
+        "balance": 350985
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -78359,
+        "balance": 272626
+      }
+    ],
+    "closing": 272626
+  },
+  "salesIds": [
+    "co-0001581-inv-0004",
+    "co-0001581-inv-0002",
+    "co-0001581-inv-0008",
+    "co-0001581-inv-0014",
+    "co-0001581-inv-0016"
+  ],
+  "billIds": [
+    "co-0000932-inv-0006",
+    "vendor-0001581-1-bill",
+    "vendor-0001581-2-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001581-1",
+      "name": "Highland Park Business Supply, LLC",
+      "annualAmount": 480789,
+      "outstanding": 32931,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001581-1-bill",
+        "sellerId": "vendor-0001581-1",
+        "customerId": "co-0001581",
+        "customerName": "Rogers Family Plumbing, Inc.",
+        "issued": "2025-12-07",
+        "due": "2026-01-06",
+        "amount": 32931,
+        "description": "Operating supplies"
+      }
+    },
+    {
+      "companyId": "vendor-0001581-2",
+      "name": "Highland Creek Equipment Care, LLC",
+      "annualAmount": 480789,
+      "outstanding": 32931,
+      "supplies": "Equipment servicing",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001581-2-bill",
+        "sellerId": "vendor-0001581-2",
+        "customerId": "co-0001581",
+        "customerName": "Rogers Family Plumbing, Inc.",
+        "issued": "2025-12-11",
+        "due": "2026-01-10",
+        "amount": 32931,
+        "description": "Equipment servicing"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001581-1",
+      "ordered": "2025-12-12",
+      "deliveryId": "DN-0001581-1",
+      "delivered": "2025-12-24",
+      "invoiceId": "co-0000932-inv-0006"
+    },
+    {
+      "orderId": "PO-0001581-2",
+      "ordered": "2025-11-23",
+      "deliveryId": "DN-0001581-2",
+      "delivered": "2025-12-07",
+      "invoiceId": "vendor-0001581-1-bill"
+    }
+  ]
+}

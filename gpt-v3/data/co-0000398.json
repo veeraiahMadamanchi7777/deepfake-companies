@@ -1,0 +1,180 @@
+{
+  "companyId": "co-0000398",
+  "source": "gpt-v2/dataset/companies/000/co-0000398.json",
+  "design": 6,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 285406,
+      "owedByCustomers": 299665,
+      "stock": 14752,
+      "machines": 1239872,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 72085,
+      "bankLoans": 445219,
+      "otherDebts": 0,
+      "ownersValue": 1322391
+    },
+    "2024": {
+      "cash": 309124,
+      "owedByCustomers": 324569,
+      "stock": 15978,
+      "machines": 1342911,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 78075,
+      "bankLoans": 482219,
+      "otherDebts": 0,
+      "ownersValue": 1432288
+    },
+    "2025": {
+      "cash": 291544,
+      "owedByCustomers": 306110,
+      "stock": 15069,
+      "machines": 1266537,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 73635,
+      "bankLoans": 454794,
+      "otherDebts": 0,
+      "ownersValue": 1350831
+    }
+  },
+  "bank": {
+    "name": "Foxhaven Test Bank",
+    "account": "TEST-0000398",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 314545,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 110587,
+        "balance": 425132
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -164152,
+        "balance": 260980
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -32740,
+        "balance": 228240
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 110587,
+        "balance": 338827
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -89492,
+        "balance": 249335
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 110587,
+        "balance": 359922
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -32739,
+        "balance": 327183
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 110587,
+        "balance": 437770
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -89492,
+        "balance": 348278
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -56734,
+        "balance": 291544
+      }
+    ],
+    "closing": 291544
+  },
+  "salesIds": [
+    "co-0000398-inv-0001",
+    "co-0000398-inv-0017",
+    "co-0000398-inv-0007",
+    "co-0000398-inv-0003",
+    "co-0000398-inv-0013"
+  ],
+  "billIds": [
+    "co-0001037-inv-0007",
+    "vendor-0000398-1-bill",
+    "vendor-0000398-2-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000398-1",
+      "name": "Highland Bridge Business Supply, LLC",
+      "annualAmount": 179712,
+      "outstanding": 16741,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000398-1-bill",
+        "sellerId": "vendor-0000398-1",
+        "customerId": "co-0000398",
+        "customerName": "Highland Terrace Inn, LLC",
+        "issued": "2025-12-15",
+        "due": "2026-01-14",
+        "amount": 16741,
+        "description": "Operating supplies"
+      }
+    },
+    {
+      "companyId": "vendor-0000398-2",
+      "name": "Haven Park Equipment Care, LLC",
+      "annualAmount": 179712,
+      "outstanding": 16740,
+      "supplies": "Equipment servicing",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000398-2-bill",
+        "sellerId": "vendor-0000398-2",
+        "customerId": "co-0000398",
+        "customerName": "Highland Terrace Inn, LLC",
+        "issued": "2025-12-07",
+        "due": "2026-01-06",
+        "amount": 16740,
+        "description": "Equipment servicing"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000398-1",
+      "ordered": "2025-12-01",
+      "deliveryId": "DN-0000398-1",
+      "delivered": "2025-12-07",
+      "invoiceId": "co-0001037-inv-0007"
+    },
+    {
+      "orderId": "PO-0000398-2",
+      "ordered": "2025-11-29",
+      "deliveryId": "DN-0000398-2",
+      "delivered": "2025-12-15",
+      "invoiceId": "vendor-0000398-1-bill"
+    }
+  ]
+}

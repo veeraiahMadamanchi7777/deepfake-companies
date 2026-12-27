@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001650",
+  "source": "gpt-v2/dataset/companies/003/co-0001650.json",
+  "design": 2,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 107091,
+      "owedByCustomers": 340903,
+      "stock": 0,
+      "machines": 1224084,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 106563,
+      "bankLoans": 576267,
+      "otherDebts": 0,
+      "ownersValue": 989248
+    },
+    "2024": {
+      "cash": 115172,
+      "owedByCustomers": 366625,
+      "stock": 0,
+      "machines": 1316445,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 114603,
+      "bankLoans": 619748,
+      "otherDebts": 0,
+      "ownersValue": 1063891
+    },
+    "2025": {
+      "cash": 131022,
+      "owedByCustomers": 417081,
+      "stock": 0,
+      "machines": 1497617,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 130375,
+      "bankLoans": 705039,
+      "otherDebts": 0,
+      "ownersValue": 1210306
+    }
+  },
+  "bank": {
+    "name": "Foxhaven Test Bank",
+    "account": "TEST-0001650",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 119893,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 80185,
+        "balance": 200078
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -9241,
+        "balance": 190837
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -74578,
+        "balance": 116259
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 80185,
+        "balance": 196444
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -48258,
+        "balance": 148186
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 80184,
+        "balance": 228370
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -74578,
+        "balance": 153792
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 80184,
+        "balance": 233976
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -48258,
+        "balance": 185718
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -54696,
+        "balance": 131022
+      }
+    ],
+    "closing": 131022
+  },
+  "salesIds": [
+    "co-0001650-inv-0014",
+    "co-0001650-inv-0019",
+    "co-0001650-inv-0021",
+    "co-0001650-inv-0009",
+    "co-0001650-inv-0002"
+  ],
+  "billIds": [
+    "co-0001640-inv-0004",
+    "co-0001640-inv-0003",
+    "vendor-0001650-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001650-1",
+      "name": "West Point Business Supply, LLC",
+      "annualAmount": 1438043,
+      "outstanding": 98496,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001650-1-bill",
+        "sellerId": "vendor-0001650-1",
+        "customerId": "co-0001650",
+        "customerName": "Clear Field Transport, LLC",
+        "issued": "2025-12-07",
+        "due": "2026-01-06",
+        "amount": 98496,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001650-1",
+      "ordered": "2025-12-24",
+      "deliveryId": "DN-0001650-1",
+      "delivered": "2025-12-29",
+      "invoiceId": "co-0001640-inv-0004"
+    },
+    {
+      "orderId": "PO-0001650-2",
+      "ordered": "2025-11-04",
+      "deliveryId": "DN-0001650-2",
+      "delivered": "2025-11-18",
+      "invoiceId": "co-0001640-inv-0003"
+    }
+  ]
+}

@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001052",
+  "source": "gpt-v2/dataset/companies/002/co-0001052.json",
+  "design": 4,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 695818,
+      "owedByCustomers": 16781,
+      "stock": 51990,
+      "machines": 373596,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 70855,
+      "bankLoans": 72306,
+      "otherDebts": 0,
+      "ownersValue": 995024
+    },
+    "2024": {
+      "cash": 766827,
+      "owedByCustomers": 18493,
+      "stock": 57295,
+      "machines": 411721,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 78086,
+      "bankLoans": 79685,
+      "otherDebts": 0,
+      "ownersValue": 1096565
+    },
+    "2025": {
+      "cash": 803337,
+      "owedByCustomers": 19374,
+      "stock": 60023,
+      "machines": 431324,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 81804,
+      "bankLoans": 83479,
+      "otherDebts": 0,
+      "ownersValue": 1148775
+    }
+  },
+  "bank": {
+    "name": "Willowbend Test Bank",
+    "account": "TEST-0001052",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 802275,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 87439,
+        "balance": 889714
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -15188,
+        "balance": 874526
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -35110,
+        "balance": 839416
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 87438,
+        "balance": 926854
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -97242,
+        "balance": 829612
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 87438,
+        "balance": 917050
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -35109,
+        "balance": 881941
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 87438,
+        "balance": 969379
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -97242,
+        "balance": 872137
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -68800,
+        "balance": 803337
+      }
+    ],
+    "closing": 803337
+  },
+  "salesIds": [
+    "co-0001052-inv-0021",
+    "co-0001052-inv-0017",
+    "co-0001052-inv-0011",
+    "co-0001052-inv-0025",
+    "co-0001052-inv-0013"
+  ],
+  "billIds": [
+    "co-0000406-inv-0012",
+    "co-0001681-inv-0020",
+    "vendor-0001052-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001052-1",
+      "name": "Haven Creek Business Supply, LLC",
+      "annualAmount": 526612,
+      "outstanding": 43283,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001052-1-bill",
+        "sellerId": "vendor-0001052-1",
+        "customerId": "co-0001052",
+        "customerName": "Hickory Square Dental Care, LLC",
+        "issued": "2025-12-20",
+        "due": "2026-01-19",
+        "amount": 43283,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001052-1",
+      "ordered": "2025-12-05",
+      "deliveryId": "DN-0001052-1",
+      "delivered": "2025-12-19",
+      "invoiceId": "co-0000406-inv-0012"
+    },
+    {
+      "orderId": "PO-0001052-2",
+      "ordered": "2025-11-29",
+      "deliveryId": "DN-0001052-2",
+      "delivered": "2025-12-03",
+      "invoiceId": "co-0001681-inv-0020"
+    }
+  ]
+}

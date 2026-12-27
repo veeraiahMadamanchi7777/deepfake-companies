@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000185",
+  "source": "gpt-v2/dataset/companies/000/co-0000185.json",
+  "design": 1,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 60022,
+      "owedByCustomers": 157430,
+      "stock": 5320,
+      "machines": 8173,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 8570,
+      "bankLoans": 58911,
+      "otherDebts": 0,
+      "ownersValue": 163464
+    },
+    "2024": {
+      "cash": 63418,
+      "owedByCustomers": 166339,
+      "stock": 5621,
+      "machines": 8636,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 9055,
+      "bankLoans": 62245,
+      "otherDebts": 0,
+      "ownersValue": 172714
+    },
+    "2025": {
+      "cash": 68386,
+      "owedByCustomers": 179369,
+      "stock": 6061,
+      "machines": 9312,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 9764,
+      "bankLoans": 67121,
+      "otherDebts": 0,
+      "ownersValue": 186243
+    }
+  },
+  "bank": {
+    "name": "Stonefield Test Bank",
+    "account": "TEST-0000185",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 72522,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 22552,
+        "balance": 95074
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -2670,
+        "balance": 92404
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -6145,
+        "balance": 86259
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 22552,
+        "balance": 108811
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -28900,
+        "balance": 79911
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 22551,
+        "balance": 102462
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -6145,
+        "balance": 96317
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 22551,
+        "balance": 118868
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -28900,
+        "balance": 89968
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -21582,
+        "balance": 68386
+      }
+    ],
+    "closing": 68386
+  },
+  "salesIds": [
+    "co-0000185-inv-0003",
+    "co-0000185-inv-0013",
+    "co-0000185-inv-0007",
+    "co-0000185-inv-0009",
+    "co-0000185-inv-0011"
+  ],
+  "billIds": [
+    "co-0000818-inv-0008",
+    "co-0001448-inv-0008",
+    "vendor-0000185-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000185-1",
+      "name": "West Lane Business Supply, LLC",
+      "annualAmount": 120234,
+      "outstanding": 5271,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000185-1-bill",
+        "sellerId": "vendor-0000185-1",
+        "customerId": "co-0000185",
+        "customerName": "Barton Oaks Cleaning Services, Inc.",
+        "issued": "2025-12-16",
+        "due": "2026-01-15",
+        "amount": 5271,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000185-1",
+      "ordered": "2025-11-27",
+      "deliveryId": "DN-0000185-1",
+      "delivered": "2025-12-07",
+      "invoiceId": "co-0000818-inv-0008"
+    },
+    {
+      "orderId": "PO-0000185-2",
+      "ordered": "2025-10-25",
+      "deliveryId": "DN-0000185-2",
+      "delivered": "2025-11-06",
+      "invoiceId": "co-0001448-inv-0008"
+    }
+  ]
+}

@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000206",
+  "source": "gpt-v2/dataset/companies/000/co-0000206.json",
+  "design": 6,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 77494,
+      "owedByCustomers": 197676,
+      "stock": 88527,
+      "machines": 60783,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 70373,
+      "bankLoans": 45960,
+      "otherDebts": 0,
+      "ownersValue": 308147
+    },
+    "2024": {
+      "cash": 84357,
+      "owedByCustomers": 215183,
+      "stock": 96367,
+      "machines": 66166,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 76606,
+      "bankLoans": 50031,
+      "otherDebts": 0,
+      "ownersValue": 335436
+    },
+    "2025": {
+      "cash": 83874,
+      "owedByCustomers": 213950,
+      "stock": 95815,
+      "machines": 65787,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 76167,
+      "bankLoans": 49744,
+      "otherDebts": 0,
+      "ownersValue": 333515
+    }
+  },
+  "bank": {
+    "name": "Foxhaven Test Bank",
+    "account": "TEST-0000206",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 79827,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 48503,
+        "balance": 128330
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -10098,
+        "balance": 118232
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -37364,
+        "balance": 80868
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 48503,
+        "balance": 129371
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -35042,
+        "balance": 94329
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 48503,
+        "balance": 142832
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -37363,
+        "balance": 105469
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 48502,
+        "balance": 153971
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -35042,
+        "balance": 118929
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -35055,
+        "balance": 83874
+      }
+    ],
+    "closing": 83874
+  },
+  "salesIds": [
+    "co-0000206-inv-0002",
+    "co-0000206-inv-0013",
+    "co-0000206-inv-0003",
+    "co-0000206-inv-0005",
+    "co-0000206-inv-0007"
+  ],
+  "billIds": [
+    "co-0000862-inv-0007",
+    "co-0001480-inv-0033",
+    "vendor-0000206-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000206-1",
+      "name": "Stone Point Business Supply, LLC",
+      "annualAmount": 520100,
+      "outstanding": 45598,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000206-1-bill",
+        "sellerId": "vendor-0000206-1",
+        "customerId": "co-0000206",
+        "customerName": "Iron Brook Cabinetry, LLC",
+        "issued": "2025-12-04",
+        "due": "2026-01-03",
+        "amount": 45598,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000206-1",
+      "ordered": "2025-11-15",
+      "deliveryId": "DN-0000206-1",
+      "delivered": "2025-12-01",
+      "invoiceId": "co-0000862-inv-0007"
+    },
+    {
+      "orderId": "PO-0000206-2",
+      "ordered": "2025-12-10",
+      "deliveryId": "DN-0000206-2",
+      "delivered": "2025-12-22",
+      "invoiceId": "co-0001480-inv-0033"
+    }
+  ]
+}

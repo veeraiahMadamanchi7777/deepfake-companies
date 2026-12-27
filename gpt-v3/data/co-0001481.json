@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001481",
+  "source": "gpt-v2/dataset/companies/002/co-0001481.json",
+  "design": 1,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 289259,
+      "owedByCustomers": 390988,
+      "stock": 155605,
+      "machines": 185775,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 158516,
+      "bankLoans": 215320,
+      "otherDebts": 0,
+      "ownersValue": 647791
+    },
+    "2024": {
+      "cash": 288220,
+      "owedByCustomers": 389584,
+      "stock": 155046,
+      "machines": 185108,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 157947,
+      "bankLoans": 214547,
+      "otherDebts": 0,
+      "ownersValue": 645464
+    },
+    "2025": {
+      "cash": 336398,
+      "owedByCustomers": 454706,
+      "stock": 180963,
+      "machines": 216050,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 184349,
+      "bankLoans": 250410,
+      "otherDebts": 0,
+      "ownersValue": 753358
+    }
+  },
+  "bank": {
+    "name": "Stonefield Test Bank",
+    "account": "TEST-0001481",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 337175,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 88600,
+        "balance": 425775
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -18832,
+        "balance": 406943
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -70568,
+        "balance": 336375
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 88600,
+        "balance": 424975
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -62796,
+        "balance": 362179
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 88600,
+        "balance": 450779
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -70568,
+        "balance": 380211
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 88600,
+        "balance": 468811
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -62796,
+        "balance": 406015
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -69617,
+        "balance": 336398
+      }
+    ],
+    "closing": 336398
+  },
+  "salesIds": [
+    "co-0001481-inv-0008",
+    "co-0001481-inv-0010",
+    "co-0001481-inv-0016",
+    "co-0001481-inv-0022",
+    "co-0001481-inv-0002"
+  ],
+  "billIds": [
+    "co-0000215-inv-0018",
+    "co-0001498-inv-0002",
+    "vendor-0001481-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001481-1",
+      "name": "Haven Bridge Business Supply, LLC",
+      "annualAmount": 1020583,
+      "outstanding": 117437,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001481-1-bill",
+        "sellerId": "vendor-0001481-1",
+        "customerId": "co-0001481",
+        "customerName": "Grand Grove Cabinetry, LLC",
+        "issued": "2025-12-23",
+        "due": "2026-01-22",
+        "amount": 117437,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001481-1",
+      "ordered": "2025-12-27",
+      "deliveryId": "DN-0001481-1",
+      "delivered": "2025-12-31",
+      "invoiceId": "co-0000215-inv-0018"
+    },
+    {
+      "orderId": "PO-0001481-2",
+      "ordered": "2025-12-02",
+      "deliveryId": "DN-0001481-2",
+      "delivered": "2025-12-15",
+      "invoiceId": "co-0001498-inv-0002"
+    }
+  ]
+}

@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000609",
+  "source": "gpt-v2/dataset/companies/001/co-0000609.json",
+  "design": 1,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 121260,
+      "owedByCustomers": 245137,
+      "stock": 88686,
+      "machines": 938524,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 41882,
+      "bankLoans": 467268,
+      "otherDebts": 0,
+      "ownersValue": 884457
+    },
+    "2024": {
+      "cash": 131890,
+      "owedByCustomers": 266627,
+      "stock": 96461,
+      "machines": 1020799,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 45554,
+      "bankLoans": 508230,
+      "otherDebts": 0,
+      "ownersValue": 961993
+    },
+    "2025": {
+      "cash": 116705,
+      "owedByCustomers": 235930,
+      "stock": 85355,
+      "machines": 903273,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 40309,
+      "bankLoans": 449717,
+      "otherDebts": 0,
+      "ownersValue": 851237
+    }
+  },
+  "bank": {
+    "name": "Stonefield Test Bank",
+    "account": "TEST-0000609",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 107132,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 43597,
+        "balance": 150729
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -7864,
+        "balance": 142865
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -26492,
+        "balance": 116373
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 43597,
+        "balance": 159970
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -35158,
+        "balance": 124812
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 43597,
+        "balance": 168409
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -26492,
+        "balance": 141917
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 43596,
+        "balance": 185513
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -35158,
+        "balance": 150355
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -33650,
+        "balance": 116705
+      }
+    ],
+    "closing": 116705
+  },
+  "salesIds": [
+    "co-0000609-inv-0003",
+    "co-0000609-inv-0001",
+    "co-0000609-inv-0007",
+    "co-0000609-inv-0005",
+    "co-0000609-inv-0009"
+  ],
+  "billIds": [
+    "co-0001278-inv-0022",
+    "co-0001277-inv-0006",
+    "vendor-0000609-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000609-1",
+      "name": "Haven Point Business Supply, LLC",
+      "annualAmount": 427329,
+      "outstanding": 17561,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000609-1-bill",
+        "sellerId": "vendor-0000609-1",
+        "customerId": "co-0000609",
+        "customerName": "Turner Machine Works, LLC",
+        "issued": "2025-12-02",
+        "due": "2026-01-01",
+        "amount": 17561,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000609-1",
+      "ordered": "2025-11-30",
+      "deliveryId": "DN-0000609-1",
+      "delivered": "2025-12-14",
+      "invoiceId": "co-0001278-inv-0022"
+    },
+    {
+      "orderId": "PO-0000609-2",
+      "ordered": "2025-12-10",
+      "deliveryId": "DN-0000609-2",
+      "delivered": "2025-12-20",
+      "invoiceId": "co-0001277-inv-0006"
+    }
+  ]
+}

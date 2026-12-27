@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000818",
+  "source": "gpt-v2/dataset/companies/001/co-0000818.json",
+  "design": 2,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 184829,
+      "owedByCustomers": 464444,
+      "stock": 0,
+      "machines": 11165,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 65345,
+      "bankLoans": 154199,
+      "otherDebts": 0,
+      "ownersValue": 440894
+    },
+    "2024": {
+      "cash": 194362,
+      "owedByCustomers": 488397,
+      "stock": 0,
+      "machines": 11741,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 68715,
+      "bankLoans": 162152,
+      "otherDebts": 0,
+      "ownersValue": 463633
+    },
+    "2025": {
+      "cash": 227413,
+      "owedByCustomers": 571449,
+      "stock": 0,
+      "machines": 13737,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 80400,
+      "bankLoans": 189726,
+      "otherDebts": 0,
+      "ownersValue": 542473
+    }
+  },
+  "bank": {
+    "name": "Foxhaven Test Bank",
+    "account": "TEST-0000818",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 232932,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 83199,
+        "balance": 316131
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -9390,
+        "balance": 306741
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -45468,
+        "balance": 261273
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 83199,
+        "balance": 344472
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -84125,
+        "balance": 260347
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 83199,
+        "balance": 343546
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -45468,
+        "balance": 298078
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 83198,
+        "balance": 381276
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -84125,
+        "balance": 297151
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -69738,
+        "balance": 227413
+      }
+    ],
+    "closing": 227413
+  },
+  "salesIds": [
+    "co-0000818-inv-0028",
+    "co-0000818-inv-0008",
+    "co-0000818-inv-0010",
+    "co-0000818-inv-0014",
+    "co-0000818-inv-0026"
+  ],
+  "billIds": [
+    "co-0000176-inv-0002",
+    "co-0000176-inv-0001",
+    "vendor-0000818-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000818-1",
+      "name": "Highland Lane Business Supply, LLC",
+      "annualAmount": 759992,
+      "outstanding": 58301,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000818-1-bill",
+        "sellerId": "vendor-0000818-1",
+        "customerId": "co-0000818",
+        "customerName": "Silver Creek IT Services, Inc.",
+        "issued": "2025-12-20",
+        "due": "2026-01-19",
+        "amount": 58301,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000818-1",
+      "ordered": "2025-12-19",
+      "deliveryId": "DN-0000818-1",
+      "delivered": "2025-12-25",
+      "invoiceId": "co-0000176-inv-0002"
+    },
+    {
+      "orderId": "PO-0000818-2",
+      "ordered": "2025-10-26",
+      "deliveryId": "DN-0000818-2",
+      "delivered": "2025-11-03",
+      "invoiceId": "co-0000176-inv-0001"
+    }
+  ]
+}

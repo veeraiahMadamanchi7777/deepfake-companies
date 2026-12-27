@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001851",
+  "source": "gpt-v2/dataset/companies/003/co-0001851.json",
+  "design": 3,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 84106,
+      "owedByCustomers": 3154,
+      "stock": 1008,
+      "machines": 10372,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 9732,
+      "bankLoans": 3411,
+      "otherDebts": 0,
+      "ownersValue": 85497
+    },
+    "2024": {
+      "cash": 92169,
+      "owedByCustomers": 3456,
+      "stock": 1105,
+      "machines": 11366,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 10665,
+      "bankLoans": 3738,
+      "otherDebts": 0,
+      "ownersValue": 93693
+    },
+    "2025": {
+      "cash": 99160,
+      "owedByCustomers": 3718,
+      "stock": 1189,
+      "machines": 12228,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 11474,
+      "bankLoans": 4022,
+      "otherDebts": 0,
+      "ownersValue": 100799
+    }
+  },
+  "bank": {
+    "name": "Alderbrook Test Bank",
+    "account": "TEST-0001851",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 98685,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 13811,
+        "balance": 112496
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -5763,
+        "balance": 106733
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -4522,
+        "balance": 102211
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 13811,
+        "balance": 116022
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -14254,
+        "balance": 101768
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 13810,
+        "balance": 115578
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -4521,
+        "balance": 111057
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 13810,
+        "balance": 124867
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -14254,
+        "balance": 110613
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -11453,
+        "balance": 99160
+      }
+    ],
+    "closing": 99160
+  },
+  "salesIds": [
+    "co-0001851-inv-0009",
+    "co-0001851-inv-0007",
+    "co-0001851-inv-0001",
+    "co-0001851-inv-0005",
+    "co-0001851-inv-0011"
+  ],
+  "billIds": [
+    "co-0000575-inv-0003",
+    "co-0001190-inv-0013",
+    "vendor-0001851-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001851-1",
+      "name": "Laurel Point Business Supply, LLC",
+      "annualAmount": 67524,
+      "outstanding": 7215,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001851-1-bill",
+        "sellerId": "vendor-0001851-1",
+        "customerId": "co-0001851",
+        "customerName": "Allen Learning Center, LLC",
+        "issued": "2025-12-16",
+        "due": "2026-01-15",
+        "amount": 7215,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001851-1",
+      "ordered": "2025-12-21",
+      "deliveryId": "DN-0001851-1",
+      "delivered": "2025-12-25",
+      "invoiceId": "co-0000575-inv-0003"
+    },
+    {
+      "orderId": "PO-0001851-2",
+      "ordered": "2025-12-15",
+      "deliveryId": "DN-0001851-2",
+      "delivered": "2025-12-22",
+      "invoiceId": "co-0001190-inv-0013"
+    }
+  ]
+}

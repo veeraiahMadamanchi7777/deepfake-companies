@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001681",
+  "source": "gpt-v2/dataset/companies/003/co-0001681.json",
+  "design": 1,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 72137,
+      "owedByCustomers": 208313,
+      "stock": 7426,
+      "machines": 12454,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 19366,
+      "bankLoans": 93333,
+      "otherDebts": 0,
+      "ownersValue": 187631
+    },
+    "2024": {
+      "cash": 73701,
+      "owedByCustomers": 212827,
+      "stock": 7587,
+      "machines": 12724,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 19785,
+      "bankLoans": 95356,
+      "otherDebts": 0,
+      "ownersValue": 191698
+    },
+    "2025": {
+      "cash": 64018,
+      "owedByCustomers": 184866,
+      "stock": 6590,
+      "machines": 11052,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 17186,
+      "bankLoans": 82828,
+      "otherDebts": 0,
+      "ownersValue": 166512
+    }
+  },
+  "bank": {
+    "name": "Stonefield Test Bank",
+    "account": "TEST-0001681",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 65642,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 37445,
+        "balance": 103087
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -3417,
+        "balance": 99670
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -6681,
+        "balance": 92989
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 37444,
+        "balance": 130433
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -47321,
+        "balance": 83112
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 37444,
+        "balance": 120556
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -6681,
+        "balance": 113875
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 37444,
+        "balance": 151319
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -47321,
+        "balance": 103998
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -39980,
+        "balance": 64018
+      }
+    ],
+    "closing": 64018
+  },
+  "salesIds": [
+    "co-0001681-inv-0018",
+    "co-0001681-inv-0002",
+    "co-0001681-inv-0014",
+    "co-0001681-inv-0020",
+    "co-0001681-inv-0010"
+  ],
+  "billIds": [
+    "co-0001669-inv-0026",
+    "co-0000414-inv-0008",
+    "vendor-0001681-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001681-1",
+      "name": "Haven Bridge Business Supply, LLC",
+      "annualAmount": 117300,
+      "outstanding": 10284,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001681-1-bill",
+        "sellerId": "vendor-0001681-1",
+        "customerId": "co-0001681",
+        "customerName": "Denver Cleaning Services, Inc.",
+        "issued": "2025-12-18",
+        "due": "2026-01-17",
+        "amount": 10284,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001681-1",
+      "ordered": "2025-11-25",
+      "deliveryId": "DN-0001681-1",
+      "delivered": "2025-12-01",
+      "invoiceId": "co-0001669-inv-0026"
+    },
+    {
+      "orderId": "PO-0001681-2",
+      "ordered": "2025-12-05",
+      "deliveryId": "DN-0001681-2",
+      "delivered": "2025-12-21",
+      "invoiceId": "co-0000414-inv-0008"
+    }
+  ]
+}

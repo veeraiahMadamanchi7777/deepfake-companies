@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000525",
+  "source": "gpt-v2/dataset/companies/001/co-0000525.json",
+  "design": 5,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 41432,
+      "owedByCustomers": 1799,
+      "stock": 9192,
+      "machines": 129721,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 9863,
+      "bankLoans": 135,
+      "otherDebts": 0,
+      "ownersValue": 172146
+    },
+    "2024": {
+      "cash": 45520,
+      "owedByCustomers": 1976,
+      "stock": 10099,
+      "machines": 142520,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 10836,
+      "bankLoans": 148,
+      "otherDebts": 0,
+      "ownersValue": 189131
+    },
+    "2025": {
+      "cash": 47285,
+      "owedByCustomers": 2053,
+      "stock": 10491,
+      "machines": 148047,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 11256,
+      "bankLoans": 154,
+      "otherDebts": 0,
+      "ownersValue": 196466
+    }
+  },
+  "bank": {
+    "name": "Stonefield Test Bank",
+    "account": "TEST-0000525",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 46088,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 17895,
+        "balance": 63983
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -2240,
+        "balance": 61743
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -6137,
+        "balance": 55606
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 17894,
+        "balance": 73500
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -20938,
+        "balance": 52562
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 17894,
+        "balance": 70456
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -6137,
+        "balance": 64319
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 17894,
+        "balance": 82213
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -20938,
+        "balance": 61275
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -13990,
+        "balance": 47285
+      }
+    ],
+    "closing": 47285
+  },
+  "salesIds": [
+    "co-0000525-inv-0008",
+    "co-0000525-inv-0013",
+    "co-0000525-inv-0006",
+    "co-0000525-inv-0001",
+    "co-0000525-inv-0007"
+  ],
+  "billIds": [
+    "co-0000533-inv-0008",
+    "co-0001809-inv-0021",
+    "vendor-0000525-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000525-1",
+      "name": "Stone Park Business Supply, LLC",
+      "annualAmount": 86539,
+      "outstanding": 6164,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000525-1-bill",
+        "sellerId": "vendor-0000525-1",
+        "customerId": "co-0000525",
+        "customerName": "Thompson & Cox Dental Care, LLC",
+        "issued": "2025-12-10",
+        "due": "2026-01-09",
+        "amount": 6164,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000525-1",
+      "ordered": "2025-11-29",
+      "deliveryId": "DN-0000525-1",
+      "delivered": "2025-12-10",
+      "invoiceId": "co-0000533-inv-0008"
+    },
+    {
+      "orderId": "PO-0000525-2",
+      "ordered": "2025-12-09",
+      "deliveryId": "DN-0000525-2",
+      "delivered": "2025-12-14",
+      "invoiceId": "co-0001809-inv-0021"
+    }
+  ]
+}

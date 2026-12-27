@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000205",
+  "source": "gpt-v2/dataset/companies/000/co-0000205.json",
+  "design": 5,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 36765,
+      "owedByCustomers": 119957,
+      "stock": 0,
+      "machines": 1986,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 5874,
+      "bankLoans": 16095,
+      "otherDebts": 0,
+      "ownersValue": 136739
+    },
+    "2024": {
+      "cash": 37748,
+      "owedByCustomers": 123163,
+      "stock": 0,
+      "machines": 2039,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 6031,
+      "bankLoans": 16525,
+      "otherDebts": 0,
+      "ownersValue": 140394
+    },
+    "2025": {
+      "cash": 43591,
+      "owedByCustomers": 142228,
+      "stock": 0,
+      "machines": 2355,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 6965,
+      "bankLoans": 19083,
+      "otherDebts": 0,
+      "ownersValue": 162126
+    }
+  },
+  "bank": {
+    "name": "Stonefield Test Bank",
+    "account": "TEST-0000205",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 42274,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 22674,
+        "balance": 64948
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -1420,
+        "balance": 63528
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -4055,
+        "balance": 59473
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 22674,
+        "balance": 82147
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -28417,
+        "balance": 53730
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 22674,
+        "balance": 76404
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -4055,
+        "balance": 72349
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 22674,
+        "balance": 95023
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -28417,
+        "balance": 66606
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -23015,
+        "balance": 43591
+      }
+    ],
+    "closing": 43591
+  },
+  "salesIds": [
+    "co-0000205-inv-0001",
+    "co-0000205-inv-0002",
+    "co-0000205-inv-0010",
+    "co-0000205-inv-0015",
+    "co-0000205-inv-0017"
+  ],
+  "billIds": [
+    "co-0000864-inv-0007",
+    "co-0000864-inv-0006",
+    "vendor-0000205-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000205-1",
+      "name": "Laurel Bridge Business Supply, LLC",
+      "annualAmount": 71377,
+      "outstanding": 3520,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000205-1-bill",
+        "sellerId": "vendor-0000205-1",
+        "customerId": "co-0000205",
+        "customerName": "Northside Protective Services, LLC",
+        "issued": "2025-12-13",
+        "due": "2026-01-12",
+        "amount": 3520,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000205-1",
+      "ordered": "2025-11-28",
+      "deliveryId": "DN-0000205-1",
+      "delivered": "2025-12-05",
+      "invoiceId": "co-0000864-inv-0007"
+    },
+    {
+      "orderId": "PO-0000205-2",
+      "ordered": "2025-10-28",
+      "deliveryId": "DN-0000205-2",
+      "delivered": "2025-11-09",
+      "invoiceId": "co-0000864-inv-0006"
+    }
+  ]
+}

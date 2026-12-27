@@ -1,0 +1,180 @@
+{
+  "companyId": "co-0001449",
+  "source": "gpt-v2/dataset/companies/002/co-0001449.json",
+  "design": 1,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 202117,
+      "owedByCustomers": 490826,
+      "stock": 124897,
+      "machines": 382295,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 116434,
+      "bankLoans": 231730,
+      "otherDebts": 0,
+      "ownersValue": 851971
+    },
+    "2024": {
+      "cash": 203882,
+      "owedByCustomers": 495112,
+      "stock": 125988,
+      "machines": 385633,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 117450,
+      "bankLoans": 233753,
+      "otherDebts": 0,
+      "ownersValue": 859412
+    },
+    "2025": {
+      "cash": 205777,
+      "owedByCustomers": 499714,
+      "stock": 127159,
+      "machines": 389218,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 118542,
+      "bankLoans": 235926,
+      "otherDebts": 0,
+      "ownersValue": 867400
+    }
+  },
+  "bank": {
+    "name": "Stonefield Test Bank",
+    "account": "TEST-0001449",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 213186,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 87562,
+        "balance": 300748
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -25443,
+        "balance": 275305
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -64463,
+        "balance": 210842
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 87562,
+        "balance": 298404
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -70154,
+        "balance": 228250
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 87562,
+        "balance": 315812
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -64462,
+        "balance": 251350
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 87561,
+        "balance": 338911
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -70154,
+        "balance": 268757
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -62980,
+        "balance": 205777
+      }
+    ],
+    "closing": 205777
+  },
+  "salesIds": [
+    "co-0001449-inv-0015",
+    "co-0001449-inv-0011",
+    "co-0001449-inv-0013",
+    "co-0001449-inv-0009",
+    "co-0001449-inv-0001"
+  ],
+  "billIds": [
+    "co-0001444-inv-0022",
+    "vendor-0001449-1-bill",
+    "vendor-0001449-2-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001449-1",
+      "name": "Stone Lane Business Supply, LLC",
+      "annualAmount": 500780,
+      "outstanding": 38416,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001449-1-bill",
+        "sellerId": "vendor-0001449-1",
+        "customerId": "co-0001449",
+        "customerName": "Summit Hill Printing, Inc.",
+        "issued": "2025-12-20",
+        "due": "2026-01-19",
+        "amount": 38416,
+        "description": "Operating supplies"
+      }
+    },
+    {
+      "companyId": "vendor-0001449-2",
+      "name": "Highland Bridge Equipment Care, LLC",
+      "annualAmount": 500780,
+      "outstanding": 38416,
+      "supplies": "Equipment servicing",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001449-2-bill",
+        "sellerId": "vendor-0001449-2",
+        "customerId": "co-0001449",
+        "customerName": "Summit Hill Printing, Inc.",
+        "issued": "2025-12-22",
+        "due": "2026-01-21",
+        "amount": 38416,
+        "description": "Equipment servicing"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001449-1",
+      "ordered": "2025-12-07",
+      "deliveryId": "DN-0001449-1",
+      "delivered": "2025-12-16",
+      "invoiceId": "co-0001444-inv-0022"
+    },
+    {
+      "orderId": "PO-0001449-2",
+      "ordered": "2025-12-14",
+      "deliveryId": "DN-0001449-2",
+      "delivered": "2025-12-20",
+      "invoiceId": "vendor-0001449-1-bill"
+    }
+  ]
+}

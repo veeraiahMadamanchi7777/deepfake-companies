@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000276",
+  "source": "gpt-v2/dataset/companies/000/co-0000276.json",
+  "design": 4,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 107467,
+      "owedByCustomers": 55850,
+      "stock": 15360,
+      "machines": 67264,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 38662,
+      "bankLoans": 32777,
+      "otherDebts": 0,
+      "ownersValue": 174502
+    },
+    "2024": {
+      "cash": 109122,
+      "owedByCustomers": 56710,
+      "stock": 15597,
+      "machines": 68300,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 39257,
+      "bankLoans": 33282,
+      "otherDebts": 0,
+      "ownersValue": 177190
+    },
+    "2025": {
+      "cash": 114398,
+      "owedByCustomers": 59452,
+      "stock": 16351,
+      "machines": 71602,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 41155,
+      "bankLoans": 34891,
+      "otherDebts": 0,
+      "ownersValue": 185757
+    }
+  },
+  "bank": {
+    "name": "Willowbend Test Bank",
+    "account": "TEST-0000276",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 105661,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 20732,
+        "balance": 126393
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -2712,
+        "balance": 123681
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -12434,
+        "balance": 111247
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 20732,
+        "balance": 131979
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -15821,
+        "balance": 116158
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 20732,
+        "balance": 136890
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -12434,
+        "balance": 124456
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 20732,
+        "balance": 145188
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -15821,
+        "balance": 129367
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -14969,
+        "balance": 114398
+      }
+    ],
+    "closing": 114398
+  },
+  "salesIds": [
+    "co-0000276-inv-0002",
+    "co-0000276-inv-0013",
+    "co-0000276-inv-0003",
+    "co-0000276-inv-0009",
+    "co-0000276-inv-0015"
+  ],
+  "billIds": [
+    "co-0001562-inv-0005",
+    "co-0001541-inv-0014",
+    "vendor-0000276-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000276-1",
+      "name": "Stone Lane Business Supply, LLC",
+      "annualAmount": 197822,
+      "outstanding": 23305,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000276-1-bill",
+        "sellerId": "vendor-0000276-1",
+        "customerId": "co-0000276",
+        "customerName": "Brook Ridge Plumbing, LLC",
+        "issued": "2025-12-18",
+        "due": "2026-01-17",
+        "amount": 23305,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000276-1",
+      "ordered": "2025-09-27",
+      "deliveryId": "DN-0000276-1",
+      "delivered": "2025-10-03",
+      "invoiceId": "co-0001562-inv-0005"
+    },
+    {
+      "orderId": "PO-0000276-2",
+      "ordered": "2025-10-28",
+      "deliveryId": "DN-0000276-2",
+      "delivered": "2025-11-08",
+      "invoiceId": "co-0001541-inv-0014"
+    }
+  ]
+}

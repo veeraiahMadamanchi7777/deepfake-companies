@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001452",
+  "source": "gpt-v2/dataset/companies/002/co-0001452.json",
+  "design": 4,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 1394233,
+      "owedByCustomers": 630899,
+      "stock": 215802,
+      "machines": 1036182,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 316332,
+      "bankLoans": 570185,
+      "otherDebts": 0,
+      "ownersValue": 2390599
+    },
+    "2024": {
+      "cash": 1446039,
+      "owedByCustomers": 654342,
+      "stock": 223821,
+      "machines": 1074684,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 328086,
+      "bankLoans": 591371,
+      "otherDebts": 0,
+      "ownersValue": 2479429
+    },
+    "2025": {
+      "cash": 1475352,
+      "owedByCustomers": 667606,
+      "stock": 228358,
+      "machines": 1096469,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 334737,
+      "bankLoans": 603359,
+      "otherDebts": 0,
+      "ownersValue": 2529689
+    }
+  },
+  "bank": {
+    "name": "Willowbend Test Bank",
+    "account": "TEST-0001452",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 1503973,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 155361,
+        "balance": 1659334
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -30660,
+        "balance": 1628674
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -133575,
+        "balance": 1495099
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 155360,
+        "balance": 1650459
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -124500,
+        "balance": 1525959
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 155360,
+        "balance": 1681319
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -133574,
+        "balance": 1547745
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 155360,
+        "balance": 1703105
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -124500,
+        "balance": 1578605
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -103253,
+        "balance": 1475352
+      }
+    ],
+    "closing": 1475352
+  },
+  "salesIds": [
+    "co-0001452-inv-0007",
+    "co-0001452-inv-0002",
+    "co-0001452-inv-0016",
+    "co-0001452-inv-0006",
+    "co-0001452-inv-0012"
+  ],
+  "billIds": [
+    "co-0001467-inv-0008",
+    "co-0000161-inv-0006",
+    "vendor-0001452-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001452-1",
+      "name": "Pine Creek Business Supply, LLC",
+      "annualAmount": 2073323,
+      "outstanding": 227213,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001452-1-bill",
+        "sellerId": "vendor-0001452-1",
+        "customerId": "co-0001452",
+        "customerName": "Lake Field Heating & Air, Inc.",
+        "issued": "2025-12-06",
+        "due": "2026-01-05",
+        "amount": 227213,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001452-1",
+      "ordered": "2025-12-03",
+      "deliveryId": "DN-0001452-1",
+      "delivered": "2025-12-19",
+      "invoiceId": "co-0001467-inv-0008"
+    },
+    {
+      "orderId": "PO-0001452-2",
+      "ordered": "2025-12-09",
+      "deliveryId": "DN-0001452-2",
+      "delivered": "2025-12-25",
+      "invoiceId": "co-0000161-inv-0006"
+    }
+  ]
+}

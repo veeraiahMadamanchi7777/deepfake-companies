@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000229",
+  "source": "gpt-v2/dataset/companies/000/co-0000229.json",
+  "design": 5,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 647654,
+      "owedByCustomers": 564317,
+      "stock": 40003,
+      "machines": 243698,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 245506,
+      "bankLoans": 92281,
+      "otherDebts": 0,
+      "ownersValue": 1157885
+    },
+    "2024": {
+      "cash": 692136,
+      "owedByCustomers": 603075,
+      "stock": 42751,
+      "machines": 260435,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 262368,
+      "bankLoans": 98619,
+      "otherDebts": 0,
+      "ownersValue": 1237410
+    },
+    "2025": {
+      "cash": 729700,
+      "owedByCustomers": 635806,
+      "stock": 45071,
+      "machines": 274570,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 276607,
+      "bankLoans": 103971,
+      "otherDebts": 0,
+      "ownersValue": 1304569
+    }
+  },
+  "bank": {
+    "name": "Stonefield Test Bank",
+    "account": "TEST-0000229",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 698368,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 118859,
+        "balance": 817227
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -11064,
+        "balance": 806163
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -171364,
+        "balance": 634799
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 118858,
+        "balance": 753657
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -29417,
+        "balance": 724240
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 118858,
+        "balance": 843098
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -171363,
+        "balance": 671735
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 118858,
+        "balance": 790593
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -29417,
+        "balance": 761176
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -31476,
+        "balance": 729700
+      }
+    ],
+    "closing": 729700
+  },
+  "salesIds": [
+    "co-0000229-inv-0005",
+    "co-0000229-inv-0009",
+    "co-0000229-inv-0012",
+    "co-0000229-inv-0004",
+    "co-0000229-inv-0006"
+  ],
+  "billIds": [
+    "co-0001511-inv-0002",
+    "co-0001511-inv-0001",
+    "vendor-0000229-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000229-1",
+      "name": "Stone Lane Business Supply, LLC",
+      "annualAmount": 3284915,
+      "outstanding": 170996,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000229-1-bill",
+        "sellerId": "vendor-0000229-1",
+        "customerId": "co-0000229",
+        "customerName": "Central Produce Supply, Inc.",
+        "issued": "2025-12-16",
+        "due": "2026-01-15",
+        "amount": 170996,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000229-1",
+      "ordered": "2025-12-07",
+      "deliveryId": "DN-0000229-1",
+      "delivered": "2025-12-16",
+      "invoiceId": "co-0001511-inv-0002"
+    },
+    {
+      "orderId": "PO-0000229-2",
+      "ordered": "2025-10-11",
+      "deliveryId": "DN-0000229-2",
+      "delivered": "2025-10-19",
+      "invoiceId": "co-0001511-inv-0001"
+    }
+  ]
+}

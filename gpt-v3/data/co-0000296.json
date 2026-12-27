@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000296",
+  "source": "gpt-v2/dataset/companies/000/co-0000296.json",
+  "design": 8,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 88655,
+      "owedByCustomers": 103639,
+      "stock": 6858,
+      "machines": 405021,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 19658,
+      "bankLoans": 149583,
+      "otherDebts": 0,
+      "ownersValue": 434932
+    },
+    "2024": {
+      "cash": 94788,
+      "owedByCustomers": 110808,
+      "stock": 7333,
+      "machines": 433039,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 21017,
+      "bankLoans": 159931,
+      "otherDebts": 0,
+      "ownersValue": 465020
+    },
+    "2025": {
+      "cash": 109912,
+      "owedByCustomers": 128489,
+      "stock": 8503,
+      "machines": 502136,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 24371,
+      "bankLoans": 185450,
+      "otherDebts": 0,
+      "ownersValue": 539219
+    }
+  },
+  "bank": {
+    "name": "Willowbend Test Bank",
+    "account": "TEST-0000296",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 114145,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 48578,
+        "balance": 162723
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -69837,
+        "balance": 92886
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -18475,
+        "balance": 74411
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 48577,
+        "balance": 122988
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -32162,
+        "balance": 90826
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 48577,
+        "balance": 139403
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -18474,
+        "balance": 120929
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 48577,
+        "balance": 169506
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -32162,
+        "balance": 137344
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -27432,
+        "balance": 109912
+      }
+    ],
+    "closing": 109912
+  },
+  "salesIds": [
+    "co-0000296-inv-0009",
+    "co-0000296-inv-0004",
+    "co-0000296-inv-0002",
+    "co-0000296-inv-0007",
+    "co-0000296-inv-0006"
+  ],
+  "billIds": [
+    "co-0000945-inv-0012",
+    "co-0000945-inv-0011",
+    "vendor-0000296-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000296-1",
+      "name": "Pine Point Business Supply, LLC",
+      "annualAmount": 243641,
+      "outstanding": 10013,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000296-1-bill",
+        "sellerId": "vendor-0000296-1",
+        "customerId": "co-0000296",
+        "customerName": "Lincoln Run Inn, LLC",
+        "issued": "2025-12-23",
+        "due": "2026-01-22",
+        "amount": 10013,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000296-1",
+      "ordered": "2025-12-13",
+      "deliveryId": "DN-0000296-1",
+      "delivered": "2025-12-27",
+      "invoiceId": "co-0000945-inv-0012"
+    },
+    {
+      "orderId": "PO-0000296-2",
+      "ordered": "2025-11-09",
+      "deliveryId": "DN-0000296-2",
+      "delivered": "2025-11-22",
+      "invoiceId": "co-0000945-inv-0011"
+    }
+  ]
+}

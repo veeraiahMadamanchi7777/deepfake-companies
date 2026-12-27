@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000717",
+  "source": "gpt-v2/dataset/companies/001/co-0000717.json",
+  "design": 5,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 179231,
+      "owedByCustomers": 249473,
+      "stock": 170795,
+      "machines": 69199,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 148846,
+      "bankLoans": 87803,
+      "otherDebts": 0,
+      "ownersValue": 432049
+    },
+    "2024": {
+      "cash": 183286,
+      "owedByCustomers": 255118,
+      "stock": 174659,
+      "machines": 70765,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 152214,
+      "bankLoans": 89790,
+      "otherDebts": 0,
+      "ownersValue": 441824
+    },
+    "2025": {
+      "cash": 194848,
+      "owedByCustomers": 271211,
+      "stock": 185677,
+      "machines": 75229,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 161816,
+      "bankLoans": 95454,
+      "otherDebts": 0,
+      "ownersValue": 469695
+    }
+  },
+  "bank": {
+    "name": "Stonefield Test Bank",
+    "account": "TEST-0000717",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 183316,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 72248,
+        "balance": 255564
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -18920,
+        "balance": 236644
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -67235,
+        "balance": 169409
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 72248,
+        "balance": 241657
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -43229,
+        "balance": 198428
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 72247,
+        "balance": 270675
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -67234,
+        "balance": 203441
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 72247,
+        "balance": 275688
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -43229,
+        "balance": 232459
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -37611,
+        "balance": 194848
+      }
+    ],
+    "closing": 194848
+  },
+  "salesIds": [
+    "co-0000717-inv-0001",
+    "co-0000717-inv-0002",
+    "co-0000717-inv-0004",
+    "co-0000717-inv-0003",
+    "co-0000717-inv-0005"
+  ],
+  "billIds": [
+    "co-0000081-inv-0016",
+    "co-0001360-inv-0003",
+    "vendor-0000717-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000717-1",
+      "name": "West Park Business Supply, LLC",
+      "annualAmount": 938290,
+      "outstanding": 115680,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000717-1-bill",
+        "sellerId": "vendor-0000717-1",
+        "customerId": "co-0000717",
+        "customerName": "Southside Steel Fabrication, LLC",
+        "issued": "2025-12-16",
+        "due": "2026-01-15",
+        "amount": 115680,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000717-1",
+      "ordered": "2025-12-13",
+      "deliveryId": "DN-0000717-1",
+      "delivered": "2025-12-19",
+      "invoiceId": "co-0000081-inv-0016"
+    },
+    {
+      "orderId": "PO-0000717-2",
+      "ordered": "2025-12-18",
+      "deliveryId": "DN-0000717-2",
+      "delivered": "2025-12-29",
+      "invoiceId": "co-0001360-inv-0003"
+    }
+  ]
+}

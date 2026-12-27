@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001291",
+  "source": "gpt-v2/dataset/companies/002/co-0001291.json",
+  "design": 3,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 217361,
+      "owedByCustomers": 125837,
+      "stock": 0,
+      "machines": 92257,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 24431,
+      "bankLoans": 15119,
+      "otherDebts": 0,
+      "ownersValue": 395905
+    },
+    "2024": {
+      "cash": 234367,
+      "owedByCustomers": 135682,
+      "stock": 0,
+      "machines": 99475,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 26343,
+      "bankLoans": 16302,
+      "otherDebts": 0,
+      "ownersValue": 426879
+    },
+    "2025": {
+      "cash": 256316,
+      "owedByCustomers": 148389,
+      "stock": 0,
+      "machines": 108791,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 28810,
+      "bankLoans": 17829,
+      "otherDebts": 0,
+      "ownersValue": 466857
+    }
+  },
+  "bank": {
+    "name": "Alderbrook Test Bank",
+    "account": "TEST-0001291",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 253171,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 26056,
+        "balance": 279227
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -4392,
+        "balance": 274835
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -14011,
+        "balance": 260824
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 26056,
+        "balance": 286880
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -23421,
+        "balance": 263459
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 26056,
+        "balance": 289515
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -14010,
+        "balance": 275505
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 26056,
+        "balance": 301561
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -23421,
+        "balance": 278140
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -21824,
+        "balance": 256316
+      }
+    ],
+    "closing": 256316
+  },
+  "salesIds": [
+    "co-0001291-inv-0001",
+    "co-0001291-inv-0009",
+    "co-0001291-inv-0012",
+    "co-0001291-inv-0014",
+    "co-0001291-inv-0003"
+  ],
+  "billIds": [
+    "co-0001927-inv-0003",
+    "co-0000670-inv-0015",
+    "vendor-0001291-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001291-1",
+      "name": "Valley Creek Business Supply, LLC",
+      "annualAmount": 245378,
+      "outstanding": 20168,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001291-1-bill",
+        "sellerId": "vendor-0001291-1",
+        "customerId": "co-0001291",
+        "customerName": "Murphy & Thomas Courier Service, Inc.",
+        "issued": "2025-12-15",
+        "due": "2026-01-14",
+        "amount": 20168,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001291-1",
+      "ordered": "2025-12-02",
+      "deliveryId": "DN-0001291-1",
+      "delivered": "2025-12-17",
+      "invoiceId": "co-0001927-inv-0003"
+    },
+    {
+      "orderId": "PO-0001291-2",
+      "ordered": "2025-11-24",
+      "deliveryId": "DN-0001291-2",
+      "delivered": "2025-12-01",
+      "invoiceId": "co-0000670-inv-0015"
+    }
+  ]
+}

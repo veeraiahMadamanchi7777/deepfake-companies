@@ -1,0 +1,180 @@
+{
+  "companyId": "co-0001594",
+  "source": "gpt-v2/dataset/companies/003/co-0001594.json",
+  "design": 2,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 104558,
+      "owedByCustomers": 265947,
+      "stock": 0,
+      "machines": 28274,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 40634,
+      "bankLoans": 102704,
+      "otherDebts": 0,
+      "ownersValue": 255441
+    },
+    "2024": {
+      "cash": 114261,
+      "owedByCustomers": 290628,
+      "stock": 0,
+      "machines": 30897,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 44405,
+      "bankLoans": 112235,
+      "otherDebts": 0,
+      "ownersValue": 279146
+    },
+    "2025": {
+      "cash": 105292,
+      "owedByCustomers": 267814,
+      "stock": 0,
+      "machines": 28472,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 40919,
+      "bankLoans": 103425,
+      "otherDebts": 0,
+      "ownersValue": 257234
+    }
+  },
+  "bank": {
+    "name": "Foxhaven Test Bank",
+    "account": "TEST-0001594",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 111562,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 63942,
+        "balance": 175504
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -6728,
+        "balance": 168776
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -15545,
+        "balance": 153231
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 63942,
+        "balance": 217173
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -72525,
+        "balance": 144648
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 63942,
+        "balance": 208590
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -15545,
+        "balance": 193045
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 63941,
+        "balance": 256986
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -72525,
+        "balance": 184461
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -79169,
+        "balance": 105292
+      }
+    ],
+    "closing": 105292
+  },
+  "salesIds": [
+    "co-0001594-inv-0011",
+    "co-0001594-inv-0001",
+    "co-0001594-inv-0009",
+    "co-0001594-inv-0003",
+    "co-0001594-inv-0006"
+  ],
+  "billIds": [
+    "co-0000315-inv-0066",
+    "vendor-0001594-1-bill",
+    "vendor-0001594-2-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001594-1",
+      "name": "West Lane Business Supply, LLC",
+      "annualAmount": 124460,
+      "outstanding": 11935,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001594-1-bill",
+        "sellerId": "vendor-0001594-1",
+        "customerId": "co-0001594",
+        "customerName": "Uptown Architects, Inc.",
+        "issued": "2025-12-16",
+        "due": "2026-01-15",
+        "amount": 11935,
+        "description": "Operating supplies"
+      }
+    },
+    {
+      "companyId": "vendor-0001594-2",
+      "name": "Pine Park Equipment Care, LLC",
+      "annualAmount": 124460,
+      "outstanding": 11934,
+      "supplies": "Equipment servicing",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001594-2-bill",
+        "sellerId": "vendor-0001594-2",
+        "customerId": "co-0001594",
+        "customerName": "Uptown Architects, Inc.",
+        "issued": "2025-12-06",
+        "due": "2026-01-05",
+        "amount": 11934,
+        "description": "Equipment servicing"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001594-1",
+      "ordered": "2025-12-17",
+      "deliveryId": "DN-0001594-1",
+      "delivered": "2025-12-31",
+      "invoiceId": "co-0000315-inv-0066"
+    },
+    {
+      "orderId": "PO-0001594-2",
+      "ordered": "2025-12-08",
+      "deliveryId": "DN-0001594-2",
+      "delivered": "2025-12-16",
+      "invoiceId": "vendor-0001594-1-bill"
+    }
+  ]
+}

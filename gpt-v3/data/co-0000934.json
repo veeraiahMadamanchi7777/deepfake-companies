@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000934",
+  "source": "gpt-v2/dataset/companies/001/co-0000934.json",
+  "design": 6,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 73097,
+      "owedByCustomers": 78558,
+      "stock": 21733,
+      "machines": 97825,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 37914,
+      "bankLoans": 41994,
+      "otherDebts": 0,
+      "ownersValue": 191305
+    },
+    "2024": {
+      "cash": 76380,
+      "owedByCustomers": 82086,
+      "stock": 22709,
+      "machines": 102219,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 39617,
+      "bankLoans": 43880,
+      "otherDebts": 0,
+      "ownersValue": 199897
+    },
+    "2025": {
+      "cash": 66110,
+      "owedByCustomers": 71049,
+      "stock": 19656,
+      "machines": 88475,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 34290,
+      "bankLoans": 37980,
+      "otherDebts": 0,
+      "ownersValue": 173020
+    }
+  },
+  "bank": {
+    "name": "Foxhaven Test Bank",
+    "account": "TEST-0000934",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 60894,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 25288,
+        "balance": 86182
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -4070,
+        "balance": 82112
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -12997,
+        "balance": 69115
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 25288,
+        "balance": 94403
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -23729,
+        "balance": 70674
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 25288,
+        "balance": 95962
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -12997,
+        "balance": 82965
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 25287,
+        "balance": 108252
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -23729,
+        "balance": 84523
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -18413,
+        "balance": 66110
+      }
+    ],
+    "closing": 66110
+  },
+  "salesIds": [
+    "co-0000934-inv-0002",
+    "co-0000934-inv-0003",
+    "co-0000934-inv-0010",
+    "co-0000934-inv-0007",
+    "co-0000934-inv-0005"
+  ],
+  "billIds": [
+    "co-0001590-inv-0003",
+    "co-0000933-inv-0006",
+    "vendor-0000934-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000934-1",
+      "name": "Valley Point Business Supply, LLC",
+      "annualAmount": 209151,
+      "outstanding": 16617,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000934-1-bill",
+        "sellerId": "vendor-0000934-1",
+        "customerId": "co-0000934",
+        "customerName": "Garcia Electric, LLC",
+        "issued": "2025-12-22",
+        "due": "2026-01-21",
+        "amount": 16617,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000934-1",
+      "ordered": "2025-10-26",
+      "deliveryId": "DN-0000934-1",
+      "delivered": "2025-10-30",
+      "invoiceId": "co-0001590-inv-0003"
+    },
+    {
+      "orderId": "PO-0000934-2",
+      "ordered": "2025-12-06",
+      "deliveryId": "DN-0000934-2",
+      "delivered": "2025-12-18",
+      "invoiceId": "co-0000933-inv-0006"
+    }
+  ]
+}

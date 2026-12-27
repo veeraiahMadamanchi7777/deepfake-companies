@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001940",
+  "source": "gpt-v2/dataset/companies/003/co-0001940.json",
+  "design": 4,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 388560,
+      "owedByCustomers": 523256,
+      "stock": 0,
+      "machines": 37347,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 33566,
+      "bankLoans": 129020,
+      "otherDebts": 0,
+      "ownersValue": 786577
+    },
+    "2024": {
+      "cash": 406353,
+      "owedByCustomers": 547217,
+      "stock": 0,
+      "machines": 39057,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 35104,
+      "bankLoans": 134928,
+      "otherDebts": 0,
+      "ownersValue": 822595
+    },
+    "2025": {
+      "cash": 421060,
+      "owedByCustomers": 567022,
+      "stock": 0,
+      "machines": 40471,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 36374,
+      "bankLoans": 139811,
+      "otherDebts": 0,
+      "ownersValue": 852368
+    }
+  },
+  "bank": {
+    "name": "Willowbend Test Bank",
+    "account": "TEST-0001940",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 453197,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 71365,
+        "balance": 524562
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -3938,
+        "balance": 520624
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -16522,
+        "balance": 504102
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 71364,
+        "balance": 575466
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -101504,
+        "balance": 473962
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 71364,
+        "balance": 545326
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -16521,
+        "balance": 528805
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 71364,
+        "balance": 600169
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -101504,
+        "balance": 498665
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -77605,
+        "balance": 421060
+      }
+    ],
+    "closing": 421060
+  },
+  "salesIds": [
+    "co-0001940-inv-0012",
+    "co-0001940-inv-0016",
+    "co-0001940-inv-0008",
+    "co-0001940-inv-0014",
+    "co-0001940-inv-0004"
+  ],
+  "billIds": [
+    "co-0000670-inv-0027",
+    "co-0001304-inv-0028",
+    "vendor-0001940-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001940-1",
+      "name": "Pine Park Business Supply, LLC",
+      "annualAmount": 323450,
+      "outstanding": 29243,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001940-1-bill",
+        "sellerId": "vendor-0001940-1",
+        "customerId": "co-0001940",
+        "customerName": "North River Software, LLC",
+        "issued": "2025-12-11",
+        "due": "2026-01-10",
+        "amount": 29243,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001940-1",
+      "ordered": "2025-12-13",
+      "deliveryId": "DN-0001940-1",
+      "delivered": "2025-12-24",
+      "invoiceId": "co-0000670-inv-0027"
+    },
+    {
+      "orderId": "PO-0001940-2",
+      "ordered": "2025-12-13",
+      "deliveryId": "DN-0001940-2",
+      "delivered": "2025-12-29",
+      "invoiceId": "co-0001304-inv-0028"
+    }
+  ]
+}

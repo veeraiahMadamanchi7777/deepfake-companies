@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000601",
+  "source": "gpt-v2/dataset/companies/001/co-0000601.json",
+  "design": 1,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 358884,
+      "owedByCustomers": 233584,
+      "stock": 59061,
+      "machines": 129050,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 80833,
+      "bankLoans": 33705,
+      "otherDebts": 0,
+      "ownersValue": 666041
+    },
+    "2024": {
+      "cash": 367122,
+      "owedByCustomers": 238946,
+      "stock": 60416,
+      "machines": 132012,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 82688,
+      "bankLoans": 34479,
+      "otherDebts": 0,
+      "ownersValue": 681329
+    },
+    "2025": {
+      "cash": 400279,
+      "owedByCustomers": 260526,
+      "stock": 65873,
+      "machines": 143935,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 90156,
+      "bankLoans": 37593,
+      "otherDebts": 0,
+      "ownersValue": 742864
+    }
+  },
+  "bank": {
+    "name": "Stonefield Test Bank",
+    "account": "TEST-0000601",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 417302,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 60039,
+        "balance": 477341
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -10028,
+        "balance": 467313
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -43557,
+        "balance": 423756
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 60039,
+        "balance": 483795
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -58654,
+        "balance": 425141
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 60039,
+        "balance": 485180
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -43557,
+        "balance": 441623
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 60039,
+        "balance": 501662
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -58654,
+        "balance": 443008
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -42729,
+        "balance": 400279
+      }
+    ],
+    "closing": 400279
+  },
+  "salesIds": [
+    "co-0000601-inv-0004",
+    "co-0000601-inv-0002",
+    "co-0000601-inv-0014",
+    "co-0000601-inv-0006",
+    "co-0000601-inv-0010"
+  ],
+  "billIds": [
+    "co-0000594-inv-0005",
+    "co-0001224-inv-0002",
+    "vendor-0000601-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000601-1",
+      "name": "West Point Business Supply, LLC",
+      "annualAmount": 780512,
+      "outstanding": 74844,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000601-1-bill",
+        "sellerId": "vendor-0000601-1",
+        "customerId": "co-0000601",
+        "customerName": "Chestnut View Electric, LLC",
+        "issued": "2025-12-07",
+        "due": "2026-01-06",
+        "amount": 74844,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000601-1",
+      "ordered": "2025-11-16",
+      "deliveryId": "DN-0000601-1",
+      "delivered": "2025-12-02",
+      "invoiceId": "co-0000594-inv-0005"
+    },
+    {
+      "orderId": "PO-0000601-2",
+      "ordered": "2025-12-10",
+      "deliveryId": "DN-0000601-2",
+      "delivered": "2025-12-20",
+      "invoiceId": "co-0001224-inv-0002"
+    }
+  ]
+}

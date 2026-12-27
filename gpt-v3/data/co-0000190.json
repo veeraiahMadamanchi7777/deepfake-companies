@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000190",
+  "source": "gpt-v2/dataset/companies/000/co-0000190.json",
+  "design": 6,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 350623,
+      "owedByCustomers": 325934,
+      "stock": 112812,
+      "machines": 255713,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 80778,
+      "bankLoans": 166653,
+      "otherDebts": 0,
+      "ownersValue": 797651
+    },
+    "2024": {
+      "cash": 365678,
+      "owedByCustomers": 339929,
+      "stock": 117656,
+      "machines": 266693,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 84246,
+      "bankLoans": 173809,
+      "otherDebts": 0,
+      "ownersValue": 831901
+    },
+    "2025": {
+      "cash": 410627,
+      "owedByCustomers": 381713,
+      "stock": 132118,
+      "machines": 299475,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 94602,
+      "bankLoans": 195173,
+      "otherDebts": 0,
+      "ownersValue": 934158
+    }
+  },
+  "bank": {
+    "name": "Foxhaven Test Bank",
+    "account": "TEST-0000190",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 397448,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 89786,
+        "balance": 487234
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -15000,
+        "balance": 472234
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -77281,
+        "balance": 394953
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 89786,
+        "balance": 484739
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -59767,
+        "balance": 424972
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 89785,
+        "balance": 514757
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -77280,
+        "balance": 437477
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 89785,
+        "balance": 527262
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -59767,
+        "balance": 467495
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -56868,
+        "balance": 410627
+      }
+    ],
+    "closing": 410627
+  },
+  "salesIds": [
+    "co-0000190-inv-0019",
+    "co-0000190-inv-0015",
+    "co-0000190-inv-0021",
+    "co-0000190-inv-0001",
+    "co-0000190-inv-0017"
+  ],
+  "billIds": [
+    "co-0001458-inv-0008",
+    "co-0001458-inv-0007",
+    "vendor-0000190-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000190-1",
+      "name": "Haven Creek Business Supply, LLC",
+      "annualAmount": 1166833,
+      "outstanding": 51149,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000190-1-bill",
+        "sellerId": "vendor-0000190-1",
+        "customerId": "co-0000190",
+        "customerName": "Harbor Bridge Heating & Air, LLC",
+        "issued": "2025-12-22",
+        "due": "2026-01-21",
+        "amount": 51149,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000190-1",
+      "ordered": "2025-12-06",
+      "deliveryId": "DN-0000190-1",
+      "delivered": "2025-12-21",
+      "invoiceId": "co-0001458-inv-0008"
+    },
+    {
+      "orderId": "PO-0000190-2",
+      "ordered": "2025-10-05",
+      "deliveryId": "DN-0000190-2",
+      "delivered": "2025-10-17",
+      "invoiceId": "co-0001458-inv-0007"
+    }
+  ]
+}

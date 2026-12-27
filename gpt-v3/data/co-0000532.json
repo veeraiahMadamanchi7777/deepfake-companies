@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000532",
+  "source": "gpt-v2/dataset/companies/001/co-0000532.json",
+  "design": 4,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 243011,
+      "owedByCustomers": 28784,
+      "stock": 54095,
+      "machines": 180594,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 58036,
+      "bankLoans": 45463,
+      "otherDebts": 0,
+      "ownersValue": 402985
+    },
+    "2024": {
+      "cash": 256417,
+      "owedByCustomers": 30372,
+      "stock": 57080,
+      "machines": 190556,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 61237,
+      "bankLoans": 47971,
+      "otherDebts": 0,
+      "ownersValue": 425217
+    },
+    "2025": {
+      "cash": 267546,
+      "owedByCustomers": 31690,
+      "stock": 59557,
+      "machines": 198827,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 63895,
+      "bankLoans": 50053,
+      "otherDebts": 0,
+      "ownersValue": 443672
+    }
+  },
+  "bank": {
+    "name": "Willowbend Test Bank",
+    "account": "TEST-0000532",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 272109,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 62830,
+        "balance": 334939
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -7613,
+        "balance": 327326
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -29218,
+        "balance": 298108
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 62830,
+        "balance": 360938
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -66396,
+        "balance": 294542
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 62829,
+        "balance": 357371
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -29218,
+        "balance": 328153
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 62829,
+        "balance": 390982
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -66396,
+        "balance": 324586
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -57040,
+        "balance": 267546
+      }
+    ],
+    "closing": 267546
+  },
+  "salesIds": [
+    "co-0000532-inv-0012",
+    "co-0000532-inv-0009",
+    "co-0000532-inv-0005",
+    "co-0000532-inv-0007",
+    "co-0000532-inv-0003"
+  ],
+  "billIds": [
+    "co-0001809-inv-0027",
+    "co-0000533-inv-0013",
+    "vendor-0000532-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000532-1",
+      "name": "Pine Bridge Business Supply, LLC",
+      "annualAmount": 382696,
+      "outstanding": 24115,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000532-1-bill",
+        "sellerId": "vendor-0000532-1",
+        "customerId": "co-0000532",
+        "customerName": "Columbus Animal Hospital, LLC",
+        "issued": "2025-12-03",
+        "due": "2026-01-02",
+        "amount": 24115,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000532-1",
+      "ordered": "2025-11-28",
+      "deliveryId": "DN-0000532-1",
+      "delivered": "2025-12-03",
+      "invoiceId": "co-0001809-inv-0027"
+    },
+    {
+      "orderId": "PO-0000532-2",
+      "ordered": "2025-12-13",
+      "deliveryId": "DN-0000532-2",
+      "delivered": "2025-12-18",
+      "invoiceId": "co-0000533-inv-0013"
+    }
+  ]
+}

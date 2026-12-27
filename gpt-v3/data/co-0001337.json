@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001337",
+  "source": "gpt-v2/dataset/companies/002/co-0001337.json",
+  "design": 1,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 59749,
+      "owedByCustomers": 173811,
+      "stock": 0,
+      "machines": 170358,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 35501,
+      "bankLoans": 117259,
+      "otherDebts": 0,
+      "ownersValue": 251158
+    },
+    "2024": {
+      "cash": 60849,
+      "owedByCustomers": 177010,
+      "stock": 0,
+      "machines": 173494,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 36155,
+      "bankLoans": 119418,
+      "otherDebts": 0,
+      "ownersValue": 255780
+    },
+    "2025": {
+      "cash": 71975,
+      "owedByCustomers": 209377,
+      "stock": 0,
+      "machines": 205218,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 42766,
+      "bankLoans": 141254,
+      "otherDebts": 0,
+      "ownersValue": 302550
+    }
+  },
+  "bank": {
+    "name": "Stonefield Test Bank",
+    "account": "TEST-0001337",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 66785,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 38635,
+        "balance": 105420
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -8502,
+        "balance": 96918
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -19671,
+        "balance": 77247
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 38635,
+        "balance": 115882
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -35738,
+        "balance": 80144
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 38635,
+        "balance": 118779
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -19670,
+        "balance": 99109
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 38635,
+        "balance": 137744
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -35738,
+        "balance": 102006
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -30031,
+        "balance": 71975
+      }
+    ],
+    "closing": 71975
+  },
+  "salesIds": [
+    "co-0001337-inv-0002",
+    "co-0001337-inv-0005",
+    "co-0001337-inv-0007",
+    "co-0001337-inv-0001",
+    "co-0001337-inv-0006"
+  ],
+  "billIds": [
+    "co-0000064-inv-0007",
+    "co-0001320-inv-0066",
+    "vendor-0001337-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001337-1",
+      "name": "Haven Lane Business Supply, LLC",
+      "annualAmount": 348204,
+      "outstanding": 32435,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001337-1-bill",
+        "sellerId": "vendor-0001337-1",
+        "customerId": "co-0001337",
+        "customerName": "Charlotte Courier Service, LLC",
+        "issued": "2025-12-04",
+        "due": "2026-01-03",
+        "amount": 32435,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001337-1",
+      "ordered": "2025-10-28",
+      "deliveryId": "DN-0001337-1",
+      "delivered": "2025-11-01",
+      "invoiceId": "co-0000064-inv-0007"
+    },
+    {
+      "orderId": "PO-0001337-2",
+      "ordered": "2025-11-27",
+      "deliveryId": "DN-0001337-2",
+      "delivered": "2025-12-02",
+      "invoiceId": "co-0001320-inv-0066"
+    }
+  ]
+}

@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001492",
+  "source": "gpt-v2/dataset/companies/002/co-0001492.json",
+  "design": 4,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 586165,
+      "owedByCustomers": 536804,
+      "stock": 184858,
+      "machines": 115648,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 112331,
+      "bankLoans": 225219,
+      "otherDebts": 0,
+      "ownersValue": 1085925
+    },
+    "2024": {
+      "cash": 632843,
+      "owedByCustomers": 579552,
+      "stock": 199579,
+      "machines": 124857,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 121276,
+      "bankLoans": 243154,
+      "otherDebts": 0,
+      "ownersValue": 1172401
+    },
+    "2025": {
+      "cash": 722782,
+      "owedByCustomers": 661917,
+      "stock": 227943,
+      "machines": 142602,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 138512,
+      "bankLoans": 277711,
+      "otherDebts": 0,
+      "ownersValue": 1339021
+    }
+  },
+  "bank": {
+    "name": "Willowbend Test Bank",
+    "account": "TEST-0001492",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 739169,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 102042,
+        "balance": 841211
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -28028,
+        "balance": 813183
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -96295,
+        "balance": 716888
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 102042,
+        "balance": 818930
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -74412,
+        "balance": 744518
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 102042,
+        "balance": 846560
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -96295,
+        "balance": 750265
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 102041,
+        "balance": 852306
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -74412,
+        "balance": 777894
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -55112,
+        "balance": 722782
+      }
+    ],
+    "closing": 722782
+  },
+  "salesIds": [
+    "co-0001492-inv-0001",
+    "co-0001492-inv-0011",
+    "co-0001492-inv-0018",
+    "co-0001492-inv-0004",
+    "co-0001492-inv-0022"
+  ],
+  "billIds": [
+    "co-0000842-inv-0012",
+    "co-0000841-inv-0006",
+    "vendor-0001492-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001492-1",
+      "name": "Pine Park Business Supply, LLC",
+      "annualAmount": 1659355,
+      "outstanding": 68193,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001492-1-bill",
+        "sellerId": "vendor-0001492-1",
+        "customerId": "co-0001492",
+        "customerName": "Turner Fleet Repair, LLC",
+        "issued": "2025-12-22",
+        "due": "2026-01-21",
+        "amount": 68193,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001492-1",
+      "ordered": "2025-12-02",
+      "deliveryId": "DN-0001492-1",
+      "delivered": "2025-12-06",
+      "invoiceId": "co-0000842-inv-0012"
+    },
+    {
+      "orderId": "PO-0001492-2",
+      "ordered": "2025-12-06",
+      "deliveryId": "DN-0001492-2",
+      "delivered": "2025-12-15",
+      "invoiceId": "co-0000841-inv-0006"
+    }
+  ]
+}

@@ -1,0 +1,180 @@
+{
+  "companyId": "co-0001132",
+  "source": "gpt-v2/dataset/companies/002/co-0001132.json",
+  "design": 4,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 436962,
+      "owedByCustomers": 469559,
+      "stock": 254165,
+      "machines": 3381473,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 266181,
+      "bankLoans": 1761195,
+      "otherDebts": 0,
+      "ownersValue": 2514783
+    },
+    "2024": {
+      "cash": 479031,
+      "owedByCustomers": 514766,
+      "stock": 278634,
+      "machines": 3707023,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 291808,
+      "bankLoans": 1930753,
+      "otherDebts": 0,
+      "ownersValue": 2756893
+    },
+    "2025": {
+      "cash": 385115,
+      "owedByCustomers": 413844,
+      "stock": 224007,
+      "machines": 2980248,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 234598,
+      "bankLoans": 1552222,
+      "otherDebts": 0,
+      "ownersValue": 2216394
+    }
+  },
+  "bank": {
+    "name": "Willowbend Test Bank",
+    "account": "TEST-0001132",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 350676,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 124054,
+        "balance": 474730
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -34432,
+        "balance": 440298
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -69526,
+        "balance": 370772
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 124054,
+        "balance": 494826
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -99167,
+        "balance": 395659
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 124054,
+        "balance": 519713
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -69526,
+        "balance": 450187
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 124054,
+        "balance": 574241
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -99167,
+        "balance": 475074
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -89959,
+        "balance": 385115
+      }
+    ],
+    "closing": 385115
+  },
+  "salesIds": [
+    "co-0001132-inv-0009",
+    "co-0001132-inv-0002",
+    "co-0001132-inv-0014",
+    "co-0001132-inv-0005",
+    "co-0001132-inv-0007"
+  ],
+  "billIds": [
+    "co-0000505-inv-0022",
+    "vendor-0001132-1-bill",
+    "vendor-0001132-2-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001132-1",
+      "name": "Laurel Point Business Supply, LLC",
+      "annualAmount": 532583,
+      "outstanding": 55447,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001132-1-bill",
+        "sellerId": "vendor-0001132-1",
+        "customerId": "co-0001132",
+        "customerName": "Wood Machine Works, Inc.",
+        "issued": "2025-12-07",
+        "due": "2026-01-06",
+        "amount": 55447,
+        "description": "Operating supplies"
+      }
+    },
+    {
+      "companyId": "vendor-0001132-2",
+      "name": "Pine Point Equipment Care, LLC",
+      "annualAmount": 532583,
+      "outstanding": 55447,
+      "supplies": "Equipment servicing",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001132-2-bill",
+        "sellerId": "vendor-0001132-2",
+        "customerId": "co-0001132",
+        "customerName": "Wood Machine Works, Inc.",
+        "issued": "2025-12-05",
+        "due": "2026-01-04",
+        "amount": 55447,
+        "description": "Equipment servicing"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001132-1",
+      "ordered": "2025-10-05",
+      "deliveryId": "DN-0001132-1",
+      "delivered": "2025-10-10",
+      "invoiceId": "co-0000505-inv-0022"
+    },
+    {
+      "orderId": "PO-0001132-2",
+      "ordered": "2025-11-21",
+      "deliveryId": "DN-0001132-2",
+      "delivered": "2025-12-07",
+      "invoiceId": "vendor-0001132-1-bill"
+    }
+  ]
+}

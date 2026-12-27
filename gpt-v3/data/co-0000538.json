@@ -1,0 +1,180 @@
+{
+  "companyId": "co-0000538",
+  "source": "gpt-v2/dataset/companies/001/co-0000538.json",
+  "design": 2,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 501221,
+      "owedByCustomers": 521348,
+      "stock": 122147,
+      "machines": 387949,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 158962,
+      "bankLoans": 292338,
+      "otherDebts": 0,
+      "ownersValue": 1081365
+    },
+    "2024": {
+      "cash": 546986,
+      "owedByCustomers": 568950,
+      "stock": 133300,
+      "machines": 423372,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 173476,
+      "bankLoans": 319031,
+      "otherDebts": 0,
+      "ownersValue": 1180101
+    },
+    "2025": {
+      "cash": 550069,
+      "owedByCustomers": 572157,
+      "stock": 134051,
+      "machines": 425758,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 174454,
+      "bankLoans": 320829,
+      "otherDebts": 0,
+      "ownersValue": 1186752
+    }
+  },
+  "bank": {
+    "name": "Foxhaven Test Bank",
+    "account": "TEST-0000538",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 502313,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 100243,
+        "balance": 602556
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -11594,
+        "balance": 590962
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -67957,
+        "balance": 523005
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 100243,
+        "balance": 623248
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -73212,
+        "balance": 550036
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 100243,
+        "balance": 650279
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -67956,
+        "balance": 582323
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 100243,
+        "balance": 682566
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -73212,
+        "balance": 609354
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -59285,
+        "balance": 550069
+      }
+    ],
+    "closing": 550069
+  },
+  "salesIds": [
+    "co-0000538-inv-0024",
+    "co-0000538-inv-0005",
+    "co-0000538-inv-0040",
+    "co-0000538-inv-0008",
+    "co-0000538-inv-0002"
+  ],
+  "billIds": [
+    "co-0001820-inv-0030",
+    "vendor-0000538-1-bill",
+    "vendor-0000538-2-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000538-1",
+      "name": "Valley Lane Business Supply, LLC",
+      "annualAmount": 479345,
+      "outstanding": 48591,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000538-1-bill",
+        "sellerId": "vendor-0000538-1",
+        "customerId": "co-0000538",
+        "customerName": "Watson Family Printing, LLC",
+        "issued": "2025-12-16",
+        "due": "2026-01-15",
+        "amount": 48591,
+        "description": "Operating supplies"
+      }
+    },
+    {
+      "companyId": "vendor-0000538-2",
+      "name": "Highland Bridge Equipment Care, LLC",
+      "annualAmount": 479344,
+      "outstanding": 48591,
+      "supplies": "Equipment servicing",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000538-2-bill",
+        "sellerId": "vendor-0000538-2",
+        "customerId": "co-0000538",
+        "customerName": "Watson Family Printing, LLC",
+        "issued": "2025-12-16",
+        "due": "2026-01-15",
+        "amount": 48591,
+        "description": "Equipment servicing"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000538-1",
+      "ordered": "2025-12-02",
+      "deliveryId": "DN-0000538-1",
+      "delivered": "2025-12-15",
+      "invoiceId": "co-0001820-inv-0030"
+    },
+    {
+      "orderId": "PO-0000538-2",
+      "ordered": "2025-12-03",
+      "deliveryId": "DN-0000538-2",
+      "delivered": "2025-12-16",
+      "invoiceId": "vendor-0000538-1-bill"
+    }
+  ]
+}

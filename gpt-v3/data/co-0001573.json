@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001573",
+  "source": "gpt-v2/dataset/companies/003/co-0001573.json",
+  "design": 5,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 36112,
+      "owedByCustomers": 69209,
+      "stock": 51712,
+      "machines": 56809,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 34306,
+      "bankLoans": 18623,
+      "otherDebts": 0,
+      "ownersValue": 160913
+    },
+    "2024": {
+      "cash": 39198,
+      "owedByCustomers": 75123,
+      "stock": 56130,
+      "machines": 61663,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 37238,
+      "bankLoans": 20214,
+      "otherDebts": 0,
+      "ownersValue": 174662
+    },
+    "2025": {
+      "cash": 37734,
+      "owedByCustomers": 72317,
+      "stock": 54034,
+      "machines": 59360,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 35847,
+      "bankLoans": 19459,
+      "otherDebts": 0,
+      "ownersValue": 168139
+    }
+  },
+  "bank": {
+    "name": "Stonefield Test Bank",
+    "account": "TEST-0001573",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 38572,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 31349,
+        "balance": 69921
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -7230,
+        "balance": 62691
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -21071,
+        "balance": 41620
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 31349,
+        "balance": 72969
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -27067,
+        "balance": 45902
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 31349,
+        "balance": 77251
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -21071,
+        "balance": 56180
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 31348,
+        "balance": 87528
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -27067,
+        "balance": 60461
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -22727,
+        "balance": 37734
+      }
+    ],
+    "closing": 37734
+  },
+  "salesIds": [
+    "co-0001573-inv-0002",
+    "co-0001573-inv-0009",
+    "co-0001573-inv-0007",
+    "co-0001573-inv-0003",
+    "co-0001573-inv-0006"
+  ],
+  "billIds": [
+    "co-0001575-inv-0002",
+    "co-0000299-inv-0001",
+    "vendor-0001573-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001573-1",
+      "name": "Pine Point Business Supply, LLC",
+      "annualAmount": 331815,
+      "outstanding": 21818,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001573-1-bill",
+        "sellerId": "vendor-0001573-1",
+        "customerId": "co-0001573",
+        "customerName": "North View Cabinetry, LLC",
+        "issued": "2025-12-20",
+        "due": "2026-01-19",
+        "amount": 21818,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001573-1",
+      "ordered": "2025-12-13",
+      "deliveryId": "DN-0001573-1",
+      "delivered": "2025-12-28",
+      "invoiceId": "co-0001575-inv-0002"
+    },
+    {
+      "orderId": "PO-0001573-2",
+      "ordered": "2025-12-07",
+      "deliveryId": "DN-0001573-2",
+      "delivered": "2025-12-17",
+      "invoiceId": "co-0000299-inv-0001"
+    }
+  ]
+}

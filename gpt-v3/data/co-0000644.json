@@ -1,0 +1,180 @@
+{
+  "companyId": "co-0000644",
+  "source": "gpt-v2/dataset/companies/001/co-0000644.json",
+  "design": 4,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 205841,
+      "owedByCustomers": 13903,
+      "stock": 0,
+      "machines": 28257,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 5669,
+      "bankLoans": 13735,
+      "otherDebts": 0,
+      "ownersValue": 228597
+    },
+    "2024": {
+      "cash": 204941,
+      "owedByCustomers": 13842,
+      "stock": 0,
+      "machines": 28133,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 5644,
+      "bankLoans": 13674,
+      "otherDebts": 0,
+      "ownersValue": 227598
+    },
+    "2025": {
+      "cash": 206433,
+      "owedByCustomers": 13943,
+      "stock": 0,
+      "machines": 28338,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 5685,
+      "bankLoans": 13774,
+      "otherDebts": 0,
+      "ownersValue": 229255
+    }
+  },
+  "bank": {
+    "name": "Willowbend Test Bank",
+    "account": "TEST-0000644",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 201680,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 21579,
+        "balance": 223259
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -2805,
+        "balance": 220454
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -2914,
+        "balance": 217540
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 21579,
+        "balance": 239119
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -26438,
+        "balance": 212681
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 21579,
+        "balance": 234260
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -2914,
+        "balance": 231346
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 21579,
+        "balance": 252925
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -26438,
+        "balance": 226487
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -20054,
+        "balance": 206433
+      }
+    ],
+    "closing": 206433
+  },
+  "salesIds": [
+    "co-0000644-inv-0019",
+    "co-0000644-inv-0003",
+    "co-0000644-inv-0013",
+    "co-0000644-inv-0011",
+    "co-0000644-inv-0009"
+  ],
+  "billIds": [
+    "co-0000003-inv-0005",
+    "vendor-0000644-1-bill",
+    "vendor-0000644-2-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000644-1",
+      "name": "Laurel Point Business Supply, LLC",
+      "annualAmount": 13229,
+      "outstanding": 1051,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000644-1-bill",
+        "sellerId": "vendor-0000644-1",
+        "customerId": "co-0000644",
+        "customerName": "Kansas City Physical Therapy, LLC",
+        "issued": "2025-12-13",
+        "due": "2026-01-12",
+        "amount": 1051,
+        "description": "Operating supplies"
+      }
+    },
+    {
+      "companyId": "vendor-0000644-2",
+      "name": "Valley Park Equipment Care, LLC",
+      "annualAmount": 13229,
+      "outstanding": 1051,
+      "supplies": "Equipment servicing",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000644-2-bill",
+        "sellerId": "vendor-0000644-2",
+        "customerId": "co-0000644",
+        "customerName": "Kansas City Physical Therapy, LLC",
+        "issued": "2025-12-16",
+        "due": "2026-01-15",
+        "amount": 1051,
+        "description": "Equipment servicing"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000644-1",
+      "ordered": "2025-11-04",
+      "deliveryId": "DN-0000644-1",
+      "delivered": "2025-11-11",
+      "invoiceId": "co-0000003-inv-0005"
+    },
+    {
+      "orderId": "PO-0000644-2",
+      "ordered": "2025-12-02",
+      "deliveryId": "DN-0000644-2",
+      "delivered": "2025-12-13",
+      "invoiceId": "vendor-0000644-1-bill"
+    }
+  ]
+}

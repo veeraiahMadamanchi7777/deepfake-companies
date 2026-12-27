@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000956",
+  "source": "gpt-v2/dataset/companies/001/co-0000956.json",
+  "design": 4,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 265586,
+      "owedByCustomers": 209827,
+      "stock": 0,
+      "machines": 28821,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 35656,
+      "bankLoans": 31207,
+      "otherDebts": 0,
+      "ownersValue": 437371
+    },
+    "2024": {
+      "cash": 272879,
+      "owedByCustomers": 215589,
+      "stock": 0,
+      "machines": 29613,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 36635,
+      "bankLoans": 32064,
+      "otherDebts": 0,
+      "ownersValue": 449382
+    },
+    "2025": {
+      "cash": 254904,
+      "owedByCustomers": 201388,
+      "stock": 0,
+      "machines": 27662,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 34222,
+      "bankLoans": 29952,
+      "otherDebts": 0,
+      "ownersValue": 419780
+    }
+  },
+  "bank": {
+    "name": "Willowbend Test Bank",
+    "account": "TEST-0000956",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 277691,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 37451,
+        "balance": 315142
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -4840,
+        "balance": 310302
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -11890,
+        "balance": 298412
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 37451,
+        "balance": 335863
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -53071,
+        "balance": 282792
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 37451,
+        "balance": 320243
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -11890,
+        "balance": 308353
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 37450,
+        "balance": 345803
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -53071,
+        "balance": 292732
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -37828,
+        "balance": 254904
+      }
+    ],
+    "closing": 254904
+  },
+  "salesIds": [
+    "co-0000956-inv-0004",
+    "co-0000956-inv-0017",
+    "co-0000956-inv-0008",
+    "co-0000956-inv-0013",
+    "co-0000956-inv-0010"
+  ],
+  "billIds": [
+    "co-0000937-inv-0004",
+    "co-0000937-inv-0003",
+    "vendor-0000956-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000956-1",
+      "name": "Stone Creek Business Supply, LLC",
+      "annualAmount": 228800,
+      "outstanding": 28208,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000956-1-bill",
+        "sellerId": "vendor-0000956-1",
+        "customerId": "co-0000956",
+        "customerName": "Cedar River Architects, Inc.",
+        "issued": "2025-12-07",
+        "due": "2026-01-06",
+        "amount": 28208,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000956-1",
+      "ordered": "2025-12-06",
+      "deliveryId": "DN-0000956-1",
+      "delivered": "2025-12-12",
+      "invoiceId": "co-0000937-inv-0004"
+    },
+    {
+      "orderId": "PO-0000956-2",
+      "ordered": "2025-08-25",
+      "deliveryId": "DN-0000956-2",
+      "delivered": "2025-09-03",
+      "invoiceId": "co-0000937-inv-0003"
+    }
+  ]
+}

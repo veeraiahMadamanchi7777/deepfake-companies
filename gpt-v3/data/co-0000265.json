@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000265",
+  "source": "gpt-v2/dataset/companies/000/co-0000265.json",
+  "design": 1,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 382518,
+      "owedByCustomers": 216926,
+      "stock": 84587,
+      "machines": 74477,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 104727,
+      "bankLoans": 89886,
+      "otherDebts": 0,
+      "ownersValue": 563895
+    },
+    "2024": {
+      "cash": 411341,
+      "owedByCustomers": 233271,
+      "stock": 90960,
+      "machines": 80089,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 112618,
+      "bankLoans": 96659,
+      "otherDebts": 0,
+      "ownersValue": 606384
+    },
+    "2025": {
+      "cash": 452405,
+      "owedByCustomers": 256559,
+      "stock": 100041,
+      "machines": 88084,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 123861,
+      "bankLoans": 106308,
+      "otherDebts": 0,
+      "ownersValue": 666920
+    }
+  },
+  "bank": {
+    "name": "Stonefield Test Bank",
+    "account": "TEST-0000265",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 457431,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 47704,
+        "balance": 505135
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -13042,
+        "balance": 492093
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -42263,
+        "balance": 449830
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 47703,
+        "balance": 497533
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -37300,
+        "balance": 460233
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 47703,
+        "balance": 507936
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -42262,
+        "balance": 465674
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 47703,
+        "balance": 513377
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -37300,
+        "balance": 476077
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -23672,
+        "balance": 452405
+      }
+    ],
+    "closing": 452405
+  },
+  "salesIds": [
+    "co-0000265-inv-0012",
+    "co-0000265-inv-0006",
+    "co-0000265-inv-0008",
+    "co-0000265-inv-0010",
+    "co-0000265-inv-0014"
+  ],
+  "billIds": [
+    "co-0000283-inv-0020",
+    "co-0000906-inv-0004",
+    "vendor-0000265-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000265-1",
+      "name": "Valley Park Business Supply, LLC",
+      "annualAmount": 794262,
+      "outstanding": 91395,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000265-1-bill",
+        "sellerId": "vendor-0000265-1",
+        "customerId": "co-0000265",
+        "customerName": "Fair Grove Fleet Repair, LLC",
+        "issued": "2025-12-19",
+        "due": "2026-01-18",
+        "amount": 91395,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000265-1",
+      "ordered": "2025-11-13",
+      "deliveryId": "DN-0000265-1",
+      "delivered": "2025-11-28",
+      "invoiceId": "co-0000283-inv-0020"
+    },
+    {
+      "orderId": "PO-0000265-2",
+      "ordered": "2025-11-17",
+      "deliveryId": "DN-0000265-2",
+      "delivered": "2025-11-29",
+      "invoiceId": "co-0000906-inv-0004"
+    }
+  ]
+}

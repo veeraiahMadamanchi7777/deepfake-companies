@@ -1,0 +1,180 @@
+{
+  "companyId": "co-0001609",
+  "source": "gpt-v2/dataset/companies/003/co-0001609.json",
+  "design": 1,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 268069,
+      "owedByCustomers": 744790,
+      "stock": 190080,
+      "machines": 753291,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 142699,
+      "bankLoans": 339592,
+      "otherDebts": 0,
+      "ownersValue": 1473939
+    },
+    "2024": {
+      "cash": 268929,
+      "owedByCustomers": 747181,
+      "stock": 190690,
+      "machines": 755709,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 143157,
+      "bankLoans": 340682,
+      "otherDebts": 0,
+      "ownersValue": 1478670
+    },
+    "2025": {
+      "cash": 237354,
+      "owedByCustomers": 659453,
+      "stock": 168301,
+      "machines": 666980,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 126349,
+      "bankLoans": 300682,
+      "otherDebts": 0,
+      "ownersValue": 1305057
+    }
+  },
+  "bank": {
+    "name": "Stonefield Test Bank",
+    "account": "TEST-0001609",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 236983,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 124028,
+        "balance": 361011
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -34613,
+        "balance": 326398
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -85320,
+        "balance": 241078
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 124028,
+        "balance": 365106
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -107004,
+        "balance": 258102
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 124028,
+        "balance": 382130
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -85319,
+        "balance": 296811
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 124028,
+        "balance": 420839
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -107004,
+        "balance": 313835
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -76481,
+        "balance": 237354
+      }
+    ],
+    "closing": 237354
+  },
+  "salesIds": [
+    "co-0001609-inv-0047",
+    "co-0001609-inv-0011",
+    "co-0001609-inv-0021",
+    "co-0001609-inv-0052",
+    "co-0001609-inv-0078"
+  ],
+  "billIds": [
+    "co-0000988-inv-0004",
+    "vendor-0001609-1-bill",
+    "vendor-0001609-2-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001609-1",
+      "name": "Valley Park Business Supply, LLC",
+      "annualAmount": 691269,
+      "outstanding": 32196,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001609-1-bill",
+        "sellerId": "vendor-0001609-1",
+        "customerId": "co-0001609",
+        "customerName": "Hawthorn Rock Printing, LLC",
+        "issued": "2025-12-15",
+        "due": "2026-01-14",
+        "amount": 32196,
+        "description": "Operating supplies"
+      }
+    },
+    {
+      "companyId": "vendor-0001609-2",
+      "name": "West Lane Equipment Care, LLC",
+      "annualAmount": 691269,
+      "outstanding": 32196,
+      "supplies": "Equipment servicing",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001609-2-bill",
+        "sellerId": "vendor-0001609-2",
+        "customerId": "co-0001609",
+        "customerName": "Hawthorn Rock Printing, LLC",
+        "issued": "2025-12-08",
+        "due": "2026-01-07",
+        "amount": 32196,
+        "description": "Equipment servicing"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001609-1",
+      "ordered": "2025-11-26",
+      "deliveryId": "DN-0001609-1",
+      "delivered": "2025-12-05",
+      "invoiceId": "co-0000988-inv-0004"
+    },
+    {
+      "orderId": "PO-0001609-2",
+      "ordered": "2025-12-09",
+      "deliveryId": "DN-0001609-2",
+      "delivered": "2025-12-15",
+      "invoiceId": "vendor-0001609-1-bill"
+    }
+  ]
+}

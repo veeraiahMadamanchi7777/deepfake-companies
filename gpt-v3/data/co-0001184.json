@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001184",
+  "source": "gpt-v2/dataset/companies/002/co-0001184.json",
+  "design": 8,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 92284,
+      "owedByCustomers": 86886,
+      "stock": 9837,
+      "machines": 137686,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 39774,
+      "bankLoans": 11649,
+      "otherDebts": 0,
+      "ownersValue": 275270
+    },
+    "2024": {
+      "cash": 100459,
+      "owedByCustomers": 94583,
+      "stock": 10708,
+      "machines": 149883,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 43298,
+      "bankLoans": 12681,
+      "otherDebts": 0,
+      "ownersValue": 299654
+    },
+    "2025": {
+      "cash": 100541,
+      "owedByCustomers": 94660,
+      "stock": 10717,
+      "machines": 150005,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 43333,
+      "bankLoans": 12691,
+      "otherDebts": 0,
+      "ownersValue": 299899
+    }
+  },
+  "bank": {
+    "name": "Willowbend Test Bank",
+    "account": "TEST-0001184",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 103531,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 37836,
+        "balance": 141367
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -4840,
+        "balance": 136527
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -18109,
+        "balance": 118418
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 37835,
+        "balance": 156253
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -41842,
+        "balance": 114411
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 37835,
+        "balance": 152246
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -18109,
+        "balance": 134137
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 37835,
+        "balance": 171972
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -41842,
+        "balance": 130130
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -29589,
+        "balance": 100541
+      }
+    ],
+    "closing": 100541
+  },
+  "salesIds": [
+    "co-0001184-inv-0016",
+    "co-0001184-inv-0014",
+    "co-0001184-inv-0020",
+    "co-0001184-inv-0004",
+    "co-0001184-inv-0006"
+  ],
+  "billIds": [
+    "co-0001155-inv-0008",
+    "co-0000519-inv-0007",
+    "vendor-0001184-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001184-1",
+      "name": "Highland Park Business Supply, LLC",
+      "annualAmount": 345699,
+      "outstanding": 37885,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001184-1-bill",
+        "sellerId": "vendor-0001184-1",
+        "customerId": "co-0001184",
+        "customerName": "Stone Landing Landscaping, LLC",
+        "issued": "2025-12-20",
+        "due": "2026-01-19",
+        "amount": 37885,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001184-1",
+      "ordered": "2025-12-16",
+      "deliveryId": "DN-0001184-1",
+      "delivered": "2025-12-29",
+      "invoiceId": "co-0001155-inv-0008"
+    },
+    {
+      "orderId": "PO-0001184-2",
+      "ordered": "2025-12-13",
+      "deliveryId": "DN-0001184-2",
+      "delivered": "2025-12-27",
+      "invoiceId": "co-0000519-inv-0007"
+    }
+  ]
+}

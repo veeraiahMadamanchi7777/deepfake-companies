@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001331",
+  "source": "gpt-v2/dataset/companies/002/co-0001331.json",
+  "design": 3,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 315044,
+      "owedByCustomers": 170350,
+      "stock": 9860,
+      "machines": 14507,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 20719,
+      "bankLoans": 62904,
+      "otherDebts": 0,
+      "ownersValue": 426138
+    },
+    "2024": {
+      "cash": 331360,
+      "owedByCustomers": 179172,
+      "stock": 10370,
+      "machines": 15258,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 21792,
+      "bankLoans": 66162,
+      "otherDebts": 0,
+      "ownersValue": 448206
+    },
+    "2025": {
+      "cash": 360394,
+      "owedByCustomers": 194871,
+      "stock": 11279,
+      "machines": 16595,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 23701,
+      "bankLoans": 71959,
+      "otherDebts": 0,
+      "ownersValue": 487479
+    }
+  },
+  "bank": {
+    "name": "Alderbrook Test Bank",
+    "account": "TEST-0001331",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 330944,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 53398,
+        "balance": 384342
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -3594,
+        "balance": 380748
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -11435,
+        "balance": 369313
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 53398,
+        "balance": 422711
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -56954,
+        "balance": 365757
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 53398,
+        "balance": 419155
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -11435,
+        "balance": 407720
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 53398,
+        "balance": 461118
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -56954,
+        "balance": 404164
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -43770,
+        "balance": 360394
+      }
+    ],
+    "closing": 360394
+  },
+  "salesIds": [
+    "co-0001331-inv-0018",
+    "co-0001331-inv-0009",
+    "co-0001331-inv-0017",
+    "co-0001331-inv-0002",
+    "co-0001331-inv-0013"
+  ],
+  "billIds": [
+    "co-0000056-inv-0013",
+    "co-0001973-inv-0048",
+    "vendor-0001331-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001331-1",
+      "name": "Laurel Point Business Supply, LLC",
+      "annualAmount": 212278,
+      "outstanding": 16284,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001331-1-bill",
+        "sellerId": "vendor-0001331-1",
+        "customerId": "co-0001331",
+        "customerName": "Charlotte Cleaning Services, Inc.",
+        "issued": "2025-12-11",
+        "due": "2026-01-10",
+        "amount": 16284,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001331-1",
+      "ordered": "2025-12-02",
+      "deliveryId": "DN-0001331-1",
+      "delivered": "2025-12-09",
+      "invoiceId": "co-0000056-inv-0013"
+    },
+    {
+      "orderId": "PO-0001331-2",
+      "ordered": "2025-12-04",
+      "deliveryId": "DN-0001331-2",
+      "delivered": "2025-12-20",
+      "invoiceId": "co-0001973-inv-0048"
+    }
+  ]
+}

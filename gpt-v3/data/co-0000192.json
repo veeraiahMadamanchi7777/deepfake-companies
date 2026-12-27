@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000192",
+  "source": "gpt-v2/dataset/companies/000/co-0000192.json",
+  "design": 8,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 46261,
+      "owedByCustomers": 132566,
+      "stock": 0,
+      "machines": 2837,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 5593,
+      "bankLoans": 36369,
+      "otherDebts": 0,
+      "ownersValue": 139702
+    },
+    "2024": {
+      "cash": 46817,
+      "owedByCustomers": 134159,
+      "stock": 0,
+      "machines": 2871,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 5660,
+      "bankLoans": 36806,
+      "otherDebts": 0,
+      "ownersValue": 141381
+    },
+    "2025": {
+      "cash": 54603,
+      "owedByCustomers": 156470,
+      "stock": 0,
+      "machines": 3348,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 6601,
+      "bankLoans": 42927,
+      "otherDebts": 0,
+      "ownersValue": 164893
+    }
+  },
+  "bank": {
+    "name": "Willowbend Test Bank",
+    "account": "TEST-0000192",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 52650,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 24152,
+        "balance": 76802
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -2430,
+        "balance": 74372
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -4231,
+        "balance": 70141
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 24151,
+        "balance": 94292
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -29092,
+        "balance": 65200
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 24151,
+        "balance": 89351
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -4230,
+        "balance": 85121
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 24151,
+        "balance": 109272
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -29092,
+        "balance": 80180
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -25577,
+        "balance": 54603
+      }
+    ],
+    "closing": 54603
+  },
+  "salesIds": [
+    "co-0000192-inv-0019",
+    "co-0000192-inv-0020",
+    "co-0000192-inv-0001",
+    "co-0000192-inv-0013",
+    "co-0000192-inv-0012"
+  ],
+  "billIds": [
+    "co-0001470-inv-0006",
+    "co-0000187-inv-0006",
+    "vendor-0000192-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000192-1",
+      "name": "Laurel Lane Business Supply, LLC",
+      "annualAmount": 74593,
+      "outstanding": 4700,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000192-1-bill",
+        "sellerId": "vendor-0000192-1",
+        "customerId": "co-0000192",
+        "customerName": "Maple Springs Protective Services, LLC",
+        "issued": "2025-12-23",
+        "due": "2026-01-22",
+        "amount": 4700,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000192-1",
+      "ordered": "2025-12-12",
+      "deliveryId": "DN-0000192-1",
+      "delivered": "2025-12-24",
+      "invoiceId": "co-0001470-inv-0006"
+    },
+    {
+      "orderId": "PO-0000192-2",
+      "ordered": "2025-12-15",
+      "deliveryId": "DN-0000192-2",
+      "delivered": "2025-12-21",
+      "invoiceId": "co-0000187-inv-0006"
+    }
+  ]
+}

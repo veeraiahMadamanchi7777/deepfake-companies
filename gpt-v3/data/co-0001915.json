@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001915",
+  "source": "gpt-v2/dataset/companies/003/co-0001915.json",
+  "design": 3,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 46497,
+      "owedByCustomers": 76171,
+      "stock": 0,
+      "machines": 103003,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 21057,
+      "bankLoans": 24882,
+      "otherDebts": 0,
+      "ownersValue": 179732
+    },
+    "2024": {
+      "cash": 50741,
+      "owedByCustomers": 83123,
+      "stock": 0,
+      "machines": 112404,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 22979,
+      "bankLoans": 27153,
+      "otherDebts": 0,
+      "ownersValue": 196136
+    },
+    "2025": {
+      "cash": 51594,
+      "owedByCustomers": 84521,
+      "stock": 0,
+      "machines": 114294,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 23365,
+      "bankLoans": 27610,
+      "otherDebts": 0,
+      "ownersValue": 199434
+    }
+  },
+  "bank": {
+    "name": "Alderbrook Test Bank",
+    "account": "TEST-0001915",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 53196,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 16018,
+        "balance": 69214
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -2898,
+        "balance": 66316
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -8218,
+        "balance": 58098
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 16018,
+        "balance": 74116
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -15792,
+        "balance": 58324
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 16018,
+        "balance": 74342
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -8217,
+        "balance": 66125
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 16018,
+        "balance": 82143
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -15792,
+        "balance": 66351
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -14757,
+        "balance": 51594
+      }
+    ],
+    "closing": 51594
+  },
+  "salesIds": [
+    "co-0001915-inv-0002",
+    "co-0001915-inv-0001",
+    "co-0001915-inv-0003",
+    "co-0001915-inv-0007",
+    "co-0001915-inv-0015"
+  ],
+  "billIds": [
+    "co-0001256-inv-0006",
+    "co-0000635-inv-0009",
+    "vendor-0001915-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001915-1",
+      "name": "West Park Business Supply, LLC",
+      "annualAmount": 154657,
+      "outstanding": 18644,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001915-1-bill",
+        "sellerId": "vendor-0001915-1",
+        "customerId": "co-0001915",
+        "customerName": "Midtown Courier Service, Inc.",
+        "issued": "2025-12-18",
+        "due": "2026-01-17",
+        "amount": 18644,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001915-1",
+      "ordered": "2025-11-28",
+      "deliveryId": "DN-0001915-1",
+      "delivered": "2025-12-14",
+      "invoiceId": "co-0001256-inv-0006"
+    },
+    {
+      "orderId": "PO-0001915-2",
+      "ordered": "2025-10-29",
+      "deliveryId": "DN-0001915-2",
+      "delivered": "2025-11-02",
+      "invoiceId": "co-0000635-inv-0009"
+    }
+  ]
+}

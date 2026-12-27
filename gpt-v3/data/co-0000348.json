@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000348",
+  "source": "gpt-v2/dataset/companies/000/co-0000348.json",
+  "design": 4,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 512493,
+      "owedByCustomers": 391985,
+      "stock": 0,
+      "machines": 431442,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 74897,
+      "bankLoans": 78791,
+      "otherDebts": 0,
+      "ownersValue": 1182232
+    },
+    "2024": {
+      "cash": 546226,
+      "owedByCustomers": 417786,
+      "stock": 0,
+      "machines": 459840,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 79827,
+      "bankLoans": 83977,
+      "otherDebts": 0,
+      "ownersValue": 1260048
+    },
+    "2025": {
+      "cash": 572973,
+      "owedByCustomers": 438244,
+      "stock": 0,
+      "machines": 482357,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 83736,
+      "bankLoans": 88089,
+      "otherDebts": 0,
+      "ownersValue": 1321749
+    }
+  },
+  "bank": {
+    "name": "Willowbend Test Bank",
+    "account": "TEST-0000348",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 562744,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 80336,
+        "balance": 643080
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -25147,
+        "balance": 617933
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -39338,
+        "balance": 578595
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 80336,
+        "balance": 658931
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -67996,
+        "balance": 590935
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 80336,
+        "balance": 671271
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -39338,
+        "balance": 631933
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 80336,
+        "balance": 712269
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -67996,
+        "balance": 644273
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -71300,
+        "balance": 572973
+      }
+    ],
+    "closing": 572973
+  },
+  "salesIds": [
+    "co-0000348-inv-0003",
+    "co-0000348-inv-0015",
+    "co-0000348-inv-0005",
+    "co-0000348-inv-0011",
+    "co-0000348-inv-0009"
+  ],
+  "billIds": [
+    "co-0001610-inv-0002",
+    "co-0001610-inv-0001",
+    "vendor-0000348-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000348-1",
+      "name": "Laurel Point Business Supply, LLC",
+      "annualAmount": 706939,
+      "outstanding": 61978,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000348-1-bill",
+        "sellerId": "vendor-0000348-1",
+        "customerId": "co-0000348",
+        "customerName": "West View Courier Service, LLC",
+        "issued": "2025-12-10",
+        "due": "2026-01-09",
+        "amount": 61978,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000348-1",
+      "ordered": "2025-12-09",
+      "deliveryId": "DN-0000348-1",
+      "delivered": "2025-12-15",
+      "invoiceId": "co-0001610-inv-0002"
+    },
+    {
+      "orderId": "PO-0000348-2",
+      "ordered": "2025-10-26",
+      "deliveryId": "DN-0000348-2",
+      "delivered": "2025-10-31",
+      "invoiceId": "co-0001610-inv-0001"
+    }
+  ]
+}

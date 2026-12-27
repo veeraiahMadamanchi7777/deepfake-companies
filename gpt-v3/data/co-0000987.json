@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000987",
+  "source": "gpt-v2/dataset/companies/001/co-0000987.json",
+  "design": 3,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 151576,
+      "owedByCustomers": 56353,
+      "stock": 5642,
+      "machines": 107612,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 12480,
+      "bankLoans": 49610,
+      "otherDebts": 0,
+      "ownersValue": 259093
+    },
+    "2024": {
+      "cash": 153870,
+      "owedByCustomers": 57206,
+      "stock": 5728,
+      "machines": 109240,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 12669,
+      "bankLoans": 50361,
+      "otherDebts": 0,
+      "ownersValue": 263014
+    },
+    "2025": {
+      "cash": 164411,
+      "owedByCustomers": 61125,
+      "stock": 6120,
+      "machines": 116724,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 13537,
+      "bankLoans": 53811,
+      "otherDebts": 0,
+      "ownersValue": 281032
+    }
+  },
+  "bank": {
+    "name": "Alderbrook Test Bank",
+    "account": "TEST-0000987",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 158021,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 21692,
+        "balance": 179713
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -3200,
+        "balance": 176513
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -10342,
+        "balance": 166171
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 21691,
+        "balance": 187862
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -19117,
+        "balance": 168745
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 21691,
+        "balance": 190436
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -10342,
+        "balance": 180094
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 21691,
+        "balance": 201785
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -19117,
+        "balance": 182668
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -18257,
+        "balance": 164411
+      }
+    ],
+    "closing": 164411
+  },
+  "salesIds": [
+    "co-0000987-inv-0011",
+    "co-0000987-inv-0004",
+    "co-0000987-inv-0002",
+    "co-0000987-inv-0019",
+    "co-0000987-inv-0013"
+  ],
+  "billIds": [
+    "co-0000964-inv-0006",
+    "co-0000964-inv-0005",
+    "vendor-0000987-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000987-1",
+      "name": "West Park Business Supply, LLC",
+      "annualAmount": 168949,
+      "outstanding": 7869,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000987-1-bill",
+        "sellerId": "vendor-0000987-1",
+        "customerId": "co-0000987",
+        "customerName": "Turner Landscaping, LLC",
+        "issued": "2025-12-06",
+        "due": "2026-01-05",
+        "amount": 7869,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000987-1",
+      "ordered": "2025-12-05",
+      "deliveryId": "DN-0000987-1",
+      "delivered": "2025-12-20",
+      "invoiceId": "co-0000964-inv-0006"
+    },
+    {
+      "orderId": "PO-0000987-2",
+      "ordered": "2025-10-31",
+      "deliveryId": "DN-0000987-2",
+      "delivered": "2025-11-11",
+      "invoiceId": "co-0000964-inv-0005"
+    }
+  ]
+}

@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001409",
+  "source": "gpt-v2/dataset/companies/002/co-0001409.json",
+  "design": 1,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 377614,
+      "owedByCustomers": 246741,
+      "stock": 92895,
+      "machines": 565183,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 70654,
+      "bankLoans": 79055,
+      "otherDebts": 0,
+      "ownersValue": 1132724
+    },
+    "2024": {
+      "cash": 407940,
+      "owedByCustomers": 266557,
+      "stock": 100355,
+      "machines": 610573,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 76328,
+      "bankLoans": 85404,
+      "otherDebts": 0,
+      "ownersValue": 1223693
+    },
+    "2025": {
+      "cash": 446049,
+      "owedByCustomers": 291458,
+      "stock": 109730,
+      "machines": 667611,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 83458,
+      "bankLoans": 93382,
+      "otherDebts": 0,
+      "ownersValue": 1338008
+    }
+  },
+  "bank": {
+    "name": "Stonefield Test Bank",
+    "account": "TEST-0001409",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 412708,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 53222,
+        "balance": 465930
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -8422,
+        "balance": 457508
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -34057,
+        "balance": 423451
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 53222,
+        "balance": 476673
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -32783,
+        "balance": 443890
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 53221,
+        "balance": 497111
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -34057,
+        "balance": 463054
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 53221,
+        "balance": 516275
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -32783,
+        "balance": 483492
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -37443,
+        "balance": 446049
+      }
+    ],
+    "closing": 446049
+  },
+  "salesIds": [
+    "co-0001409-inv-0004",
+    "co-0001409-inv-0002",
+    "co-0001409-inv-0013",
+    "co-0001409-inv-0008",
+    "co-0001409-inv-0010"
+  ],
+  "billIds": [
+    "co-0000770-inv-0012",
+    "co-0000770-inv-0011",
+    "vendor-0001409-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001409-1",
+      "name": "West Lane Business Supply, LLC",
+      "annualAmount": 509763,
+      "outstanding": 46088,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001409-1-bill",
+        "sellerId": "vendor-0001409-1",
+        "customerId": "co-0001409",
+        "customerName": "Canyon Trail Machine Works, Inc.",
+        "issued": "2025-12-21",
+        "due": "2026-01-20",
+        "amount": 46088,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001409-1",
+      "ordered": "2025-11-29",
+      "deliveryId": "DN-0001409-1",
+      "delivered": "2025-12-13",
+      "invoiceId": "co-0000770-inv-0012"
+    },
+    {
+      "orderId": "PO-0001409-2",
+      "ordered": "2025-10-10",
+      "deliveryId": "DN-0001409-2",
+      "delivered": "2025-10-25",
+      "invoiceId": "co-0000770-inv-0011"
+    }
+  ]
+}

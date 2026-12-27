@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001729",
+  "source": "gpt-v2/dataset/companies/003/co-0001729.json",
+  "design": 1,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 232174,
+      "owedByCustomers": 114459,
+      "stock": 43793,
+      "machines": 184729,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 40529,
+      "bankLoans": 84260,
+      "otherDebts": 0,
+      "ownersValue": 450366
+    },
+    "2024": {
+      "cash": 246010,
+      "owedByCustomers": 121280,
+      "stock": 46403,
+      "machines": 195738,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 42944,
+      "bankLoans": 89281,
+      "otherDebts": 0,
+      "ownersValue": 477206
+    },
+    "2025": {
+      "cash": 281648,
+      "owedByCustomers": 138849,
+      "stock": 53125,
+      "machines": 224093,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 49165,
+      "bankLoans": 102215,
+      "otherDebts": 0,
+      "ownersValue": 546335
+    }
+  },
+  "bank": {
+    "name": "Stonefield Test Bank",
+    "account": "TEST-0001729",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 271127,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 38448,
+        "balance": 309575
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -4305,
+        "balance": 305270
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -31075,
+        "balance": 274195
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 38448,
+        "balance": 312643
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -26125,
+        "balance": 286518
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 38448,
+        "balance": 324966
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -31075,
+        "balance": 293891
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 38447,
+        "balance": 332338
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -26125,
+        "balance": 306213
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -24565,
+        "balance": 281648
+      }
+    ],
+    "closing": 281648
+  },
+  "salesIds": [
+    "co-0001729-inv-0002",
+    "co-0001729-inv-0005",
+    "co-0001729-inv-0003",
+    "co-0001729-inv-0001",
+    "co-0001729-inv-0004"
+  ],
+  "billIds": [
+    "co-0001744-inv-0012",
+    "co-0001744-inv-0011",
+    "vendor-0001729-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001729-1",
+      "name": "Stone Park Business Supply, LLC",
+      "annualAmount": 490890,
+      "outstanding": 24208,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001729-1-bill",
+        "sellerId": "vendor-0001729-1",
+        "customerId": "co-0001729",
+        "customerName": "Sullivan Heating & Air, Inc.",
+        "issued": "2025-12-06",
+        "due": "2026-01-05",
+        "amount": 24208,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001729-1",
+      "ordered": "2025-12-01",
+      "deliveryId": "DN-0001729-1",
+      "delivered": "2025-12-10",
+      "invoiceId": "co-0001744-inv-0012"
+    },
+    {
+      "orderId": "PO-0001729-2",
+      "ordered": "2025-09-16",
+      "deliveryId": "DN-0001729-2",
+      "delivered": "2025-09-28",
+      "invoiceId": "co-0001744-inv-0011"
+    }
+  ]
+}

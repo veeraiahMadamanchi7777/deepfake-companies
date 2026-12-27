@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000019",
+  "source": "gpt-v2/dataset/companies/000/co-0000019.json",
+  "design": 3,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 435872,
+      "owedByCustomers": 345802,
+      "stock": 27417,
+      "machines": 139926,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 53507,
+      "bankLoans": 69274,
+      "otherDebts": 0,
+      "ownersValue": 826236
+    },
+    "2024": {
+      "cash": 460181,
+      "owedByCustomers": 365088,
+      "stock": 28946,
+      "machines": 147730,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 56491,
+      "bankLoans": 73138,
+      "otherDebts": 0,
+      "ownersValue": 872316
+    },
+    "2025": {
+      "cash": 485859,
+      "owedByCustomers": 385460,
+      "stock": 30561,
+      "machines": 155973,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 59643,
+      "bankLoans": 77219,
+      "otherDebts": 0,
+      "ownersValue": 920991
+    }
+  },
+  "bank": {
+    "name": "Alderbrook Test Bank",
+    "account": "TEST-0000019",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 504802,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 45762,
+        "balance": 550564
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -15994,
+        "balance": 534570
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -24462,
+        "balance": 510108
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 45762,
+        "balance": 555870
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -45312,
+        "balance": 510558
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 45762,
+        "balance": 556320
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -24462,
+        "balance": 531858
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 45761,
+        "balance": 577619
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -45312,
+        "balance": 532307
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -46448,
+        "balance": 485859
+      }
+    ],
+    "closing": 485859
+  },
+  "salesIds": [
+    "co-0000019-inv-0011",
+    "co-0000019-inv-0021",
+    "co-0000019-inv-0005",
+    "co-0000019-inv-0013",
+    "co-0000019-inv-0015"
+  ],
+  "billIds": [
+    "co-0001939-inv-0004",
+    "co-0001939-inv-0003",
+    "vendor-0000019-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000019-1",
+      "name": "Laurel Creek Business Supply, LLC",
+      "annualAmount": 426027,
+      "outstanding": 43186,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000019-1-bill",
+        "sellerId": "vendor-0000019-1",
+        "customerId": "co-0000019",
+        "customerName": "Brook Lake Linen Service, Inc.",
+        "issued": "2025-12-14",
+        "due": "2026-01-13",
+        "amount": 43186,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000019-1",
+      "ordered": "2025-11-29",
+      "deliveryId": "DN-0000019-1",
+      "delivered": "2025-12-07",
+      "invoiceId": "co-0001939-inv-0004"
+    },
+    {
+      "orderId": "PO-0000019-2",
+      "ordered": "2025-10-31",
+      "deliveryId": "DN-0000019-2",
+      "delivered": "2025-11-06",
+      "invoiceId": "co-0001939-inv-0003"
+    }
+  ]
+}

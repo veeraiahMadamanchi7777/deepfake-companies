@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001419",
+  "source": "gpt-v2/dataset/companies/002/co-0001419.json",
+  "design": 3,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 306875,
+      "owedByCustomers": 720044,
+      "stock": 0,
+      "machines": 76112,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 57702,
+      "bankLoans": 121397,
+      "otherDebts": 0,
+      "ownersValue": 923932
+    },
+    "2024": {
+      "cash": 308297,
+      "owedByCustomers": 723382,
+      "stock": 0,
+      "machines": 76465,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 57969,
+      "bankLoans": 121960,
+      "otherDebts": 0,
+      "ownersValue": 928215
+    },
+    "2025": {
+      "cash": 345541,
+      "owedByCustomers": 810770,
+      "stock": 0,
+      "machines": 85702,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 64972,
+      "bankLoans": 136693,
+      "otherDebts": 0,
+      "ownersValue": 1040348
+    }
+  },
+  "bank": {
+    "name": "Alderbrook Test Bank",
+    "account": "TEST-0001419",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 316922,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 144715,
+        "balance": 461637
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -13422,
+        "balance": 448215
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -42349,
+        "balance": 405866
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 144715,
+        "balance": 550581
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -147492,
+        "balance": 403089
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 144714,
+        "balance": 547803
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -42349,
+        "balance": 505454
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 144714,
+        "balance": 650168
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -147492,
+        "balance": 502676
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -157135,
+        "balance": 345541
+      }
+    ],
+    "closing": 345541
+  },
+  "salesIds": [
+    "co-0001419-inv-0004",
+    "co-0001419-inv-0013",
+    "co-0001419-inv-0009",
+    "co-0001419-inv-0015",
+    "co-0001419-inv-0011"
+  ],
+  "billIds": [
+    "co-0000149-inv-0055",
+    "co-0000789-inv-0090",
+    "vendor-0001419-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001419-1",
+      "name": "Laurel Bridge Business Supply, LLC",
+      "annualAmount": 777913,
+      "outstanding": 40494,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001419-1-bill",
+        "sellerId": "vendor-0001419-1",
+        "customerId": "co-0001419",
+        "customerName": "Iron Meadow Architects, LLC",
+        "issued": "2025-12-08",
+        "due": "2026-01-07",
+        "amount": 40494,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001419-1",
+      "ordered": "2025-12-26",
+      "deliveryId": "DN-0001419-1",
+      "delivered": "2025-12-30",
+      "invoiceId": "co-0000149-inv-0055"
+    },
+    {
+      "orderId": "PO-0001419-2",
+      "ordered": "2025-10-28",
+      "deliveryId": "DN-0001419-2",
+      "delivered": "2025-11-08",
+      "invoiceId": "co-0000789-inv-0090"
+    }
+  ]
+}

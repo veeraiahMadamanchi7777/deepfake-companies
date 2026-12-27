@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000875",
+  "source": "gpt-v2/dataset/companies/001/co-0000875.json",
+  "design": 3,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 69298,
+      "owedByCustomers": 82032,
+      "stock": 3704,
+      "machines": 3215,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 6849,
+      "bankLoans": 36733,
+      "otherDebts": 0,
+      "ownersValue": 114667
+    },
+    "2024": {
+      "cash": 72976,
+      "owedByCustomers": 86386,
+      "stock": 3901,
+      "machines": 3386,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 7212,
+      "bankLoans": 38683,
+      "otherDebts": 0,
+      "ownersValue": 120754
+    },
+    "2025": {
+      "cash": 80926,
+      "owedByCustomers": 95797,
+      "stock": 4326,
+      "machines": 3755,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 7998,
+      "bankLoans": 42897,
+      "otherDebts": 0,
+      "ownersValue": 133909
+    }
+  },
+  "bank": {
+    "name": "Alderbrook Test Bank",
+    "account": "TEST-0000875",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 77321,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 15794,
+        "balance": 93115
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -1167,
+        "balance": 91948
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -4387,
+        "balance": 87561
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 15794,
+        "balance": 103355
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -18742,
+        "balance": 84613
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 15794,
+        "balance": 100407
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -4386,
+        "balance": 96021
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 15793,
+        "balance": 111814
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -18742,
+        "balance": 93072
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -12146,
+        "balance": 80926
+      }
+    ],
+    "closing": 80926
+  },
+  "salesIds": [
+    "co-0000875-inv-0004",
+    "co-0000875-inv-0007",
+    "co-0000875-inv-0009",
+    "co-0000875-inv-0001",
+    "co-0000875-inv-0005"
+  ],
+  "billIds": [
+    "co-0001523-inv-0004",
+    "co-0000249-inv-0022",
+    "vendor-0000875-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000875-1",
+      "name": "West Lane Business Supply, LLC",
+      "annualAmount": 82511,
+      "outstanding": 4521,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000875-1-bill",
+        "sellerId": "vendor-0000875-1",
+        "customerId": "co-0000875",
+        "customerName": "Orlando Cleaning Services, LLC",
+        "issued": "2025-12-12",
+        "due": "2026-01-11",
+        "amount": 4521,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000875-1",
+      "ordered": "2025-11-26",
+      "deliveryId": "DN-0000875-1",
+      "delivered": "2025-12-05",
+      "invoiceId": "co-0001523-inv-0004"
+    },
+    {
+      "orderId": "PO-0000875-2",
+      "ordered": "2025-10-31",
+      "deliveryId": "DN-0000875-2",
+      "delivered": "2025-11-04",
+      "invoiceId": "co-0000249-inv-0022"
+    }
+  ]
+}

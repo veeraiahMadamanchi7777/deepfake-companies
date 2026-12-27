@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001392",
+  "source": "gpt-v2/dataset/companies/002/co-0001392.json",
+  "design": 8,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 877836,
+      "owedByCustomers": 551271,
+      "stock": 52098,
+      "machines": 344815,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 59825,
+      "bankLoans": 64342,
+      "otherDebts": 0,
+      "ownersValue": 1701853
+    },
+    "2024": {
+      "cash": 904839,
+      "owedByCustomers": 568229,
+      "stock": 53701,
+      "machines": 355422,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 61665,
+      "bankLoans": 66321,
+      "otherDebts": 0,
+      "ownersValue": 1754205
+    },
+    "2025": {
+      "cash": 980581,
+      "owedByCustomers": 615794,
+      "stock": 58196,
+      "machines": 385173,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 66827,
+      "bankLoans": 71873,
+      "otherDebts": 0,
+      "ownersValue": 1901044
+    }
+  },
+  "bank": {
+    "name": "Willowbend Test Bank",
+    "account": "TEST-0001392",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 1054228,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 79768,
+        "balance": 1133996
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -40167,
+        "balance": 1093829
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -46583,
+        "balance": 1047246
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 79768,
+        "balance": 1127014
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -87650,
+        "balance": 1039364
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 79768,
+        "balance": 1119132
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -46582,
+        "balance": 1072550
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 79768,
+        "balance": 1152318
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -87650,
+        "balance": 1064668
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -84087,
+        "balance": 980581
+      }
+    ],
+    "closing": 980581
+  },
+  "salesIds": [
+    "co-0001392-inv-0018",
+    "co-0001392-inv-0017",
+    "co-0001392-inv-0013",
+    "co-0001392-inv-0020",
+    "co-0001392-inv-0009"
+  ],
+  "billIds": [
+    "co-0001387-inv-0034",
+    "co-0000765-inv-0015",
+    "vendor-0001392-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001392-1",
+      "name": "Valley Lane Business Supply, LLC",
+      "annualAmount": 907146,
+      "outstanding": 49707,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001392-1-bill",
+        "sellerId": "vendor-0001392-1",
+        "customerId": "co-0001392",
+        "customerName": "Summit Field Linen Service, LLC",
+        "issued": "2025-12-07",
+        "due": "2026-01-06",
+        "amount": 49707,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001392-1",
+      "ordered": "2025-12-03",
+      "deliveryId": "DN-0001392-1",
+      "delivered": "2025-12-08",
+      "invoiceId": "co-0001387-inv-0034"
+    },
+    {
+      "orderId": "PO-0001392-2",
+      "ordered": "2025-12-17",
+      "deliveryId": "DN-0001392-2",
+      "delivered": "2025-12-29",
+      "invoiceId": "co-0000765-inv-0015"
+    }
+  ]
+}

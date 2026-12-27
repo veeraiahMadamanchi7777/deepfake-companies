@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000943",
+  "source": "gpt-v2/dataset/companies/001/co-0000943.json",
+  "design": 7,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 306739,
+      "owedByCustomers": 106484,
+      "stock": 5978,
+      "machines": 515888,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 18504,
+      "bankLoans": 296555,
+      "otherDebts": 0,
+      "ownersValue": 620030
+    },
+    "2024": {
+      "cash": 319826,
+      "owedByCustomers": 111027,
+      "stock": 6233,
+      "machines": 537898,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 19294,
+      "bankLoans": 309207,
+      "otherDebts": 0,
+      "ownersValue": 646483
+    },
+    "2025": {
+      "cash": 325894,
+      "owedByCustomers": 113134,
+      "stock": 6351,
+      "machines": 548104,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 19660,
+      "bankLoans": 315074,
+      "otherDebts": 0,
+      "ownersValue": 658749
+    }
+  },
+  "bank": {
+    "name": "Alderbrook Test Bank",
+    "account": "TEST-0000943",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 309832,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 43589,
+        "balance": 353421
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -56920,
+        "balance": 296501
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -13799,
+        "balance": 282702
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 43589,
+        "balance": 326291
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -26088,
+        "balance": 300203
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 43588,
+        "balance": 343791
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -13799,
+        "balance": 329992
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 43588,
+        "balance": 373580
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -26088,
+        "balance": 347492
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -21598,
+        "balance": 325894
+      }
+    ],
+    "closing": 325894
+  },
+  "salesIds": [
+    "co-0000943-inv-0008",
+    "co-0000943-inv-0014",
+    "co-0000943-inv-0012",
+    "co-0000943-inv-0006",
+    "co-0000943-inv-0010"
+  ],
+  "billIds": [
+    "co-0000945-inv-0006",
+    "co-0001596-inv-0008",
+    "vendor-0000943-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000943-1",
+      "name": "Pine Creek Business Supply, LLC",
+      "annualAmount": 153933,
+      "outstanding": 7169,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000943-1-bill",
+        "sellerId": "vendor-0000943-1",
+        "customerId": "co-0000943",
+        "customerName": "South Ridge Inn, Inc.",
+        "issued": "2025-12-11",
+        "due": "2026-01-10",
+        "amount": 7169,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000943-1",
+      "ordered": "2025-11-25",
+      "deliveryId": "DN-0000943-1",
+      "delivered": "2025-12-02",
+      "invoiceId": "co-0000945-inv-0006"
+    },
+    {
+      "orderId": "PO-0000943-2",
+      "ordered": "2025-11-10",
+      "deliveryId": "DN-0000943-2",
+      "delivered": "2025-11-22",
+      "invoiceId": "co-0001596-inv-0008"
+    }
+  ]
+}

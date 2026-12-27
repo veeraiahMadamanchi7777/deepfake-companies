@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001278",
+  "source": "gpt-v2/dataset/companies/002/co-0001278.json",
+  "design": 6,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 875000,
+      "owedByCustomers": 547610,
+      "stock": 0,
+      "machines": 2405426,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 218702,
+      "bankLoans": 1338472,
+      "otherDebts": 0,
+      "ownersValue": 2270862
+    },
+    "2024": {
+      "cash": 904757,
+      "owedByCustomers": 566233,
+      "stock": 0,
+      "machines": 2487232,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 226140,
+      "bankLoans": 1383992,
+      "otherDebts": 0,
+      "ownersValue": 2348090
+    },
+    "2025": {
+      "cash": 1059496,
+      "owedByCustomers": 663075,
+      "stock": 0,
+      "machines": 2912618,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 264816,
+      "bankLoans": 1620693,
+      "otherDebts": 0,
+      "ownersValue": 2749680
+    }
+  },
+  "bank": {
+    "name": "Foxhaven Test Bank",
+    "account": "TEST-0001278",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 1023787,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 129050,
+        "balance": 1152837
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -16206,
+        "balance": 1136631
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -107763,
+        "balance": 1028868
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 129050,
+        "balance": 1157918
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -78571,
+        "balance": 1079347
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 129050,
+        "balance": 1208397
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -107762,
+        "balance": 1100635
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 129049,
+        "balance": 1229684
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -78571,
+        "balance": 1151113
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -91617,
+        "balance": 1059496
+      }
+    ],
+    "closing": 1059496
+  },
+  "salesIds": [
+    "co-0001278-inv-0006",
+    "co-0001278-inv-0022",
+    "co-0001278-inv-0036",
+    "co-0001278-inv-0008",
+    "co-0001278-inv-0025"
+  ],
+  "billIds": [
+    "co-0001275-inv-0005",
+    "co-0001275-inv-0004",
+    "vendor-0001278-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001278-1",
+      "name": "Laurel Bridge Business Supply, LLC",
+      "annualAmount": 2148615,
+      "outstanding": 241351,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001278-1-bill",
+        "sellerId": "vendor-0001278-1",
+        "customerId": "co-0001278",
+        "customerName": "Houston Transport, Inc.",
+        "issued": "2025-12-10",
+        "due": "2026-01-09",
+        "amount": 241351,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001278-1",
+      "ordered": "2025-12-18",
+      "deliveryId": "DN-0001278-1",
+      "delivered": "2025-12-23",
+      "invoiceId": "co-0001275-inv-0005"
+    },
+    {
+      "orderId": "PO-0001278-2",
+      "ordered": "2025-10-29",
+      "deliveryId": "DN-0001278-2",
+      "delivered": "2025-11-13",
+      "invoiceId": "co-0001275-inv-0004"
+    }
+  ]
+}

@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000268",
+  "source": "gpt-v2/dataset/companies/000/co-0000268.json",
+  "design": 4,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 123253,
+      "owedByCustomers": 153124,
+      "stock": 0,
+      "machines": 15269,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 16591,
+      "bankLoans": 44344,
+      "otherDebts": 0,
+      "ownersValue": 230711
+    },
+    "2024": {
+      "cash": 123508,
+      "owedByCustomers": 153441,
+      "stock": 0,
+      "machines": 15301,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 16625,
+      "bankLoans": 44435,
+      "otherDebts": 0,
+      "ownersValue": 231190
+    },
+    "2025": {
+      "cash": 132977,
+      "owedByCustomers": 165205,
+      "stock": 0,
+      "machines": 16474,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 17900,
+      "bankLoans": 47842,
+      "otherDebts": 0,
+      "ownersValue": 248914
+    }
+  },
+  "bank": {
+    "name": "Willowbend Test Bank",
+    "account": "TEST-0000268",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 140978,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 31347,
+        "balance": 172325
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -5232,
+        "balance": 167093
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -8898,
+        "balance": 158195
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 31346,
+        "balance": 189541
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -41008,
+        "balance": 148533
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 31346,
+        "balance": 179879
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -8898,
+        "balance": 170981
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 31346,
+        "balance": 202327
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -41008,
+        "balance": 161319
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -28342,
+        "balance": 132977
+      }
+    ],
+    "closing": 132977
+  },
+  "salesIds": [
+    "co-0000268-inv-0001",
+    "co-0000268-inv-0013",
+    "co-0000268-inv-0005",
+    "co-0000268-inv-0011",
+    "co-0000268-inv-0007"
+  ],
+  "billIds": [
+    "co-0001542-inv-0012",
+    "co-0001542-inv-0011",
+    "vendor-0000268-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000268-1",
+      "name": "Laurel Bridge Business Supply, LLC",
+      "annualAmount": 140062,
+      "outstanding": 11128,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000268-1-bill",
+        "sellerId": "vendor-0000268-1",
+        "customerId": "co-0000268",
+        "customerName": "Birch Bend Design Studio, LLC",
+        "issued": "2025-12-07",
+        "due": "2026-01-06",
+        "amount": 11128,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000268-1",
+      "ordered": "2025-12-27",
+      "deliveryId": "DN-0000268-1",
+      "delivered": "2025-12-31",
+      "invoiceId": "co-0001542-inv-0012"
+    },
+    {
+      "orderId": "PO-0000268-2",
+      "ordered": "2025-09-06",
+      "deliveryId": "DN-0000268-2",
+      "delivered": "2025-09-19",
+      "invoiceId": "co-0001542-inv-0011"
+    }
+  ]
+}

@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001512",
+  "source": "gpt-v2/dataset/companies/003/co-0001512.json",
+  "design": 8,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 77522,
+      "owedByCustomers": 136942,
+      "stock": 12779,
+      "machines": 122981,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 118882,
+      "bankLoans": 40871,
+      "otherDebts": 0,
+      "ownersValue": 190471
+    },
+    "2024": {
+      "cash": 85535,
+      "owedByCustomers": 151096,
+      "stock": 14100,
+      "machines": 135691,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 131170,
+      "bankLoans": 45095,
+      "otherDebts": 0,
+      "ownersValue": 210157
+    },
+    "2025": {
+      "cash": 83400,
+      "owedByCustomers": 147325,
+      "stock": 13748,
+      "machines": 132305,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 127896,
+      "bankLoans": 43970,
+      "otherDebts": 0,
+      "ownersValue": 204912
+    }
+  },
+  "bank": {
+    "name": "Willowbend Test Bank",
+    "account": "TEST-0001512",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 90544,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 34318,
+        "balance": 124862
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -4382,
+        "balance": 120480
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -52271,
+        "balance": 68209
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 34318,
+        "balance": 102527
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -12792,
+        "balance": 89735
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 34317,
+        "balance": 124052
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -52270,
+        "balance": 71782
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 34317,
+        "balance": 106099
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -12792,
+        "balance": 93307
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -9907,
+        "balance": 83400
+      }
+    ],
+    "closing": 83400
+  },
+  "salesIds": [
+    "co-0001512-inv-0001",
+    "co-0001512-inv-0013",
+    "co-0001512-inv-0009",
+    "co-0001512-inv-0002",
+    "co-0001512-inv-0007"
+  ],
+  "billIds": [
+    "co-0000893-inv-0002",
+    "co-0000893-inv-0001",
+    "vendor-0001512-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001512-1",
+      "name": "West Creek Business Supply, LLC",
+      "annualAmount": 980130,
+      "outstanding": 93985,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001512-1-bill",
+        "sellerId": "vendor-0001512-1",
+        "customerId": "co-0001512",
+        "customerName": "Orlando Produce Supply, LLC",
+        "issued": "2025-12-07",
+        "due": "2026-01-06",
+        "amount": 93985,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001512-1",
+      "ordered": "2025-12-08",
+      "deliveryId": "DN-0001512-1",
+      "delivered": "2025-12-19",
+      "invoiceId": "co-0000893-inv-0002"
+    },
+    {
+      "orderId": "PO-0001512-2",
+      "ordered": "2025-11-02",
+      "deliveryId": "DN-0001512-2",
+      "delivered": "2025-11-06",
+      "invoiceId": "co-0000893-inv-0001"
+    }
+  ]
+}

@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001576",
+  "source": "gpt-v2/dataset/companies/003/co-0001576.json",
+  "design": 8,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 140035,
+      "owedByCustomers": 8444,
+      "stock": 2909,
+      "machines": 62672,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 16446,
+      "bankLoans": 0,
+      "otherDebts": 0,
+      "ownersValue": 197614
+    },
+    "2024": {
+      "cash": 150504,
+      "owedByCustomers": 9075,
+      "stock": 3126,
+      "machines": 67358,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 17676,
+      "bankLoans": 0,
+      "otherDebts": 0,
+      "ownersValue": 212387
+    },
+    "2025": {
+      "cash": 171913,
+      "owedByCustomers": 10366,
+      "stock": 3571,
+      "machines": 76939,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 20190,
+      "bankLoans": 0,
+      "otherDebts": 0,
+      "ownersValue": 242599
+    }
+  },
+  "bank": {
+    "name": "Willowbend Test Bank",
+    "account": "TEST-0001576",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 159783,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 46399,
+        "balance": 206182
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -19562,
+        "balance": 186620
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -13577,
+        "balance": 173043
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 46399,
+        "balance": 219442
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -47892,
+        "balance": 171550
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 46399,
+        "balance": 217949
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -13576,
+        "balance": 204373
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 46398,
+        "balance": 250771
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -47892,
+        "balance": 202879
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -30966,
+        "balance": 171913
+      }
+    ],
+    "closing": 171913
+  },
+  "salesIds": [
+    "co-0001576-inv-0006",
+    "co-0001576-inv-0010",
+    "co-0001576-inv-0002",
+    "co-0001576-inv-0004",
+    "co-0001576-inv-0001"
+  ],
+  "billIds": [
+    "co-0001587-inv-0004",
+    "co-0001587-inv-0003",
+    "vendor-0001576-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001576-1",
+      "name": "Haven Lane Business Supply, LLC",
+      "annualAmount": 169843,
+      "outstanding": 8376,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001576-1-bill",
+        "sellerId": "vendor-0001576-1",
+        "customerId": "co-0001576",
+        "customerName": "Barton Valley Learning Center, LLC",
+        "issued": "2025-12-19",
+        "due": "2026-01-18",
+        "amount": 8376,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001576-1",
+      "ordered": "2025-12-13",
+      "deliveryId": "DN-0001576-1",
+      "delivered": "2025-12-26",
+      "invoiceId": "co-0001587-inv-0004"
+    },
+    {
+      "orderId": "PO-0001576-2",
+      "ordered": "2025-12-05",
+      "deliveryId": "DN-0001576-2",
+      "delivered": "2025-12-11",
+      "invoiceId": "co-0001587-inv-0003"
+    }
+  ]
+}

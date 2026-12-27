@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000333",
+  "source": "gpt-v2/dataset/companies/000/co-0000333.json",
+  "design": 5,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 541722,
+      "owedByCustomers": 360160,
+      "stock": 31512,
+      "machines": 210720,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 198359,
+      "bankLoans": 161466,
+      "otherDebts": 0,
+      "ownersValue": 784289
+    },
+    "2024": {
+      "cash": 595774,
+      "owedByCustomers": 396096,
+      "stock": 34657,
+      "machines": 231745,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 218151,
+      "bankLoans": 177577,
+      "otherDebts": 0,
+      "ownersValue": 862544
+    },
+    "2025": {
+      "cash": 603911,
+      "owedByCustomers": 401506,
+      "stock": 35130,
+      "machines": 234910,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 221131,
+      "bankLoans": 180002,
+      "otherDebts": 0,
+      "ownersValue": 874324
+    }
+  },
+  "bank": {
+    "name": "Stonefield Test Bank",
+    "account": "TEST-0000333",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 615094,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 83452,
+        "balance": 698546
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -12159,
+        "balance": 686387
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -133566,
+        "balance": 552821
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 83452,
+        "balance": 636273
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -24092,
+        "balance": 612181
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 83452,
+        "balance": 695633
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -133565,
+        "balance": 562068
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 83451,
+        "balance": 645519
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -24092,
+        "balance": 621427
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -17516,
+        "balance": 603911
+      }
+    ],
+    "closing": 603911
+  },
+  "salesIds": [
+    "co-0000333-inv-0001",
+    "co-0000333-inv-0006",
+    "co-0000333-inv-0009",
+    "co-0000333-inv-0017",
+    "co-0000333-inv-0011"
+  ],
+  "billIds": [
+    "co-0001631-inv-0002",
+    "co-0001631-inv-0001",
+    "vendor-0000333-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000333-1",
+      "name": "Pine Creek Business Supply, LLC",
+      "annualAmount": 2341997,
+      "outstanding": 166827,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000333-1-bill",
+        "sellerId": "vendor-0000333-1",
+        "customerId": "co-0000333",
+        "customerName": "Fox Springs Produce Supply, LLC",
+        "issued": "2025-12-21",
+        "due": "2026-01-20",
+        "amount": 166827,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000333-1",
+      "ordered": "2025-12-21",
+      "deliveryId": "DN-0000333-1",
+      "delivered": "2025-12-30",
+      "invoiceId": "co-0001631-inv-0002"
+    },
+    {
+      "orderId": "PO-0000333-2",
+      "ordered": "2025-11-05",
+      "deliveryId": "DN-0000333-2",
+      "delivered": "2025-11-15",
+      "invoiceId": "co-0001631-inv-0001"
+    }
+  ]
+}

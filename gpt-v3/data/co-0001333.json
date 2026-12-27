@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001333",
+  "source": "gpt-v2/dataset/companies/002/co-0001333.json",
+  "design": 5,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 96660,
+      "owedByCustomers": 62571,
+      "stock": 37965,
+      "machines": 214359,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 51245,
+      "bankLoans": 98357,
+      "otherDebts": 0,
+      "ownersValue": 261953
+    },
+    "2024": {
+      "cash": 103272,
+      "owedByCustomers": 66851,
+      "stock": 40562,
+      "machines": 229022,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 54750,
+      "bankLoans": 105085,
+      "otherDebts": 0,
+      "ownersValue": 279872
+    },
+    "2025": {
+      "cash": 106857,
+      "owedByCustomers": 69172,
+      "stock": 41970,
+      "machines": 236972,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 56651,
+      "bankLoans": 108733,
+      "otherDebts": 0,
+      "ownersValue": 289587
+    }
+  },
+  "bank": {
+    "name": "Stonefield Test Bank",
+    "account": "TEST-0001333",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 107278,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 29967,
+        "balance": 137245
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -4243,
+        "balance": 133002
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -24550,
+        "balance": 108452
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 29967,
+        "balance": 138419
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -24025,
+        "balance": 114394
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 29967,
+        "balance": 144361
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -24550,
+        "balance": 119811
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 29967,
+        "balance": 149778
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -24025,
+        "balance": 125753
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -18896,
+        "balance": 106857
+      }
+    ],
+    "closing": 106857
+  },
+  "salesIds": [
+    "co-0001333-inv-0012",
+    "co-0001333-inv-0005",
+    "co-0001333-inv-0008",
+    "co-0001333-inv-0016",
+    "co-0001333-inv-0003"
+  ],
+  "billIds": [
+    "co-0000038-inv-0004",
+    "co-0000695-inv-0009",
+    "vendor-0001333-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001333-1",
+      "name": "West Point Business Supply, LLC",
+      "annualAmount": 404994,
+      "outstanding": 41054,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001333-1-bill",
+        "sellerId": "vendor-0001333-1",
+        "customerId": "co-0001333",
+        "customerName": "Copper Heights Heating & Air, LLC",
+        "issued": "2025-12-04",
+        "due": "2026-01-03",
+        "amount": 41054,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001333-1",
+      "ordered": "2025-12-18",
+      "deliveryId": "DN-0001333-1",
+      "delivered": "2025-12-23",
+      "invoiceId": "co-0000038-inv-0004"
+    },
+    {
+      "orderId": "PO-0001333-2",
+      "ordered": "2025-12-14",
+      "deliveryId": "DN-0001333-2",
+      "delivered": "2025-12-25",
+      "invoiceId": "co-0000695-inv-0009"
+    }
+  ]
+}

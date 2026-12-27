@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001318",
+  "source": "gpt-v2/dataset/companies/002/co-0001318.json",
+  "design": 6,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 567248,
+      "owedByCustomers": 96324,
+      "stock": 8546,
+      "machines": 848913,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 53540,
+      "bankLoans": 209927,
+      "otherDebts": 0,
+      "ownersValue": 1257564
+    },
+    "2024": {
+      "cash": 605002,
+      "owedByCustomers": 102735,
+      "stock": 9115,
+      "machines": 905414,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 57103,
+      "bankLoans": 223899,
+      "otherDebts": 0,
+      "ownersValue": 1341264
+    },
+    "2025": {
+      "cash": 654603,
+      "owedByCustomers": 111158,
+      "stock": 9862,
+      "machines": 979644,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 61785,
+      "bankLoans": 242255,
+      "otherDebts": 0,
+      "ownersValue": 1451227
+    }
+  },
+  "bank": {
+    "name": "Foxhaven Test Bank",
+    "account": "TEST-0001318",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 605276,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 76719,
+        "balance": 681995
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -84244,
+        "balance": 597751
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -21426,
+        "balance": 576325
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 76719,
+        "balance": 653044
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -44500,
+        "balance": 608544
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 76718,
+        "balance": 685262
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -21426,
+        "balance": 663836
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 76718,
+        "balance": 740554
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -44500,
+        "balance": 696054
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -41451,
+        "balance": 654603
+      }
+    ],
+    "closing": 654603
+  },
+  "salesIds": [
+    "co-0001318-inv-0007",
+    "co-0001318-inv-0006",
+    "co-0001318-inv-0004",
+    "co-0001318-inv-0002",
+    "co-0001318-inv-0003"
+  ],
+  "billIds": [
+    "co-0000687-inv-0002",
+    "co-0000687-inv-0001",
+    "vendor-0001318-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001318-1",
+      "name": "Valley Point Business Supply, LLC",
+      "annualAmount": 68175,
+      "outstanding": 8218,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001318-1-bill",
+        "sellerId": "vendor-0001318-1",
+        "customerId": "co-0001318",
+        "customerName": "Stone Glen Inn, LLC",
+        "issued": "2025-12-12",
+        "due": "2026-01-11",
+        "amount": 8218,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001318-1",
+      "ordered": "2025-12-01",
+      "deliveryId": "DN-0001318-1",
+      "delivered": "2025-12-17",
+      "invoiceId": "co-0000687-inv-0002"
+    },
+    {
+      "orderId": "PO-0001318-2",
+      "ordered": "2025-10-12",
+      "deliveryId": "DN-0001318-2",
+      "delivered": "2025-10-19",
+      "invoiceId": "co-0000687-inv-0001"
+    }
+  ]
+}

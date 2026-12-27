@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000095",
+  "source": "gpt-v2/dataset/companies/000/co-0000095.json",
+  "design": 7,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 222059,
+      "owedByCustomers": 196551,
+      "stock": 138411,
+      "machines": 100415,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 134776,
+      "bankLoans": 132650,
+      "otherDebts": 0,
+      "ownersValue": 390010
+    },
+    "2024": {
+      "cash": 222817,
+      "owedByCustomers": 197222,
+      "stock": 138884,
+      "machines": 100757,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 135236,
+      "bankLoans": 133103,
+      "otherDebts": 0,
+      "ownersValue": 391341
+    },
+    "2025": {
+      "cash": 243177,
+      "owedByCustomers": 215243,
+      "stock": 151574,
+      "machines": 109964,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 147593,
+      "bankLoans": 145265,
+      "otherDebts": 0,
+      "ownersValue": 427100
+    }
+  },
+  "bank": {
+    "name": "Alderbrook Test Bank",
+    "account": "TEST-0000095",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 251323,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 57484,
+        "balance": 308807
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -17527,
+        "balance": 291280
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -54885,
+        "balance": 236395
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 57484,
+        "balance": 293879
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -38554,
+        "balance": 255325
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 57484,
+        "balance": 312809
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -54885,
+        "balance": 257924
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 57484,
+        "balance": 315408
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -38554,
+        "balance": 276854
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -33677,
+        "balance": 243177
+      }
+    ],
+    "closing": 243177
+  },
+  "salesIds": [
+    "co-0000095-inv-0002",
+    "co-0000095-inv-0006",
+    "co-0000095-inv-0009",
+    "co-0000095-inv-0011",
+    "co-0000095-inv-0005"
+  ],
+  "billIds": [
+    "co-0001360-inv-0007",
+    "co-0000721-inv-0006",
+    "vendor-0000095-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000095-1",
+      "name": "West Point Business Supply, LLC",
+      "annualAmount": 857403,
+      "outstanding": 91613,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000095-1-bill",
+        "sellerId": "vendor-0000095-1",
+        "customerId": "co-0000095",
+        "customerName": "Brook Heights Steel Fabrication, LLC",
+        "issued": "2025-12-12",
+        "due": "2026-01-11",
+        "amount": 91613,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000095-1",
+      "ordered": "2025-12-09",
+      "deliveryId": "DN-0000095-1",
+      "delivered": "2025-12-24",
+      "invoiceId": "co-0001360-inv-0007"
+    },
+    {
+      "orderId": "PO-0000095-2",
+      "ordered": "2025-11-13",
+      "deliveryId": "DN-0000095-2",
+      "delivered": "2025-11-21",
+      "invoiceId": "co-0000721-inv-0006"
+    }
+  ]
+}

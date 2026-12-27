@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001618",
+  "source": "gpt-v2/dataset/companies/003/co-0001618.json",
+  "design": 2,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 115960,
+      "owedByCustomers": 111849,
+      "stock": 49142,
+      "machines": 62165,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 45868,
+      "bankLoans": 33286,
+      "otherDebts": 0,
+      "ownersValue": 259962
+    },
+    "2024": {
+      "cash": 125356,
+      "owedByCustomers": 120911,
+      "stock": 53124,
+      "machines": 67202,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 49585,
+      "bankLoans": 35983,
+      "otherDebts": 0,
+      "ownersValue": 281025
+    },
+    "2025": {
+      "cash": 144376,
+      "owedByCustomers": 139257,
+      "stock": 61184,
+      "machines": 77399,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 57108,
+      "bankLoans": 41443,
+      "otherDebts": 0,
+      "ownersValue": 323665
+    }
+  },
+  "bank": {
+    "name": "Foxhaven Test Bank",
+    "account": "TEST-0001618",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 152659,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 26996,
+        "balance": 179655
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -8961,
+        "balance": 170694
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -25848,
+        "balance": 144846
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 26995,
+        "balance": 171841
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -20733,
+        "balance": 151108
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 26995,
+        "balance": 178103
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -25847,
+        "balance": 152256
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 26995,
+        "balance": 179251
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -20733,
+        "balance": 158518
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -14142,
+        "balance": 144376
+      }
+    ],
+    "closing": 144376
+  },
+  "salesIds": [
+    "co-0001618-inv-0002",
+    "co-0001618-inv-0001",
+    "co-0001618-inv-0004",
+    "co-0001618-inv-0018",
+    "co-0001618-inv-0013"
+  ],
+  "billIds": [
+    "co-0000346-inv-0010",
+    "co-0001620-inv-0001",
+    "vendor-0001618-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001618-1",
+      "name": "West Park Business Supply, LLC",
+      "annualAmount": 493213,
+      "outstanding": 41889,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001618-1-bill",
+        "sellerId": "vendor-0001618-1",
+        "customerId": "co-0001618",
+        "customerName": "Green Hollow Fleet Repair, Inc.",
+        "issued": "2025-12-17",
+        "due": "2026-01-16",
+        "amount": 41889,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001618-1",
+      "ordered": "2025-12-17",
+      "deliveryId": "DN-0001618-1",
+      "delivered": "2025-12-28",
+      "invoiceId": "co-0000346-inv-0010"
+    },
+    {
+      "orderId": "PO-0001618-2",
+      "ordered": "2025-11-12",
+      "deliveryId": "DN-0001618-2",
+      "delivered": "2025-11-27",
+      "invoiceId": "co-0001620-inv-0001"
+    }
+  ]
+}

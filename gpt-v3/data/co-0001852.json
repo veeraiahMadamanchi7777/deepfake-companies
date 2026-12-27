@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001852",
+  "source": "gpt-v2/dataset/companies/003/co-0001852.json",
+  "design": 4,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 456053,
+      "owedByCustomers": 311459,
+      "stock": 0,
+      "machines": 21223,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 24209,
+      "bankLoans": 128459,
+      "otherDebts": 0,
+      "ownersValue": 636067
+    },
+    "2024": {
+      "cash": 466217,
+      "owedByCustomers": 318401,
+      "stock": 0,
+      "machines": 21696,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 24749,
+      "bankLoans": 131322,
+      "otherDebts": 0,
+      "ownersValue": 650243
+    },
+    "2025": {
+      "cash": 498466,
+      "owedByCustomers": 340425,
+      "stock": 0,
+      "machines": 23197,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 26461,
+      "bankLoans": 140406,
+      "otherDebts": 0,
+      "ownersValue": 695221
+    }
+  },
+  "bank": {
+    "name": "Willowbend Test Bank",
+    "account": "TEST-0001852",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 469023,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 60265,
+        "balance": 529288
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -7778,
+        "balance": 521510
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -14739,
+        "balance": 506771
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 60265,
+        "balance": 567036
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -57392,
+        "balance": 509644
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 60265,
+        "balance": 569909
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -14738,
+        "balance": 555171
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 60265,
+        "balance": 615436
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -57392,
+        "balance": 558044
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -59578,
+        "balance": 498466
+      }
+    ],
+    "closing": 498466
+  },
+  "salesIds": [
+    "co-0001852-inv-0007",
+    "co-0001852-inv-0001",
+    "co-0001852-inv-0005",
+    "co-0001852-inv-0009",
+    "co-0001852-inv-0011"
+  ],
+  "billIds": [
+    "co-0001833-inv-0012",
+    "co-0001845-inv-0025",
+    "vendor-0001852-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001852-1",
+      "name": "Stone Creek Business Supply, LLC",
+      "annualAmount": 252251,
+      "outstanding": 13131,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001852-1-bill",
+        "sellerId": "vendor-0001852-1",
+        "customerId": "co-0001852",
+        "customerName": "Harbor Falls Architects, Inc.",
+        "issued": "2025-12-06",
+        "due": "2026-01-05",
+        "amount": 13131,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001852-1",
+      "ordered": "2025-11-08",
+      "deliveryId": "DN-0001852-1",
+      "delivered": "2025-11-21",
+      "invoiceId": "co-0001833-inv-0012"
+    },
+    {
+      "orderId": "PO-0001852-2",
+      "ordered": "2025-12-11",
+      "deliveryId": "DN-0001852-2",
+      "delivered": "2025-12-15",
+      "invoiceId": "co-0001845-inv-0025"
+    }
+  ]
+}

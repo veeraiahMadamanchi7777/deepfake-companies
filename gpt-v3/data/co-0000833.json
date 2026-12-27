@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000833",
+  "source": "gpt-v2/dataset/companies/001/co-0000833.json",
+  "design": 1,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 3403173,
+      "owedByCustomers": 1735306,
+      "stock": 144894,
+      "machines": 393866,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 1130672,
+      "bankLoans": 150885,
+      "otherDebts": 0,
+      "ownersValue": 4395682
+    },
+    "2024": {
+      "cash": 3624221,
+      "owedByCustomers": 1848020,
+      "stock": 154305,
+      "machines": 419449,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 1204114,
+      "bankLoans": 160685,
+      "otherDebts": 0,
+      "ownersValue": 4681196
+    },
+    "2025": {
+      "cash": 3913212,
+      "owedByCustomers": 1995379,
+      "stock": 166609,
+      "machines": 452895,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 1300128,
+      "bankLoans": 173498,
+      "otherDebts": 0,
+      "ownersValue": 5054469
+    }
+  },
+  "bank": {
+    "name": "Stonefield Test Bank",
+    "account": "TEST-0000833",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 4194072,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 338042,
+        "balance": 4532114
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -51931,
+        "balance": 4480183
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -633461,
+        "balance": 3846722
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 338042,
+        "balance": 4184764
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -104888,
+        "balance": 4079876
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 338041,
+        "balance": 4417917
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -633460,
+        "balance": 3784457
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 338041,
+        "balance": 4122498
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -104888,
+        "balance": 4017610
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -104398,
+        "balance": 3913212
+      }
+    ],
+    "closing": 3913212
+  },
+  "salesIds": [
+    "co-0000833-inv-0003",
+    "co-0000833-inv-0005",
+    "co-0000833-inv-0006",
+    "co-0000833-inv-0004",
+    "co-0000833-inv-0001"
+  ],
+  "billIds": [
+    "co-0000855-inv-0001",
+    "co-0000855-inv-0002",
+    "vendor-0000833-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000833-1",
+      "name": "Highland Bridge Business Supply, LLC",
+      "annualAmount": 12844222,
+      "outstanding": 1090879,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000833-1-bill",
+        "sellerId": "vendor-0000833-1",
+        "customerId": "co-0000833",
+        "customerName": "Elm Bridge Produce Supply, Inc.",
+        "issued": "2025-12-02",
+        "due": "2026-01-01",
+        "amount": 1090879,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000833-1",
+      "ordered": "2025-11-21",
+      "deliveryId": "DN-0000833-1",
+      "delivered": "2025-12-06",
+      "invoiceId": "co-0000855-inv-0001"
+    },
+    {
+      "orderId": "PO-0000833-2",
+      "ordered": "2025-12-11",
+      "deliveryId": "DN-0000833-2",
+      "delivered": "2025-12-24",
+      "invoiceId": "co-0000855-inv-0002"
+    }
+  ]
+}

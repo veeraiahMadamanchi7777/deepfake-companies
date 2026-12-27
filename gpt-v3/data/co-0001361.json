@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001361",
+  "source": "gpt-v2/dataset/companies/002/co-0001361.json",
+  "design": 1,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 558478,
+      "owedByCustomers": 969264,
+      "stock": 225924,
+      "machines": 454047,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 191920,
+      "bankLoans": 581858,
+      "otherDebts": 0,
+      "ownersValue": 1433935
+    },
+    "2024": {
+      "cash": 569160,
+      "owedByCustomers": 987803,
+      "stock": 230245,
+      "machines": 462732,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 195591,
+      "bankLoans": 592987,
+      "otherDebts": 0,
+      "ownersValue": 1461362
+    },
+    "2025": {
+      "cash": 579364,
+      "owedByCustomers": 1005513,
+      "stock": 234373,
+      "machines": 471028,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 199098,
+      "bankLoans": 603619,
+      "otherDebts": 0,
+      "ownersValue": 1487561
+    }
+  },
+  "bank": {
+    "name": "Stonefield Test Bank",
+    "account": "TEST-0001361",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 595963,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 150712,
+        "balance": 746675
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -37048,
+        "balance": 709627
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -118814,
+        "balance": 590813
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 150712,
+        "balance": 741525
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -117421,
+        "balance": 624104
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 150712,
+        "balance": 774816
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -118814,
+        "balance": 656002
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 150711,
+        "balance": 806713
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -117421,
+        "balance": 689292
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -109928,
+        "balance": 579364
+      }
+    ],
+    "closing": 579364
+  },
+  "salesIds": [
+    "co-0001361-inv-0041",
+    "co-0001361-inv-0002",
+    "co-0001361-inv-0004",
+    "co-0001361-inv-0038",
+    "co-0001361-inv-0008"
+  ],
+  "billIds": [
+    "co-0001357-inv-0002",
+    "co-0001357-inv-0001",
+    "vendor-0001361-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001361-1",
+      "name": "Pine Park Business Supply, LLC",
+      "annualAmount": 1892025,
+      "outstanding": 108856,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001361-1-bill",
+        "sellerId": "vendor-0001361-1",
+        "customerId": "co-0001361",
+        "customerName": "Willow Woods Printing, LLC",
+        "issued": "2025-12-07",
+        "due": "2026-01-06",
+        "amount": 108856,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001361-1",
+      "ordered": "2025-12-15",
+      "deliveryId": "DN-0001361-1",
+      "delivered": "2025-12-24",
+      "invoiceId": "co-0001357-inv-0002"
+    },
+    {
+      "orderId": "PO-0001361-2",
+      "ordered": "2025-10-25",
+      "deliveryId": "DN-0001361-2",
+      "delivered": "2025-11-10",
+      "invoiceId": "co-0001357-inv-0001"
+    }
+  ]
+}

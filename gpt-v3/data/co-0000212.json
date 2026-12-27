@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000212",
+  "source": "gpt-v2/dataset/companies/000/co-0000212.json",
+  "design": 4,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 64333,
+      "owedByCustomers": 252506,
+      "stock": 10952,
+      "machines": 11483,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 22131,
+      "bankLoans": 36508,
+      "otherDebts": 0,
+      "ownersValue": 280635
+    },
+    "2024": {
+      "cash": 66708,
+      "owedByCustomers": 261831,
+      "stock": 11357,
+      "machines": 11907,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 22949,
+      "bankLoans": 37856,
+      "otherDebts": 0,
+      "ownersValue": 290998
+    },
+    "2025": {
+      "cash": 69718,
+      "owedByCustomers": 273643,
+      "stock": 11869,
+      "machines": 12444,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 23984,
+      "bankLoans": 39564,
+      "otherDebts": 0,
+      "ownersValue": 304126
+    }
+  },
+  "bank": {
+    "name": "Willowbend Test Bank",
+    "account": "TEST-0000212",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 66858,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 47330,
+        "balance": 114188
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -3800,
+        "balance": 110388
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -12034,
+        "balance": 98354
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 47329,
+        "balance": 145683
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -54025,
+        "balance": 91658
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 47329,
+        "balance": 138987
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -12034,
+        "balance": 126953
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 47329,
+        "balance": 174282
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -54025,
+        "balance": 120257
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -50539,
+        "balance": 69718
+      }
+    ],
+    "closing": 69718
+  },
+  "salesIds": [
+    "co-0000212-inv-0026",
+    "co-0000212-inv-0005",
+    "co-0000212-inv-0019",
+    "co-0000212-inv-0011",
+    "co-0000212-inv-0043"
+  ],
+  "billIds": [
+    "co-0001500-inv-0016",
+    "co-0000224-inv-0037",
+    "vendor-0000212-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000212-1",
+      "name": "Valley Creek Business Supply, LLC",
+      "annualAmount": 212163,
+      "outstanding": 18601,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000212-1-bill",
+        "sellerId": "vendor-0000212-1",
+        "customerId": "co-0000212",
+        "customerName": "Portland Cleaning Services, LLC",
+        "issued": "2025-12-18",
+        "due": "2026-01-17",
+        "amount": 18601,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000212-1",
+      "ordered": "2025-12-09",
+      "deliveryId": "DN-0000212-1",
+      "delivered": "2025-12-22",
+      "invoiceId": "co-0001500-inv-0016"
+    },
+    {
+      "orderId": "PO-0000212-2",
+      "ordered": "2025-11-22",
+      "deliveryId": "DN-0000212-2",
+      "delivered": "2025-12-03",
+      "invoiceId": "co-0000224-inv-0037"
+    }
+  ]
+}

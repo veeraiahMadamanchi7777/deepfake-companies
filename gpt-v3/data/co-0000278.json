@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000278",
+  "source": "gpt-v2/dataset/companies/000/co-0000278.json",
+  "design": 6,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 183141,
+      "owedByCustomers": 130746,
+      "stock": 5292,
+      "machines": 4985,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 9265,
+      "bankLoans": 25945,
+      "otherDebts": 0,
+      "ownersValue": 288954
+    },
+    "2024": {
+      "cash": 187592,
+      "owedByCustomers": 133924,
+      "stock": 5421,
+      "machines": 5106,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 9491,
+      "bankLoans": 26575,
+      "otherDebts": 0,
+      "ownersValue": 295977
+    },
+    "2025": {
+      "cash": 204321,
+      "owedByCustomers": 145867,
+      "stock": 5904,
+      "machines": 5561,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 10337,
+      "bankLoans": 28945,
+      "otherDebts": 0,
+      "ownersValue": 322371
+    }
+  },
+  "bank": {
+    "name": "Foxhaven Test Bank",
+    "account": "TEST-0000278",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 221682,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 18739,
+        "balance": 240421
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -1628,
+        "balance": 238793
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -5987,
+        "balance": 232806
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 18738,
+        "balance": 251544
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -27538,
+        "balance": 224006
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 18738,
+        "balance": 242744
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -5986,
+        "balance": 236758
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 18738,
+        "balance": 255496
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -27538,
+        "balance": 227958
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -23637,
+        "balance": 204321
+      }
+    ],
+    "closing": 204321
+  },
+  "salesIds": [
+    "co-0000278-inv-0003",
+    "co-0000278-inv-0015",
+    "co-0000278-inv-0024",
+    "co-0000278-inv-0011",
+    "co-0000278-inv-0014"
+  ],
+  "billIds": [
+    "co-0000911-inv-0011",
+    "co-0000913-inv-0021",
+    "vendor-0000278-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000278-1",
+      "name": "Pine Lane Business Supply, LLC",
+      "annualAmount": 111338,
+      "outstanding": 7626,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000278-1-bill",
+        "sellerId": "vendor-0000278-1",
+        "customerId": "co-0000278",
+        "customerName": "Clear Dale Cleaning Services, LLC",
+        "issued": "2025-12-14",
+        "due": "2026-01-13",
+        "amount": 7626,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000278-1",
+      "ordered": "2025-12-05",
+      "deliveryId": "DN-0000278-1",
+      "delivered": "2025-12-12",
+      "invoiceId": "co-0000911-inv-0011"
+    },
+    {
+      "orderId": "PO-0000278-2",
+      "ordered": "2025-11-21",
+      "deliveryId": "DN-0000278-2",
+      "delivered": "2025-12-07",
+      "invoiceId": "co-0000913-inv-0021"
+    }
+  ]
+}

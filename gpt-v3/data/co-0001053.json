@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001053",
+  "source": "gpt-v2/dataset/companies/002/co-0001053.json",
+  "design": 5,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 181654,
+      "owedByCustomers": 101289,
+      "stock": 94035,
+      "machines": 54060,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 131110,
+      "bankLoans": 5924,
+      "otherDebts": 0,
+      "ownersValue": 294004
+    },
+    "2024": {
+      "cash": 199756,
+      "owedByCustomers": 111382,
+      "stock": 103405,
+      "machines": 59447,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 144175,
+      "bankLoans": 6514,
+      "otherDebts": 0,
+      "ownersValue": 323301
+    },
+    "2025": {
+      "cash": 215461,
+      "owedByCustomers": 120139,
+      "stock": 111535,
+      "machines": 64121,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 155510,
+      "bankLoans": 7026,
+      "otherDebts": 0,
+      "ownersValue": 348720
+    }
+  },
+  "bank": {
+    "name": "Stonefield Test Bank",
+    "account": "TEST-0001053",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 231282,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 72420,
+        "balance": 303702
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -20866,
+        "balance": 282836
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -62825,
+        "balance": 220011
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 72419,
+        "balance": 292430
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -59083,
+        "balance": 233347
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 72419,
+        "balance": 305766
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -62824,
+        "balance": 242942
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 72419,
+        "balance": 315361
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -59083,
+        "balance": 256278
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -40817,
+        "balance": 215461
+      }
+    ],
+    "closing": 215461
+  },
+  "salesIds": [
+    "co-0001053-inv-0007",
+    "co-0001053-inv-0002",
+    "co-0001053-inv-0003",
+    "co-0001053-inv-0008",
+    "co-0001053-inv-0011"
+  ],
+  "billIds": [
+    "co-0000410-inv-0012",
+    "co-0000410-inv-0011",
+    "vendor-0001053-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001053-1",
+      "name": "Valley Creek Business Supply, LLC",
+      "annualAmount": 1234172,
+      "outstanding": 128489,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001053-1-bill",
+        "sellerId": "vendor-0001053-1",
+        "customerId": "co-0001053",
+        "customerName": "Red Ridge Auto Care, LLC",
+        "issued": "2025-12-19",
+        "due": "2026-01-18",
+        "amount": 128489,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001053-1",
+      "ordered": "2025-11-29",
+      "deliveryId": "DN-0001053-1",
+      "delivered": "2025-12-07",
+      "invoiceId": "co-0000410-inv-0012"
+    },
+    {
+      "orderId": "PO-0001053-2",
+      "ordered": "2025-10-30",
+      "deliveryId": "DN-0001053-2",
+      "delivered": "2025-11-14",
+      "invoiceId": "co-0000410-inv-0011"
+    }
+  ]
+}

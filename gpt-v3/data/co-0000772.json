@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000772",
+  "source": "gpt-v2/dataset/companies/001/co-0000772.json",
+  "design": 4,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 283408,
+      "owedByCustomers": 306925,
+      "stock": 0,
+      "machines": 457564,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 91629,
+      "bankLoans": 162696,
+      "otherDebts": 0,
+      "ownersValue": 793572
+    },
+    "2024": {
+      "cash": 307727,
+      "owedByCustomers": 333261,
+      "stock": 0,
+      "machines": 496826,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 99491,
+      "bankLoans": 176656,
+      "otherDebts": 0,
+      "ownersValue": 861667
+    },
+    "2025": {
+      "cash": 306808,
+      "owedByCustomers": 332266,
+      "stock": 0,
+      "machines": 495343,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 99194,
+      "bankLoans": 176129,
+      "otherDebts": 0,
+      "ownersValue": 859094
+    }
+  },
+  "bank": {
+    "name": "Willowbend Test Bank",
+    "account": "TEST-0000772",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 322018,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 60119,
+        "balance": 382137
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -11830,
+        "balance": 370307
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -34751,
+        "balance": 335556
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 60119,
+        "balance": 395675
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -61712,
+        "balance": 333963
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 60118,
+        "balance": 394081
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -34750,
+        "balance": 359331
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 60118,
+        "balance": 419449
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -61712,
+        "balance": 357737
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -50929,
+        "balance": 306808
+      }
+    ],
+    "closing": 306808
+  },
+  "salesIds": [
+    "co-0000772-inv-0014",
+    "co-0000772-inv-0011",
+    "co-0000772-inv-0003",
+    "co-0000772-inv-0018",
+    "co-0000772-inv-0016"
+  ],
+  "billIds": [
+    "co-0001429-inv-0008",
+    "co-0001437-inv-0042",
+    "vendor-0000772-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000772-1",
+      "name": "Laurel Park Business Supply, LLC",
+      "annualAmount": 748785,
+      "outstanding": 90264,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000772-1-bill",
+        "sellerId": "vendor-0000772-1",
+        "customerId": "co-0000772",
+        "customerName": "Green View Courier Service, Inc.",
+        "issued": "2025-12-14",
+        "due": "2026-01-13",
+        "amount": 90264,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000772-1",
+      "ordered": "2025-12-10",
+      "deliveryId": "DN-0000772-1",
+      "delivered": "2025-12-18",
+      "invoiceId": "co-0001429-inv-0008"
+    },
+    {
+      "orderId": "PO-0000772-2",
+      "ordered": "2025-12-23",
+      "deliveryId": "DN-0000772-2",
+      "delivered": "2025-12-29",
+      "invoiceId": "co-0001437-inv-0042"
+    }
+  ]
+}

@@ -1,0 +1,180 @@
+{
+  "companyId": "co-0000878",
+  "source": "gpt-v2/dataset/companies/001/co-0000878.json",
+  "design": 6,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 411721,
+      "owedByCustomers": 137810,
+      "stock": 56825,
+      "machines": 218572,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 97635,
+      "bankLoans": 51708,
+      "otherDebts": 0,
+      "ownersValue": 675585
+    },
+    "2024": {
+      "cash": 411282,
+      "owedByCustomers": 137663,
+      "stock": 56764,
+      "machines": 218339,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 97531,
+      "bankLoans": 51652,
+      "otherDebts": 0,
+      "ownersValue": 674865
+    },
+    "2025": {
+      "cash": 426845,
+      "owedByCustomers": 142872,
+      "stock": 58912,
+      "machines": 226601,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 101222,
+      "bankLoans": 53607,
+      "otherDebts": 0,
+      "ownersValue": 700401
+    }
+  },
+  "bank": {
+    "name": "Foxhaven Test Bank",
+    "account": "TEST-0000878",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 416011,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 57242,
+        "balance": 473253
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -8717,
+        "balance": 464536
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -38955,
+        "balance": 425581
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 57242,
+        "balance": 482823
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -49117,
+        "balance": 433706
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 57242,
+        "balance": 490948
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -38954,
+        "balance": 451994
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 57241,
+        "balance": 509235
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -49117,
+        "balance": 460118
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -33273,
+        "balance": 426845
+      }
+    ],
+    "closing": 426845
+  },
+  "salesIds": [
+    "co-0000878-inv-0014",
+    "co-0000878-inv-0006",
+    "co-0000878-inv-0004",
+    "co-0000878-inv-0008",
+    "co-0000878-inv-0002"
+  ],
+  "billIds": [
+    "co-0001514-inv-0008",
+    "vendor-0000878-1-bill",
+    "vendor-0000878-2-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000878-1",
+      "name": "Stone Lane Business Supply, LLC",
+      "annualAmount": 364856,
+      "outstanding": 41984,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000878-1-bill",
+        "sellerId": "vendor-0000878-1",
+        "customerId": "co-0000878",
+        "customerName": "Red View Electric, Inc.",
+        "issued": "2025-12-17",
+        "due": "2026-01-16",
+        "amount": 41984,
+        "description": "Operating supplies"
+      }
+    },
+    {
+      "companyId": "vendor-0000878-2",
+      "name": "Haven Point Equipment Care, LLC",
+      "annualAmount": 364856,
+      "outstanding": 41983,
+      "supplies": "Equipment servicing",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000878-2-bill",
+        "sellerId": "vendor-0000878-2",
+        "customerId": "co-0000878",
+        "customerName": "Red View Electric, Inc.",
+        "issued": "2025-12-07",
+        "due": "2026-01-06",
+        "amount": 41983,
+        "description": "Equipment servicing"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000878-1",
+      "ordered": "2025-11-30",
+      "deliveryId": "DN-0000878-1",
+      "delivered": "2025-12-16",
+      "invoiceId": "co-0001514-inv-0008"
+    },
+    {
+      "orderId": "PO-0000878-2",
+      "ordered": "2025-12-07",
+      "deliveryId": "DN-0000878-2",
+      "delivered": "2025-12-17",
+      "invoiceId": "vendor-0000878-1-bill"
+    }
+  ]
+}

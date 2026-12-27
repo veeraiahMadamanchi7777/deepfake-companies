@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000171",
+  "source": "gpt-v2/dataset/companies/000/co-0000171.json",
+  "design": 3,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 1291547,
+      "owedByCustomers": 659197,
+      "stock": 320351,
+      "machines": 335795,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 279091,
+      "bankLoans": 244909,
+      "otherDebts": 0,
+      "ownersValue": 2082890
+    },
+    "2024": {
+      "cash": 1393743,
+      "owedByCustomers": 711357,
+      "stock": 345700,
+      "machines": 362365,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 301174,
+      "bankLoans": 264287,
+      "otherDebts": 0,
+      "ownersValue": 2247704
+    },
+    "2025": {
+      "cash": 1491387,
+      "owedByCustomers": 761194,
+      "stock": 369919,
+      "machines": 387752,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 322274,
+      "bankLoans": 282803,
+      "otherDebts": 0,
+      "ownersValue": 2405175
+    }
+  },
+  "bank": {
+    "name": "Alderbrook Test Bank",
+    "account": "TEST-0000171",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 1455969,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 190689,
+        "balance": 1646658
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -59103,
+        "balance": 1587555
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -156274,
+        "balance": 1431281
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 190689,
+        "balance": 1621970
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -123525,
+        "balance": 1498445
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 190688,
+        "balance": 1689133
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -156273,
+        "balance": 1532860
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 190688,
+        "balance": 1723548
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -123525,
+        "balance": 1600023
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -108636,
+        "balance": 1491387
+      }
+    ],
+    "closing": 1491387
+  },
+  "salesIds": [
+    "co-0000171-inv-0002",
+    "co-0000171-inv-0004",
+    "co-0000171-inv-0001",
+    "co-0000171-inv-0003",
+    "co-0000171-inv-0013"
+  ],
+  "billIds": [
+    "co-0001471-inv-0002",
+    "co-0001471-inv-0001",
+    "vendor-0000171-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000171-1",
+      "name": "Stone Lane Business Supply, LLC",
+      "annualAmount": 2815214,
+      "outstanding": 215962,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000171-1-bill",
+        "sellerId": "vendor-0000171-1",
+        "customerId": "co-0000171",
+        "customerName": "Lake Park Fleet Repair, Inc.",
+        "issued": "2025-12-02",
+        "due": "2026-01-01",
+        "amount": 215962,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000171-1",
+      "ordered": "2025-11-29",
+      "deliveryId": "DN-0000171-1",
+      "delivered": "2025-12-15",
+      "invoiceId": "co-0001471-inv-0002"
+    },
+    {
+      "orderId": "PO-0000171-2",
+      "ordered": "2025-09-29",
+      "deliveryId": "DN-0000171-2",
+      "delivered": "2025-10-12",
+      "invoiceId": "co-0001471-inv-0001"
+    }
+  ]
+}

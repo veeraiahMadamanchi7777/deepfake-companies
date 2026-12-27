@@ -1,0 +1,180 @@
+{
+  "companyId": "co-0000484",
+  "source": "gpt-v2/dataset/companies/000/co-0000484.json",
+  "design": 4,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 854417,
+      "owedByCustomers": 289023,
+      "stock": 124352,
+      "machines": 245771,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 169200,
+      "bankLoans": 70433,
+      "otherDebts": 0,
+      "ownersValue": 1273930
+    },
+    "2024": {
+      "cash": 883807,
+      "owedByCustomers": 298964,
+      "stock": 128630,
+      "machines": 254225,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 175020,
+      "bankLoans": 72856,
+      "otherDebts": 0,
+      "ownersValue": 1317750
+    },
+    "2025": {
+      "cash": 949035,
+      "owedByCustomers": 321029,
+      "stock": 138123,
+      "machines": 272988,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 187937,
+      "bankLoans": 78233,
+      "otherDebts": 0,
+      "ownersValue": 1415005
+    }
+  },
+  "bank": {
+    "name": "Willowbend Test Bank",
+    "account": "TEST-0000484",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 1011467,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 122881,
+        "balance": 1134348
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -21458,
+        "balance": 1112890
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -123566,
+        "balance": 989324
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 122881,
+        "balance": 1112205
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -99446,
+        "balance": 1012759
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 122881,
+        "balance": 1135640
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -123565,
+        "balance": 1012075
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 122880,
+        "balance": 1134955
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -99446,
+        "balance": 1035509
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -86474,
+        "balance": 949035
+      }
+    ],
+    "closing": 949035
+  },
+  "salesIds": [
+    "co-0000484-inv-0003",
+    "co-0000484-inv-0006",
+    "co-0000484-inv-0004",
+    "co-0000484-inv-0008",
+    "co-0000484-inv-0023"
+  ],
+  "billIds": [
+    "co-0001126-inv-0029",
+    "vendor-0000484-1-bill",
+    "vendor-0000484-2-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000484-1",
+      "name": "Haven Creek Business Supply, LLC",
+      "annualAmount": 915026,
+      "outstanding": 45125,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000484-1-bill",
+        "sellerId": "vendor-0000484-1",
+        "customerId": "co-0000484",
+        "customerName": "Red Hill Roofing, Inc.",
+        "issued": "2025-12-04",
+        "due": "2026-01-03",
+        "amount": 45125,
+        "description": "Operating supplies"
+      }
+    },
+    {
+      "companyId": "vendor-0000484-2",
+      "name": "Valley Bridge Equipment Care, LLC",
+      "annualAmount": 915025,
+      "outstanding": 45124,
+      "supplies": "Equipment servicing",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000484-2-bill",
+        "sellerId": "vendor-0000484-2",
+        "customerId": "co-0000484",
+        "customerName": "Red Hill Roofing, Inc.",
+        "issued": "2025-12-02",
+        "due": "2026-01-01",
+        "amount": 45124,
+        "description": "Equipment servicing"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000484-1",
+      "ordered": "2025-12-16",
+      "deliveryId": "DN-0000484-1",
+      "delivered": "2025-12-29",
+      "invoiceId": "co-0001126-inv-0029"
+    },
+    {
+      "orderId": "PO-0000484-2",
+      "ordered": "2025-11-21",
+      "deliveryId": "DN-0000484-2",
+      "delivered": "2025-12-04",
+      "invoiceId": "vendor-0000484-1-bill"
+    }
+  ]
+}

@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000310",
+  "source": "gpt-v2/dataset/companies/000/co-0000310.json",
+  "design": 6,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 352662,
+      "owedByCustomers": 545189,
+      "stock": 0,
+      "machines": 45700,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 90334,
+      "bankLoans": 167110,
+      "otherDebts": 0,
+      "ownersValue": 686107
+    },
+    "2024": {
+      "cash": 365977,
+      "owedByCustomers": 565773,
+      "stock": 0,
+      "machines": 47426,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 93745,
+      "bankLoans": 173420,
+      "otherDebts": 0,
+      "ownersValue": 712011
+    },
+    "2025": {
+      "cash": 416323,
+      "owedByCustomers": 643603,
+      "stock": 0,
+      "machines": 53950,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 106641,
+      "bankLoans": 197276,
+      "otherDebts": 0,
+      "ownersValue": 809959
+    }
+  },
+  "bank": {
+    "name": "Foxhaven Test Bank",
+    "account": "TEST-0000310",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 390260,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 141563,
+        "balance": 531823
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -14942,
+        "balance": 516881
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -42054,
+        "balance": 474827
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 141563,
+        "balance": 616390
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -145967,
+        "balance": 470423
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 141562,
+        "balance": 611985
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -42053,
+        "balance": 569932
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 141562,
+        "balance": 711494
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -145967,
+        "balance": 565527
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -149204,
+        "balance": 416323
+      }
+    ],
+    "closing": 416323
+  },
+  "salesIds": [
+    "co-0000310-inv-0002",
+    "co-0000310-inv-0020",
+    "co-0000310-inv-0012",
+    "co-0000310-inv-0018",
+    "co-0000310-inv-0009"
+  ],
+  "billIds": [
+    "co-0000938-inv-0037",
+    "co-0000937-inv-0007",
+    "vendor-0000310-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000310-1",
+      "name": "Pine Point Business Supply, LLC",
+      "annualAmount": 597295,
+      "outstanding": 52366,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000310-1-bill",
+        "sellerId": "vendor-0000310-1",
+        "customerId": "co-0000310",
+        "customerName": "Red Rock Architects, LLC",
+        "issued": "2025-12-18",
+        "due": "2026-01-17",
+        "amount": 52366,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000310-1",
+      "ordered": "2025-12-13",
+      "deliveryId": "DN-0000310-1",
+      "delivered": "2025-12-20",
+      "invoiceId": "co-0000938-inv-0037"
+    },
+    {
+      "orderId": "PO-0000310-2",
+      "ordered": "2025-11-26",
+      "deliveryId": "DN-0000310-2",
+      "delivered": "2025-12-08",
+      "invoiceId": "co-0000937-inv-0007"
+    }
+  ]
+}

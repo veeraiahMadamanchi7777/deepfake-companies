@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000447",
+  "source": "gpt-v2/dataset/companies/000/co-0000447.json",
+  "design": 7,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 27283,
+      "owedByCustomers": 3341,
+      "stock": 831,
+      "machines": 9715,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 4897,
+      "bankLoans": 0,
+      "otherDebts": 0,
+      "ownersValue": 36273
+    },
+    "2024": {
+      "cash": 29416,
+      "owedByCustomers": 3602,
+      "stock": 896,
+      "machines": 10475,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 5280,
+      "bankLoans": 0,
+      "otherDebts": 0,
+      "ownersValue": 39109
+    },
+    "2025": {
+      "cash": 32617,
+      "owedByCustomers": 3994,
+      "stock": 993,
+      "machines": 11615,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 5855,
+      "bankLoans": 0,
+      "otherDebts": 0,
+      "ownersValue": 43364
+    }
+  },
+  "bank": {
+    "name": "Alderbrook Test Bank",
+    "account": "TEST-0000447",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 31075,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 13185,
+        "balance": 44260
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -3560,
+        "balance": 40700
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -3775,
+        "balance": 36925
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 13185,
+        "balance": 50110
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -14121,
+        "balance": 35989
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 13185,
+        "balance": 49174
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -3775,
+        "balance": 45399
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 13184,
+        "balance": 58583
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -14121,
+        "balance": 44462
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -11845,
+        "balance": 32617
+      }
+    ],
+    "closing": 32617
+  },
+  "salesIds": [
+    "co-0000447-inv-0008",
+    "co-0000447-inv-0018",
+    "co-0000447-inv-0012",
+    "co-0000447-inv-0020",
+    "co-0000447-inv-0014"
+  ],
+  "billIds": [
+    "co-0001084-inv-0004",
+    "co-0001084-inv-0003",
+    "vendor-0000447-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000447-1",
+      "name": "Laurel Creek Business Supply, LLC",
+      "annualAmount": 58824,
+      "outstanding": 3062,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000447-1-bill",
+        "sellerId": "vendor-0000447-1",
+        "customerId": "co-0000447",
+        "customerName": "Elm Hollow Learning Center, LLC",
+        "issued": "2025-12-06",
+        "due": "2026-01-05",
+        "amount": 3062,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000447-1",
+      "ordered": "2025-12-06",
+      "deliveryId": "DN-0000447-1",
+      "delivered": "2025-12-16",
+      "invoiceId": "co-0001084-inv-0004"
+    },
+    {
+      "orderId": "PO-0000447-2",
+      "ordered": "2025-10-28",
+      "deliveryId": "DN-0000447-2",
+      "delivered": "2025-11-08",
+      "invoiceId": "co-0001084-inv-0003"
+    }
+  ]
+}

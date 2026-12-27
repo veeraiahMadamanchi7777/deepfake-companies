@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001378",
+  "source": "gpt-v2/dataset/companies/002/co-0001378.json",
+  "design": 2,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 385947,
+      "owedByCustomers": 125474,
+      "stock": 7637,
+      "machines": 485111,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 37961,
+      "bankLoans": 27732,
+      "otherDebts": 0,
+      "ownersValue": 938476
+    },
+    "2024": {
+      "cash": 387846,
+      "owedByCustomers": 126091,
+      "stock": 7674,
+      "machines": 487498,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 38148,
+      "bankLoans": 27868,
+      "otherDebts": 0,
+      "ownersValue": 943093
+    },
+    "2025": {
+      "cash": 419530,
+      "owedByCustomers": 136392,
+      "stock": 8301,
+      "machines": 527322,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 41264,
+      "bankLoans": 30145,
+      "otherDebts": 0,
+      "ownersValue": 1020136
+    }
+  },
+  "bank": {
+    "name": "Foxhaven Test Bank",
+    "account": "TEST-0001378",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 409346,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 53041,
+        "balance": 462387
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -70345,
+        "balance": 392042
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -18035,
+        "balance": 374007
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 53041,
+        "balance": 427048
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -33600,
+        "balance": 393448
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 53041,
+        "balance": 446489
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -18035,
+        "balance": 428454
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 53041,
+        "balance": 481495
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -33600,
+        "balance": 447895
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -28365,
+        "balance": 419530
+      }
+    ],
+    "closing": 419530
+  },
+  "salesIds": [
+    "co-0001378-inv-0010",
+    "co-0001378-inv-0008",
+    "co-0001378-inv-0004",
+    "co-0001378-inv-0023",
+    "co-0001378-inv-0015"
+  ],
+  "billIds": [
+    "co-0000112-inv-0005",
+    "co-0000112-inv-0004",
+    "vendor-0001378-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001378-1",
+      "name": "Laurel Creek Business Supply, LLC",
+      "annualAmount": 168093,
+      "outstanding": 13816,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001378-1-bill",
+        "sellerId": "vendor-0001378-1",
+        "customerId": "co-0001378",
+        "customerName": "Murphy Inn, Inc.",
+        "issued": "2025-12-13",
+        "due": "2026-01-12",
+        "amount": 13816,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001378-1",
+      "ordered": "2025-11-25",
+      "deliveryId": "DN-0001378-1",
+      "delivered": "2025-12-01",
+      "invoiceId": "co-0000112-inv-0005"
+    },
+    {
+      "orderId": "PO-0001378-2",
+      "ordered": "2025-11-13",
+      "deliveryId": "DN-0001378-2",
+      "delivered": "2025-11-17",
+      "invoiceId": "co-0000112-inv-0004"
+    }
+  ]
+}

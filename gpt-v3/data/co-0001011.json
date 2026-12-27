@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001011",
+  "source": "gpt-v2/dataset/companies/002/co-0001011.json",
+  "design": 3,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 306580,
+      "owedByCustomers": 333792,
+      "stock": 35514,
+      "machines": 102874,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 70639,
+      "bankLoans": 93811,
+      "otherDebts": 0,
+      "ownersValue": 614310
+    },
+    "2024": {
+      "cash": 327528,
+      "owedByCustomers": 356599,
+      "stock": 37941,
+      "machines": 109903,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 75466,
+      "bankLoans": 100220,
+      "otherDebts": 0,
+      "ownersValue": 656285
+    },
+    "2025": {
+      "cash": 349508,
+      "owedByCustomers": 380530,
+      "stock": 40487,
+      "machines": 117278,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 80530,
+      "bankLoans": 106946,
+      "otherDebts": 0,
+      "ownersValue": 700327
+    }
+  },
+  "bank": {
+    "name": "Alderbrook Test Bank",
+    "account": "TEST-0001011",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 355095,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 71081,
+        "balance": 426176
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -23741,
+        "balance": 402435
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -47365,
+        "balance": 355070
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 71080,
+        "balance": 426150
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -61654,
+        "balance": 364496
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 71080,
+        "balance": 435576
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -47365,
+        "balance": 388211
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 71080,
+        "balance": 459291
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -61654,
+        "balance": 397637
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -48129,
+        "balance": 349508
+      }
+    ],
+    "closing": 349508
+  },
+  "salesIds": [
+    "co-0001011-inv-0001",
+    "co-0001011-inv-0004",
+    "co-0001011-inv-0006",
+    "co-0001011-inv-0005",
+    "co-0001011-inv-0002"
+  ],
+  "billIds": [
+    "co-0000368-inv-0007",
+    "co-0001014-inv-0015",
+    "vendor-0001011-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001011-1",
+      "name": "Valley Point Business Supply, LLC",
+      "annualAmount": 905577,
+      "outstanding": 62026,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001011-1-bill",
+        "sellerId": "vendor-0001011-1",
+        "customerId": "co-0001011",
+        "customerName": "Jones & Fisher Greenhouses, LLC",
+        "issued": "2025-12-11",
+        "due": "2026-01-10",
+        "amount": 62026,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001011-1",
+      "ordered": "2025-10-07",
+      "deliveryId": "DN-0001011-1",
+      "delivered": "2025-10-13",
+      "invoiceId": "co-0000368-inv-0007"
+    },
+    {
+      "orderId": "PO-0001011-2",
+      "ordered": "2025-12-07",
+      "deliveryId": "DN-0001011-2",
+      "delivered": "2025-12-20",
+      "invoiceId": "co-0001014-inv-0015"
+    }
+  ]
+}

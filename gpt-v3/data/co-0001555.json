@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001555",
+  "source": "gpt-v2/dataset/companies/003/co-0001555.json",
+  "design": 3,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 295319,
+      "owedByCustomers": 210496,
+      "stock": 0,
+      "machines": 19427,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 16432,
+      "bankLoans": 45680,
+      "otherDebts": 0,
+      "ownersValue": 463130
+    },
+    "2024": {
+      "cash": 308547,
+      "owedByCustomers": 219926,
+      "stock": 0,
+      "machines": 20297,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 17168,
+      "bankLoans": 47726,
+      "otherDebts": 0,
+      "ownersValue": 483876
+    },
+    "2025": {
+      "cash": 359588,
+      "owedByCustomers": 256306,
+      "stock": 0,
+      "machines": 23655,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 20008,
+      "bankLoans": 55621,
+      "otherDebts": 0,
+      "ownersValue": 563920
+    }
+  },
+  "bank": {
+    "name": "Alderbrook Test Bank",
+    "account": "TEST-0001555",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 380660,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 47294,
+        "balance": 427954
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -7875,
+        "balance": 420079
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -16152,
+        "balance": 403927
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 47293,
+        "balance": 451220
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -61200,
+        "balance": 390020
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 47293,
+        "balance": 437313
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -16152,
+        "balance": 421161
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 47293,
+        "balance": 468454
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -61200,
+        "balance": 407254
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -47666,
+        "balance": 359588
+      }
+    ],
+    "closing": 359588
+  },
+  "salesIds": [
+    "co-0001555-inv-0049",
+    "co-0001555-inv-0078",
+    "co-0001555-inv-0040",
+    "co-0001555-inv-0043",
+    "co-0001555-inv-0051"
+  ],
+  "billIds": [
+    "co-0000913-inv-0014",
+    "co-0000901-inv-0018",
+    "vendor-0001555-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001555-1",
+      "name": "Haven Park Business Supply, LLC",
+      "annualAmount": 266722,
+      "outstanding": 11692,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001555-1-bill",
+        "sellerId": "vendor-0001555-1",
+        "customerId": "co-0001555",
+        "customerName": "Park View Design Studio, LLC",
+        "issued": "2025-12-18",
+        "due": "2026-01-17",
+        "amount": 11692,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001555-1",
+      "ordered": "2025-12-14",
+      "deliveryId": "DN-0001555-1",
+      "delivered": "2025-12-26",
+      "invoiceId": "co-0000913-inv-0014"
+    },
+    {
+      "orderId": "PO-0001555-2",
+      "ordered": "2025-11-16",
+      "deliveryId": "DN-0001555-2",
+      "delivered": "2025-12-02",
+      "invoiceId": "co-0000901-inv-0018"
+    }
+  ]
+}

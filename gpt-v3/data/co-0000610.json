@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000610",
+  "source": "gpt-v2/dataset/companies/001/co-0000610.json",
+  "design": 2,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 97451,
+      "owedByCustomers": 6243,
+      "stock": 3376,
+      "machines": 33090,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 15182,
+      "bankLoans": 5691,
+      "otherDebts": 0,
+      "ownersValue": 119287
+    },
+    "2024": {
+      "cash": 100829,
+      "owedByCustomers": 6459,
+      "stock": 3493,
+      "machines": 34237,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 15708,
+      "bankLoans": 5888,
+      "otherDebts": 0,
+      "ownersValue": 123422
+    },
+    "2025": {
+      "cash": 101276,
+      "owedByCustomers": 6488,
+      "stock": 3508,
+      "machines": 34389,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 15778,
+      "bankLoans": 5914,
+      "otherDebts": 0,
+      "ownersValue": 123969
+    }
+  },
+  "bank": {
+    "name": "Foxhaven Test Bank",
+    "account": "TEST-0000610",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 105135,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 12806,
+        "balance": 117941
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -1979,
+        "balance": 115962
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -8893,
+        "balance": 107069
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 12806,
+        "balance": 119875
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -11996,
+        "balance": 107879
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 12806,
+        "balance": 120685
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -8893,
+        "balance": 111792
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 12805,
+        "balance": 124597
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -11996,
+        "balance": 112601
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -11325,
+        "balance": 101276
+      }
+    ],
+    "closing": 101276
+  },
+  "salesIds": [
+    "co-0000610-inv-0005",
+    "co-0000610-inv-0007",
+    "co-0000610-inv-0017",
+    "co-0000610-inv-0014",
+    "co-0000610-inv-0020"
+  ],
+  "billIds": [
+    "co-0001249-inv-0003",
+    "co-0001892-inv-0002",
+    "vendor-0000610-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000610-1",
+      "name": "Haven Creek Business Supply, LLC",
+      "annualAmount": 54852,
+      "outstanding": 6612,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000610-1-bill",
+        "sellerId": "vendor-0000610-1",
+        "customerId": "co-0000610",
+        "customerName": "Graham Kitchen, LLC",
+        "issued": "2025-12-07",
+        "due": "2026-01-06",
+        "amount": 6612,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000610-1",
+      "ordered": "2025-12-22",
+      "deliveryId": "DN-0000610-1",
+      "delivered": "2025-12-31",
+      "invoiceId": "co-0001249-inv-0003"
+    },
+    {
+      "orderId": "PO-0000610-2",
+      "ordered": "2025-12-17",
+      "deliveryId": "DN-0000610-2",
+      "delivered": "2025-12-23",
+      "invoiceId": "co-0001892-inv-0002"
+    }
+  ]
+}

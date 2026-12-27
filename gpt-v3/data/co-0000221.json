@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000221",
+  "source": "gpt-v2/dataset/companies/000/co-0000221.json",
+  "design": 5,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 407474,
+      "owedByCustomers": 1427890,
+      "stock": 578493,
+      "machines": 538242,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 534630,
+      "bankLoans": 212255,
+      "otherDebts": 0,
+      "ownersValue": 2205214
+    },
+    "2024": {
+      "cash": 443383,
+      "owedByCustomers": 1553726,
+      "stock": 629474,
+      "machines": 585676,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 581745,
+      "bankLoans": 230960,
+      "otherDebts": 0,
+      "ownersValue": 2399554
+    },
+    "2025": {
+      "cash": 372464,
+      "owedByCustomers": 1305208,
+      "stock": 528790,
+      "machines": 491997,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 488695,
+      "bankLoans": 194018,
+      "otherDebts": 0,
+      "ownersValue": 2015746
+    }
+  },
+  "bank": {
+    "name": "Stonefield Test Bank",
+    "account": "TEST-0000221",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 361237,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 251149,
+        "balance": 612386
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -64757,
+        "balance": 547629
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -191477,
+        "balance": 356152
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 251148,
+        "balance": 607300
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -201375,
+        "balance": 405925
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 251148,
+        "balance": 657073
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -191476,
+        "balance": 465597
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 251148,
+        "balance": 716745
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -201375,
+        "balance": 515370
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -142906,
+        "balance": 372464
+      }
+    ],
+    "closing": 372464
+  },
+  "salesIds": [
+    "co-0000221-inv-0002",
+    "co-0000221-inv-0015",
+    "co-0000221-inv-0005",
+    "co-0000221-inv-0013",
+    "co-0000221-inv-0011"
+  ],
+  "billIds": [
+    "co-0001491-inv-0002",
+    "co-0001491-inv-0001",
+    "vendor-0000221-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000221-1",
+      "name": "Laurel Creek Business Supply, LLC",
+      "annualAmount": 3212706,
+      "outstanding": 220048,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000221-1-bill",
+        "sellerId": "vendor-0000221-1",
+        "customerId": "co-0000221",
+        "customerName": "Canyon Terrace Steel Fabrication, Inc.",
+        "issued": "2025-12-21",
+        "due": "2026-01-20",
+        "amount": 220048,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000221-1",
+      "ordered": "2025-11-10",
+      "deliveryId": "DN-0000221-1",
+      "delivered": "2025-11-26",
+      "invoiceId": "co-0001491-inv-0002"
+    },
+    {
+      "orderId": "PO-0000221-2",
+      "ordered": "2025-08-26",
+      "deliveryId": "DN-0000221-2",
+      "delivered": "2025-09-04",
+      "invoiceId": "co-0001491-inv-0001"
+    }
+  ]
+}

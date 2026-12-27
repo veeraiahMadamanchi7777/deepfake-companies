@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000360",
+  "source": "gpt-v2/dataset/companies/000/co-0000360.json",
+  "design": 8,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 673450,
+      "owedByCustomers": 111936,
+      "stock": 113575,
+      "machines": 94491,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 83734,
+      "bankLoans": 55955,
+      "otherDebts": 0,
+      "ownersValue": 853763
+    },
+    "2024": {
+      "cash": 740991,
+      "owedByCustomers": 123162,
+      "stock": 124966,
+      "machines": 103967,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 92132,
+      "bankLoans": 61567,
+      "otherDebts": 0,
+      "ownersValue": 939387
+    },
+    "2025": {
+      "cash": 761101,
+      "owedByCustomers": 126505,
+      "stock": 128357,
+      "machines": 106789,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 94632,
+      "bankLoans": 63238,
+      "otherDebts": 0,
+      "ownersValue": 964882
+    }
+  },
+  "bank": {
+    "name": "Willowbend Test Bank",
+    "account": "TEST-0000360",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 787572,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 81625,
+        "balance": 869197
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -16487,
+        "balance": 852710
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -72300,
+        "balance": 780410
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 81624,
+        "balance": 862034
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -65971,
+        "balance": 796063
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 81624,
+        "balance": 877687
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -72300,
+        "balance": 805387
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 81624,
+        "balance": 887011
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -65971,
+        "balance": 821040
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -59939,
+        "balance": 761101
+      }
+    ],
+    "closing": 761101
+  },
+  "salesIds": [
+    "co-0000360-inv-0002",
+    "co-0000360-inv-0007",
+    "co-0000360-inv-0009",
+    "co-0000360-inv-0004",
+    "co-0000360-inv-0006"
+  ],
+  "billIds": [
+    "co-0000374-inv-0017",
+    "co-0000358-inv-0028",
+    "vendor-0000360-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000360-1",
+      "name": "Haven Point Business Supply, LLC",
+      "annualAmount": 1371390,
+      "outstanding": 63873,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000360-1-bill",
+        "sellerId": "vendor-0000360-1",
+        "customerId": "co-0000360",
+        "customerName": "Grand Terrace Auto Care, LLC",
+        "issued": "2025-12-23",
+        "due": "2026-01-22",
+        "amount": 63873,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000360-1",
+      "ordered": "2025-11-27",
+      "deliveryId": "DN-0000360-1",
+      "delivered": "2025-12-08",
+      "invoiceId": "co-0000374-inv-0017"
+    },
+    {
+      "orderId": "PO-0000360-2",
+      "ordered": "2025-12-05",
+      "deliveryId": "DN-0000360-2",
+      "delivered": "2025-12-17",
+      "invoiceId": "co-0000358-inv-0028"
+    }
+  ]
+}

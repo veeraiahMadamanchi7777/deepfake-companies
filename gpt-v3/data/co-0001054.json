@@ -1,0 +1,180 @@
+{
+  "companyId": "co-0001054",
+  "source": "gpt-v2/dataset/companies/002/co-0001054.json",
+  "design": 6,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 73122,
+      "owedByCustomers": 32712,
+      "stock": 0,
+      "machines": 39299,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 21627,
+      "bankLoans": 1652,
+      "otherDebts": 0,
+      "ownersValue": 121854
+    },
+    "2024": {
+      "cash": 79016,
+      "owedByCustomers": 35349,
+      "stock": 0,
+      "machines": 42466,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 23370,
+      "bankLoans": 1785,
+      "otherDebts": 0,
+      "ownersValue": 131676
+    },
+    "2025": {
+      "cash": 81853,
+      "owedByCustomers": 36618,
+      "stock": 0,
+      "machines": 43991,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 24209,
+      "bankLoans": 1849,
+      "otherDebts": 0,
+      "ownersValue": 136404
+    }
+  },
+  "bank": {
+    "name": "Foxhaven Test Bank",
+    "account": "TEST-0001054",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 78623,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 52431,
+        "balance": 131054
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -9125,
+        "balance": 121929
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -7567,
+        "balance": 114362
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 52431,
+        "balance": 166793
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -64625,
+        "balance": 102168
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 52431,
+        "balance": 154599
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -7566,
+        "balance": 147033
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 52430,
+        "balance": 199463
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -64625,
+        "balance": 134838
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -52985,
+        "balance": 81853
+      }
+    ],
+    "closing": 81853
+  },
+  "salesIds": [
+    "co-0001054-inv-0007",
+    "co-0001054-inv-0001",
+    "co-0001054-inv-0009",
+    "co-0001054-inv-0005",
+    "co-0001054-inv-0013"
+  ],
+  "billIds": [
+    "co-0000399-inv-0035",
+    "vendor-0001054-1-bill",
+    "vendor-0001054-2-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001054-1",
+      "name": "Stone Park Business Supply, LLC",
+      "annualAmount": 50862,
+      "outstanding": 5992,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001054-1-bill",
+        "sellerId": "vendor-0001054-1",
+        "customerId": "co-0001054",
+        "customerName": "Cypress Run Physical Therapy, LLC",
+        "issued": "2025-12-13",
+        "due": "2026-01-12",
+        "amount": 5992,
+        "description": "Operating supplies"
+      }
+    },
+    {
+      "companyId": "vendor-0001054-2",
+      "name": "Laurel Point Equipment Care, LLC",
+      "annualAmount": 50861,
+      "outstanding": 5992,
+      "supplies": "Equipment servicing",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001054-2-bill",
+        "sellerId": "vendor-0001054-2",
+        "customerId": "co-0001054",
+        "customerName": "Cypress Run Physical Therapy, LLC",
+        "issued": "2025-12-05",
+        "due": "2026-01-04",
+        "amount": 5992,
+        "description": "Equipment servicing"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001054-1",
+      "ordered": "2025-12-07",
+      "deliveryId": "DN-0001054-1",
+      "delivered": "2025-12-14",
+      "invoiceId": "co-0000399-inv-0035"
+    },
+    {
+      "orderId": "PO-0001054-2",
+      "ordered": "2025-12-08",
+      "deliveryId": "DN-0001054-2",
+      "delivered": "2025-12-13",
+      "invoiceId": "vendor-0001054-1-bill"
+    }
+  ]
+}

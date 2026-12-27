@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001472",
+  "source": "gpt-v2/dataset/companies/002/co-0001472.json",
+  "design": 8,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 165148,
+      "owedByCustomers": 87433,
+      "stock": 25961,
+      "machines": 20166,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 52558,
+      "bankLoans": 16490,
+      "otherDebts": 0,
+      "ownersValue": 229660
+    },
+    "2024": {
+      "cash": 172436,
+      "owedByCustomers": 91292,
+      "stock": 27106,
+      "machines": 21056,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 54877,
+      "bankLoans": 17217,
+      "otherDebts": 0,
+      "ownersValue": 239796
+    },
+    "2025": {
+      "cash": 203378,
+      "owedByCustomers": 107673,
+      "stock": 31970,
+      "machines": 24834,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 64724,
+      "bankLoans": 20307,
+      "otherDebts": 0,
+      "ownersValue": 282824
+    }
+  },
+  "bank": {
+    "name": "Willowbend Test Bank",
+    "account": "TEST-0001472",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 193458,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 31590,
+        "balance": 225048
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -4650,
+        "balance": 220398
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -28601,
+        "balance": 191797
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 31590,
+        "balance": 223387
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -20308,
+        "balance": 203079
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 31589,
+        "balance": 234668
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -28600,
+        "balance": 206068
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 31589,
+        "balance": 237657
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -20308,
+        "balance": 217349
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -13971,
+        "balance": 203378
+      }
+    ],
+    "closing": 203378
+  },
+  "salesIds": [
+    "co-0001472-inv-0002",
+    "co-0001472-inv-0014",
+    "co-0001472-inv-0005",
+    "co-0001472-inv-0003",
+    "co-0001472-inv-0008"
+  ],
+  "billIds": [
+    "co-0001461-inv-0010",
+    "co-0001467-inv-0015",
+    "vendor-0001472-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001472-1",
+      "name": "Laurel Bridge Business Supply, LLC",
+      "annualAmount": 475255,
+      "outstanding": 45572,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001472-1-bill",
+        "sellerId": "vendor-0001472-1",
+        "customerId": "co-0001472",
+        "customerName": "Summit Crossing Roofing, LLC",
+        "issued": "2025-12-22",
+        "due": "2026-01-21",
+        "amount": 45572,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001472-1",
+      "ordered": "2025-11-29",
+      "deliveryId": "DN-0001472-1",
+      "delivered": "2025-12-13",
+      "invoiceId": "co-0001461-inv-0010"
+    },
+    {
+      "orderId": "PO-0001472-2",
+      "ordered": "2025-12-11",
+      "deliveryId": "DN-0001472-2",
+      "delivered": "2025-12-16",
+      "invoiceId": "co-0001467-inv-0015"
+    }
+  ]
+}

@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000274",
+  "source": "gpt-v2/dataset/companies/000/co-0000274.json",
+  "design": 2,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 249208,
+      "owedByCustomers": 307516,
+      "stock": 0,
+      "machines": 373101,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 66815,
+      "bankLoans": 156533,
+      "otherDebts": 0,
+      "ownersValue": 706477
+    },
+    "2024": {
+      "cash": 248599,
+      "owedByCustomers": 306763,
+      "stock": 0,
+      "machines": 372188,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 66652,
+      "bankLoans": 156150,
+      "otherDebts": 0,
+      "ownersValue": 704748
+    },
+    "2025": {
+      "cash": 264623,
+      "owedByCustomers": 326537,
+      "stock": 0,
+      "machines": 396179,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 70948,
+      "bankLoans": 166215,
+      "otherDebts": 0,
+      "ownersValue": 750176
+    }
+  },
+  "bank": {
+    "name": "Foxhaven Test Bank",
+    "account": "TEST-0000274",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 257473,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 61707,
+        "balance": 319180
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -12950,
+        "balance": 306230
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -31615,
+        "balance": 274615
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 61707,
+        "balance": 336322
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -58154,
+        "balance": 278168
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 61707,
+        "balance": 339875
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -31615,
+        "balance": 308260
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 61706,
+        "balance": 369966
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -58154,
+        "balance": 311812
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -47189,
+        "balance": 264623
+      }
+    ],
+    "closing": 264623
+  },
+  "salesIds": [
+    "co-0000274-inv-0001",
+    "co-0000274-inv-0009",
+    "co-0000274-inv-0003",
+    "co-0000274-inv-0007",
+    "co-0000274-inv-0011"
+  ],
+  "billIds": [
+    "co-0000261-inv-0010",
+    "co-0000915-inv-0011",
+    "vendor-0000274-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000274-1",
+      "name": "Laurel Lane Business Supply, LLC",
+      "annualAmount": 597833,
+      "outstanding": 50775,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000274-1-bill",
+        "sellerId": "vendor-0000274-1",
+        "customerId": "co-0000274",
+        "customerName": "Harbor Springs Courier Service, LLC",
+        "issued": "2025-12-15",
+        "due": "2026-01-14",
+        "amount": 50775,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000274-1",
+      "ordered": "2025-11-18",
+      "deliveryId": "DN-0000274-1",
+      "delivered": "2025-12-03",
+      "invoiceId": "co-0000261-inv-0010"
+    },
+    {
+      "orderId": "PO-0000274-2",
+      "ordered": "2025-11-20",
+      "deliveryId": "DN-0000274-2",
+      "delivered": "2025-12-02",
+      "invoiceId": "co-0000915-inv-0011"
+    }
+  ]
+}

@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001159",
+  "source": "gpt-v2/dataset/companies/002/co-0001159.json",
+  "design": 7,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 162379,
+      "owedByCustomers": 404591,
+      "stock": 0,
+      "machines": 20761,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 15610,
+      "bankLoans": 157269,
+      "otherDebts": 0,
+      "ownersValue": 414852
+    },
+    "2024": {
+      "cash": 170966,
+      "owedByCustomers": 425988,
+      "stock": 0,
+      "machines": 21859,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 16436,
+      "bankLoans": 165586,
+      "otherDebts": 0,
+      "ownersValue": 436791
+    },
+    "2025": {
+      "cash": 180684,
+      "owedByCustomers": 450202,
+      "stock": 0,
+      "machines": 23102,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 17370,
+      "bankLoans": 174998,
+      "otherDebts": 0,
+      "ownersValue": 461620
+    }
+  },
+  "bank": {
+    "name": "Alderbrook Test Bank",
+    "account": "TEST-0001159",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 192205,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 63955,
+        "balance": 256160
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -5387,
+        "balance": 250773
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -9638,
+        "balance": 241135
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 63955,
+        "balance": 305090
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -82225,
+        "balance": 222865
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 63955,
+        "balance": 286820
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -9638,
+        "balance": 277182
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 63954,
+        "balance": 341136
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -82225,
+        "balance": 258911
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -78227,
+        "balance": 180684
+      }
+    ],
+    "closing": 180684
+  },
+  "salesIds": [
+    "co-0001159-inv-0025",
+    "co-0001159-inv-0001",
+    "co-0001159-inv-0029",
+    "co-0001159-inv-0038",
+    "co-0001159-inv-0012"
+  ],
+  "billIds": [
+    "co-0001818-inv-0022",
+    "co-0001169-inv-0030",
+    "vendor-0001159-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001159-1",
+      "name": "Haven Bridge Business Supply, LLC",
+      "annualAmount": 156929,
+      "outstanding": 9029,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001159-1-bill",
+        "sellerId": "vendor-0001159-1",
+        "customerId": "co-0001159",
+        "customerName": "Pine Grove Accounting, LLC",
+        "issued": "2025-12-17",
+        "due": "2026-01-16",
+        "amount": 9029,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001159-1",
+      "ordered": "2025-11-15",
+      "deliveryId": "DN-0001159-1",
+      "delivered": "2025-11-19",
+      "invoiceId": "co-0001818-inv-0022"
+    },
+    {
+      "orderId": "PO-0001159-2",
+      "ordered": "2025-12-21",
+      "deliveryId": "DN-0001159-2",
+      "delivered": "2025-12-28",
+      "invoiceId": "co-0001169-inv-0030"
+    }
+  ]
+}

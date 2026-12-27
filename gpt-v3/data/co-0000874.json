@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000874",
+  "source": "gpt-v2/dataset/companies/001/co-0000874.json",
+  "design": 2,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 184247,
+      "owedByCustomers": 43580,
+      "stock": 34021,
+      "machines": 22744,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 45930,
+      "bankLoans": 9541,
+      "otherDebts": 0,
+      "ownersValue": 229121
+    },
+    "2024": {
+      "cash": 185507,
+      "owedByCustomers": 43879,
+      "stock": 34254,
+      "machines": 22899,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 46244,
+      "bankLoans": 9606,
+      "otherDebts": 0,
+      "ownersValue": 230689
+    },
+    "2025": {
+      "cash": 207409,
+      "owedByCustomers": 49059,
+      "stock": 38298,
+      "machines": 25603,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 51704,
+      "bankLoans": 10740,
+      "otherDebts": 0,
+      "ownersValue": 257925
+    }
+  },
+  "bank": {
+    "name": "Foxhaven Test Bank",
+    "account": "TEST-0000874",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 204598,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 26044,
+        "balance": 230642
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -5793,
+        "balance": 224849
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -21572,
+        "balance": 203277
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 26044,
+        "balance": 229321
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -18938,
+        "balance": 210383
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 26044,
+        "balance": 236427
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -21572,
+        "balance": 214855
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 26044,
+        "balance": 240899
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -18938,
+        "balance": 221961
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -14552,
+        "balance": 207409
+      }
+    ],
+    "closing": 207409
+  },
+  "salesIds": [
+    "co-0000874-inv-0006",
+    "co-0000874-inv-0002",
+    "co-0000874-inv-0005",
+    "co-0000874-inv-0003",
+    "co-0000874-inv-0004"
+  ],
+  "billIds": [
+    "co-0000868-inv-0002",
+    "co-0000240-inv-0013",
+    "vendor-0000874-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000874-1",
+      "name": "West Bridge Business Supply, LLC",
+      "annualAmount": 442967,
+      "outstanding": 44904,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000874-1-bill",
+        "sellerId": "vendor-0000874-1",
+        "customerId": "co-0000874",
+        "customerName": "North Glen Auto Care, LLC",
+        "issued": "2025-12-05",
+        "due": "2026-01-04",
+        "amount": 44904,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000874-1",
+      "ordered": "2025-11-22",
+      "deliveryId": "DN-0000874-1",
+      "delivered": "2025-12-07",
+      "invoiceId": "co-0000868-inv-0002"
+    },
+    {
+      "orderId": "PO-0000874-2",
+      "ordered": "2025-11-25",
+      "deliveryId": "DN-0000874-2",
+      "delivered": "2025-12-09",
+      "invoiceId": "co-0000240-inv-0013"
+    }
+  ]
+}

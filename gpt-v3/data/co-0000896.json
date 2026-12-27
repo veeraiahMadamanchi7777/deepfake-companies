@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000896",
+  "source": "gpt-v2/dataset/companies/001/co-0000896.json",
+  "design": 8,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 72163,
+      "owedByCustomers": 62992,
+      "stock": 0,
+      "machines": 1671,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 4428,
+      "bankLoans": 5952,
+      "otherDebts": 0,
+      "ownersValue": 126446
+    },
+    "2024": {
+      "cash": 72067,
+      "owedByCustomers": 62908,
+      "stock": 0,
+      "machines": 1669,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 4422,
+      "bankLoans": 5945,
+      "otherDebts": 0,
+      "ownersValue": 126277
+    },
+    "2025": {
+      "cash": 74485,
+      "owedByCustomers": 65019,
+      "stock": 0,
+      "machines": 1725,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 4570,
+      "bankLoans": 6144,
+      "otherDebts": 0,
+      "ownersValue": 130515
+    }
+  },
+  "bank": {
+    "name": "Willowbend Test Bank",
+    "account": "TEST-0000896",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 69684,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 12192,
+        "balance": 81876
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -700,
+        "balance": 81176
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -1745,
+        "balance": 79431
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 12191,
+        "balance": 91622
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -13146,
+        "balance": 78476
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 12191,
+        "balance": 90667
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -1745,
+        "balance": 88922
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 12191,
+        "balance": 101113
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -13146,
+        "balance": 87967
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -13482,
+        "balance": 74485
+      }
+    ],
+    "closing": 74485
+  },
+  "salesIds": [
+    "co-0000896-inv-0007",
+    "co-0000896-inv-0012",
+    "co-0000896-inv-0022",
+    "co-0000896-inv-0009",
+    "co-0000896-inv-0016"
+  ],
+  "billIds": [
+    "co-0000891-inv-0061",
+    "co-0000888-inv-0063",
+    "vendor-0000896-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000896-1",
+      "name": "Valley Lane Business Supply, LLC",
+      "annualAmount": 26354,
+      "outstanding": 3105,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000896-1-bill",
+        "sellerId": "vendor-0000896-1",
+        "customerId": "co-0000896",
+        "customerName": "Oak Valley Protective Services, LLC",
+        "issued": "2025-12-16",
+        "due": "2026-01-15",
+        "amount": 3105,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000896-1",
+      "ordered": "2025-12-10",
+      "deliveryId": "DN-0000896-1",
+      "delivered": "2025-12-17",
+      "invoiceId": "co-0000891-inv-0061"
+    },
+    {
+      "orderId": "PO-0000896-2",
+      "ordered": "2025-12-06",
+      "deliveryId": "DN-0000896-2",
+      "delivered": "2025-12-20",
+      "invoiceId": "co-0000888-inv-0063"
+    }
+  ]
+}

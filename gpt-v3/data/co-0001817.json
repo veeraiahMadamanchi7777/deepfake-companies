@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001817",
+  "source": "gpt-v2/dataset/companies/003/co-0001817.json",
+  "design": 1,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 54286,
+      "owedByCustomers": 212044,
+      "stock": 52981,
+      "machines": 74192,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 45901,
+      "bankLoans": 70136,
+      "otherDebts": 0,
+      "ownersValue": 277466
+    },
+    "2024": {
+      "cash": 55535,
+      "owedByCustomers": 216923,
+      "stock": 54200,
+      "machines": 75899,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 46957,
+      "bankLoans": 71750,
+      "otherDebts": 0,
+      "ownersValue": 283850
+    },
+    "2025": {
+      "cash": 49106,
+      "owedByCustomers": 191812,
+      "stock": 47926,
+      "machines": 67113,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 41521,
+      "bankLoans": 63444,
+      "otherDebts": 0,
+      "ownersValue": 250992
+    }
+  },
+  "bank": {
+    "name": "Stonefield Test Bank",
+    "account": "TEST-0001817",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 47816,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 27845,
+        "balance": 75661
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -5419,
+        "balance": 70242
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -20247,
+        "balance": 49995
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 27845,
+        "balance": 77840
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -22950,
+        "balance": 54890
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 27844,
+        "balance": 82734
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -20246,
+        "balance": 62488
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 27844,
+        "balance": 90332
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -22950,
+        "balance": 67382
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -18276,
+        "balance": 49106
+      }
+    ],
+    "closing": 49106
+  },
+  "salesIds": [
+    "co-0001817-inv-0005",
+    "co-0001817-inv-0013",
+    "co-0001817-inv-0017",
+    "co-0001817-inv-0001",
+    "co-0001817-inv-0025"
+  ],
+  "billIds": [
+    "co-0000529-inv-0008",
+    "co-0000529-inv-0007",
+    "vendor-0001817-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001817-1",
+      "name": "West Point Business Supply, LLC",
+      "annualAmount": 360461,
+      "outstanding": 34565,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001817-1-bill",
+        "sellerId": "vendor-0001817-1",
+        "customerId": "co-0001817",
+        "customerName": "Hawthorn Brook Fleet Repair, LLC",
+        "issued": "2025-12-05",
+        "due": "2026-01-04",
+        "amount": 34565,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001817-1",
+      "ordered": "2025-12-06",
+      "deliveryId": "DN-0001817-1",
+      "delivered": "2025-12-13",
+      "invoiceId": "co-0000529-inv-0008"
+    },
+    {
+      "orderId": "PO-0001817-2",
+      "ordered": "2025-11-01",
+      "deliveryId": "DN-0001817-2",
+      "delivered": "2025-11-05",
+      "invoiceId": "co-0000529-inv-0007"
+    }
+  ]
+}

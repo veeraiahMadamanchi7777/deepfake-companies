@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000882",
+  "source": "gpt-v2/dataset/companies/001/co-0000882.json",
+  "design": 2,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 55212,
+      "owedByCustomers": 184022,
+      "stock": 0,
+      "machines": 416400,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 56509,
+      "bankLoans": 33898,
+      "otherDebts": 0,
+      "ownersValue": 565227
+    },
+    "2024": {
+      "cash": 57571,
+      "owedByCustomers": 191882,
+      "stock": 0,
+      "machines": 434187,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 58923,
+      "bankLoans": 35346,
+      "otherDebts": 0,
+      "ownersValue": 589371
+    },
+    "2025": {
+      "cash": 63015,
+      "owedByCustomers": 210028,
+      "stock": 0,
+      "machines": 475247,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 64495,
+      "bankLoans": 38689,
+      "otherDebts": 0,
+      "ownersValue": 645106
+    }
+  },
+  "bank": {
+    "name": "Foxhaven Test Bank",
+    "account": "TEST-0000882",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 65816,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 28414,
+        "balance": 94230
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -4996,
+        "balance": 89234
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -28666,
+        "balance": 60568
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 28413,
+        "balance": 88981
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -20462,
+        "balance": 68519
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 28413,
+        "balance": 96932
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -28666,
+        "balance": 68266
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 28413,
+        "balance": 96679
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -20462,
+        "balance": 76217
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -13202,
+        "balance": 63015
+      }
+    ],
+    "closing": 63015
+  },
+  "salesIds": [
+    "co-0000882-inv-0006",
+    "co-0000882-inv-0010",
+    "co-0000882-inv-0003",
+    "co-0000882-inv-0002",
+    "co-0000882-inv-0005"
+  ],
+  "billIds": [
+    "co-0001525-inv-0002",
+    "co-0001525-inv-0001",
+    "vendor-0000882-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000882-1",
+      "name": "Pine Creek Business Supply, LLC",
+      "annualAmount": 596621,
+      "outstanding": 55576,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000882-1-bill",
+        "sellerId": "vendor-0000882-1",
+        "customerId": "co-0000882",
+        "customerName": "Wright Transport, LLC",
+        "issued": "2025-12-05",
+        "due": "2026-01-04",
+        "amount": 55576,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000882-1",
+      "ordered": "2025-11-28",
+      "deliveryId": "DN-0000882-1",
+      "delivered": "2025-12-07",
+      "invoiceId": "co-0001525-inv-0002"
+    },
+    {
+      "orderId": "PO-0000882-2",
+      "ordered": "2025-10-22",
+      "deliveryId": "DN-0000882-2",
+      "delivered": "2025-11-05",
+      "invoiceId": "co-0001525-inv-0001"
+    }
+  ]
+}

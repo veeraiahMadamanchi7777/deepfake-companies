@@ -1,0 +1,180 @@
+{
+  "companyId": "co-0001987",
+  "source": "gpt-v2/dataset/companies/003/co-0001987.json",
+  "design": 3,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 1185542,
+      "owedByCustomers": 87265,
+      "stock": 129729,
+      "machines": 267526,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 137903,
+      "bankLoans": 40181,
+      "otherDebts": 0,
+      "ownersValue": 1491978
+    },
+    "2024": {
+      "cash": 1204597,
+      "owedByCustomers": 88667,
+      "stock": 131814,
+      "machines": 271826,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 140120,
+      "bankLoans": 40826,
+      "otherDebts": 0,
+      "ownersValue": 1515958
+    },
+    "2025": {
+      "cash": 1053903,
+      "owedByCustomers": 77575,
+      "stock": 115324,
+      "machines": 237821,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 122591,
+      "bankLoans": 35719,
+      "otherDebts": 0,
+      "ownersValue": 1326313
+    }
+  },
+  "bank": {
+    "name": "Alderbrook Test Bank",
+    "account": "TEST-0001987",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 1072719,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 116959,
+        "balance": 1189678
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -24053,
+        "balance": 1165625
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -56577,
+        "balance": 1109048
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 116959,
+        "balance": 1226007
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -121600,
+        "balance": 1104407
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 116959,
+        "balance": 1221366
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -56577,
+        "balance": 1164789
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 116958,
+        "balance": 1281747
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -121600,
+        "balance": 1160147
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -106244,
+        "balance": 1053903
+      }
+    ],
+    "closing": 1053903
+  },
+  "salesIds": [
+    "co-0001987-inv-0001",
+    "co-0001987-inv-0013",
+    "co-0001987-inv-0007",
+    "co-0001987-inv-0015",
+    "co-0001987-inv-0005"
+  ],
+  "billIds": [
+    "co-0001356-inv-0015",
+    "vendor-0001987-1-bill",
+    "vendor-0001987-2-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001987-1",
+      "name": "Pine Point Business Supply, LLC",
+      "annualAmount": 499890,
+      "outstanding": 39717,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001987-1-bill",
+        "sellerId": "vendor-0001987-1",
+        "customerId": "co-0001987",
+        "customerName": "Green Oaks Animal Hospital, LLC",
+        "issued": "2025-12-13",
+        "due": "2026-01-12",
+        "amount": 39717,
+        "description": "Operating supplies"
+      }
+    },
+    {
+      "companyId": "vendor-0001987-2",
+      "name": "West Bridge Equipment Care, LLC",
+      "annualAmount": 499889,
+      "outstanding": 39717,
+      "supplies": "Equipment servicing",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001987-2-bill",
+        "sellerId": "vendor-0001987-2",
+        "customerId": "co-0001987",
+        "customerName": "Green Oaks Animal Hospital, LLC",
+        "issued": "2025-12-06",
+        "due": "2026-01-05",
+        "amount": 39717,
+        "description": "Equipment servicing"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001987-1",
+      "ordered": "2025-12-08",
+      "deliveryId": "DN-0001987-1",
+      "delivered": "2025-12-18",
+      "invoiceId": "co-0001356-inv-0015"
+    },
+    {
+      "orderId": "PO-0001987-2",
+      "ordered": "2025-11-29",
+      "deliveryId": "DN-0001987-2",
+      "delivered": "2025-12-13",
+      "invoiceId": "vendor-0001987-1-bill"
+    }
+  ]
+}

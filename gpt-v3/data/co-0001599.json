@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001599",
+  "source": "gpt-v2/dataset/companies/003/co-0001599.json",
+  "design": 7,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 172798,
+      "owedByCustomers": 159329,
+      "stock": 0,
+      "machines": 245930,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 38475,
+      "bankLoans": 101230,
+      "otherDebts": 0,
+      "ownersValue": 438352
+    },
+    "2024": {
+      "cash": 182838,
+      "owedByCustomers": 168586,
+      "stock": 0,
+      "machines": 260220,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 40711,
+      "bankLoans": 107112,
+      "otherDebts": 0,
+      "ownersValue": 463821
+    },
+    "2025": {
+      "cash": 183518,
+      "owedByCustomers": 169213,
+      "stock": 0,
+      "machines": 261187,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 40862,
+      "bankLoans": 107510,
+      "otherDebts": 0,
+      "ownersValue": 465546
+    }
+  },
+  "bank": {
+    "name": "Alderbrook Test Bank",
+    "account": "TEST-0001599",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 181989,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 35431,
+        "balance": 217420
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -7737,
+        "balance": 209683
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -18033,
+        "balance": 191650
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 35431,
+        "balance": 227081
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -33942,
+        "balance": 193139
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 35430,
+        "balance": 228569
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -18033,
+        "balance": 210536
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 35430,
+        "balance": 245966
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -33942,
+        "balance": 212024
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -28506,
+        "balance": 183518
+      }
+    ],
+    "closing": 183518
+  },
+  "salesIds": [
+    "co-0001599-inv-0002",
+    "co-0001599-inv-0001",
+    "co-0001599-inv-0018",
+    "co-0001599-inv-0012",
+    "co-0001599-inv-0014"
+  ],
+  "billIds": [
+    "co-0000312-inv-0031",
+    "co-0000294-inv-0003",
+    "vendor-0001599-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001599-1",
+      "name": "West Lane Business Supply, LLC",
+      "annualAmount": 319721,
+      "outstanding": 32410,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001599-1-bill",
+        "sellerId": "vendor-0001599-1",
+        "customerId": "co-0001599",
+        "customerName": "Hawthorn Bend Courier Service, Inc.",
+        "issued": "2025-12-16",
+        "due": "2026-01-15",
+        "amount": 32410,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001599-1",
+      "ordered": "2025-12-15",
+      "deliveryId": "DN-0001599-1",
+      "delivered": "2025-12-29",
+      "invoiceId": "co-0000312-inv-0031"
+    },
+    {
+      "orderId": "PO-0001599-2",
+      "ordered": "2025-12-09",
+      "deliveryId": "DN-0001599-2",
+      "delivered": "2025-12-20",
+      "invoiceId": "co-0000294-inv-0003"
+    }
+  ]
+}

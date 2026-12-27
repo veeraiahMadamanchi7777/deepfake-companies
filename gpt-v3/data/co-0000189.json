@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000189",
+  "source": "gpt-v2/dataset/companies/000/co-0000189.json",
+  "design": 5,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 330291,
+      "owedByCustomers": 87657,
+      "stock": 97405,
+      "machines": 284210,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 125126,
+      "bankLoans": 46787,
+      "otherDebts": 0,
+      "ownersValue": 627650
+    },
+    "2024": {
+      "cash": 359146,
+      "owedByCustomers": 95314,
+      "stock": 105915,
+      "machines": 309039,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 136057,
+      "bankLoans": 50875,
+      "otherDebts": 0,
+      "ownersValue": 682482
+    },
+    "2025": {
+      "cash": 417319,
+      "owedByCustomers": 110753,
+      "stock": 123070,
+      "machines": 359096,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 158095,
+      "bankLoans": 59115,
+      "otherDebts": 0,
+      "ownersValue": 793028
+    }
+  },
+  "bank": {
+    "name": "Stonefield Test Bank",
+    "account": "TEST-0000189",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 446107,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 115752,
+        "balance": 561859
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -26040,
+        "balance": 535819
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -60377,
+        "balance": 475442
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 115752,
+        "balance": 591194
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -119262,
+        "balance": 471932
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 115752,
+        "balance": 587684
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -60377,
+        "balance": 527307
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 115751,
+        "balance": 643058
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -119262,
+        "balance": 523796
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -106477,
+        "balance": 417319
+      }
+    ],
+    "closing": 417319
+  },
+  "salesIds": [
+    "co-0000189-inv-0013",
+    "co-0000189-inv-0019",
+    "co-0000189-inv-0015",
+    "co-0000189-inv-0005",
+    "co-0000189-inv-0009"
+  ],
+  "billIds": [
+    "co-0000819-inv-0002",
+    "co-0000819-inv-0001",
+    "vendor-0000189-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000189-1",
+      "name": "Stone Lane Business Supply, LLC",
+      "annualAmount": 895624,
+      "outstanding": 103058,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000189-1-bill",
+        "sellerId": "vendor-0000189-1",
+        "customerId": "co-0000189",
+        "customerName": "Highland Station Animal Hospital, LLC",
+        "issued": "2025-12-08",
+        "due": "2026-01-07",
+        "amount": 103058,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000189-1",
+      "ordered": "2025-12-15",
+      "deliveryId": "DN-0000189-1",
+      "delivered": "2025-12-27",
+      "invoiceId": "co-0000819-inv-0002"
+    },
+    {
+      "orderId": "PO-0000189-2",
+      "ordered": "2025-10-17",
+      "deliveryId": "DN-0000189-2",
+      "delivered": "2025-10-21",
+      "invoiceId": "co-0000819-inv-0001"
+    }
+  ]
+}

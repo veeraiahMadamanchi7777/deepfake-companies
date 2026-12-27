@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000527",
+  "source": "gpt-v2/dataset/companies/001/co-0000527.json",
+  "design": 7,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 59211,
+      "owedByCustomers": 149334,
+      "stock": 6268,
+      "machines": 5521,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 11407,
+      "bankLoans": 26135,
+      "otherDebts": 0,
+      "ownersValue": 182792
+    },
+    "2024": {
+      "cash": 64413,
+      "owedByCustomers": 162452,
+      "stock": 6818,
+      "machines": 6006,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 12409,
+      "bankLoans": 28430,
+      "otherDebts": 0,
+      "ownersValue": 198850
+    },
+    "2025": {
+      "cash": 69199,
+      "owedByCustomers": 174524,
+      "stock": 7325,
+      "machines": 6452,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 13331,
+      "bankLoans": 30543,
+      "otherDebts": 0,
+      "ownersValue": 213626
+    }
+  },
+  "bank": {
+    "name": "Alderbrook Test Bank",
+    "account": "TEST-0000527",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 74834,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 27926,
+        "balance": 102760
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -1813,
+        "balance": 100947
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -7427,
+        "balance": 93520
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 27925,
+        "balance": 121445
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -35117,
+        "balance": 86328
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 27925,
+        "balance": 114253
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -7427,
+        "balance": 106826
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 27925,
+        "balance": 134751
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -35117,
+        "balance": 99634
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -30435,
+        "balance": 69199
+      }
+    ],
+    "closing": 69199
+  },
+  "salesIds": [
+    "co-0000527-inv-0003",
+    "co-0000527-inv-0015",
+    "co-0000527-inv-0013",
+    "co-0000527-inv-0007",
+    "co-0000527-inv-0019"
+  ],
+  "billIds": [
+    "co-0000533-inv-0025",
+    "co-0001820-inv-0044",
+    "vendor-0000527-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000527-1",
+      "name": "Laurel Bridge Business Supply, LLC",
+      "annualAmount": 141206,
+      "outstanding": 9285,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000527-1-bill",
+        "sellerId": "vendor-0000527-1",
+        "customerId": "co-0000527",
+        "customerName": "Copper View Cleaning Services, LLC",
+        "issued": "2025-12-14",
+        "due": "2026-01-13",
+        "amount": 9285,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000527-1",
+      "ordered": "2025-11-25",
+      "deliveryId": "DN-0000527-1",
+      "delivered": "2025-12-01",
+      "invoiceId": "co-0000533-inv-0025"
+    },
+    {
+      "orderId": "PO-0000527-2",
+      "ordered": "2025-11-30",
+      "deliveryId": "DN-0000527-2",
+      "delivered": "2025-12-06",
+      "invoiceId": "co-0001820-inv-0044"
+    }
+  ]
+}

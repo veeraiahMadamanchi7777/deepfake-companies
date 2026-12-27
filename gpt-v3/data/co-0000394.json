@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000394",
+  "source": "gpt-v2/dataset/companies/000/co-0000394.json",
+  "design": 2,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 145716,
+      "owedByCustomers": 196604,
+      "stock": 0,
+      "machines": 12191,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 27963,
+      "bankLoans": 78195,
+      "otherDebts": 0,
+      "ownersValue": 248353
+    },
+    "2024": {
+      "cash": 152830,
+      "owedByCustomers": 206203,
+      "stock": 0,
+      "machines": 12786,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 29328,
+      "bankLoans": 82013,
+      "otherDebts": 0,
+      "ownersValue": 260478
+    },
+    "2025": {
+      "cash": 158066,
+      "owedByCustomers": 213268,
+      "stock": 0,
+      "machines": 13224,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 30333,
+      "bankLoans": 84823,
+      "otherDebts": 0,
+      "ownersValue": 269402
+    }
+  },
+  "bank": {
+    "name": "Foxhaven Test Bank",
+    "account": "TEST-0000394",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 148073,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 42992,
+        "balance": 191065
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -4521,
+        "balance": 186544
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -18799,
+        "balance": 167745
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 42992,
+        "balance": 210737
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -41142,
+        "balance": 169595
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 42992,
+        "balance": 212587
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -18798,
+        "balance": 193789
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 42992,
+        "balance": 236781
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -41142,
+        "balance": 195639
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -37573,
+        "balance": 158066
+      }
+    ],
+    "closing": 158066
+  },
+  "salesIds": [
+    "co-0000394-inv-0005",
+    "co-0000394-inv-0012",
+    "co-0000394-inv-0019",
+    "co-0000394-inv-0001",
+    "co-0000394-inv-0023"
+  ],
+  "billIds": [
+    "co-0001688-inv-0001",
+    "co-0000399-inv-0025",
+    "vendor-0000394-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000394-1",
+      "name": "Pine Creek Business Supply, LLC",
+      "annualAmount": 395098,
+      "outstanding": 25979,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000394-1-bill",
+        "sellerId": "vendor-0000394-1",
+        "customerId": "co-0000394",
+        "customerName": "Fair Falls IT Services, LLC",
+        "issued": "2025-12-05",
+        "due": "2026-01-04",
+        "amount": 25979,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000394-1",
+      "ordered": "2025-11-27",
+      "deliveryId": "DN-0000394-1",
+      "delivered": "2025-12-11",
+      "invoiceId": "co-0001688-inv-0001"
+    },
+    {
+      "orderId": "PO-0000394-2",
+      "ordered": "2025-12-05",
+      "deliveryId": "DN-0000394-2",
+      "delivered": "2025-12-09",
+      "invoiceId": "co-0000399-inv-0025"
+    }
+  ]
+}

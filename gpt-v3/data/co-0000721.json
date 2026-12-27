@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000721",
+  "source": "gpt-v2/dataset/companies/001/co-0000721.json",
+  "design": 1,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 241003,
+      "owedByCustomers": 412459,
+      "stock": 0,
+      "machines": 1391686,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 113830,
+      "bankLoans": 143077,
+      "otherDebts": 0,
+      "ownersValue": 1788241
+    },
+    "2024": {
+      "cash": 241050,
+      "owedByCustomers": 412539,
+      "stock": 0,
+      "machines": 1391957,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 113852,
+      "bankLoans": 143105,
+      "otherDebts": 0,
+      "ownersValue": 1788589
+    },
+    "2025": {
+      "cash": 218631,
+      "owedByCustomers": 374170,
+      "stock": 0,
+      "machines": 1262496,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 103263,
+      "bankLoans": 129795,
+      "otherDebts": 0,
+      "ownersValue": 1622239
+    }
+  },
+  "bank": {
+    "name": "Stonefield Test Bank",
+    "account": "TEST-0000721",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 203617,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 64689,
+        "balance": 268306
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -15151,
+        "balance": 253155
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -53591,
+        "balance": 199564
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 64688,
+        "balance": 264252
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -45017,
+        "balance": 219235
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 64688,
+        "balance": 283923
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -53591,
+        "balance": 230332
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 64688,
+        "balance": 295020
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -45017,
+        "balance": 250003
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -31372,
+        "balance": 218631
+      }
+    ],
+    "closing": 218631
+  },
+  "salesIds": [
+    "co-0000721-inv-0008",
+    "co-0000721-inv-0006",
+    "co-0000721-inv-0004",
+    "co-0000721-inv-0005",
+    "co-0000721-inv-0002"
+  ],
+  "billIds": [
+    "co-0001345-inv-0004",
+    "co-0001365-inv-0036",
+    "vendor-0000721-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000721-1",
+      "name": "Laurel Creek Business Supply, LLC",
+      "annualAmount": 973351,
+      "outstanding": 66668,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000721-1-bill",
+        "sellerId": "vendor-0000721-1",
+        "customerId": "co-0000721",
+        "customerName": "Westside Transport, Inc.",
+        "issued": "2025-12-04",
+        "due": "2026-01-03",
+        "amount": 66668,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000721-1",
+      "ordered": "2025-12-02",
+      "deliveryId": "DN-0000721-1",
+      "delivered": "2025-12-11",
+      "invoiceId": "co-0001345-inv-0004"
+    },
+    {
+      "orderId": "PO-0000721-2",
+      "ordered": "2025-12-01",
+      "deliveryId": "DN-0000721-2",
+      "delivered": "2025-12-10",
+      "invoiceId": "co-0001365-inv-0036"
+    }
+  ]
+}

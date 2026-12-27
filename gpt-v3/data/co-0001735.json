@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001735",
+  "source": "gpt-v2/dataset/companies/003/co-0001735.json",
+  "design": 7,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 315914,
+      "owedByCustomers": 29638,
+      "stock": 18197,
+      "machines": 90064,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 101530,
+      "bankLoans": 0,
+      "otherDebts": 0,
+      "ownersValue": 352283
+    },
+    "2024": {
+      "cash": 331726,
+      "owedByCustomers": 31121,
+      "stock": 19108,
+      "machines": 94571,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 106611,
+      "bankLoans": 0,
+      "otherDebts": 0,
+      "ownersValue": 369915
+    },
+    "2025": {
+      "cash": 332665,
+      "owedByCustomers": 31209,
+      "stock": 19162,
+      "machines": 94839,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 106913,
+      "bankLoans": 0,
+      "otherDebts": 0,
+      "ownersValue": 370962
+    }
+  },
+  "bank": {
+    "name": "Alderbrook Test Bank",
+    "account": "TEST-0001735",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 354145,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 71051,
+        "balance": 425196
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -17115,
+        "balance": 408081
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -48570,
+        "balance": 359511
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 71051,
+        "balance": 430562
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -73388,
+        "balance": 357174
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 71051,
+        "balance": 428225
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -48570,
+        "balance": 379655
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 71051,
+        "balance": 450706
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -73388,
+        "balance": 377318
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -44653,
+        "balance": 332665
+      }
+    ],
+    "closing": 332665
+  },
+  "salesIds": [
+    "co-0001735-inv-0016",
+    "co-0001735-inv-0005",
+    "co-0001735-inv-0007",
+    "co-0001735-inv-0001",
+    "co-0001735-inv-0012"
+  ],
+  "billIds": [
+    "co-0001733-inv-0003",
+    "co-0000457-inv-0005",
+    "vendor-0001735-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001735-1",
+      "name": "Stone Bridge Business Supply, LLC",
+      "annualAmount": 485963,
+      "outstanding": 34617,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001735-1-bill",
+        "sellerId": "vendor-0001735-1",
+        "customerId": "co-0001735",
+        "customerName": "Brook Glen Kitchen, LLC",
+        "issued": "2025-12-15",
+        "due": "2026-01-14",
+        "amount": 34617,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001735-1",
+      "ordered": "2025-12-12",
+      "deliveryId": "DN-0001735-1",
+      "delivered": "2025-12-20",
+      "invoiceId": "co-0001733-inv-0003"
+    },
+    {
+      "orderId": "PO-0001735-2",
+      "ordered": "2025-12-02",
+      "deliveryId": "DN-0001735-2",
+      "delivered": "2025-12-15",
+      "invoiceId": "co-0000457-inv-0005"
+    }
+  ]
+}

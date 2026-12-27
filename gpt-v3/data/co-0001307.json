@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001307",
+  "source": "gpt-v2/dataset/companies/002/co-0001307.json",
+  "design": 3,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 113846,
+      "owedByCustomers": 117241,
+      "stock": 37408,
+      "machines": 120318,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 71711,
+      "bankLoans": 52866,
+      "otherDebts": 0,
+      "ownersValue": 264236
+    },
+    "2024": {
+      "cash": 119584,
+      "owedByCustomers": 123150,
+      "stock": 39294,
+      "machines": 126383,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 75325,
+      "bankLoans": 55531,
+      "otherDebts": 0,
+      "ownersValue": 277555
+    },
+    "2025": {
+      "cash": 104514,
+      "owedByCustomers": 107631,
+      "stock": 34342,
+      "machines": 110456,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 65833,
+      "bankLoans": 48533,
+      "otherDebts": 0,
+      "ownersValue": 242577
+    }
+  },
+  "bank": {
+    "name": "Alderbrook Test Bank",
+    "account": "TEST-0001307",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 98040,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 47833,
+        "balance": 145873
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -5879,
+        "balance": 139994
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -26115,
+        "balance": 113879
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 47832,
+        "balance": 161711
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -44383,
+        "balance": 117328
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 47832,
+        "balance": 165160
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -26114,
+        "balance": 139046
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 47832,
+        "balance": 186878
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -44383,
+        "balance": 142495
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -37981,
+        "balance": 104514
+      }
+    ],
+    "closing": 104514
+  },
+  "salesIds": [
+    "co-0001307-inv-0013",
+    "co-0001307-inv-0009",
+    "co-0001307-inv-0001",
+    "co-0001307-inv-0015",
+    "co-0001307-inv-0017"
+  ],
+  "billIds": [
+    "co-0001289-inv-0001",
+    "co-0001927-inv-0011",
+    "vendor-0001307-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001307-1",
+      "name": "West Point Business Supply, LLC",
+      "annualAmount": 448585,
+      "outstanding": 47931,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001307-1-bill",
+        "sellerId": "vendor-0001307-1",
+        "customerId": "co-0001307",
+        "customerName": "Hickory Meadow Plumbing, Inc.",
+        "issued": "2025-12-23",
+        "due": "2026-01-22",
+        "amount": 47931,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001307-1",
+      "ordered": "2025-12-12",
+      "deliveryId": "DN-0001307-1",
+      "delivered": "2025-12-26",
+      "invoiceId": "co-0001289-inv-0001"
+    },
+    {
+      "orderId": "PO-0001307-2",
+      "ordered": "2025-11-24",
+      "deliveryId": "DN-0001307-2",
+      "delivered": "2025-12-07",
+      "invoiceId": "co-0001927-inv-0011"
+    }
+  ]
+}

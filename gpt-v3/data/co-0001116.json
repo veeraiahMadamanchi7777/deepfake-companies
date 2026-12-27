@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001116",
+  "source": "gpt-v2/dataset/companies/002/co-0001116.json",
+  "design": 4,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 698992,
+      "owedByCustomers": 124919,
+      "stock": 131839,
+      "machines": 73860,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 102246,
+      "bankLoans": 26636,
+      "otherDebts": 0,
+      "ownersValue": 900728
+    },
+    "2024": {
+      "cash": 719376,
+      "owedByCustomers": 128562,
+      "stock": 135683,
+      "machines": 76014,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 105228,
+      "bankLoans": 27413,
+      "otherDebts": 0,
+      "ownersValue": 926994
+    },
+    "2025": {
+      "cash": 723759,
+      "owedByCustomers": 129345,
+      "stock": 136510,
+      "machines": 76477,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 105869,
+      "bankLoans": 27580,
+      "otherDebts": 0,
+      "ownersValue": 932642
+    }
+  },
+  "bank": {
+    "name": "Willowbend Test Bank",
+    "account": "TEST-0001116",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 768213,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 76650,
+        "balance": 844863
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -22503,
+        "balance": 822360
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -76892,
+        "balance": 745468
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 76650,
+        "balance": 822118
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -61875,
+        "balance": 760243
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 76650,
+        "balance": 836893
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -76892,
+        "balance": 760001
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 76650,
+        "balance": 836651
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -61875,
+        "balance": 774776
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -51017,
+        "balance": 723759
+      }
+    ],
+    "closing": 723759
+  },
+  "salesIds": [
+    "co-0001116-inv-0013",
+    "co-0001116-inv-0008",
+    "co-0001116-inv-0017",
+    "co-0001116-inv-0003",
+    "co-0001116-inv-0007"
+  ],
+  "billIds": [
+    "co-0001741-inv-0002",
+    "co-0001741-inv-0001",
+    "vendor-0001116-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001116-1",
+      "name": "Highland Park Business Supply, LLC",
+      "annualAmount": 1479934,
+      "outstanding": 68928,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001116-1-bill",
+        "sellerId": "vendor-0001116-1",
+        "customerId": "co-0001116",
+        "customerName": "Maple Oaks Auto Care, LLC",
+        "issued": "2025-12-06",
+        "due": "2026-01-05",
+        "amount": 68928,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001116-1",
+      "ordered": "2025-12-02",
+      "deliveryId": "DN-0001116-1",
+      "delivered": "2025-12-14",
+      "invoiceId": "co-0001741-inv-0002"
+    },
+    {
+      "orderId": "PO-0001116-2",
+      "ordered": "2025-09-01",
+      "deliveryId": "DN-0001116-2",
+      "delivered": "2025-09-05",
+      "invoiceId": "co-0001741-inv-0001"
+    }
+  ]
+}

@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001381",
+  "source": "gpt-v2/dataset/companies/002/co-0001381.json",
+  "design": 5,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 203287,
+      "owedByCustomers": 155430,
+      "stock": 56001,
+      "machines": 35957,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 41197,
+      "bankLoans": 81452,
+      "otherDebts": 0,
+      "ownersValue": 328026
+    },
+    "2024": {
+      "cash": 221395,
+      "owedByCustomers": 169275,
+      "stock": 60990,
+      "machines": 39160,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 44866,
+      "bankLoans": 88708,
+      "otherDebts": 0,
+      "ownersValue": 357246
+    },
+    "2025": {
+      "cash": 256499,
+      "owedByCustomers": 196115,
+      "stock": 70660,
+      "machines": 45369,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 51980,
+      "bankLoans": 102773,
+      "otherDebts": 0,
+      "ownersValue": 413890
+    }
+  },
+  "bank": {
+    "name": "Stonefield Test Bank",
+    "account": "TEST-0001381",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 259258,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 25818,
+        "balance": 285076
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -5051,
+        "balance": 280025
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -25586,
+        "balance": 254439
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 25818,
+        "balance": 280257
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -16867,
+        "balance": 263390
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 25817,
+        "balance": 289207
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -25586,
+        "balance": 263621
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 25817,
+        "balance": 289438
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -16867,
+        "balance": 272571
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -16072,
+        "balance": 256499
+      }
+    ],
+    "closing": 256499
+  },
+  "salesIds": [
+    "co-0001381-inv-0002",
+    "co-0001381-inv-0007",
+    "co-0001381-inv-0012",
+    "co-0001381-inv-0009",
+    "co-0001381-inv-0016"
+  ],
+  "billIds": [
+    "co-0001387-inv-0012",
+    "co-0000743-inv-0002",
+    "vendor-0001381-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001381-1",
+      "name": "Highland Point Business Supply, LLC",
+      "annualAmount": 447314,
+      "outstanding": 35540,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001381-1-bill",
+        "sellerId": "vendor-0001381-1",
+        "customerId": "co-0001381",
+        "customerName": "Robinson Family Steel Fabrication, Inc.",
+        "issued": "2025-12-13",
+        "due": "2026-01-12",
+        "amount": 35540,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001381-1",
+      "ordered": "2025-11-01",
+      "deliveryId": "DN-0001381-1",
+      "delivered": "2025-11-09",
+      "invoiceId": "co-0001387-inv-0012"
+    },
+    {
+      "orderId": "PO-0001381-2",
+      "ordered": "2025-12-01",
+      "deliveryId": "DN-0001381-2",
+      "delivered": "2025-12-09",
+      "invoiceId": "co-0000743-inv-0002"
+    }
+  ]
+}

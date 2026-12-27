@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000373",
+  "source": "gpt-v2/dataset/companies/000/co-0000373.json",
+  "design": 5,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 60427,
+      "owedByCustomers": 96981,
+      "stock": 0,
+      "machines": 6828,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 7112,
+      "bankLoans": 39301,
+      "otherDebts": 0,
+      "ownersValue": 117823
+    },
+    "2024": {
+      "cash": 65270,
+      "owedByCustomers": 104753,
+      "stock": 0,
+      "machines": 7375,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 7682,
+      "bankLoans": 42451,
+      "otherDebts": 0,
+      "ownersValue": 127265
+    },
+    "2025": {
+      "cash": 68102,
+      "owedByCustomers": 109298,
+      "stock": 0,
+      "machines": 7695,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 8015,
+      "bankLoans": 44293,
+      "otherDebts": 0,
+      "ownersValue": 132787
+    }
+  },
+  "bank": {
+    "name": "Stonefield Test Bank",
+    "account": "TEST-0000373",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 64698,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 18926,
+        "balance": 83624
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -1572,
+        "balance": 82052
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -5364,
+        "balance": 76688
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 18925,
+        "balance": 95613
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -21312,
+        "balance": 74301
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 18925,
+        "balance": 93226
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -5363,
+        "balance": 87863
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 18925,
+        "balance": 106788
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -21312,
+        "balance": 85476
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -17374,
+        "balance": 68102
+      }
+    ],
+    "closing": 68102
+  },
+  "salesIds": [
+    "co-0000373-inv-0007",
+    "co-0000373-inv-0017",
+    "co-0000373-inv-0005",
+    "co-0000373-inv-0015",
+    "co-0000373-inv-0009"
+  ],
+  "billIds": [
+    "co-0000384-inv-0001",
+    "co-0000371-inv-0002",
+    "vendor-0000373-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000373-1",
+      "name": "Haven Point Business Supply, LLC",
+      "annualAmount": 89161,
+      "outstanding": 4397,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000373-1-bill",
+        "sellerId": "vendor-0000373-1",
+        "customerId": "co-0000373",
+        "customerName": "Bennett Family Architects, Inc.",
+        "issued": "2025-12-17",
+        "due": "2026-01-16",
+        "amount": 4397,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000373-1",
+      "ordered": "2025-12-13",
+      "deliveryId": "DN-0000373-1",
+      "delivered": "2025-12-18",
+      "invoiceId": "co-0000384-inv-0001"
+    },
+    {
+      "orderId": "PO-0000373-2",
+      "ordered": "2025-12-12",
+      "deliveryId": "DN-0000373-2",
+      "delivered": "2025-12-19",
+      "invoiceId": "co-0000371-inv-0002"
+    }
+  ]
+}

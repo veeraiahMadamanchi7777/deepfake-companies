@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000981",
+  "source": "gpt-v2/dataset/companies/001/co-0000981.json",
+  "design": 5,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 560109,
+      "owedByCustomers": 24465,
+      "stock": 0,
+      "machines": 47136,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 21184,
+      "bankLoans": 627,
+      "otherDebts": 0,
+      "ownersValue": 609899
+    },
+    "2024": {
+      "cash": 597237,
+      "owedByCustomers": 26086,
+      "stock": 0,
+      "machines": 50260,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 22589,
+      "bankLoans": 668,
+      "otherDebts": 0,
+      "ownersValue": 650326
+    },
+    "2025": {
+      "cash": 601395,
+      "owedByCustomers": 26268,
+      "stock": 0,
+      "machines": 50610,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 22746,
+      "bankLoans": 673,
+      "otherDebts": 0,
+      "ownersValue": 654854
+    }
+  },
+  "bank": {
+    "name": "Stonefield Test Bank",
+    "account": "TEST-0000981",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 572385,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 66141,
+        "balance": 638526
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -12480,
+        "balance": 626046
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -9108,
+        "balance": 616938
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 66140,
+        "balance": 683078
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -69817,
+        "balance": 613261
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 66140,
+        "balance": 679401
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -9107,
+        "balance": 670294
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 66140,
+        "balance": 736434
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -69817,
+        "balance": 666617
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -65222,
+        "balance": 601395
+      }
+    ],
+    "closing": 601395
+  },
+  "salesIds": [
+    "co-0000981-inv-0001",
+    "co-0000981-inv-0005",
+    "co-0000981-inv-0003",
+    "co-0000981-inv-0013",
+    "co-0000981-inv-0010"
+  ],
+  "billIds": [
+    "co-0000985-inv-0002",
+    "co-0000345-inv-0012",
+    "vendor-0000981-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000981-1",
+      "name": "Haven Park Business Supply, LLC",
+      "annualAmount": 117742,
+      "outstanding": 13871,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000981-1-bill",
+        "sellerId": "vendor-0000981-1",
+        "customerId": "co-0000981",
+        "customerName": "Oak Hollow Physical Therapy, LLC",
+        "issued": "2025-12-21",
+        "due": "2026-01-20",
+        "amount": 13871,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000981-1",
+      "ordered": "2025-12-07",
+      "deliveryId": "DN-0000981-1",
+      "delivered": "2025-12-22",
+      "invoiceId": "co-0000985-inv-0002"
+    },
+    {
+      "orderId": "PO-0000981-2",
+      "ordered": "2025-11-20",
+      "deliveryId": "DN-0000981-2",
+      "delivered": "2025-12-05",
+      "invoiceId": "co-0000345-inv-0012"
+    }
+  ]
+}

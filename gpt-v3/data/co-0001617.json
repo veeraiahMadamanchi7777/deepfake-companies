@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001617",
+  "source": "gpt-v2/dataset/companies/003/co-0001617.json",
+  "design": 1,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 181834,
+      "owedByCustomers": 541950,
+      "stock": 0,
+      "machines": 11679,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 30570,
+      "bankLoans": 224409,
+      "otherDebts": 0,
+      "ownersValue": 480484
+    },
+    "2024": {
+      "cash": 196404,
+      "owedByCustomers": 585374,
+      "stock": 0,
+      "machines": 12615,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 33019,
+      "bankLoans": 242391,
+      "otherDebts": 0,
+      "ownersValue": 518983
+    },
+    "2025": {
+      "cash": 208948,
+      "owedByCustomers": 622762,
+      "stock": 0,
+      "machines": 13421,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 35128,
+      "bankLoans": 257872,
+      "otherDebts": 0,
+      "ownersValue": 552131
+    }
+  },
+  "bank": {
+    "name": "Stonefield Test Bank",
+    "account": "TEST-0001617",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 190951,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 96407,
+        "balance": 287358
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -9173,
+        "balance": 278185
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -15154,
+        "balance": 263031
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 96407,
+        "balance": 359438
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -112338,
+        "balance": 247100
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 96406,
+        "balance": 343506
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -15154,
+        "balance": 328352
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 96406,
+        "balance": 424758
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -112338,
+        "balance": 312420
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -103472,
+        "balance": 208948
+      }
+    ],
+    "closing": 208948
+  },
+  "salesIds": [
+    "co-0001617-inv-0025",
+    "co-0001617-inv-0010",
+    "co-0001617-inv-0041",
+    "co-0001617-inv-0062",
+    "co-0001617-inv-0051"
+  ],
+  "billIds": [
+    "co-0000988-inv-0067",
+    "co-0001609-inv-0078",
+    "vendor-0001617-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001617-1",
+      "name": "Haven Park Business Supply, LLC",
+      "annualAmount": 289440,
+      "outstanding": 27755,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001617-1-bill",
+        "sellerId": "vendor-0001617-1",
+        "customerId": "co-0001617",
+        "customerName": "Lincoln Park Protective Services, LLC",
+        "issued": "2025-12-17",
+        "due": "2026-01-16",
+        "amount": 27755,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001617-1",
+      "ordered": "2025-11-30",
+      "deliveryId": "DN-0001617-1",
+      "delivered": "2025-12-14",
+      "invoiceId": "co-0000988-inv-0067"
+    },
+    {
+      "orderId": "PO-0001617-2",
+      "ordered": "2025-12-02",
+      "deliveryId": "DN-0001617-2",
+      "delivered": "2025-12-17",
+      "invoiceId": "co-0001609-inv-0078"
+    }
+  ]
+}

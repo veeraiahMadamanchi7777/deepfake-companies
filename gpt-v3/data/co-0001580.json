@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001580",
+  "source": "gpt-v2/dataset/companies/003/co-0001580.json",
+  "design": 4,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 437446,
+      "owedByCustomers": 71298,
+      "stock": 94918,
+      "machines": 218759,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 80101,
+      "bankLoans": 91296,
+      "otherDebts": 0,
+      "ownersValue": 651024
+    },
+    "2024": {
+      "cash": 449761,
+      "owedByCustomers": 73306,
+      "stock": 97590,
+      "machines": 224917,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 82356,
+      "bankLoans": 93866,
+      "otherDebts": 0,
+      "ownersValue": 669352
+    },
+    "2025": {
+      "cash": 482373,
+      "owedByCustomers": 78621,
+      "stock": 104666,
+      "machines": 241226,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 88328,
+      "bankLoans": 100672,
+      "otherDebts": 0,
+      "ownersValue": 717886
+    }
+  },
+  "bank": {
+    "name": "Willowbend Test Bank",
+    "account": "TEST-0001580",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 474510,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 107077,
+        "balance": 581587
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -16958,
+        "balance": 564629
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -51348,
+        "balance": 513281
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 107077,
+        "balance": 620358
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -103608,
+        "balance": 516750
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 107077,
+        "balance": 623827
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -51348,
+        "balance": 572479
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 107076,
+        "balance": 679555
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -103608,
+        "balance": 575947
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -93574,
+        "balance": 482373
+      }
+    ],
+    "closing": 482373
+  },
+  "salesIds": [
+    "co-0001580-inv-0009",
+    "co-0001580-inv-0021",
+    "co-0001580-inv-0017",
+    "co-0001580-inv-0004",
+    "co-0001580-inv-0011"
+  ],
+  "billIds": [
+    "co-0000298-inv-0002",
+    "co-0000298-inv-0001",
+    "vendor-0001580-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001580-1",
+      "name": "Haven Lane Business Supply, LLC",
+      "annualAmount": 707882,
+      "outstanding": 34909,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001580-1-bill",
+        "sellerId": "vendor-0001580-1",
+        "customerId": "co-0001580",
+        "customerName": "Spring Trail Animal Hospital, LLC",
+        "issued": "2025-12-21",
+        "due": "2026-01-20",
+        "amount": 34909,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001580-1",
+      "ordered": "2025-12-04",
+      "deliveryId": "DN-0001580-1",
+      "delivered": "2025-12-14",
+      "invoiceId": "co-0000298-inv-0002"
+    },
+    {
+      "orderId": "PO-0001580-2",
+      "ordered": "2025-11-07",
+      "deliveryId": "DN-0001580-2",
+      "delivered": "2025-11-23",
+      "invoiceId": "co-0000298-inv-0001"
+    }
+  ]
+}

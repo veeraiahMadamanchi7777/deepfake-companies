@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001556",
+  "source": "gpt-v2/dataset/companies/003/co-0001556.json",
+  "design": 4,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 44711,
+      "owedByCustomers": 67345,
+      "stock": 9919,
+      "machines": 74997,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 18138,
+      "bankLoans": 49419,
+      "otherDebts": 0,
+      "ownersValue": 129415
+    },
+    "2024": {
+      "cash": 45472,
+      "owedByCustomers": 68493,
+      "stock": 10088,
+      "machines": 76275,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 18447,
+      "bankLoans": 50261,
+      "otherDebts": 0,
+      "ownersValue": 131620
+    },
+    "2025": {
+      "cash": 47763,
+      "owedByCustomers": 71943,
+      "stock": 10596,
+      "machines": 80117,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 19376,
+      "bankLoans": 52793,
+      "otherDebts": 0,
+      "ownersValue": 138250
+    }
+  },
+  "bank": {
+    "name": "Willowbend Test Bank",
+    "account": "TEST-0001556",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 49661,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 20082,
+        "balance": 69743
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -6808,
+        "balance": 62935
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -8481,
+        "balance": 54454
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 20082,
+        "balance": 74536
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -20358,
+        "balance": 54178
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 20082,
+        "balance": 74260
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -8481,
+        "balance": 65779
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 20082,
+        "balance": 85861
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -20358,
+        "balance": 65503
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -17740,
+        "balance": 47763
+      }
+    ],
+    "closing": 47763
+  },
+  "salesIds": [
+    "co-0001556-inv-0001",
+    "co-0001556-inv-0005",
+    "co-0001556-inv-0013",
+    "co-0001556-inv-0011",
+    "co-0001556-inv-0009"
+  ],
+  "billIds": [
+    "co-0000925-inv-0012",
+    "co-0000904-inv-0014",
+    "vendor-0001556-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001556-1",
+      "name": "Laurel Bridge Business Supply, LLC",
+      "annualAmount": 141952,
+      "outstanding": 14001,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001556-1-bill",
+        "sellerId": "vendor-0001556-1",
+        "customerId": "co-0001556",
+        "customerName": "Wind Run Linen Service, Inc.",
+        "issued": "2025-12-20",
+        "due": "2026-01-19",
+        "amount": 14001,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001556-1",
+      "ordered": "2025-12-13",
+      "deliveryId": "DN-0001556-1",
+      "delivered": "2025-12-29",
+      "invoiceId": "co-0000925-inv-0012"
+    },
+    {
+      "orderId": "PO-0001556-2",
+      "ordered": "2025-10-16",
+      "deliveryId": "DN-0001556-2",
+      "delivered": "2025-11-01",
+      "invoiceId": "co-0000904-inv-0014"
+    }
+  ]
+}

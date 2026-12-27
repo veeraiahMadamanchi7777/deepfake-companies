@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000132",
+  "source": "gpt-v2/dataset/companies/000/co-0000132.json",
+  "design": 4,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 237725,
+      "owedByCustomers": 1023165,
+      "stock": 64791,
+      "machines": 193851,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 201419,
+      "bankLoans": 216559,
+      "otherDebts": 0,
+      "ownersValue": 1101554
+    },
+    "2024": {
+      "cash": 241553,
+      "owedByCustomers": 1039642,
+      "stock": 65834,
+      "machines": 196973,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 204662,
+      "bankLoans": 220046,
+      "otherDebts": 0,
+      "ownersValue": 1119294
+    },
+    "2025": {
+      "cash": 277384,
+      "owedByCustomers": 1193857,
+      "stock": 75600,
+      "machines": 226191,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 235021,
+      "bankLoans": 252687,
+      "otherDebts": 0,
+      "ownersValue": 1285324
+    }
+  },
+  "bank": {
+    "name": "Willowbend Test Bank",
+    "account": "TEST-0000132",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 253055,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 165510,
+        "balance": 418565
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -38430,
+        "balance": 380135
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -127750,
+        "balance": 252385
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 165510,
+        "balance": 417895
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -130642,
+        "balance": 287253
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 165509,
+        "balance": 452762
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -127750,
+        "balance": 325012
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 165509,
+        "balance": 490521
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -130642,
+        "balance": 359879
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -82495,
+        "balance": 277384
+      }
+    ],
+    "closing": 277384
+  },
+  "salesIds": [
+    "co-0000132-inv-0009",
+    "co-0000132-inv-0013",
+    "co-0000132-inv-0004",
+    "co-0000132-inv-0006",
+    "co-0000132-inv-0010"
+  ],
+  "billIds": [
+    "co-0000136-inv-0002",
+    "co-0000136-inv-0001",
+    "vendor-0000132-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000132-1",
+      "name": "West Park Business Supply, LLC",
+      "annualAmount": 1918943,
+      "outstanding": 131434,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000132-1-bill",
+        "sellerId": "vendor-0000132-1",
+        "customerId": "co-0000132",
+        "customerName": "Ortiz Baking Co., Inc.",
+        "issued": "2025-12-09",
+        "due": "2026-01-08",
+        "amount": 131434,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000132-1",
+      "ordered": "2025-12-24",
+      "deliveryId": "DN-0000132-1",
+      "delivered": "2025-12-30",
+      "invoiceId": "co-0000136-inv-0002"
+    },
+    {
+      "orderId": "PO-0000132-2",
+      "ordered": "2025-10-10",
+      "deliveryId": "DN-0000132-2",
+      "delivered": "2025-10-17",
+      "invoiceId": "co-0000136-inv-0001"
+    }
+  ]
+}

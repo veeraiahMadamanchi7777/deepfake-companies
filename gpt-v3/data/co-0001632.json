@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001632",
+  "source": "gpt-v2/dataset/companies/003/co-0001632.json",
+  "design": 8,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 236837,
+      "owedByCustomers": 110565,
+      "stock": 0,
+      "machines": 4578,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 34042,
+      "bankLoans": 17192,
+      "otherDebts": 0,
+      "ownersValue": 300746
+    },
+    "2024": {
+      "cash": 259521,
+      "owedByCustomers": 121156,
+      "stock": 0,
+      "machines": 5017,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 37303,
+      "bankLoans": 18839,
+      "otherDebts": 0,
+      "ownersValue": 329552
+    },
+    "2025": {
+      "cash": 277912,
+      "owedByCustomers": 129741,
+      "stock": 0,
+      "machines": 5372,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 39946,
+      "bankLoans": 20174,
+      "otherDebts": 0,
+      "ownersValue": 352905
+    }
+  },
+  "bank": {
+    "name": "Willowbend Test Bank",
+    "account": "TEST-0001632",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 255804,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 35788,
+        "balance": 291592
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -3200,
+        "balance": 288392
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -14969,
+        "balance": 273423
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 35788,
+        "balance": 309211
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -31921,
+        "balance": 277290
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 35788,
+        "balance": 313078
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -14968,
+        "balance": 298110
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 35787,
+        "balance": 333897
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -31921,
+        "balance": 301976
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -24064,
+        "balance": 277912
+      }
+    ],
+    "closing": 277912
+  },
+  "salesIds": [
+    "co-0001632-inv-0004",
+    "co-0001632-inv-0001",
+    "co-0001632-inv-0009",
+    "co-0001632-inv-0007",
+    "co-0001632-inv-0013"
+  ],
+  "billIds": [
+    "co-0000325-inv-0004",
+    "co-0000325-inv-0003",
+    "vendor-0001632-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001632-1",
+      "name": "Highland Creek Business Supply, LLC",
+      "annualAmount": 265508,
+      "outstanding": 31279,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001632-1-bill",
+        "sellerId": "vendor-0001632-1",
+        "customerId": "co-0001632",
+        "customerName": "Ramirez IT Services, LLC",
+        "issued": "2025-12-06",
+        "due": "2026-01-05",
+        "amount": 31279,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001632-1",
+      "ordered": "2025-12-05",
+      "deliveryId": "DN-0001632-1",
+      "delivered": "2025-12-11",
+      "invoiceId": "co-0000325-inv-0004"
+    },
+    {
+      "orderId": "PO-0001632-2",
+      "ordered": "2025-09-26",
+      "deliveryId": "DN-0001632-2",
+      "delivered": "2025-10-11",
+      "invoiceId": "co-0000325-inv-0003"
+    }
+  ]
+}

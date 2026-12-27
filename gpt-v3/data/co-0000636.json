@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000636",
+  "source": "gpt-v2/dataset/companies/001/co-0000636.json",
+  "design": 4,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 144467,
+      "owedByCustomers": 89531,
+      "stock": 76759,
+      "machines": 79832,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 110206,
+      "bankLoans": 27162,
+      "otherDebts": 0,
+      "ownersValue": 253221
+    },
+    "2024": {
+      "cash": 154685,
+      "owedByCustomers": 95863,
+      "stock": 82188,
+      "machines": 85478,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 118000,
+      "bankLoans": 29083,
+      "otherDebts": 0,
+      "ownersValue": 271131
+    },
+    "2025": {
+      "cash": 145790,
+      "owedByCustomers": 90351,
+      "stock": 77462,
+      "machines": 80563,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 111215,
+      "bankLoans": 27411,
+      "otherDebts": 0,
+      "ownersValue": 255540
+    }
+  },
+  "bank": {
+    "name": "Willowbend Test Bank",
+    "account": "TEST-0000636",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 157881,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 60733,
+        "balance": 218614
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -19219,
+        "balance": 199395
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -43632,
+        "balance": 155763
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 60733,
+        "balance": 216496
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -56458,
+        "balance": 160038
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 60732,
+        "balance": 220770
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -43632,
+        "balance": 177138
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 60732,
+        "balance": 237870
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -56458,
+        "balance": 181412
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -35622,
+        "balance": 145790
+      }
+    ],
+    "closing": 145790
+  },
+  "salesIds": [
+    "co-0000636-inv-0001",
+    "co-0000636-inv-0003",
+    "co-0000636-inv-0002",
+    "co-0000636-inv-0004",
+    "co-0000636-inv-0012"
+  ],
+  "billIds": [
+    "co-0001279-inv-0012",
+    "co-0001907-inv-0040",
+    "vendor-0000636-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000636-1",
+      "name": "West Creek Business Supply, LLC",
+      "annualAmount": 818448,
+      "outstanding": 94178,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000636-1-bill",
+        "sellerId": "vendor-0000636-1",
+        "customerId": "co-0000636",
+        "customerName": "East Side Auto Care, Inc.",
+        "issued": "2025-12-11",
+        "due": "2026-01-10",
+        "amount": 94178,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000636-1",
+      "ordered": "2025-11-23",
+      "deliveryId": "DN-0000636-1",
+      "delivered": "2025-11-27",
+      "invoiceId": "co-0001279-inv-0012"
+    },
+    {
+      "orderId": "PO-0000636-2",
+      "ordered": "2025-12-01",
+      "deliveryId": "DN-0000636-2",
+      "delivered": "2025-12-15",
+      "invoiceId": "co-0001907-inv-0040"
+    }
+  ]
+}

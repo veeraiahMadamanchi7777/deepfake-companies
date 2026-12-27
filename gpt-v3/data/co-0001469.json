@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001469",
+  "source": "gpt-v2/dataset/companies/002/co-0001469.json",
+  "design": 5,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 180499,
+      "owedByCustomers": 247387,
+      "stock": 74603,
+      "machines": 154265,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 124398,
+      "bankLoans": 97880,
+      "otherDebts": 0,
+      "ownersValue": 434476
+    },
+    "2024": {
+      "cash": 191315,
+      "owedByCustomers": 262212,
+      "stock": 79073,
+      "machines": 163509,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 131853,
+      "bankLoans": 103746,
+      "otherDebts": 0,
+      "ownersValue": 460510
+    },
+    "2025": {
+      "cash": 198552,
+      "owedByCustomers": 272130,
+      "stock": 82064,
+      "machines": 169694,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 136840,
+      "bankLoans": 107670,
+      "otherDebts": 0,
+      "ownersValue": 477930
+    }
+  },
+  "bank": {
+    "name": "Stonefield Test Bank",
+    "account": "TEST-0001469",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 215491,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 86405,
+        "balance": 301896
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -14520,
+        "balance": 287376
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -62403,
+        "balance": 224973
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 86405,
+        "balance": 311378
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -73992,
+        "balance": 237386
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 86405,
+        "balance": 323791
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -62403,
+        "balance": 261388
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 86404,
+        "balance": 347792
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -73992,
+        "balance": 273800
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -75248,
+        "balance": 198552
+      }
+    ],
+    "closing": 198552
+  },
+  "salesIds": [
+    "co-0001469-inv-0002",
+    "co-0001469-inv-0018",
+    "co-0001469-inv-0005",
+    "co-0001469-inv-0010",
+    "co-0001469-inv-0013"
+  ],
+  "billIds": [
+    "co-0000161-inv-0004",
+    "co-0000161-inv-0003",
+    "vendor-0001469-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001469-1",
+      "name": "Laurel Point Business Supply, LLC",
+      "annualAmount": 876559,
+      "outstanding": 76849,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001469-1-bill",
+        "sellerId": "vendor-0001469-1",
+        "customerId": "co-0001469",
+        "customerName": "Central Plumbing, Inc.",
+        "issued": "2025-12-03",
+        "due": "2026-01-02",
+        "amount": 76849,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001469-1",
+      "ordered": "2025-11-26",
+      "deliveryId": "DN-0001469-1",
+      "delivered": "2025-12-01",
+      "invoiceId": "co-0000161-inv-0004"
+    },
+    {
+      "orderId": "PO-0001469-2",
+      "ordered": "2025-11-17",
+      "deliveryId": "DN-0001469-2",
+      "delivered": "2025-11-30",
+      "invoiceId": "co-0000161-inv-0003"
+    }
+  ]
+}

@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000179",
+  "source": "gpt-v2/dataset/companies/000/co-0000179.json",
+  "design": 3,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 167307,
+      "owedByCustomers": 297410,
+      "stock": 199246,
+      "machines": 88988,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 140777,
+      "bankLoans": 139257,
+      "otherDebts": 0,
+      "ownersValue": 472917
+    },
+    "2024": {
+      "cash": 174664,
+      "owedByCustomers": 310488,
+      "stock": 208008,
+      "machines": 92901,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 146968,
+      "bankLoans": 145381,
+      "otherDebts": 0,
+      "ownersValue": 493712
+    },
+    "2025": {
+      "cash": 186032,
+      "owedByCustomers": 330696,
+      "stock": 221546,
+      "machines": 98948,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 156533,
+      "bankLoans": 154843,
+      "otherDebts": 0,
+      "ownersValue": 525846
+    }
+  },
+  "bank": {
+    "name": "Alderbrook Test Bank",
+    "account": "TEST-0000179",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 179911,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 87929,
+        "balance": 267840
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -29007,
+        "balance": 238833
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -80223,
+        "balance": 158610
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 87928,
+        "balance": 246538
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -57321,
+        "balance": 189217
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 87928,
+        "balance": 277145
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -80222,
+        "balance": 196923
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 87928,
+        "balance": 284851
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -57321,
+        "balance": 227530
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -41498,
+        "balance": 186032
+      }
+    ],
+    "closing": 186032
+  },
+  "salesIds": [
+    "co-0000179-inv-0001",
+    "co-0000179-inv-0006",
+    "co-0000179-inv-0015",
+    "co-0000179-inv-0018",
+    "co-0000179-inv-0008"
+  ],
+  "billIds": [
+    "co-0001461-inv-0012",
+    "co-0000188-inv-0010",
+    "vendor-0000179-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000179-1",
+      "name": "Pine Park Business Supply, LLC",
+      "annualAmount": 1154349,
+      "outstanding": 69577,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000179-1-bill",
+        "sellerId": "vendor-0000179-1",
+        "customerId": "co-0000179",
+        "customerName": "Hawthorn Rock Steel Fabrication, LLC",
+        "issued": "2025-12-05",
+        "due": "2026-01-04",
+        "amount": 69577,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000179-1",
+      "ordered": "2025-12-16",
+      "deliveryId": "DN-0000179-1",
+      "delivered": "2025-12-20",
+      "invoiceId": "co-0001461-inv-0012"
+    },
+    {
+      "orderId": "PO-0000179-2",
+      "ordered": "2025-11-27",
+      "deliveryId": "DN-0000179-2",
+      "delivered": "2025-12-06",
+      "invoiceId": "co-0000188-inv-0010"
+    }
+  ]
+}

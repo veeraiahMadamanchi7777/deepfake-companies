@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000709",
+  "source": "gpt-v2/dataset/companies/001/co-0000709.json",
+  "design": 5,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 597033,
+      "owedByCustomers": 79630,
+      "stock": 112395,
+      "machines": 241940,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 151530,
+      "bankLoans": 70104,
+      "otherDebts": 0,
+      "ownersValue": 809364
+    },
+    "2024": {
+      "cash": 609514,
+      "owedByCustomers": 81295,
+      "stock": 114745,
+      "machines": 246998,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 154698,
+      "bankLoans": 71570,
+      "otherDebts": 0,
+      "ownersValue": 826284
+    },
+    "2025": {
+      "cash": 653434,
+      "owedByCustomers": 87153,
+      "stock": 123013,
+      "machines": 264796,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 165845,
+      "bankLoans": 76727,
+      "otherDebts": 0,
+      "ownersValue": 885824
+    }
+  },
+  "bank": {
+    "name": "Stonefield Test Bank",
+    "account": "TEST-0000709",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 674666,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 113939,
+        "balance": 788605
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -25653,
+        "balance": 762952
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -60349,
+        "balance": 702603
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 113939,
+        "balance": 816542
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -124754,
+        "balance": 691788
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 113939,
+        "balance": 805727
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -60349,
+        "balance": 745378
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 113939,
+        "balance": 859317
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -124754,
+        "balance": 734563
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -81129,
+        "balance": 653434
+      }
+    ],
+    "closing": 653434
+  },
+  "salesIds": [
+    "co-0000709-inv-0003",
+    "co-0000709-inv-0015",
+    "co-0000709-inv-0005",
+    "co-0000709-inv-0001",
+    "co-0000709-inv-0007"
+  ],
+  "billIds": [
+    "co-0000711-inv-0001",
+    "co-0000074-inv-0003",
+    "vendor-0000709-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000709-1",
+      "name": "Highland Bridge Business Supply, LLC",
+      "annualAmount": 1116048,
+      "outstanding": 128422,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000709-1-bill",
+        "sellerId": "vendor-0000709-1",
+        "customerId": "co-0000709",
+        "customerName": "North Mills Animal Hospital, LLC",
+        "issued": "2025-12-15",
+        "due": "2026-01-14",
+        "amount": 128422,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000709-1",
+      "ordered": "2025-11-19",
+      "deliveryId": "DN-0000709-1",
+      "delivered": "2025-12-01",
+      "invoiceId": "co-0000711-inv-0001"
+    },
+    {
+      "orderId": "PO-0000709-2",
+      "ordered": "2025-12-16",
+      "deliveryId": "DN-0000709-2",
+      "delivered": "2025-12-25",
+      "invoiceId": "co-0000074-inv-0003"
+    }
+  ]
+}

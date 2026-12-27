@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000303",
+  "source": "gpt-v2/dataset/companies/000/co-0000303.json",
+  "design": 7,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 138849,
+      "owedByCustomers": 4240,
+      "stock": 22488,
+      "machines": 299741,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 42806,
+      "bankLoans": 0,
+      "otherDebts": 0,
+      "ownersValue": 422512
+    },
+    "2024": {
+      "cash": 149948,
+      "owedByCustomers": 4579,
+      "stock": 24286,
+      "machines": 323703,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 46228,
+      "bankLoans": 0,
+      "otherDebts": 0,
+      "ownersValue": 456288
+    },
+    "2025": {
+      "cash": 116343,
+      "owedByCustomers": 3553,
+      "stock": 18843,
+      "machines": 251157,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 35868,
+      "bankLoans": 0,
+      "otherDebts": 0,
+      "ownersValue": 354028
+    }
+  },
+  "bank": {
+    "name": "Alderbrook Test Bank",
+    "account": "TEST-0000303",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 111205,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 39651,
+        "balance": 150856
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -6215,
+        "balance": 144641
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -11022,
+        "balance": 133619
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 39651,
+        "balance": 173270
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -42208,
+        "balance": 131062
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 39650,
+        "balance": 170712
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -11022,
+        "balance": 159690
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 39650,
+        "balance": 199340
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -42208,
+        "balance": 157132
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -40789,
+        "balance": 116343
+      }
+    ],
+    "closing": 116343
+  },
+  "salesIds": [
+    "co-0000303-inv-0012",
+    "co-0000303-inv-0014",
+    "co-0000303-inv-0016",
+    "co-0000303-inv-0002",
+    "co-0000303-inv-0006"
+  ],
+  "billIds": [
+    "co-0000957-inv-0009",
+    "co-0001584-inv-0006",
+    "vendor-0000303-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000303-1",
+      "name": "West Creek Business Supply, LLC",
+      "annualAmount": 177292,
+      "outstanding": 21372,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000303-1-bill",
+        "sellerId": "vendor-0000303-1",
+        "customerId": "co-0000303",
+        "customerName": "Canyon Hollow Dental Care, LLC",
+        "issued": "2025-12-16",
+        "due": "2026-01-15",
+        "amount": 21372,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000303-1",
+      "ordered": "2025-12-13",
+      "deliveryId": "DN-0000303-1",
+      "delivered": "2025-12-20",
+      "invoiceId": "co-0000957-inv-0009"
+    },
+    {
+      "orderId": "PO-0000303-2",
+      "ordered": "2025-11-26",
+      "deliveryId": "DN-0000303-2",
+      "delivered": "2025-12-08",
+      "invoiceId": "co-0001584-inv-0006"
+    }
+  ]
+}

@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001356",
+  "source": "gpt-v2/dataset/companies/002/co-0001356.json",
+  "design": 4,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 174731,
+      "owedByCustomers": 113155,
+      "stock": 4907,
+      "machines": 5528,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 12052,
+      "bankLoans": 42887,
+      "otherDebts": 0,
+      "ownersValue": 243382
+    },
+    "2024": {
+      "cash": 182784,
+      "owedByCustomers": 118370,
+      "stock": 5134,
+      "machines": 5783,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 12608,
+      "bankLoans": 44864,
+      "otherDebts": 0,
+      "ownersValue": 254599
+    },
+    "2025": {
+      "cash": 190238,
+      "owedByCustomers": 123197,
+      "stock": 5343,
+      "machines": 6019,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 13122,
+      "bankLoans": 46693,
+      "otherDebts": 0,
+      "ownersValue": 264982
+    }
+  },
+  "bank": {
+    "name": "Willowbend Test Bank",
+    "account": "TEST-0001356",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 182046,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 24096,
+        "balance": 206142
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -2000,
+        "balance": 204142
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -5418,
+        "balance": 198724
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 24095,
+        "balance": 222819
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -27092,
+        "balance": 195727
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 24095,
+        "balance": 219822
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -5417,
+        "balance": 214405
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 24095,
+        "balance": 238500
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -27092,
+        "balance": 211408
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -21170,
+        "balance": 190238
+      }
+    ],
+    "closing": 190238
+  },
+  "salesIds": [
+    "co-0001356-inv-0010",
+    "co-0001356-inv-0001",
+    "co-0001356-inv-0015",
+    "co-0001356-inv-0009",
+    "co-0001356-inv-0025"
+  ],
+  "billIds": [
+    "co-0000084-inv-0017",
+    "co-0000084-inv-0016",
+    "vendor-0001356-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001356-1",
+      "name": "Haven Park Business Supply, LLC",
+      "annualAmount": 88189,
+      "outstanding": 6524,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001356-1-bill",
+        "sellerId": "vendor-0001356-1",
+        "customerId": "co-0001356",
+        "customerName": "Fox Crossing Cleaning Services, LLC",
+        "issued": "2025-12-02",
+        "due": "2026-01-01",
+        "amount": 6524,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001356-1",
+      "ordered": "2025-10-26",
+      "deliveryId": "DN-0001356-1",
+      "delivered": "2025-11-09",
+      "invoiceId": "co-0000084-inv-0017"
+    },
+    {
+      "orderId": "PO-0001356-2",
+      "ordered": "2025-09-09",
+      "deliveryId": "DN-0001356-2",
+      "delivered": "2025-09-17",
+      "invoiceId": "co-0000084-inv-0016"
+    }
+  ]
+}

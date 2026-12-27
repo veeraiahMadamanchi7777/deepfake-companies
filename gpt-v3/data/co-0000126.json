@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000126",
+  "source": "gpt-v2/dataset/companies/000/co-0000126.json",
+  "design": 6,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 484863,
+      "owedByCustomers": 197570,
+      "stock": 19710,
+      "machines": 110795,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 97404,
+      "bankLoans": 55487,
+      "otherDebts": 0,
+      "ownersValue": 660047
+    },
+    "2024": {
+      "cash": 528804,
+      "owedByCustomers": 215475,
+      "stock": 21496,
+      "machines": 120836,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 106231,
+      "bankLoans": 60515,
+      "otherDebts": 0,
+      "ownersValue": 719865
+    },
+    "2025": {
+      "cash": 573588,
+      "owedByCustomers": 233724,
+      "stock": 23317,
+      "machines": 131070,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 115228,
+      "bankLoans": 65640,
+      "otherDebts": 0,
+      "ownersValue": 780831
+    }
+  },
+  "bank": {
+    "name": "Foxhaven Test Bank",
+    "account": "TEST-0000126",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 532250,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 69296,
+        "balance": 601546
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -5931,
+        "balance": 595615
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -88655,
+        "balance": 506960
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 69296,
+        "balance": 576256
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -17804,
+        "balance": 558452
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 69296,
+        "balance": 627748
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -88654,
+        "balance": 539094
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 69295,
+        "balance": 608389
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -17804,
+        "balance": 590585
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -16997,
+        "balance": 573588
+      }
+    ],
+    "closing": 573588
+  },
+  "salesIds": [
+    "co-0000126-inv-0001",
+    "co-0000126-inv-0008",
+    "co-0000126-inv-0006",
+    "co-0000126-inv-0002",
+    "co-0000126-inv-0011"
+  ],
+  "billIds": [
+    "co-0000100-inv-0005",
+    "co-0000101-inv-0016",
+    "vendor-0000126-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000126-1",
+      "name": "Haven Park Business Supply, LLC",
+      "annualAmount": 1446821,
+      "outstanding": 71350,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000126-1-bill",
+        "sellerId": "vendor-0000126-1",
+        "customerId": "co-0000126",
+        "customerName": "Edwards Family Produce Supply, LLC",
+        "issued": "2025-12-14",
+        "due": "2026-01-13",
+        "amount": 71350,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000126-1",
+      "ordered": "2025-11-30",
+      "deliveryId": "DN-0000126-1",
+      "delivered": "2025-12-15",
+      "invoiceId": "co-0000100-inv-0005"
+    },
+    {
+      "orderId": "PO-0000126-2",
+      "ordered": "2025-10-03",
+      "deliveryId": "DN-0000126-2",
+      "delivered": "2025-10-12",
+      "invoiceId": "co-0000101-inv-0016"
+    }
+  ]
+}

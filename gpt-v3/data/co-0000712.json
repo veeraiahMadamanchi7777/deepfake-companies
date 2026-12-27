@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000712",
+  "source": "gpt-v2/dataset/companies/001/co-0000712.json",
+  "design": 8,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 63048,
+      "owedByCustomers": 5873,
+      "stock": 1427,
+      "machines": 33889,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 12501,
+      "bankLoans": 2384,
+      "otherDebts": 0,
+      "ownersValue": 89352
+    },
+    "2024": {
+      "cash": 64422,
+      "owedByCustomers": 6001,
+      "stock": 1458,
+      "machines": 34627,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 12773,
+      "bankLoans": 2436,
+      "otherDebts": 0,
+      "ownersValue": 91299
+    },
+    "2025": {
+      "cash": 52946,
+      "owedByCustomers": 4932,
+      "stock": 1198,
+      "machines": 28459,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 10498,
+      "bankLoans": 2002,
+      "otherDebts": 0,
+      "ownersValue": 75035
+    }
+  },
+  "bank": {
+    "name": "Willowbend Test Bank",
+    "account": "TEST-0000712",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 52383,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 20344,
+        "balance": 72727
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -12240,
+        "balance": 60487
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -4556,
+        "balance": 55931
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 20344,
+        "balance": 76275
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -22900,
+        "balance": 53375
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 20344,
+        "balance": 73719
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -4555,
+        "balance": 69164
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 20344,
+        "balance": 89508
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -22900,
+        "balance": 66608
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -13662,
+        "balance": 52946
+      }
+    ],
+    "closing": 52946
+  },
+  "salesIds": [
+    "co-0000712-inv-0013",
+    "co-0000712-inv-0011",
+    "co-0000712-inv-0003",
+    "co-0000712-inv-0009",
+    "co-0000712-inv-0007"
+  ],
+  "billIds": [
+    "co-0001989-inv-0002",
+    "co-0001989-inv-0001",
+    "vendor-0000712-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000712-1",
+      "name": "Laurel Lane Business Supply, LLC",
+      "annualAmount": 62067,
+      "outstanding": 4761,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000712-1-bill",
+        "sellerId": "vendor-0000712-1",
+        "customerId": "co-0000712",
+        "customerName": "Collins Family Learning Center, LLC",
+        "issued": "2025-12-12",
+        "due": "2026-01-11",
+        "amount": 4761,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000712-1",
+      "ordered": "2025-11-29",
+      "deliveryId": "DN-0000712-1",
+      "delivered": "2025-12-15",
+      "invoiceId": "co-0001989-inv-0002"
+    },
+    {
+      "orderId": "PO-0000712-2",
+      "ordered": "2025-11-08",
+      "deliveryId": "DN-0000712-2",
+      "delivered": "2025-11-16",
+      "invoiceId": "co-0001989-inv-0001"
+    }
+  ]
+}

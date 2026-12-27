@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000598",
+  "source": "gpt-v2/dataset/companies/001/co-0000598.json",
+  "design": 6,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 332304,
+      "owedByCustomers": 31238,
+      "stock": 0,
+      "machines": 39893,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 18693,
+      "bankLoans": 18813,
+      "otherDebts": 0,
+      "ownersValue": 365929
+    },
+    "2024": {
+      "cash": 364787,
+      "owedByCustomers": 34292,
+      "stock": 0,
+      "machines": 43793,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 20521,
+      "bankLoans": 20652,
+      "otherDebts": 0,
+      "ownersValue": 401699
+    },
+    "2025": {
+      "cash": 365324,
+      "owedByCustomers": 34342,
+      "stock": 0,
+      "machines": 43857,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 20551,
+      "bankLoans": 20682,
+      "otherDebts": 0,
+      "ownersValue": 402290
+    }
+  },
+  "bank": {
+    "name": "Foxhaven Test Bank",
+    "account": "TEST-0000598",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 357681,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 58616,
+        "balance": 416297
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -7630,
+        "balance": 408667
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -9173,
+        "balance": 399494
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 58616,
+        "balance": 458110
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -66404,
+        "balance": 391706
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 58615,
+        "balance": 450321
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -9172,
+        "balance": 441149
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 58615,
+        "balance": 499764
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -66404,
+        "balance": 433360
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -68036,
+        "balance": 365324
+      }
+    ],
+    "closing": 365324
+  },
+  "salesIds": [
+    "co-0000598-inv-0019",
+    "co-0000598-inv-0007",
+    "co-0000598-inv-0001",
+    "co-0000598-inv-0013",
+    "co-0000598-inv-0009"
+  ],
+  "billIds": [
+    "co-0000585-inv-0021",
+    "co-0000577-inv-0001",
+    "vendor-0000598-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000598-1",
+      "name": "Laurel Creek Business Supply, LLC",
+      "annualAmount": 139734,
+      "outstanding": 12633,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000598-1-bill",
+        "sellerId": "vendor-0000598-1",
+        "customerId": "co-0000598",
+        "customerName": "Green Mills Physical Therapy, LLC",
+        "issued": "2025-12-08",
+        "due": "2026-01-07",
+        "amount": 12633,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000598-1",
+      "ordered": "2025-12-03",
+      "deliveryId": "DN-0000598-1",
+      "delivered": "2025-12-10",
+      "invoiceId": "co-0000585-inv-0021"
+    },
+    {
+      "orderId": "PO-0000598-2",
+      "ordered": "2025-12-05",
+      "deliveryId": "DN-0000598-2",
+      "delivered": "2025-12-11",
+      "invoiceId": "co-0000577-inv-0001"
+    }
+  ]
+}

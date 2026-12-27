@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000403",
+  "source": "gpt-v2/dataset/companies/000/co-0000403.json",
+  "design": 3,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 692076,
+      "owedByCustomers": 71651,
+      "stock": 0,
+      "machines": 76660,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 38179,
+      "bankLoans": 9986,
+      "otherDebts": 0,
+      "ownersValue": 792222
+    },
+    "2024": {
+      "cash": 692921,
+      "owedByCustomers": 71739,
+      "stock": 0,
+      "machines": 76753,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 38225,
+      "bankLoans": 9998,
+      "otherDebts": 0,
+      "ownersValue": 793190
+    },
+    "2025": {
+      "cash": 693765,
+      "owedByCustomers": 71826,
+      "stock": 0,
+      "machines": 76847,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 38272,
+      "bankLoans": 10010,
+      "otherDebts": 0,
+      "ownersValue": 794156
+    }
+  },
+  "bank": {
+    "name": "Alderbrook Test Bank",
+    "account": "TEST-0000403",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 742054,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 106541,
+        "balance": 848595
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -20208,
+        "balance": 828387
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -17335,
+        "balance": 811052
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 106541,
+        "balance": 917593
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -141217,
+        "balance": 776376
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 106540,
+        "balance": 882916
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -17334,
+        "balance": 865582
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 106540,
+        "balance": 972122
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -141217,
+        "balance": 830905
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -137140,
+        "balance": 693765
+      }
+    ],
+    "closing": 693765
+  },
+  "salesIds": [
+    "co-0000403-inv-0020",
+    "co-0000403-inv-0016",
+    "co-0000403-inv-0012",
+    "co-0000403-inv-0006",
+    "co-0000403-inv-0018"
+  ],
+  "billIds": [
+    "co-0000406-inv-0005",
+    "co-0000406-inv-0006",
+    "vendor-0000403-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000403-1",
+      "name": "Laurel Bridge Business Supply, LLC",
+      "annualAmount": 257893,
+      "outstanding": 25436,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000403-1-bill",
+        "sellerId": "vendor-0000403-1",
+        "customerId": "co-0000403",
+        "customerName": "Iron Field Physical Therapy, LLC",
+        "issued": "2025-12-03",
+        "due": "2026-01-02",
+        "amount": 25436,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000403-1",
+      "ordered": "2025-09-25",
+      "deliveryId": "DN-0000403-1",
+      "delivered": "2025-10-08",
+      "invoiceId": "co-0000406-inv-0005"
+    },
+    {
+      "orderId": "PO-0000403-2",
+      "ordered": "2025-11-27",
+      "deliveryId": "DN-0000403-2",
+      "delivered": "2025-12-07",
+      "invoiceId": "co-0000406-inv-0006"
+    }
+  ]
+}

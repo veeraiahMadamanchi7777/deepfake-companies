@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001074",
+  "source": "gpt-v2/dataset/companies/002/co-0001074.json",
+  "design": 2,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 281166,
+      "owedByCustomers": 202445,
+      "stock": 0,
+      "machines": 26427,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 24230,
+      "bankLoans": 78778,
+      "otherDebts": 0,
+      "ownersValue": 407030
+    },
+    "2024": {
+      "cash": 297757,
+      "owedByCustomers": 214391,
+      "stock": 0,
+      "machines": 27986,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 25660,
+      "bankLoans": 83427,
+      "otherDebts": 0,
+      "ownersValue": 431047
+    },
+    "2025": {
+      "cash": 309212,
+      "owedByCustomers": 222638,
+      "stock": 0,
+      "machines": 29063,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 26647,
+      "bankLoans": 86636,
+      "otherDebts": 0,
+      "ownersValue": 447630
+    }
+  },
+  "bank": {
+    "name": "Foxhaven Test Bank",
+    "account": "TEST-0001074",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 333748,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 33576,
+        "balance": 367324
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -4080,
+        "balance": 363244
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -11571,
+        "balance": 351673
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 33576,
+        "balance": 385249
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -44350,
+        "balance": 340899
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 33576,
+        "balance": 374475
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -11570,
+        "balance": 362905
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 33576,
+        "balance": 396481
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -44350,
+        "balance": 352131
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -42919,
+        "balance": 309212
+      }
+    ],
+    "closing": 309212
+  },
+  "salesIds": [
+    "co-0001074-inv-0001",
+    "co-0001074-inv-0021",
+    "co-0001074-inv-0017",
+    "co-0001074-inv-0019",
+    "co-0001074-inv-0015"
+  ],
+  "billIds": [
+    "co-0001724-inv-0053",
+    "co-0001728-inv-0056",
+    "vendor-0001074-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001074-1",
+      "name": "Stone Lane Business Supply, LLC",
+      "annualAmount": 188826,
+      "outstanding": 19659,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001074-1-bill",
+        "sellerId": "vendor-0001074-1",
+        "customerId": "co-0001074",
+        "customerName": "Cedar Brook Design Studio, LLC",
+        "issued": "2025-12-02",
+        "due": "2026-01-01",
+        "amount": 19659,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001074-1",
+      "ordered": "2025-12-03",
+      "deliveryId": "DN-0001074-1",
+      "delivered": "2025-12-13",
+      "invoiceId": "co-0001724-inv-0053"
+    },
+    {
+      "orderId": "PO-0001074-2",
+      "ordered": "2025-12-09",
+      "deliveryId": "DN-0001074-2",
+      "delivered": "2025-12-14",
+      "invoiceId": "co-0001728-inv-0056"
+    }
+  ]
+}

@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000814",
+  "source": "gpt-v2/dataset/companies/001/co-0000814.json",
+  "design": 6,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 241572,
+      "owedByCustomers": 387723,
+      "stock": 99894,
+      "machines": 111052,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 55558,
+      "bankLoans": 83955,
+      "otherDebts": 0,
+      "ownersValue": 700728
+    },
+    "2024": {
+      "cash": 240956,
+      "owedByCustomers": 386734,
+      "stock": 99639,
+      "machines": 110769,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 55416,
+      "bankLoans": 83741,
+      "otherDebts": 0,
+      "ownersValue": 698941
+    },
+    "2025": {
+      "cash": 216292,
+      "owedByCustomers": 347148,
+      "stock": 89440,
+      "machines": 99431,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 49744,
+      "bankLoans": 75169,
+      "otherDebts": 0,
+      "ownersValue": 627398
+    }
+  },
+  "bank": {
+    "name": "Foxhaven Test Bank",
+    "account": "TEST-0000814",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 209405,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 53210,
+        "balance": 262615
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -18926,
+        "balance": 243689
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -37784,
+        "balance": 205905
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 53210,
+        "balance": 259115
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -39225,
+        "balance": 219890
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 53210,
+        "balance": 273100
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -37784,
+        "balance": 235316
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 53209,
+        "balance": 288525
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -39225,
+        "balance": 249300
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -33008,
+        "balance": 216292
+      }
+    ],
+    "closing": 216292
+  },
+  "salesIds": [
+    "co-0000814-inv-0009",
+    "co-0000814-inv-0005",
+    "co-0000814-inv-0001",
+    "co-0000814-inv-0003",
+    "co-0000814-inv-0015"
+  ],
+  "billIds": [
+    "co-0000188-inv-0008",
+    "co-0000188-inv-0007",
+    "vendor-0000814-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000814-1",
+      "name": "Laurel Creek Business Supply, LLC",
+      "annualAmount": 653347,
+      "outstanding": 28640,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000814-1-bill",
+        "sellerId": "vendor-0000814-1",
+        "customerId": "co-0000814",
+        "customerName": "Oak Bridge Fleet Repair, Inc.",
+        "issued": "2025-12-06",
+        "due": "2026-01-05",
+        "amount": 28640,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000814-1",
+      "ordered": "2025-12-07",
+      "deliveryId": "DN-0000814-1",
+      "delivered": "2025-12-13",
+      "invoiceId": "co-0000188-inv-0008"
+    },
+    {
+      "orderId": "PO-0000814-2",
+      "ordered": "2025-11-11",
+      "deliveryId": "DN-0000814-2",
+      "delivered": "2025-11-24",
+      "invoiceId": "co-0000188-inv-0007"
+    }
+  ]
+}

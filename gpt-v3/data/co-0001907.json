@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001907",
+  "source": "gpt-v2/dataset/companies/003/co-0001907.json",
+  "design": 3,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 688693,
+      "owedByCustomers": 349286,
+      "stock": 0,
+      "machines": 38515,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 31527,
+      "bankLoans": 164752,
+      "otherDebts": 0,
+      "ownersValue": 880215
+    },
+    "2024": {
+      "cash": 754280,
+      "owedByCustomers": 382550,
+      "stock": 0,
+      "machines": 42183,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 34530,
+      "bankLoans": 180441,
+      "otherDebts": 0,
+      "ownersValue": 964042
+    },
+    "2025": {
+      "cash": 782570,
+      "owedByCustomers": 396898,
+      "stock": 0,
+      "machines": 43765,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 35825,
+      "bankLoans": 187209,
+      "otherDebts": 0,
+      "ownersValue": 1000199
+    }
+  },
+  "bank": {
+    "name": "Alderbrook Test Bank",
+    "account": "TEST-0001907",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 732629,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 140671,
+        "balance": 873300
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -12793,
+        "balance": 860507
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -16788,
+        "balance": 843719
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 140671,
+        "balance": 984390
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -155329,
+        "balance": 829061
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 140670,
+        "balance": 969731
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -16787,
+        "balance": 952944
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 140670,
+        "balance": 1093614
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -155329,
+        "balance": 938285
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -155715,
+        "balance": 782570
+      }
+    ],
+    "closing": 782570
+  },
+  "salesIds": [
+    "co-0001907-inv-0017",
+    "co-0001907-inv-0021",
+    "co-0001907-inv-0039",
+    "co-0001907-inv-0040",
+    "co-0001907-inv-0012"
+  ],
+  "billIds": [
+    "co-0000638-inv-0058",
+    "co-0001911-inv-0028",
+    "vendor-0001907-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001907-1",
+      "name": "Valley Creek Business Supply, LLC",
+      "annualAmount": 280687,
+      "outstanding": 22301,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001907-1-bill",
+        "sellerId": "vendor-0001907-1",
+        "customerId": "co-0001907",
+        "customerName": "Highland Trail Accounting, LLC",
+        "issued": "2025-12-20",
+        "due": "2026-01-19",
+        "amount": 22301,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001907-1",
+      "ordered": "2025-12-18",
+      "deliveryId": "DN-0001907-1",
+      "delivered": "2025-12-25",
+      "invoiceId": "co-0000638-inv-0058"
+    },
+    {
+      "orderId": "PO-0001907-2",
+      "ordered": "2025-11-26",
+      "deliveryId": "DN-0001907-2",
+      "delivered": "2025-12-12",
+      "invoiceId": "co-0001911-inv-0028"
+    }
+  ]
+}

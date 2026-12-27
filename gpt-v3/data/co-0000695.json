@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000695",
+  "source": "gpt-v2/dataset/companies/001/co-0000695.json",
+  "design": 7,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 154744,
+      "owedByCustomers": 107944,
+      "stock": 105986,
+      "machines": 57685,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 166735,
+      "bankLoans": 21196,
+      "otherDebts": 0,
+      "ownersValue": 238428
+    },
+    "2024": {
+      "cash": 164887,
+      "owedByCustomers": 115020,
+      "stock": 112934,
+      "machines": 61466,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 177665,
+      "bankLoans": 22585,
+      "otherDebts": 0,
+      "ownersValue": 254057
+    },
+    "2025": {
+      "cash": 192973,
+      "owedByCustomers": 134612,
+      "stock": 132170,
+      "machines": 71936,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 207927,
+      "bankLoans": 26432,
+      "otherDebts": 0,
+      "ownersValue": 297332
+    }
+  },
+  "bank": {
+    "name": "Alderbrook Test Bank",
+    "account": "TEST-0000695",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 175683,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 90008,
+        "balance": 265691
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -18618,
+        "balance": 247073
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -74448,
+        "balance": 172625
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 90008,
+        "balance": 262633
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -61150,
+        "balance": 201483
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 90008,
+        "balance": 291491
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -74448,
+        "balance": 217043
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 90007,
+        "balance": 307050
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -61150,
+        "balance": 245900
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -52927,
+        "balance": 192973
+      }
+    ],
+    "closing": 192973
+  },
+  "salesIds": [
+    "co-0000695-inv-0004",
+    "co-0000695-inv-0013",
+    "co-0000695-inv-0008",
+    "co-0000695-inv-0002",
+    "co-0000695-inv-0009"
+  ],
+  "billIds": [
+    "co-0000041-inv-0010",
+    "co-0000054-inv-0116",
+    "vendor-0000695-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000695-1",
+      "name": "West Lane Business Supply, LLC",
+      "annualAmount": 1354717,
+      "outstanding": 152174,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000695-1-bill",
+        "sellerId": "vendor-0000695-1",
+        "customerId": "co-0000695",
+        "customerName": "Green Dale Auto Care, LLC",
+        "issued": "2025-12-14",
+        "due": "2026-01-13",
+        "amount": 152174,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000695-1",
+      "ordered": "2025-11-11",
+      "deliveryId": "DN-0000695-1",
+      "delivered": "2025-11-23",
+      "invoiceId": "co-0000041-inv-0010"
+    },
+    {
+      "orderId": "PO-0000695-2",
+      "ordered": "2025-12-07",
+      "deliveryId": "DN-0000695-2",
+      "delivered": "2025-12-23",
+      "invoiceId": "co-0000054-inv-0116"
+    }
+  ]
+}

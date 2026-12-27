@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000336",
+  "source": "gpt-v2/dataset/companies/000/co-0000336.json",
+  "design": 8,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 217704,
+      "owedByCustomers": 126366,
+      "stock": 37782,
+      "machines": 147939,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 68361,
+      "bankLoans": 80033,
+      "otherDebts": 0,
+      "ownersValue": 381397
+    },
+    "2024": {
+      "cash": 217062,
+      "owedByCustomers": 125993,
+      "stock": 37671,
+      "machines": 147502,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 68159,
+      "bankLoans": 79797,
+      "otherDebts": 0,
+      "ownersValue": 380272
+    },
+    "2025": {
+      "cash": 226075,
+      "owedByCustomers": 131225,
+      "stock": 39235,
+      "machines": 153627,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 70989,
+      "bankLoans": 83110,
+      "otherDebts": 0,
+      "ownersValue": 396063
+    }
+  },
+  "bank": {
+    "name": "Willowbend Test Bank",
+    "account": "TEST-0000336",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 222339,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 38273,
+        "balance": 260612
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -7707,
+        "balance": 252905
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -25943,
+        "balance": 226962
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 38273,
+        "balance": 265235
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -33125,
+        "balance": 232110
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 38272,
+        "balance": 270382
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -25943,
+        "balance": 244439
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 38272,
+        "balance": 282711
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -33125,
+        "balance": 249586
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -23511,
+        "balance": 226075
+      }
+    ],
+    "closing": 226075
+  },
+  "salesIds": [
+    "co-0000336-inv-0001",
+    "co-0000336-inv-0011",
+    "co-0000336-inv-0004",
+    "co-0000336-inv-0002",
+    "co-0000336-inv-0006"
+  ],
+  "billIds": [
+    "co-0000991-inv-0005",
+    "co-0001620-inv-0006",
+    "vendor-0000336-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000336-1",
+      "name": "Stone Park Business Supply, LLC",
+      "annualAmount": 433672,
+      "outstanding": 53466,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000336-1-bill",
+        "sellerId": "vendor-0000336-1",
+        "customerId": "co-0000336",
+        "customerName": "Singh Electric, Inc.",
+        "issued": "2025-12-17",
+        "due": "2026-01-16",
+        "amount": 53466,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000336-1",
+      "ordered": "2025-12-23",
+      "deliveryId": "DN-0000336-1",
+      "delivered": "2025-12-29",
+      "invoiceId": "co-0000991-inv-0005"
+    },
+    {
+      "orderId": "PO-0000336-2",
+      "ordered": "2025-12-19",
+      "deliveryId": "DN-0000336-2",
+      "delivered": "2025-12-26",
+      "invoiceId": "co-0001620-inv-0006"
+    }
+  ]
+}

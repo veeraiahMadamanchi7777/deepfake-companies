@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000389",
+  "source": "gpt-v2/dataset/companies/000/co-0000389.json",
+  "design": 5,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 1546542,
+      "owedByCustomers": 2035224,
+      "stock": 0,
+      "machines": 6015644,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 369076,
+      "bankLoans": 355891,
+      "otherDebts": 0,
+      "ownersValue": 8872443
+    },
+    "2024": {
+      "cash": 1612380,
+      "owedByCustomers": 2121866,
+      "stock": 0,
+      "machines": 6271735,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 384788,
+      "bankLoans": 371041,
+      "otherDebts": 0,
+      "ownersValue": 9250152
+    },
+    "2025": {
+      "cash": 1677680,
+      "owedByCustomers": 2207800,
+      "stock": 0,
+      "machines": 6525737,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 400372,
+      "bankLoans": 386068,
+      "otherDebts": 0,
+      "ownersValue": 9624777
+    }
+  },
+  "bank": {
+    "name": "Stonefield Test Bank",
+    "account": "TEST-0000389",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 1723416,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 315113,
+        "balance": 2038529
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -55390,
+        "balance": 1983139
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -309367,
+        "balance": 1673772
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 315113,
+        "balance": 1988885
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -226796,
+        "balance": 1762089
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 315112,
+        "balance": 2077201
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -309367,
+        "balance": 1767834
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 315112,
+        "balance": 2082946
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -226796,
+        "balance": 1856150
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -178470,
+        "balance": 1677680
+      }
+    ],
+    "closing": 1677680
+  },
+  "salesIds": [
+    "co-0000389-inv-0037",
+    "co-0000389-inv-0036",
+    "co-0000389-inv-0012",
+    "co-0000389-inv-0034",
+    "co-0000389-inv-0004"
+  ],
+  "billIds": [
+    "co-0001026-inv-0001",
+    "co-0001685-inv-0067",
+    "vendor-0000389-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000389-1",
+      "name": "Highland Point Business Supply, LLC",
+      "annualAmount": 6818424,
+      "outstanding": 336251,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000389-1-bill",
+        "sellerId": "vendor-0000389-1",
+        "customerId": "co-0000389",
+        "customerName": "Denver Transport, LLC",
+        "issued": "2025-12-13",
+        "due": "2026-01-12",
+        "amount": 336251,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000389-1",
+      "ordered": "2025-12-09",
+      "deliveryId": "DN-0000389-1",
+      "delivered": "2025-12-13",
+      "invoiceId": "co-0001026-inv-0001"
+    },
+    {
+      "orderId": "PO-0000389-2",
+      "ordered": "2025-11-06",
+      "deliveryId": "DN-0000389-2",
+      "delivered": "2025-11-10",
+      "invoiceId": "co-0001685-inv-0067"
+    }
+  ]
+}

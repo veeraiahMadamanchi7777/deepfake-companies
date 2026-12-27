@@ -1,0 +1,180 @@
+{
+  "companyId": "co-0000817",
+  "source": "gpt-v2/dataset/companies/001/co-0000817.json",
+  "design": 1,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 1062670,
+      "owedByCustomers": 50536,
+      "stock": 116918,
+      "machines": 201070,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 114706,
+      "bankLoans": 103058,
+      "otherDebts": 0,
+      "ownersValue": 1213430
+    },
+    "2024": {
+      "cash": 1134135,
+      "owedByCustomers": 53935,
+      "stock": 124781,
+      "machines": 214593,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 122420,
+      "bankLoans": 109989,
+      "otherDebts": 0,
+      "ownersValue": 1295035
+    },
+    "2025": {
+      "cash": 1162439,
+      "owedByCustomers": 55281,
+      "stock": 127895,
+      "machines": 219948,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 125475,
+      "bankLoans": 112734,
+      "otherDebts": 0,
+      "ownersValue": 1327354
+    }
+  },
+  "bank": {
+    "name": "Stonefield Test Bank",
+    "account": "TEST-0000817",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 1185600,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 113732,
+        "balance": 1299332
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -29100,
+        "balance": 1270232
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -62744,
+        "balance": 1207488
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 113731,
+        "balance": 1321219
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -111692,
+        "balance": 1209527
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 113731,
+        "balance": 1323258
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -62744,
+        "balance": 1260514
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 113731,
+        "balance": 1374245
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -111692,
+        "balance": 1262553
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -100114,
+        "balance": 1162439
+      }
+    ],
+    "closing": 1162439
+  },
+  "salesIds": [
+    "co-0000817-inv-0010",
+    "co-0000817-inv-0008",
+    "co-0000817-inv-0004",
+    "co-0000817-inv-0002",
+    "co-0000817-inv-0001"
+  ],
+  "billIds": [
+    "co-0001448-inv-0009",
+    "vendor-0000817-1-bill",
+    "vendor-0000817-2-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000817-1",
+      "name": "Stone Bridge Business Supply, LLC",
+      "annualAmount": 481593,
+      "outstanding": 40903,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000817-1-bill",
+        "sellerId": "vendor-0000817-1",
+        "customerId": "co-0000817",
+        "customerName": "Birch Bridge Animal Hospital, Inc.",
+        "issued": "2025-12-19",
+        "due": "2026-01-18",
+        "amount": 40903,
+        "description": "Operating supplies"
+      }
+    },
+    {
+      "companyId": "vendor-0000817-2",
+      "name": "Highland Creek Equipment Care, LLC",
+      "annualAmount": 481592,
+      "outstanding": 40902,
+      "supplies": "Equipment servicing",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000817-2-bill",
+        "sellerId": "vendor-0000817-2",
+        "customerId": "co-0000817",
+        "customerName": "Birch Bridge Animal Hospital, Inc.",
+        "issued": "2025-12-04",
+        "due": "2026-01-03",
+        "amount": 40902,
+        "description": "Equipment servicing"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000817-1",
+      "ordered": "2025-12-13",
+      "deliveryId": "DN-0000817-1",
+      "delivered": "2025-12-28",
+      "invoiceId": "co-0001448-inv-0009"
+    },
+    {
+      "orderId": "PO-0000817-2",
+      "ordered": "2025-12-09",
+      "deliveryId": "DN-0000817-2",
+      "delivered": "2025-12-19",
+      "invoiceId": "vendor-0000817-1-bill"
+    }
+  ]
+}

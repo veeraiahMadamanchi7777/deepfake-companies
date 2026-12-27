@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001702",
+  "source": "gpt-v2/dataset/companies/003/co-0001702.json",
+  "design": 6,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 355441,
+      "owedByCustomers": 348194,
+      "stock": 260778,
+      "machines": 158399,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 231339,
+      "bankLoans": 199903,
+      "otherDebts": 0,
+      "ownersValue": 691570
+    },
+    "2024": {
+      "cash": 369155,
+      "owedByCustomers": 361629,
+      "stock": 270840,
+      "machines": 164511,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 240265,
+      "bankLoans": 207616,
+      "otherDebts": 0,
+      "ownersValue": 718254
+    },
+    "2025": {
+      "cash": 354922,
+      "owedByCustomers": 347686,
+      "stock": 260398,
+      "machines": 158168,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 231001,
+      "bankLoans": 199611,
+      "otherDebts": 0,
+      "ownersValue": 690562
+    }
+  },
+  "bank": {
+    "name": "Foxhaven Test Bank",
+    "account": "TEST-0001702",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 346475,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 108941,
+        "balance": 455416
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -17277,
+        "balance": 438139
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -94291,
+        "balance": 343848
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 108941,
+        "balance": 452789
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -78521,
+        "balance": 374268
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 108941,
+        "balance": 483209
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -94291,
+        "balance": 388918
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 108941,
+        "balance": 497859
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -78521,
+        "balance": 419338
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -64416,
+        "balance": 354922
+      }
+    ],
+    "closing": 354922
+  },
+  "salesIds": [
+    "co-0001702-inv-0001",
+    "co-0001702-inv-0010",
+    "co-0001702-inv-0005",
+    "co-0001702-inv-0013",
+    "co-0001702-inv-0003"
+  ],
+  "billIds": [
+    "co-0001065-inv-0011",
+    "co-0001065-inv-0010",
+    "vendor-0001702-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001702-1",
+      "name": "Laurel Lane Business Supply, LLC",
+      "annualAmount": 1220879,
+      "outstanding": 137140,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001702-1-bill",
+        "sellerId": "vendor-0001702-1",
+        "customerId": "co-0001702",
+        "customerName": "Chestnut Bridge Steel Fabrication, LLC",
+        "issued": "2025-12-10",
+        "due": "2026-01-09",
+        "amount": 137140,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001702-1",
+      "ordered": "2025-12-17",
+      "deliveryId": "DN-0001702-1",
+      "delivered": "2025-12-21",
+      "invoiceId": "co-0001065-inv-0011"
+    },
+    {
+      "orderId": "PO-0001702-2",
+      "ordered": "2025-11-18",
+      "deliveryId": "DN-0001702-2",
+      "delivered": "2025-11-28",
+      "invoiceId": "co-0001065-inv-0010"
+    }
+  ]
+}

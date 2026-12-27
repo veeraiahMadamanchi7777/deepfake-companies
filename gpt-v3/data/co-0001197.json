@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001197",
+  "source": "gpt-v2/dataset/companies/002/co-0001197.json",
+  "design": 5,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 157059,
+      "owedByCustomers": 146363,
+      "stock": 46740,
+      "machines": 87685,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 83285,
+      "bankLoans": 91425,
+      "otherDebts": 0,
+      "ownersValue": 263137
+    },
+    "2024": {
+      "cash": 166866,
+      "owedByCustomers": 155502,
+      "stock": 49659,
+      "machines": 93161,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 88485,
+      "bankLoans": 97134,
+      "otherDebts": 0,
+      "ownersValue": 279569
+    },
+    "2025": {
+      "cash": 193195,
+      "owedByCustomers": 180038,
+      "stock": 57494,
+      "machines": 107860,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 102447,
+      "bankLoans": 112460,
+      "otherDebts": 0,
+      "ownersValue": 323680
+    }
+  },
+  "bank": {
+    "name": "Stonefield Test Bank",
+    "account": "TEST-0001197",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 187413,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 56108,
+        "balance": 243521
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -7497,
+        "balance": 236024
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -51435,
+        "balance": 184589
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 56108,
+        "balance": 240697
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -37971,
+        "balance": 202726
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 56108,
+        "balance": 258834
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -51435,
+        "balance": 207399
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 56108,
+        "balance": 263507
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -37971,
+        "balance": 225536
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -32341,
+        "balance": 193195
+      }
+    ],
+    "closing": 193195
+  },
+  "salesIds": [
+    "co-0001197-inv-0001",
+    "co-0001197-inv-0007",
+    "co-0001197-inv-0005",
+    "co-0001197-inv-0002",
+    "co-0001197-inv-0009"
+  ],
+  "billIds": [
+    "co-0001191-inv-0012",
+    "co-0000566-inv-0005",
+    "vendor-0001197-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001197-1",
+      "name": "Stone Creek Business Supply, LLC",
+      "annualAmount": 722470,
+      "outstanding": 47505,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001197-1-bill",
+        "sellerId": "vendor-0001197-1",
+        "customerId": "co-0001197",
+        "customerName": "Southside Roofing, Inc.",
+        "issued": "2025-12-10",
+        "due": "2026-01-09",
+        "amount": 47505,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001197-1",
+      "ordered": "2025-12-07",
+      "deliveryId": "DN-0001197-1",
+      "delivered": "2025-12-13",
+      "invoiceId": "co-0001191-inv-0012"
+    },
+    {
+      "orderId": "PO-0001197-2",
+      "ordered": "2025-12-03",
+      "deliveryId": "DN-0001197-2",
+      "delivered": "2025-12-09",
+      "invoiceId": "co-0000566-inv-0005"
+    }
+  ]
+}

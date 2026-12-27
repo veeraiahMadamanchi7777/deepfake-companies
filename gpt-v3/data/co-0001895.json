@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001895",
+  "source": "gpt-v2/dataset/companies/003/co-0001895.json",
+  "design": 7,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 694743,
+      "owedByCustomers": 23834,
+      "stock": 175515,
+      "machines": 32362,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 377222,
+      "bankLoans": 9558,
+      "otherDebts": 0,
+      "ownersValue": 539674
+    },
+    "2024": {
+      "cash": 717604,
+      "owedByCustomers": 24618,
+      "stock": 181290,
+      "machines": 33427,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 389634,
+      "bankLoans": 9873,
+      "otherDebts": 0,
+      "ownersValue": 557432
+    },
+    "2025": {
+      "cash": 799402,
+      "owedByCustomers": 27424,
+      "stock": 201955,
+      "machines": 37237,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 434048,
+      "bankLoans": 10998,
+      "otherDebts": 0,
+      "ownersValue": 620972
+    }
+  },
+  "bank": {
+    "name": "Alderbrook Test Bank",
+    "account": "TEST-0001895",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 815406,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 110533,
+        "balance": 925939
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -12732,
+        "balance": 913207
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -170634,
+        "balance": 742573
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 110533,
+        "balance": 853106
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -37529,
+        "balance": 815577
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 110533,
+        "balance": 926110
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -170633,
+        "balance": 755477
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 110532,
+        "balance": 866009
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -37529,
+        "balance": 828480
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -29078,
+        "balance": 799402
+      }
+    ],
+    "closing": 799402
+  },
+  "salesIds": [
+    "co-0001895-inv-0016",
+    "co-0001895-inv-0014",
+    "co-0001895-inv-0010",
+    "co-0001895-inv-0012",
+    "co-0001895-inv-0004"
+  ],
+  "billIds": [
+    "co-0001892-inv-0004",
+    "co-0001249-inv-0007",
+    "vendor-0001895-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001895-1",
+      "name": "West Bridge Business Supply, LLC",
+      "annualAmount": 2305240,
+      "outstanding": 284208,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001895-1-bill",
+        "sellerId": "vendor-0001895-1",
+        "customerId": "co-0001895",
+        "customerName": "Lewis Family Market, LLC",
+        "issued": "2025-12-22",
+        "due": "2026-01-21",
+        "amount": 284208,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001895-1",
+      "ordered": "2025-11-07",
+      "deliveryId": "DN-0001895-1",
+      "delivered": "2025-11-19",
+      "invoiceId": "co-0001892-inv-0004"
+    },
+    {
+      "orderId": "PO-0001895-2",
+      "ordered": "2025-12-11",
+      "deliveryId": "DN-0001895-2",
+      "delivered": "2025-12-21",
+      "invoiceId": "co-0001249-inv-0007"
+    }
+  ]
+}

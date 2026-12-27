@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001823",
+  "source": "gpt-v2/dataset/companies/003/co-0001823.json",
+  "design": 7,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 459223,
+      "owedByCustomers": 332241,
+      "stock": 33473,
+      "machines": 152103,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 45662,
+      "bankLoans": 152830,
+      "otherDebts": 0,
+      "ownersValue": 778548
+    },
+    "2024": {
+      "cash": 506125,
+      "owedByCustomers": 366174,
+      "stock": 36891,
+      "machines": 167638,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 50326,
+      "bankLoans": 168439,
+      "otherDebts": 0,
+      "ownersValue": 858063
+    },
+    "2025": {
+      "cash": 511636,
+      "owedByCustomers": 370161,
+      "stock": 37293,
+      "machines": 169463,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 50874,
+      "bankLoans": 170273,
+      "otherDebts": 0,
+      "ownersValue": 867406
+    }
+  },
+  "bank": {
+    "name": "Alderbrook Test Bank",
+    "account": "TEST-0001823",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 545150,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 63125,
+        "balance": 608275
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -22953,
+        "balance": 585322
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -43629,
+        "balance": 541693
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 63124,
+        "balance": 604817
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -62221,
+        "balance": 542596
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 63124,
+        "balance": 605720
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -43628,
+        "balance": 562092
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 63124,
+        "balance": 625216
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -62221,
+        "balance": 562995
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -51359,
+        "balance": 511636
+      }
+    ],
+    "closing": 511636
+  },
+  "salesIds": [
+    "co-0001823-inv-0009",
+    "co-0001823-inv-0013",
+    "co-0001823-inv-0003",
+    "co-0001823-inv-0011",
+    "co-0001823-inv-0007"
+  ],
+  "billIds": [
+    "co-0001824-inv-0025",
+    "co-0001810-inv-0010",
+    "vendor-0001823-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001823-1",
+      "name": "West Creek Business Supply, LLC",
+      "annualAmount": 861061,
+      "outstanding": 35386,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001823-1-bill",
+        "sellerId": "vendor-0001823-1",
+        "customerId": "co-0001823",
+        "customerName": "West End Greenhouses, LLC",
+        "issued": "2025-12-15",
+        "due": "2026-01-14",
+        "amount": 35386,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001823-1",
+      "ordered": "2025-12-11",
+      "deliveryId": "DN-0001823-1",
+      "delivered": "2025-12-23",
+      "invoiceId": "co-0001824-inv-0025"
+    },
+    {
+      "orderId": "PO-0001823-2",
+      "ordered": "2025-11-28",
+      "deliveryId": "DN-0001823-2",
+      "delivered": "2025-12-12",
+      "invoiceId": "co-0001810-inv-0010"
+    }
+  ]
+}

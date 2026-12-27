@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001968",
+  "source": "gpt-v2/dataset/companies/003/co-0001968.json",
+  "design": 8,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 70559,
+      "owedByCustomers": 160354,
+      "stock": 72748,
+      "machines": 47953,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 47033,
+      "bankLoans": 62750,
+      "otherDebts": 0,
+      "ownersValue": 241831
+    },
+    "2024": {
+      "cash": 74886,
+      "owedByCustomers": 170188,
+      "stock": 77210,
+      "machines": 50894,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 49917,
+      "bankLoans": 66598,
+      "otherDebts": 0,
+      "ownersValue": 256663
+    },
+    "2025": {
+      "cash": 66771,
+      "owedByCustomers": 151746,
+      "stock": 68843,
+      "machines": 45379,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 44508,
+      "bankLoans": 59381,
+      "otherDebts": 0,
+      "ownersValue": 228850
+    }
+  },
+  "bank": {
+    "name": "Willowbend Test Bank",
+    "account": "TEST-0001968",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 62165,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 32130,
+        "balance": 94295
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -6366,
+        "balance": 87929
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -24928,
+        "balance": 63001
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 32130,
+        "balance": 95131
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -23433,
+        "balance": 71698
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 32130,
+        "balance": 103828
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -24928,
+        "balance": 78900
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 32130,
+        "balance": 111030
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -23433,
+        "balance": 87597
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -20826,
+        "balance": 66771
+      }
+    ],
+    "closing": 66771
+  },
+  "salesIds": [
+    "co-0001968-inv-0001",
+    "co-0001968-inv-0005",
+    "co-0001968-inv-0009",
+    "co-0001968-inv-0017",
+    "co-0001968-inv-0014"
+  ],
+  "billIds": [
+    "co-0000061-inv-0002",
+    "co-0000061-inv-0001",
+    "vendor-0001968-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001968-1",
+      "name": "Valley Creek Business Supply, LLC",
+      "annualAmount": 398313,
+      "outstanding": 21825,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001968-1-bill",
+        "sellerId": "vendor-0001968-1",
+        "customerId": "co-0001968",
+        "customerName": "Charlotte Steel Fabrication, Inc.",
+        "issued": "2025-12-02",
+        "due": "2026-01-01",
+        "amount": 21825,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001968-1",
+      "ordered": "2025-12-27",
+      "deliveryId": "DN-0001968-1",
+      "delivered": "2025-12-31",
+      "invoiceId": "co-0000061-inv-0002"
+    },
+    {
+      "orderId": "PO-0001968-2",
+      "ordered": "2025-12-03",
+      "deliveryId": "DN-0001968-2",
+      "delivered": "2025-12-08",
+      "invoiceId": "co-0000061-inv-0001"
+    }
+  ]
+}

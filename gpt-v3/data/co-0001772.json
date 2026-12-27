@@ -1,0 +1,180 @@
+{
+  "companyId": "co-0001772",
+  "source": "gpt-v2/dataset/companies/003/co-0001772.json",
+  "design": 4,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 52825,
+      "owedByCustomers": 33907,
+      "stock": 0,
+      "machines": 26572,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 14981,
+      "bankLoans": 10523,
+      "otherDebts": 0,
+      "ownersValue": 87800
+    },
+    "2024": {
+      "cash": 55463,
+      "owedByCustomers": 35599,
+      "stock": 0,
+      "machines": 27899,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 15729,
+      "bankLoans": 11048,
+      "otherDebts": 0,
+      "ownersValue": 92184
+    },
+    "2025": {
+      "cash": 56179,
+      "owedByCustomers": 36059,
+      "stock": 0,
+      "machines": 28259,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 15932,
+      "bankLoans": 11191,
+      "otherDebts": 0,
+      "ownersValue": 93374
+    }
+  },
+  "bank": {
+    "name": "Willowbend Test Bank",
+    "account": "TEST-0001772",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 55930,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 47058,
+        "balance": 102988
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -7000,
+        "balance": 95988
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -7494,
+        "balance": 88494
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 47058,
+        "balance": 135552
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -56642,
+        "balance": 78910
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 47058,
+        "balance": 125968
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -7494,
+        "balance": 118474
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 47058,
+        "balance": 165532
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -56642,
+        "balance": 108890
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -52711,
+        "balance": 56179
+      }
+    ],
+    "closing": 56179
+  },
+  "salesIds": [
+    "co-0001772-inv-0001",
+    "co-0001772-inv-0013",
+    "co-0001772-inv-0007",
+    "co-0001772-inv-0003",
+    "co-0001772-inv-0009"
+  ],
+  "billIds": [
+    "co-0001124-inv-0014",
+    "vendor-0001772-1-bill",
+    "vendor-0001772-2-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001772-1",
+      "name": "Stone Creek Business Supply, LLC",
+      "annualAmount": 41549,
+      "outstanding": 3188,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001772-1-bill",
+        "sellerId": "vendor-0001772-1",
+        "customerId": "co-0001772",
+        "customerName": "James Family Physical Therapy, Inc.",
+        "issued": "2025-12-04",
+        "due": "2026-01-03",
+        "amount": 3188,
+        "description": "Operating supplies"
+      }
+    },
+    {
+      "companyId": "vendor-0001772-2",
+      "name": "West Point Equipment Care, LLC",
+      "annualAmount": 41548,
+      "outstanding": 3187,
+      "supplies": "Equipment servicing",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001772-2-bill",
+        "sellerId": "vendor-0001772-2",
+        "customerId": "co-0001772",
+        "customerName": "James Family Physical Therapy, Inc.",
+        "issued": "2025-12-21",
+        "due": "2026-01-20",
+        "amount": 3187,
+        "description": "Equipment servicing"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001772-1",
+      "ordered": "2025-11-28",
+      "deliveryId": "DN-0001772-1",
+      "delivered": "2025-12-06",
+      "invoiceId": "co-0001124-inv-0014"
+    },
+    {
+      "orderId": "PO-0001772-2",
+      "ordered": "2025-11-29",
+      "deliveryId": "DN-0001772-2",
+      "delivered": "2025-12-04",
+      "invoiceId": "vendor-0001772-1-bill"
+    }
+  ]
+}

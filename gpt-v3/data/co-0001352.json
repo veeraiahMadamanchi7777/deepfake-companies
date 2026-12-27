@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001352",
+  "source": "gpt-v2/dataset/companies/002/co-0001352.json",
+  "design": 8,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 605653,
+      "owedByCustomers": 40683,
+      "stock": 27520,
+      "machines": 83323,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 182845,
+      "bankLoans": 0,
+      "otherDebts": 0,
+      "ownersValue": 574334
+    },
+    "2024": {
+      "cash": 632460,
+      "owedByCustomers": 42484,
+      "stock": 28738,
+      "machines": 87011,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 190938,
+      "bankLoans": 0,
+      "otherDebts": 0,
+      "ownersValue": 599755
+    },
+    "2025": {
+      "cash": 684923,
+      "owedByCustomers": 46008,
+      "stock": 31122,
+      "machines": 94229,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 206776,
+      "bankLoans": 0,
+      "otherDebts": 0,
+      "ownersValue": 649506
+    }
+  },
+  "bank": {
+    "name": "Willowbend Test Bank",
+    "account": "TEST-0001352",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 746394,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 101639,
+        "balance": 848033
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -20427,
+        "balance": 827606
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -78886,
+        "balance": 748720
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 101638,
+        "balance": 850358
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -95842,
+        "balance": 754516
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 101638,
+        "balance": 856154
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -78886,
+        "balance": 777268
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 101638,
+        "balance": 878906
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -95842,
+        "balance": 783064
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -98141,
+        "balance": 684923
+      }
+    ],
+    "closing": 684923
+  },
+  "salesIds": [
+    "co-0001352-inv-0006",
+    "co-0001352-inv-0014",
+    "co-0001352-inv-0004",
+    "co-0001352-inv-0008",
+    "co-0001352-inv-0001"
+  ],
+  "billIds": [
+    "co-0001371-inv-0002",
+    "co-0001371-inv-0001",
+    "vendor-0001352-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001352-1",
+      "name": "Haven Park Business Supply, LLC",
+      "annualAmount": 562179,
+      "outstanding": 63149,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001352-1-bill",
+        "sellerId": "vendor-0001352-1",
+        "customerId": "co-0001352",
+        "customerName": "Aspen Glen Kitchen, Inc.",
+        "issued": "2025-12-11",
+        "due": "2026-01-10",
+        "amount": 63149,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001352-1",
+      "ordered": "2025-10-28",
+      "deliveryId": "DN-0001352-1",
+      "delivered": "2025-11-11",
+      "invoiceId": "co-0001371-inv-0002"
+    },
+    {
+      "orderId": "PO-0001352-2",
+      "ordered": "2025-10-11",
+      "deliveryId": "DN-0001352-2",
+      "delivered": "2025-10-21",
+      "invoiceId": "co-0001371-inv-0001"
+    }
+  ]
+}

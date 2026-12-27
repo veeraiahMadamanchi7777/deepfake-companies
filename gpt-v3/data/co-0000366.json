@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000366",
+  "source": "gpt-v2/dataset/companies/000/co-0000366.json",
+  "design": 6,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 918341,
+      "owedByCustomers": 63997,
+      "stock": 0,
+      "machines": 88626,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 31329,
+      "bankLoans": 11317,
+      "otherDebts": 0,
+      "ownersValue": 1028318
+    },
+    "2024": {
+      "cash": 976619,
+      "owedByCustomers": 68058,
+      "stock": 0,
+      "machines": 94250,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 33317,
+      "bankLoans": 12036,
+      "otherDebts": 0,
+      "ownersValue": 1093574
+    },
+    "2025": {
+      "cash": 1060145,
+      "owedByCustomers": 73879,
+      "stock": 0,
+      "machines": 102311,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 36167,
+      "bankLoans": 13065,
+      "otherDebts": 0,
+      "ownersValue": 1187103
+    }
+  },
+  "bank": {
+    "name": "Foxhaven Test Bank",
+    "account": "TEST-0000366",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 1130041,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 93029,
+        "balance": 1223070
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -13614,
+        "balance": 1209456
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -16353,
+        "balance": 1193103
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 93028,
+        "balance": 1286131
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -138625,
+        "balance": 1147506
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 93028,
+        "balance": 1240534
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -16352,
+        "balance": 1224182
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 93028,
+        "balance": 1317210
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -138625,
+        "balance": 1178585
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -118440,
+        "balance": 1060145
+      }
+    ],
+    "closing": 1060145
+  },
+  "salesIds": [
+    "co-0000366-inv-0015",
+    "co-0000366-inv-0011",
+    "co-0000366-inv-0003",
+    "co-0000366-inv-0001",
+    "co-0000366-inv-0007"
+  ],
+  "billIds": [
+    "co-0000998-inv-0023",
+    "co-0001009-inv-0006",
+    "vendor-0000366-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000366-1",
+      "name": "Highland Point Business Supply, LLC",
+      "annualAmount": 259422,
+      "outstanding": 24876,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000366-1-bill",
+        "sellerId": "vendor-0000366-1",
+        "customerId": "co-0000366",
+        "customerName": "Fox View Physical Therapy, LLC",
+        "issued": "2025-12-23",
+        "due": "2026-01-22",
+        "amount": 24876,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000366-1",
+      "ordered": "2025-11-22",
+      "deliveryId": "DN-0000366-1",
+      "delivered": "2025-12-06",
+      "invoiceId": "co-0000998-inv-0023"
+    },
+    {
+      "orderId": "PO-0000366-2",
+      "ordered": "2025-11-22",
+      "deliveryId": "DN-0000366-2",
+      "delivered": "2025-12-03",
+      "invoiceId": "co-0001009-inv-0006"
+    }
+  ]
+}

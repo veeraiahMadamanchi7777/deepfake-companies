@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000885",
+  "source": "gpt-v2/dataset/companies/001/co-0000885.json",
+  "design": 5,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 152740,
+      "owedByCustomers": 378359,
+      "stock": 151122,
+      "machines": 66313,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 100693,
+      "bankLoans": 158630,
+      "otherDebts": 0,
+      "ownersValue": 489211
+    },
+    "2024": {
+      "cash": 159165,
+      "owedByCustomers": 394275,
+      "stock": 157479,
+      "machines": 69103,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 104929,
+      "bankLoans": 165303,
+      "otherDebts": 0,
+      "ownersValue": 509790
+    },
+    "2025": {
+      "cash": 177544,
+      "owedByCustomers": 439802,
+      "stock": 175663,
+      "machines": 77082,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 117045,
+      "bankLoans": 184390,
+      "otherDebts": 0,
+      "ownersValue": 568656
+    }
+  },
+  "bank": {
+    "name": "Stonefield Test Bank",
+    "account": "TEST-0000885",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 192029,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 60577,
+        "balance": 252606
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -12503,
+        "balance": 240103
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -63609,
+        "balance": 176494
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 60577,
+        "balance": 237071
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -39958,
+        "balance": 197113
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 60577,
+        "balance": 257690
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -63608,
+        "balance": 194082
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 60576,
+        "balance": 254658
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -39958,
+        "balance": 214700
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -37156,
+        "balance": 177544
+      }
+    ],
+    "closing": 177544
+  },
+  "salesIds": [
+    "co-0000885-inv-0009",
+    "co-0000885-inv-0015",
+    "co-0000885-inv-0005",
+    "co-0000885-inv-0013",
+    "co-0000885-inv-0017"
+  ],
+  "billIds": [
+    "co-0001507-inv-0004",
+    "co-0000894-inv-0002",
+    "vendor-0000885-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000885-1",
+      "name": "Haven Bridge Business Supply, LLC",
+      "annualAmount": 1071759,
+      "outstanding": 55790,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000885-1-bill",
+        "sellerId": "vendor-0000885-1",
+        "customerId": "co-0000885",
+        "customerName": "Midtown Steel Fabrication, LLC",
+        "issued": "2025-12-11",
+        "due": "2026-01-10",
+        "amount": 55790,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000885-1",
+      "ordered": "2025-12-13",
+      "deliveryId": "DN-0000885-1",
+      "delivered": "2025-12-26",
+      "invoiceId": "co-0001507-inv-0004"
+    },
+    {
+      "orderId": "PO-0000885-2",
+      "ordered": "2025-10-23",
+      "deliveryId": "DN-0000885-2",
+      "delivered": "2025-11-01",
+      "invoiceId": "co-0000894-inv-0002"
+    }
+  ]
+}

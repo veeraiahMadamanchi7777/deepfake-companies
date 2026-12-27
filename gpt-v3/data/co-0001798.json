@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001798",
+  "source": "gpt-v2/dataset/companies/003/co-0001798.json",
+  "design": 6,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 438559,
+      "owedByCustomers": 45691,
+      "stock": 67766,
+      "machines": 155691,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 64675,
+      "bankLoans": 5119,
+      "otherDebts": 0,
+      "ownersValue": 637913
+    },
+    "2024": {
+      "cash": 471218,
+      "owedByCustomers": 49094,
+      "stock": 72812,
+      "machines": 167285,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 69491,
+      "bankLoans": 5500,
+      "otherDebts": 0,
+      "ownersValue": 685418
+    },
+    "2025": {
+      "cash": 492617,
+      "owedByCustomers": 51323,
+      "stock": 76119,
+      "machines": 174882,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 72647,
+      "bankLoans": 5750,
+      "otherDebts": 0,
+      "ownersValue": 716544
+    }
+  },
+  "bank": {
+    "name": "Foxhaven Test Bank",
+    "account": "TEST-0001798",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 525464,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 72633,
+        "balance": 598097
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -12080,
+        "balance": 586017
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -37343,
+        "balance": 548674
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 72633,
+        "balance": 621307
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -88783,
+        "balance": 532524
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 72633,
+        "balance": 605157
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -37343,
+        "balance": 567814
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 72633,
+        "balance": 640447
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -88783,
+        "balance": 551664
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -59047,
+        "balance": 492617
+      }
+    ],
+    "closing": 492617
+  },
+  "salesIds": [
+    "co-0001798-inv-0003",
+    "co-0001798-inv-0005",
+    "co-0001798-inv-0001",
+    "co-0001798-inv-0007",
+    "co-0001798-inv-0013"
+  ],
+  "billIds": [
+    "co-0001159-inv-0025",
+    "co-0000527-inv-0019",
+    "vendor-0001798-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001798-1",
+      "name": "Haven Park Business Supply, LLC",
+      "annualAmount": 680741,
+      "outstanding": 44761,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001798-1-bill",
+        "sellerId": "vendor-0001798-1",
+        "customerId": "co-0001798",
+        "customerName": "Kim & Foster Animal Hospital, LLC",
+        "issued": "2025-12-02",
+        "due": "2026-01-01",
+        "amount": 44761,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001798-1",
+      "ordered": "2025-12-09",
+      "deliveryId": "DN-0001798-1",
+      "delivered": "2025-12-22",
+      "invoiceId": "co-0001159-inv-0025"
+    },
+    {
+      "orderId": "PO-0001798-2",
+      "ordered": "2025-12-15",
+      "deliveryId": "DN-0001798-2",
+      "delivered": "2025-12-31",
+      "invoiceId": "co-0000527-inv-0019"
+    }
+  ]
+}

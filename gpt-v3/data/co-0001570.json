@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001570",
+  "source": "gpt-v2/dataset/companies/003/co-0001570.json",
+  "design": 2,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 124472,
+      "owedByCustomers": 69749,
+      "stock": 37156,
+      "machines": 90699,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 48521,
+      "bankLoans": 41609,
+      "otherDebts": 0,
+      "ownersValue": 231946
+    },
+    "2024": {
+      "cash": 125772,
+      "owedByCustomers": 70477,
+      "stock": 37544,
+      "machines": 91646,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 49028,
+      "bankLoans": 42043,
+      "otherDebts": 0,
+      "ownersValue": 234368
+    },
+    "2025": {
+      "cash": 127212,
+      "owedByCustomers": 71284,
+      "stock": 37974,
+      "machines": 92696,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 49589,
+      "bankLoans": 42525,
+      "otherDebts": 0,
+      "ownersValue": 237052
+    }
+  },
+  "bank": {
+    "name": "Foxhaven Test Bank",
+    "account": "TEST-0001570",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 130021,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 37406,
+        "balance": 167427
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -5738,
+        "balance": 161689
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -33972,
+        "balance": 127717
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 37405,
+        "balance": 165122
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -28133,
+        "balance": 136989
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 37405,
+        "balance": 174394
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -33972,
+        "balance": 140422
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 37405,
+        "balance": 177827
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -28133,
+        "balance": 149694
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -22482,
+        "balance": 127212
+      }
+    ],
+    "closing": 127212
+  },
+  "salesIds": [
+    "co-0001570-inv-0005",
+    "co-0001570-inv-0002",
+    "co-0001570-inv-0008",
+    "co-0001570-inv-0009",
+    "co-0001570-inv-0007"
+  ],
+  "billIds": [
+    "co-0000942-inv-0012",
+    "co-0001575-inv-0008",
+    "vendor-0001570-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001570-1",
+      "name": "Haven Bridge Business Supply, LLC",
+      "annualAmount": 505082,
+      "outstanding": 33211,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001570-1-bill",
+        "sellerId": "vendor-0001570-1",
+        "customerId": "co-0001570",
+        "customerName": "Green Point Roofing, LLC",
+        "issued": "2025-12-07",
+        "due": "2026-01-06",
+        "amount": 33211,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001570-1",
+      "ordered": "2025-12-15",
+      "deliveryId": "DN-0001570-1",
+      "delivered": "2025-12-22",
+      "invoiceId": "co-0000942-inv-0012"
+    },
+    {
+      "orderId": "PO-0001570-2",
+      "ordered": "2025-12-11",
+      "deliveryId": "DN-0001570-2",
+      "delivered": "2025-12-20",
+      "invoiceId": "co-0001575-inv-0008"
+    }
+  ]
+}

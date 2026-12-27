@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000168",
+  "source": "gpt-v2/dataset/companies/000/co-0000168.json",
+  "design": 8,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 432560,
+      "owedByCustomers": 380051,
+      "stock": 30321,
+      "machines": 181969,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 63304,
+      "bankLoans": 206648,
+      "otherDebts": 0,
+      "ownersValue": 754949
+    },
+    "2024": {
+      "cash": 447840,
+      "owedByCustomers": 393476,
+      "stock": 31392,
+      "machines": 188397,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 65540,
+      "bankLoans": 213948,
+      "otherDebts": 0,
+      "ownersValue": 781617
+    },
+    "2025": {
+      "cash": 517722,
+      "owedByCustomers": 454875,
+      "stock": 36290,
+      "machines": 217795,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 75767,
+      "bankLoans": 247333,
+      "otherDebts": 0,
+      "ownersValue": 903582
+    }
+  },
+  "bank": {
+    "name": "Willowbend Test Bank",
+    "account": "TEST-0000168",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 485516,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 66335,
+        "balance": 551851
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -35010,
+        "balance": 516841
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -29048,
+        "balance": 487793
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 66335,
+        "balance": 554128
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -48158,
+        "balance": 505970
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 66334,
+        "balance": 572304
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -29047,
+        "balance": 543257
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 66334,
+        "balance": 609591
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -48158,
+        "balance": 561433
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -43711,
+        "balance": 517722
+      }
+    ],
+    "closing": 517722
+  },
+  "salesIds": [
+    "co-0000168-inv-0002",
+    "co-0000168-inv-0010",
+    "co-0000168-inv-0011",
+    "co-0000168-inv-0009",
+    "co-0000168-inv-0013"
+  ],
+  "billIds": [
+    "co-0001461-inv-0002",
+    "co-0001452-inv-0006",
+    "vendor-0000168-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000168-1",
+      "name": "Pine Creek Business Supply, LLC",
+      "annualAmount": 515725,
+      "outstanding": 53692,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000168-1-bill",
+        "sellerId": "vendor-0000168-1",
+        "customerId": "co-0000168",
+        "customerName": "Fisher Linen Service, Inc.",
+        "issued": "2025-12-13",
+        "due": "2026-01-12",
+        "amount": 53692,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000168-1",
+      "ordered": "2025-11-12",
+      "deliveryId": "DN-0000168-1",
+      "delivered": "2025-11-26",
+      "invoiceId": "co-0001461-inv-0002"
+    },
+    {
+      "orderId": "PO-0000168-2",
+      "ordered": "2025-12-20",
+      "deliveryId": "DN-0000168-2",
+      "delivered": "2025-12-26",
+      "invoiceId": "co-0001452-inv-0006"
+    }
+  ]
+}

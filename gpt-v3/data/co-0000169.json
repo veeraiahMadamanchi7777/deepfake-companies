@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000169",
+  "source": "gpt-v2/dataset/companies/000/co-0000169.json",
+  "design": 1,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 520084,
+      "owedByCustomers": 62721,
+      "stock": 0,
+      "machines": 80923,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 29002,
+      "bankLoans": 41360,
+      "otherDebts": 0,
+      "ownersValue": 593366
+    },
+    "2024": {
+      "cash": 539709,
+      "owedByCustomers": 65088,
+      "stock": 0,
+      "machines": 83976,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 30097,
+      "bankLoans": 42920,
+      "otherDebts": 0,
+      "ownersValue": 615756
+    },
+    "2025": {
+      "cash": 523017,
+      "owedByCustomers": 63075,
+      "stock": 0,
+      "machines": 81379,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 29166,
+      "bankLoans": 41593,
+      "otherDebts": 0,
+      "ownersValue": 596712
+    }
+  },
+  "bank": {
+    "name": "Stonefield Test Bank",
+    "account": "TEST-0000169",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 478821,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 142548,
+        "balance": 621369
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -29670,
+        "balance": 591699
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -18019,
+        "balance": 573680
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 142548,
+        "balance": 716228
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -162058,
+        "balance": 554170
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 142548,
+        "balance": 696718
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -18018,
+        "balance": 678700
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 142547,
+        "balance": 821247
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -162058,
+        "balance": 659189
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -136172,
+        "balance": 523017
+      }
+    ],
+    "closing": 523017
+  },
+  "salesIds": [
+    "co-0000169-inv-0007",
+    "co-0000169-inv-0011",
+    "co-0000169-inv-0009",
+    "co-0000169-inv-0001",
+    "co-0000169-inv-0017"
+  ],
+  "billIds": [
+    "co-0001448-inv-0002",
+    "co-0000192-inv-0012",
+    "vendor-0000169-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000169-1",
+      "name": "Laurel Park Business Supply, LLC",
+      "annualAmount": 226384,
+      "outstanding": 16746,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000169-1-bill",
+        "sellerId": "vendor-0000169-1",
+        "customerId": "co-0000169",
+        "customerName": "Hawthorn Springs Physical Therapy, Inc.",
+        "issued": "2025-12-13",
+        "due": "2026-01-12",
+        "amount": 16746,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000169-1",
+      "ordered": "2025-12-13",
+      "deliveryId": "DN-0000169-1",
+      "delivered": "2025-12-27",
+      "invoiceId": "co-0001448-inv-0002"
+    },
+    {
+      "orderId": "PO-0000169-2",
+      "ordered": "2025-12-16",
+      "deliveryId": "DN-0000169-2",
+      "delivered": "2025-12-30",
+      "invoiceId": "co-0000192-inv-0012"
+    }
+  ]
+}

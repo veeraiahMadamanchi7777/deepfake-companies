@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001539",
+  "source": "gpt-v2/dataset/companies/003/co-0001539.json",
+  "design": 3,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 523101,
+      "owedByCustomers": 907586,
+      "stock": 0,
+      "machines": 41366,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 51799,
+      "bankLoans": 349237,
+      "otherDebts": 0,
+      "ownersValue": 1071017
+    },
+    "2024": {
+      "cash": 544595,
+      "owedByCustomers": 944879,
+      "stock": 0,
+      "machines": 43066,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 53927,
+      "bankLoans": 363588,
+      "otherDebts": 0,
+      "ownersValue": 1115025
+    },
+    "2025": {
+      "cash": 552056,
+      "owedByCustomers": 957824,
+      "stock": 0,
+      "machines": 43656,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 54666,
+      "bankLoans": 368569,
+      "otherDebts": 0,
+      "ownersValue": 1130301
+    }
+  },
+  "bank": {
+    "name": "Alderbrook Test Bank",
+    "account": "TEST-0001539",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 591720,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 132495,
+        "balance": 724215
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -7788,
+        "balance": 716427
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -30486,
+        "balance": 685941
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 132495,
+        "balance": 818436
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -163962,
+        "balance": 654474
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 132495,
+        "balance": 786969
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -30486,
+        "balance": 756483
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 132494,
+        "balance": 888977
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -163962,
+        "balance": 725015
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -172959,
+        "balance": 552056
+      }
+    ],
+    "closing": 552056
+  },
+  "salesIds": [
+    "co-0001539-inv-0001",
+    "co-0001539-inv-0004",
+    "co-0001539-inv-0003",
+    "co-0001539-inv-0002",
+    "co-0001539-inv-0015"
+  ],
+  "billIds": [
+    "co-0000278-inv-0015",
+    "co-0000278-inv-0014",
+    "vendor-0001539-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001539-1",
+      "name": "Laurel Bridge Business Supply, LLC",
+      "annualAmount": 583002,
+      "outstanding": 41529,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001539-1-bill",
+        "sellerId": "vendor-0001539-1",
+        "customerId": "co-0001539",
+        "customerName": "Hill Family Software, Inc.",
+        "issued": "2025-12-12",
+        "due": "2026-01-11",
+        "amount": 41529,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001539-1",
+      "ordered": "2025-12-03",
+      "deliveryId": "DN-0001539-1",
+      "delivered": "2025-12-18",
+      "invoiceId": "co-0000278-inv-0015"
+    },
+    {
+      "orderId": "PO-0001539-2",
+      "ordered": "2025-08-03",
+      "deliveryId": "DN-0001539-2",
+      "delivered": "2025-08-17",
+      "invoiceId": "co-0000278-inv-0014"
+    }
+  ]
+}

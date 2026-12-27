@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0001458",
+  "source": "gpt-v2/dataset/companies/002/co-0001458.json",
+  "design": 2,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 537130,
+      "owedByCustomers": 125620,
+      "stock": 121024,
+      "machines": 85081,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 117198,
+      "bankLoans": 28295,
+      "otherDebts": 0,
+      "ownersValue": 723362
+    },
+    "2024": {
+      "cash": 584165,
+      "owedByCustomers": 136620,
+      "stock": 131621,
+      "machines": 92531,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 127461,
+      "bankLoans": 30773,
+      "otherDebts": 0,
+      "ownersValue": 786703
+    },
+    "2025": {
+      "cash": 652911,
+      "owedByCustomers": 152698,
+      "stock": 147111,
+      "machines": 103420,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 142461,
+      "bankLoans": 34394,
+      "otherDebts": 0,
+      "ownersValue": 879285
+    }
+  },
+  "bank": {
+    "name": "Foxhaven Test Bank",
+    "account": "TEST-0001458",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 647279,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 101499,
+        "balance": 748778
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -34848,
+        "balance": 713930
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -82864,
+        "balance": 631066
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 101498,
+        "balance": 732564
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -71742,
+        "balance": 660822
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 101498,
+        "balance": 762320
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -82863,
+        "balance": 679457
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 101498,
+        "balance": 780955
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -71742,
+        "balance": 709213
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -56302,
+        "balance": 652911
+      }
+    ],
+    "closing": 652911
+  },
+  "salesIds": [
+    "co-0001458-inv-0008",
+    "co-0001458-inv-0004",
+    "co-0001458-inv-0005",
+    "co-0001458-inv-0012",
+    "co-0001458-inv-0007"
+  ],
+  "billIds": [
+    "co-0000173-inv-0011",
+    "co-0000173-inv-0012",
+    "vendor-0001458-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0001458-1",
+      "name": "Valley Park Business Supply, LLC",
+      "annualAmount": 1664953,
+      "outstanding": 100353,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0001458-1-bill",
+        "sellerId": "vendor-0001458-1",
+        "customerId": "co-0001458",
+        "customerName": "Stone Dale Auto Care, LLC",
+        "issued": "2025-12-12",
+        "due": "2026-01-11",
+        "amount": 100353,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0001458-1",
+      "ordered": "2025-09-16",
+      "deliveryId": "DN-0001458-1",
+      "delivered": "2025-09-21",
+      "invoiceId": "co-0000173-inv-0011"
+    },
+    {
+      "orderId": "PO-0001458-2",
+      "ordered": "2025-11-29",
+      "deliveryId": "DN-0001458-2",
+      "delivered": "2025-12-15",
+      "invoiceId": "co-0000173-inv-0012"
+    }
+  ]
+}

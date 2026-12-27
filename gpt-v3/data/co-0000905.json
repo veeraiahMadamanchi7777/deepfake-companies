@@ -1,0 +1,162 @@
+{
+  "companyId": "co-0000905",
+  "source": "gpt-v2/dataset/companies/001/co-0000905.json",
+  "design": 1,
+  "synthetic": true,
+  "balances": {
+    "2023": {
+      "cash": 133785,
+      "owedByCustomers": 442262,
+      "stock": 30747,
+      "machines": 105061,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 135114,
+      "bankLoans": 176935,
+      "otherDebts": 0,
+      "ownersValue": 399806
+    },
+    "2024": {
+      "cash": 137796,
+      "owedByCustomers": 455521,
+      "stock": 31669,
+      "machines": 108211,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 139165,
+      "bankLoans": 182239,
+      "otherDebts": 0,
+      "ownersValue": 411793
+    },
+    "2025": {
+      "cash": 141246,
+      "owedByCustomers": 466926,
+      "stock": 32462,
+      "machines": 110920,
+      "property": 0,
+      "otherAssets": 0,
+      "owedToSuppliers": 142649,
+      "bankLoans": 186802,
+      "otherDebts": 0,
+      "ownersValue": 422103
+    }
+  },
+  "bank": {
+    "name": "Stonefield Test Bank",
+    "account": "TEST-0000905",
+    "fromDate": "2025-12-01",
+    "through": "2025-12-31",
+    "opening": 134009,
+    "transactions": [
+      {
+        "date": "2025-12-01",
+        "memo": "Customer receipts",
+        "change": 72921,
+        "balance": 206930
+      },
+      {
+        "date": "2025-12-02",
+        "memo": "Facility rent",
+        "change": -18812,
+        "balance": 188118
+      },
+      {
+        "date": "2025-12-05",
+        "memo": "Supplier payments",
+        "change": -54855,
+        "balance": 133263
+      },
+      {
+        "date": "2025-12-09",
+        "memo": "Customer receipts",
+        "change": 72921,
+        "balance": 206184
+      },
+      {
+        "date": "2025-12-12",
+        "memo": "Payroll",
+        "change": -54308,
+        "balance": 151876
+      },
+      {
+        "date": "2025-12-16",
+        "memo": "Customer receipts",
+        "change": 72921,
+        "balance": 224797
+      },
+      {
+        "date": "2025-12-18",
+        "memo": "Supplier payments",
+        "change": -54855,
+        "balance": 169942
+      },
+      {
+        "date": "2025-12-22",
+        "memo": "Customer receipts",
+        "change": 72920,
+        "balance": 242862
+      },
+      {
+        "date": "2025-12-26",
+        "memo": "Payroll",
+        "change": -54308,
+        "balance": 188554
+      },
+      {
+        "date": "2025-12-30",
+        "memo": "Operating costs and interest",
+        "change": -47308,
+        "balance": 141246
+      }
+    ],
+    "closing": 141246
+  },
+  "salesIds": [
+    "co-0000905-inv-0010",
+    "co-0000905-inv-0005",
+    "co-0000905-inv-0002",
+    "co-0000905-inv-0003",
+    "co-0000905-inv-0008"
+  ],
+  "billIds": [
+    "co-0000269-inv-0009",
+    "co-0001542-inv-0004",
+    "vendor-0000905-1-bill"
+  ],
+  "outsideSuppliers": [
+    {
+      "companyId": "vendor-0000905-1",
+      "name": "Valley Creek Business Supply, LLC",
+      "annualAmount": 937560,
+      "outstanding": 97609,
+      "supplies": "Operating supplies",
+      "terms": "30 days",
+      "invoice": {
+        "id": "vendor-0000905-1-bill",
+        "sellerId": "vendor-0000905-1",
+        "customerId": "co-0000905",
+        "customerName": "Walnut Bridge Baking Co., LLC",
+        "issued": "2025-12-11",
+        "due": "2026-01-10",
+        "amount": 97609,
+        "description": "Operating supplies"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "orderId": "PO-0000905-1",
+      "ordered": "2025-11-28",
+      "deliveryId": "DN-0000905-1",
+      "delivered": "2025-12-03",
+      "invoiceId": "co-0000269-inv-0009"
+    },
+    {
+      "orderId": "PO-0000905-2",
+      "ordered": "2025-11-21",
+      "deliveryId": "DN-0000905-2",
+      "delivered": "2025-11-26",
+      "invoiceId": "co-0001542-inv-0004"
+    }
+  ]
+}
