@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+{% block body %}
+<div class="two">
+  <div><strong>Bill to</strong><br>{{ inv.customer }}{% if buyer %}<br>{{ buyer.address }}<br>{{ buyer.email }}{% endif %}</div>
+  <div class="right">Invoice date: {{ inv.sent }}<br>Due date: {{ inv.due }}<br>Customer order: PO-{{ inv.invoice[4:] }}</div>
+</div>
+<table>
+  <tr><th>Item</th><th class="n">Quantity</th><th class="n">Price each</th><th class="n">Amount</th></tr>
+  {% for l in lines %}
+  <tr><td>{{ l.item }}</td><td class="n">{{ "{:,}".format(l.quantity|int) }}</td><td class="n">{{ l.unit_price|usd }}</td><td class="n">{{ l.amount|usd }}</td></tr>
+  {% endfor %}
+  <tr class="total"><td colspan="3">Total due</td><td class="n">{{ inv.amount|usd }}</td></tr>
+</table>
+<h2>How to pay</h2>
+<p>Please write the invoice number {{ inv.invoice }} on your payment and send it to the address above.</p>
+{% endblock %}

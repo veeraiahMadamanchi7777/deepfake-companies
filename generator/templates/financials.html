@@ -1,0 +1,28 @@
+{% extends "base.html" %}
+{% block body %}
+<h2>Sales and profit</h2>
+<table>
+  <tr><th>Year</th>{% for y in c.years %}<th class="n">{{ y.year }}</th>{% endfor %}</tr>
+  {% for name, key in [("Sales", "sales"), ("Direct costs", "directCosts"), ("Other costs", "otherCosts")] %}
+  <tr><td>{{ name }}</td>{% for y in c.years %}<td class="n">{{ y[key]|usd0 }}</td>{% endfor %}</tr>
+  {% endfor %}
+  <tr class="total"><td>Profit</td>{% for y in c.years %}<td class="n">{{ y.profit|usd0 }}</td>{% endfor %}</tr>
+</table>
+<div class="two">
+  <div>
+    <h2>What the company has</h2>
+    <table>
+      {% for name, key in has %}<tr><td>{{ name }}</td><td class="n">{{ c.balance[key]|usd0 }}</td></tr>{% endfor %}
+      <tr class="total"><td>Total</td><td class="n">{{ total|usd0 }}</td></tr>
+    </table>
+  </div>
+  <div>
+    <h2>What it owes, and what is left</h2>
+    <table>
+      {% for name, key in owes %}<tr><td>{{ name }}</td><td class="n">{{ c.balance[key]|usd0 }}</td></tr>{% endfor %}
+      <tr class="total"><td>Total</td><td class="n">{{ total|usd0 }}</td></tr>
+    </table>
+  </div>
+</div>
+<p>Prepared by management. Not checked by an outside accountant.</p>
+{% endblock %}

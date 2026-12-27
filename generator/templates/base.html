@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>{{ title }} - {{ c.legalName }}</title>
+<style>
+  @page { size: letter; margin: 18mm 17mm 20mm;
+          @bottom-left { content: "Made-up company. Test data only."; font: 8pt sans-serif; color: #a33; }
+          @bottom-right { content: "Page " counter(page) " of " counter(pages); font: 8pt sans-serif; color: #666; } }
+  body { font: 9.5pt/1.45 "DejaVu Sans", Arial, sans-serif; color: #1c2430; margin: 0; }
+  header { display: flex; justify-content: space-between; border-bottom: 1.5pt solid {{ color }}; padding-bottom: 8pt; margin-bottom: 14pt; }
+  h1 { font-size: 17pt; margin: 0; color: {{ color }}; }
+  h2 { font-size: 11pt; margin: 16pt 0 5pt; }
+  p { margin: 0 0 6pt; }
+  table { width: 100%; border-collapse: collapse; }
+  th { text-align: left; font-size: 8.5pt; color: #556; border-bottom: .75pt solid #99a; padding: 4pt 6pt 4pt 0; }
+  td { border-bottom: .5pt solid #dde; padding: 4pt 6pt 4pt 0; vertical-align: top; }
+  .n { text-align: right; white-space: nowrap; }
+  .total td { font-weight: bold; border-top: .75pt solid #556; }
+  .right { text-align: right; }
+  .two { display: flex; gap: 30pt; margin-bottom: 12pt; }
+  .two > div { flex: 1; }
+  tr { break-inside: avoid; }
+</style>
+</head>
+<body>
+<header>
+  <div><strong>{{ c.legalName }}</strong><br>{{ c.address }}<br>{{ c.phone }} | {{ c.email }}</div>
+  <div class="right"><h1>{{ title }}</h1>{{ subtitle }}</div>
+</header>
+{% block body %}{% endblock %}
+</body>
+</html>

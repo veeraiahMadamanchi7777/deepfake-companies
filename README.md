@@ -9,6 +9,9 @@ amount is invented. If a name matches a real business or person, that is by acci
 
 - `companies.csv`: the list of all companies. Open it in Excel or Google Sheets.
 - `companies/`: one file for each company.
+- `records/`: unpaid invoices, bills, machines and links between companies, for all 2,000. Open them in Excel.
+- `documents/`: ready-made PDF and Excel documents for 20 companies.
+- `generator/`: the program that makes the records and the documents.
 
 ## What each file holds
 
@@ -37,3 +40,25 @@ review. For model evaluation, keep each original profile and its variations
 in the same split.
 
 Use `id` as the unique key. Two original profiles share tax ID 00-4817263.
+
+## Records and documents
+
+The records match the company files. For example, a company's unpaid invoices add up to what its customers owe it, and
+`links.csv` shows which companies here sell to each other: one company's invoice is the other company's bill. All records are at
+December 31, 2025. The loan rules in `borrowing_base.csv` are samples, not any real lender's rules.
+
+For each company the generator makes invoices, a customer aging list, a supplier aging list, a machine list, payroll and stock,
+financial statements, a loan request and a borrowing base. Every page says "Made-up company. Test data only."
+
+```bash
+pip install -r generator/requirements.txt
+python generator/make_records.py
+python generator/check.py
+python generator/make_documents.py abrego-garage-doors
+```
+
+Run `make_records.py` again after companies are added or changed. To change how a document looks, edit its page in
+`generator/templates/`.
+
+The generator uses these open source tools: Faker (MIT license), Jinja2, WeasyPrint and XlsxWriter (BSD licenses).
+WeasyPrint also needs the free Pango library on your computer.

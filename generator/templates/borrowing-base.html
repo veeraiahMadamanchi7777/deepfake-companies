@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+{% block body %}
+<p>This shows how much the company could borrow against its invoices and stock.</p>
+<table>
+  <tr><td>All unpaid invoices</td><td class="n">{{ b.all_invoices|usd }}</td></tr>
+  <tr><td>Less: invoices more than 90 days old</td><td class="n">{{ b.over_90_days|usd }}</td></tr>
+  <tr><td>Less: disputed invoices, 90 days old or less</td><td class="n">{{ b.disputed|usd }}</td></tr>
+  <tr><td>Less: any one customer above 25% of all invoices</td><td class="n">{{ b.over_one_customer_limit|usd }}</td></tr>
+  <tr class="total"><td>Invoices that count</td><td class="n">{{ b.eligible|usd }}</td></tr>
+  <tr><td>85% of the invoices that count</td><td class="n">{{ b.invoice_part|usd }}</td></tr>
+  <tr><td>50% of stock ({{ c.balance.stock|usd0 }})</td><td class="n">{{ b.stock_part|usd }}</td></tr>
+  <tr class="total"><td>Most that could be lent</td><td class="n">{{ b.most_to_lend|usd }}</td></tr>
+  <tr><td>All bank loans now, including property and vehicle loans</td><td class="n">{{ b.bank_loans_now|usd }}</td></tr>
+  <tr class="total"><td>{{ "Room to borrow" if b.room|float >= 0 else "Bank loans are higher by" }}</td><td class="n">{{ b.room|float|abs|usd }}</td></tr>
+</table>
+<p style="margin-top:14pt">The percentages are sample rules for testing. They are not any real lender's rules.</p>
+{% endblock %}

@@ -1,0 +1,26 @@
+{% extends "base.html" %}
+{% block body %}
+<p>{{ c.about }}</p>
+<div class="two">
+  <div><h2>The request</h2><p><strong>{{ c.loan.asked|usd0 }}</strong><br>{{ c.loan.why }}</p></div>
+  <div><h2>Company facts</h2><p>Founded {{ c.founded }}<br>{{ c.industry }}<br>{{ c.staff.total }} people<br>Tax number {{ c.taxId }}</p></div>
+</div>
+<h2>Owners</h2>
+<table>
+  <tr><th>Name</th><th>Date of birth</th><th>Job</th><th class="n">Share</th><th class="n">Credit score</th><th>Guarantees loan</th></tr>
+  {% for o in c.ownerList %}
+  <tr><td>{{ o.name }}</td><td>{{ o.dateOfBirth }}</td><td>{{ o.job }}</td><td class="n">{{ o.sharePercent }}%</td><td class="n">{{ o.personalCreditScore or "" }}</td><td>{{ "Yes" if o.guaranteesLoan else "No" }}</td></tr>
+  {% endfor %}
+</table>
+<h2>Places</h2>
+<table>
+  <tr><th>City</th><th>Use</th><th class="n">Square feet</th><th class="n">Rent a month, or value</th></tr>
+  {% for s in c.sites %}
+  <tr><td>{{ s.city }}</td><td>{{ s.use }}</td><td class="n">{{ "{:,}".format(s.squareFeet) if s.squareFeet else "" }}</td><td class="n">{{ (s.value if s.owned else s.rentPerMonth)|usd0 }}{{ " (owned)" if s.owned }}</td></tr>
+  {% endfor %}
+</table>
+<h2>Loans the company has now</h2>
+<ul>{% for l in c.loan.otherLenders %}<li>{{ l }}</li>{% else %}<li>None</li>{% endfor %}</ul>
+<h2>Insurance</h2>
+<ul>{% for i in c.insurance %}<li>{{ i }}</li>{% endfor %}</ul>
+{% endblock %}
