@@ -1,6 +1,6 @@
 # Questions you can ask a company
 
-103 everyday questions for any of the 2,355 made-up companies in `master/`. Each answer is in the company's own voice and uses
+104 everyday questions for any of the 2,355 made-up companies in `master/`. Each answer is in the company's own voice and uses
 only that company's file. When the file does not hold it, the answer is "We don't have that written down."
 Standard Python only, no internet. Run from the repo root:
 
@@ -10,7 +10,7 @@ Standard Python only, no internet. Run from the repo root:
 
 Company ids are in `master/companies.csv`. Matching is by shared words, so very different wording may miss; you then see the
 closest questions. `questions.csv` lists each question, its topic and other wordings. `results.csv` counts who can answer.
-72 questions can be answered by every company.
+73 questions can be answered by every company.
 
 ## What many companies cannot answer
 

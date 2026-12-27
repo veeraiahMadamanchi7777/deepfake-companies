@@ -249,6 +249,11 @@ def _(c): return " ".join(f"{o['name']}: {sentence(o['background'])}" for o in b
 @answer("owner_years")
 def _(c): return "Years in this line of work: " + join(f"{o['name']} {o['yearsInIndustry']}" for o in biggest_first(c)) + "."
 
+@answer("owner_age")
+def _(c):
+    people = [f"{o['name']}, {2025 - int(o['dateOfBirth'][:4])} (born {o['dateOfBirth']})" for o in c["ownerList"]]
+    return "Ages at the end of 2025: " + "; ".join(people) + "."
+
 @answer("owner_home")
 def _(c): return "Home towns of our owners: " + join(f"{o['name']}, {o['homeCity']}" for o in biggest_first(c)) + "."
 
