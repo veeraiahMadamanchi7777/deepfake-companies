@@ -1,6 +1,6 @@
 # Deepfake companies
 
-355 made-up companies with full profiles, for testing apps, marketing and strategy ideas.
+2,000 made-up companies with full profiles, for testing apps, marketing and strategy ideas.
 
 **None of these companies are real.** Every company, person, date of birth, customer, supplier, address, phone number and
 amount is invented. If a name matches a real business or person, that is by accident. Do not present them as real.
@@ -23,3 +23,17 @@ amount is invented. If a name matches a real business or person, that is by acci
   never the made-up company.
 
 All money is in US dollars. Tax numbers start with `00-` and websites end in `.example`, so they cannot be real.
+
+## Generated profiles
+
+Of the 2,000 companies, 355 were already in the collection and 1,645 are
+generated variations on 131 profiles across 61 industries. Generated files
+start with `sim-`. The first entry in `estimates` identifies the original
+profile used for each variation.
+
+Related profiles can share products, equipment, interview wording and
+trade references. The source links were inherited without independent
+review. For model evaluation, keep each original profile and its variations
+in the same split.
+
+Use `id` as the unique key. Two original profiles share tax ID 00-4817263.
