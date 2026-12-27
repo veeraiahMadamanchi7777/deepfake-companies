@@ -12,6 +12,7 @@ amount is invented. If a name matches a real business or person, that is by acci
 - `companies.csv`: the list of all companies. Open it in Excel or Google Sheets.
 - `master/`: start here. The clean master set: 2,355 companies in simple tables.
 - `companies/`: one file for each company.
+- `questions/`: 104 questions, and a small tool that lets any company answer them.
 - `records/`: unpaid invoices, bills, machines and links between companies, for all 2,000. Open them in Excel.
 - `documents/`: ready-made PDF and Excel documents for 20 companies.
 - `generator/`: the program that makes the records and the documents.
