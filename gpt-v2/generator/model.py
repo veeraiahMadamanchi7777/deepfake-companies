@@ -252,7 +252,7 @@ class Registry:
                 if len(set(prefix.split(" & "))) < 2:
                     continue
             base = prefix + " " + t["suffix"]
-            domain = re.sub("[^a-z0-9]", "", base.lower()) + ".example"
+            domain = re.sub("[^a-z0-9]", "", base.lower()) + ".fake"
             if base not in self.names and domain not in self.domains:
                 break
         else:
